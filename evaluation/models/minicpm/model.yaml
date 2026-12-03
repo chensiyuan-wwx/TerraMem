@@ -1,0 +1,31 @@
+name: minicpm_v_4_6_local_16x
+router: minicpm_v_4_6_local
+
+# Easiest option: set environment variable MINICPM_MODEL_PATH.
+# Otherwise put the downloaded model in ./models/MiniCPM-V-4.6.
+model_path: ./models/MiniCPM-V-4.6
+
+device_map: auto
+torch_dtype: auto
+text_attn_implementation: sdpa_expanded
+
+# For a visual-memory benchmark, 4x keeps finer visual detail.
+# Official MiniCPM-V 4.6 default is 16x, which is faster but more compressed.
+downsample_mode: 16x
+max_slice_nums: 1
+use_image_id: true
+
+# Deterministic benchmark decoding.
+max_new_tokens: 128
+do_sample: false
+temperature: 0.0
+top_p: 1.0
+
+# Release request-sized CUDA cache after every question.
+cuda_cleanup_every: 1
+
+prompt_prefix: >-
+  Answer the question using the provided memory evidence.
+  Be concise and do not invent facts that are not supported by the memory.
+
+uniform_image_canvas: true

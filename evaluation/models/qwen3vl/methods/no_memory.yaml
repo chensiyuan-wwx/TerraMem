@@ -1,0 +1,3 @@
+name: no_memory
+type: no_memory
+# Analysis reference: no dialogue history, images or retrieval; the model sees only the question and options.

@@ -1,0 +1,13 @@
+# Install torch 2.8.0+cu128 separately on the Blackwell server.
+transformers==4.57.1
+accelerate>=0.26
+safetensors
+Pillow
+PyYAML
+tqdm
+numpy
+sentence-transformers
+sentencepiece
+mem0ai==2.1.0
+lm-format-enforcer==0.10.12
+interegular==0.3.3

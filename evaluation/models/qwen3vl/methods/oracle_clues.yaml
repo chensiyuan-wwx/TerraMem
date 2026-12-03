@@ -1,0 +1,4 @@
+name: oracle_clues
+type: oracle_clues
+# Analysis only: context = the question's gold clue turns with their original images (perfect-retrieval upper bound).
+include_images: true

@@ -1,0 +1,7 @@
+{
+  "name": "full_context_text",
+  "type": "full_context_text",
+  "caption_cache": "cache/main9_captions_v1",
+  "caption_max_new_tokens": 192,
+  "api_context_policy": "full_history_fail_on_overflow"
+}

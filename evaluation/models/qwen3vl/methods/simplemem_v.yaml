@@ -1,0 +1,9 @@
+name: simplemem_v
+type: simplemem_v
+top_k: 4
+chunk_size: 2
+max_turn_chars: 420
+max_images: 4
+alpha_dense: 0.65
+text_embedding_model: sentence-transformers/all-MiniLM-L6-v2
+embedding_device: cpu

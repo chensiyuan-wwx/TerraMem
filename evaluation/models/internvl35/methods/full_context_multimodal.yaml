@@ -1,0 +1,7 @@
+{
+  "name": "full_context_multimodal",
+  "type": "full_context_multimodal",
+  "max_turns": 0,
+  "max_images": 0,
+  "context_window_policy": "recent_complete_turns_v1"
+}

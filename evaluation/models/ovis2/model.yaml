@@ -1,0 +1,21 @@
+{
+  "name": "ovis2_8b_main9_pooled14_fp16",
+  "router": "ovis2_local",
+  "model_path": "../Models/Ovis2-8B",
+  "model_revision": "c0730f752cf605d44788a08151cfede0caab714d",
+  "torch_dtype": "float16",
+  "device_map": {
+    "": 0
+  },
+  "quantization": "none",
+  "vision_profile": "pooled14",
+  "max_context_tokens": 32768,
+  "max_new_tokens": 128,
+  "minimum_free_gpu_gib": 29,
+  "runtime_reserve_gib": 3,
+  "prefill_chunk_size": 1024,
+  "attention_query_chunk_size": 256,
+  "mlp_token_chunk_size": 512,
+  "reuse_prefix_kv": true,
+  "vision_cache_mib": 512
+}

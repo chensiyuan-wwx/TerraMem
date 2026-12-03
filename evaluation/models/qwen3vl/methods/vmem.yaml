@@ -1,0 +1,11 @@
+name: vmem
+type: vmem
+top_k: 4
+neighbor_radius: 1
+text_embedding_model: sentence-transformers/all-MiniLM-L6-v2
+visual_embedding_model: google/siglip2-base-patch16-224
+embedding_device: null
+visual_device: auto
+use_hypothetical_visual_anchor: true
+anchor_max_new_tokens: 64
+shared_round_boost: 0.20

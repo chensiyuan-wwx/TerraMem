@@ -1,0 +1,10 @@
+# Offline evaluation dependencies. Kept separate from inference dependencies so
+# changing metrics never forces a reinstall of the VLM stack.
+rouge-score>=0.1.2
+nltk>=3.9
+bert-score>=0.3.13
+openai>=1.0
+pyyaml
+
+# METEOR synonym matching also needs NLTK WordNet data once per environment:
+#   python -m nltk.downloader wordnet omw-1.4

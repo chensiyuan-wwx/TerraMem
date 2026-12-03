@@ -1,0 +1,21 @@
+{
+  "name": "kimi_k25_payg",
+  "router": "kimi_api",
+  "model": "kimi-k2.5",
+  "base_url": "",
+  "api_key_env": "KIMI_API_KEY",
+  "max_new_tokens": 128,
+  "temperature": 0.6,
+  "enable_thinking": false,
+  "timeout_seconds": 180,
+  "max_retries": 3,
+  "length_retry_max_tokens": 8192,
+  "min_interval_seconds": 1,
+  "max_api_calls": 600,
+  "usage_notice": "Local offline checks do not verify live model access or provider context/image limits.",
+  "structured_output_mode": "prompt_json",
+  "caption_initial_token_floor": 768,
+  "answer_initial_token_floor": 2048,
+  "answer_output_contract": "direct_v1",
+  "mcq_max_new_tokens": 32
+}

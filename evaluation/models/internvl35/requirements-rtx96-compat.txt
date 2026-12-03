@@ -1,0 +1,3 @@
+# Install after the CUDA-capable PyTorch / matching torchvision image.
+# Keep the same cache-sensitive dependency pins as the original experiment.
+-r requirements-b200-compat.txt

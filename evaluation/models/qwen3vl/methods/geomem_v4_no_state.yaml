@@ -1,0 +1,27 @@
+# Ablation of GeoMem v4: M3 state timeline off, everything else as geomem_v4.
+name: geomem_v4_no_state
+type: geomem
+# Module switches (each ablation config turns exactly one off).
+structured_records: true   # M1 structured visual record instead of free caption
+tile_images: true          # M1 quarter-crop descriptions at write time
+place_index: true          # M2 route by place name; false = hybrid retrieval over turns
+state_timeline: false       # M3 chronological discussion log with latest-state marker
+decompose: true            # M4 per-part routing for labelled multi-part questions
+verify_images: true        # M5 attach original images for tone/extent questions
+strip_round_ids: true      # never route on round identifiers in the question
+max_records_per_part: 3
+max_linked_records: 6
+max_log_entries_per_place: 8
+max_verify_images: 2
+fallback_top_k: 4
+alpha_dense: 0.6
+record_max_new_tokens: 320
+tile_max_new_tokens: 96
+text_embedding_model: sentence-transformers/all-MiniLM-L6-v2
+embedding_device: cpu
+cache_dir: cache/geomem_v1
+# v4 (2026-11-06): dual-modality routing. All switches default off in geomem.py (off = v1).
+document_names: true       # index one-word archive documents ("Rowan overview sheet", "reference card Slate")
+part_looks: true           # multi-part questions: assign SAR/optical to parts in the order the question names them
+look_source: pixels        # decide a record's sensor look from pixels, not from the model's own label
+expand_documents: true     # a card/sheet in the question brings in the records and logs of its source places

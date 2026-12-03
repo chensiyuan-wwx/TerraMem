@@ -1,0 +1,20 @@
+{
+  "name": "idefics3_8b_main8_single364_bf16",
+  "router": "idefics3_local",
+  "model_type": "idefics3",
+  "model_path": "../Models/Idefics3-8B-Llama3",
+  "model_repo": "HuggingFaceM4/Idefics3-8B-Llama3",
+  "model_revision": "fddb4ff79181e55a994674777e06cd5456ce3dc3",
+  "torch_dtype": "bfloat16",
+  "device_map": {
+    "": 0
+  },
+  "quantization": "none",
+  "vision_profile": "single364",
+  "image_tokens": 169,
+  "image_size": 364,
+  "max_context_tokens": 32768,
+  "max_new_tokens": 128,
+  "vision_cache_mib": 1024,
+  "mlp_token_chunk_size": 1024
+}

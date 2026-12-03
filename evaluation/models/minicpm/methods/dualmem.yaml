@@ -1,0 +1,12 @@
+name: dualmem
+type: dualmem
+top_k: 4
+# DMV-Bench reports a visual-dominant DualMem variant; keep this fixed once experiments start.
+alpha_visual: 0.75
+text_embedding_model: sentence-transformers/all-MiniLM-L6-v2
+visual_embedding_model: google/siglip2-base-patch16-224
+embedding_device: null
+visual_device: auto
+caption_images: true
+caption_cache: cache/dualmem_captions.json
+caption_max_new_tokens: 80

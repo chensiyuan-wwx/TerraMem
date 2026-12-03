@@ -1,0 +1,20 @@
+name: qwen3vl_8b_main9_fp16
+router: qwen3_vl_local
+model_path: ../Models/Qwen3-VL-8B-Instruct
+device_map: auto
+torch_dtype: float16
+gpu_max_memory: 20GiB
+cpu_max_memory: 90GiB
+offload_folder: cache/qwen3vl_offload_full_context
+attn_implementation: chunked_sdpa
+attention_query_chunk_size: 256
+min_pixels: 12544
+max_pixels: 12544
+max_new_tokens: 128
+do_sample: false
+temperature: 0.0
+top_p: 1.0
+cuda_cleanup_every: 1
+prompt_prefix: >-
+  Answer the question using the provided memory evidence.
+  Be concise and do not invent facts that are not supported by the memory.

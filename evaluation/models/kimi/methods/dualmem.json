@@ -1,0 +1,13 @@
+{
+  "name": "dualmem",
+  "type": "dualmem",
+  "top_k": 4,
+  "alpha_visual": 0.75,
+  "text_embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "visual_embedding_model": "google/siglip2-base-patch16-224",
+  "embedding_device": "cpu",
+  "visual_device": "cpu",
+  "caption_images": true,
+  "caption_cache": "cache/dualmem_captions.json",
+  "caption_max_new_tokens": 80
+}

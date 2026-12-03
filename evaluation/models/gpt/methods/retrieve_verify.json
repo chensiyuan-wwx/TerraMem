@@ -1,0 +1,13 @@
+{
+  "name": "retrieve_verify",
+  "type": "retrieve_verify",
+  "text_embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_device": "cpu",
+  "cache_dir": "cache/retrieve_verify_v1",
+  "candidates": 12,
+  "keep": 6,
+  "fallback_top_k": 4,
+  "max_images": 4,
+  "passage_chars": 400,
+  "verify_max_new_tokens": 320
+}

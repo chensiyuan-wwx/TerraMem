@@ -1,0 +1,8 @@
+name: graphiti
+type: graphiti
+top_k: 8
+neo4j_uri: bolt://localhost:7687
+neo4j_user: neo4j
+neo4j_password: password
+caption_visual_history: true
+caption_max_new_tokens: 80

@@ -1,0 +1,11 @@
+{
+  "name": "temporal_graph",
+  "type": "temporal_graph",
+  "text_embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_device": "cpu",
+  "cache_dir": "cache/temporal_graph_v1",
+  "facts_per_session": 8,
+  "fact_max_new_tokens": 384,
+  "max_facts": 40,
+  "fallback_top_k": 15
+}

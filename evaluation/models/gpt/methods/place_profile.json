@@ -1,0 +1,12 @@
+{
+  "name": "place_profile",
+  "type": "place_profile",
+  "text_embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_device": "cpu",
+  "cache_dir": "cache/place_profile_v1",
+  "profile_words": 150,
+  "profile_max_new_tokens": 256,
+  "images_per_update": 2,
+  "fallback_top_k": 2,
+  "max_places": 6
+}
