@@ -1,0 +1,1506 @@
+{
+  "questions": [
+    {
+      "question_id": "WC1_R001",
+      "mcq_question": "Using the cited imagery, answer this: Which regional description matches Grove Plateau SAR?",
+      "open_question": "Describe the regional appearance of Grove Plateau SAR. Answer in one or two sentences, stating where it lies in the frame.",
+      "options": {
+        "A": "The main dark body expands toward the left edge, with a narrow extension running rightward below center.",
+        "B": "The main dark body expands toward the bottom edge, with a narrow extension running upward right of center.",
+        "C": "The main dark body expands toward the right edge, with a narrow extension running leftward below center.",
+        "D": "The main dark body expands toward the top edge, with a narrow extension running downward right of center."
+      },
+      "ground_truth": "The main dark body expands toward the right edge, with a narrow extension running leftward below center.",
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "evidence_slots": [
+        {
+          "round": "WC_S3:R1",
+          "image_index": 0,
+          "image_id": "WC_002:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "clue_rounds": [
+        "WC_S3:R1"
+      ],
+      "reasoning_type": "atomic_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "visual_y1",
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Source012 SAR has zero luminance and is excluded. No water identity, sensor alignment or calibrated extent is established.",
+      "explanation": "Read the original source geometry independently of physical-identity and filing caveats.",
+      "correct_option": "C",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "The main dark body expands toward the left edge, with a narrow extension running rightward below center.",
+            "B": "The main dark body expands toward the bottom edge, with a narrow extension running upward right of center.",
+            "C": "The main dark body expands toward the top edge, with a narrow extension running downward right of center.",
+            "D": "The main dark body expands toward the right edge, with a narrow extension running leftward below center."
+          },
+          "correct_option": "D",
+          "ground_truth": "The main dark body expands toward the right edge, with a narrow extension running leftward below center."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "The main dark body expands toward the left edge, with a narrow extension running rightward below center.",
+            "B": "The main dark body expands toward the bottom edge, with a narrow extension running upward right of center.",
+            "C": "The main dark body expands toward the right edge, with a narrow extension running leftward below center.",
+            "D": "The main dark body expands toward the top edge, with a narrow extension running downward right of center."
+          },
+          "correct_option": "C",
+          "ground_truth": "The main dark body expands toward the right edge, with a narrow extension running leftward below center."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "The main dark body expands toward the right edge, with a narrow extension running leftward below center.",
+            "B": "The main dark body expands toward the left edge, with a narrow extension running rightward below center.",
+            "C": "The main dark body expands toward the top edge, with a narrow extension running downward right of center.",
+            "D": "The main dark body expands toward the bottom edge, with a narrow extension running upward right of center."
+          },
+          "correct_option": "A",
+          "ground_truth": "The main dark body expands toward the right edge, with a narrow extension running leftward below center."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "The main dark body expands toward the left edge, with a narrow extension running rightward below center.",
+            "B": "The main dark body expands toward the right edge, with a narrow extension running leftward below center.",
+            "C": "The main dark body expands toward the bottom edge, with a narrow extension running upward right of center.",
+            "D": "The main dark body expands toward the top edge, with a narrow extension running downward right of center."
+          },
+          "correct_option": "B",
+          "ground_truth": "The main dark body expands toward the right edge, with a narrow extension running leftward below center."
+        }
+      ],
+      "item_id": "WC-61EF52E6F395E688",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Using the cited imagery, answer this: Which regional description matches Grove Plateau SAR?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "WC1_R002",
+      "mcq_question": "For archive filing, determine the supported reading: Which regional description matches Harbor Hollow SAR?",
+      "open_question": "Describe the regional appearance of Harbor Hollow SAR. Answer in one or two sentences, stating where it lies in the frame.",
+      "options": {
+        "A": "Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right.",
+        "B": "Two dark elongated segments occupy the right portion, one entering from the top and the other from the bottom.",
+        "C": "Two dark elongated segments occupy the left portion, one entering from the top and the other from the bottom.",
+        "D": "Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right."
+      },
+      "ground_truth": "Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right.",
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "evidence_slots": [
+        {
+          "round": "WC_S8:R1",
+          "image_index": 0,
+          "image_id": "WC_007:S1_002",
+          "modality": "SAR"
+        }
+      ],
+      "clue_rounds": [
+        "WC_S8:R1"
+      ],
+      "reasoning_type": "atomic_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "visual_y1",
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Source012 SAR has zero luminance and is excluded. No water identity, sensor alignment or calibrated extent is established.",
+      "explanation": "Read the original source geometry independently of physical-identity and filing caveats.",
+      "correct_option": "D",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right.",
+            "B": "Two dark elongated segments occupy the right portion, one entering from the top and the other from the bottom.",
+            "C": "Two dark elongated segments occupy the left portion, one entering from the top and the other from the bottom.",
+            "D": "Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right."
+          },
+          "correct_option": "D",
+          "ground_truth": "Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right.",
+            "B": "Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right.",
+            "C": "Two dark elongated segments occupy the left portion, one entering from the top and the other from the bottom.",
+            "D": "Two dark elongated segments occupy the right portion, one entering from the top and the other from the bottom."
+          },
+          "correct_option": "B",
+          "ground_truth": "Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Two dark elongated segments occupy the right portion, one entering from the top and the other from the bottom.",
+            "B": "Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right.",
+            "C": "Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right.",
+            "D": "Two dark elongated segments occupy the left portion, one entering from the top and the other from the bottom."
+          },
+          "correct_option": "C",
+          "ground_truth": "Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right.",
+            "B": "Two dark elongated segments occupy the left portion, one entering from the top and the other from the bottom.",
+            "C": "Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right.",
+            "D": "Two dark elongated segments occupy the right portion, one entering from the top and the other from the bottom."
+          },
+          "correct_option": "A",
+          "ground_truth": "Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right."
+        }
+      ],
+      "item_id": "WC-86A45195EB15A853",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For archive filing, determine the supported reading: Which regional description matches Harbor Hollow SAR?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "WC1_R003",
+      "mcq_question": "Read the referenced view and select the supported option. Which regional description matches Harbor Ridge SAR?",
+      "open_question": "Describe the regional appearance of Harbor Ridge SAR. Answer in one or two sentences, stating where it lies in the frame.",
+      "options": {
+        "A": "The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge.",
+        "B": "The large dark region enters from the lower left, with smaller dark marks above it and at the upper-right edge.",
+        "C": "The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge.",
+        "D": "The large dark region enters from the upper right, with smaller dark marks below it and at the lower-left edge."
+      },
+      "ground_truth": "The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge.",
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "evidence_slots": [
+        {
+          "round": "WC_S9:R1",
+          "image_index": 0,
+          "image_id": "WC_008:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "clue_rounds": [
+        "WC_S9:R1"
+      ],
+      "reasoning_type": "atomic_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "visual_y1",
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Source012 SAR has zero luminance and is excluded. No water identity, sensor alignment or calibrated extent is established.",
+      "explanation": "Read the original source geometry independently of physical-identity and filing caveats.",
+      "correct_option": "A",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge.",
+            "B": "The large dark region enters from the upper right, with smaller dark marks below it and at the lower-left edge.",
+            "C": "The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge.",
+            "D": "The large dark region enters from the lower left, with smaller dark marks above it and at the upper-right edge."
+          },
+          "correct_option": "C",
+          "ground_truth": "The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "The large dark region enters from the lower left, with smaller dark marks above it and at the upper-right edge.",
+            "B": "The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge.",
+            "C": "The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge.",
+            "D": "The large dark region enters from the upper right, with smaller dark marks below it and at the lower-left edge."
+          },
+          "correct_option": "B",
+          "ground_truth": "The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge.",
+            "B": "The large dark region enters from the lower left, with smaller dark marks above it and at the upper-right edge.",
+            "C": "The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge.",
+            "D": "The large dark region enters from the upper right, with smaller dark marks below it and at the lower-left edge."
+          },
+          "correct_option": "A",
+          "ground_truth": "The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "The large dark region enters from the upper right, with smaller dark marks below it and at the lower-left edge.",
+            "B": "The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge.",
+            "C": "The large dark region enters from the lower left, with smaller dark marks above it and at the upper-right edge.",
+            "D": "The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge."
+          },
+          "correct_option": "D",
+          "ground_truth": "The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge."
+        }
+      ],
+      "item_id": "WC-5E26F7721D411E54",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Read the referenced view and select the supported option. Which regional description matches Harbor Ridge SAR?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "WC1_R004",
+      "mcq_question": "The evidence review asks one thing: Which regional description matches Harbor Meadow SAR?",
+      "open_question": "Describe the regional appearance of Harbor Meadow SAR. Answer in one or two sentences, stating where it lies in the frame.",
+      "options": {
+        "A": "The larger pale components enter from the left portion, with smaller pale components along the right edge.",
+        "B": "The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
+        "C": "The larger pale components enter from the right portion, with smaller pale components along the left edge.",
+        "D": "The larger pale components descend from the upper portion, with smaller pale components along the lower edge."
+      },
+      "ground_truth": "The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "evidence_slots": [
+        {
+          "round": "WC_S22:R1",
+          "image_index": 0,
+          "image_id": "WC_019:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "clue_rounds": [
+        "WC_S22:R1"
+      ],
+      "reasoning_type": "atomic_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "visual_y1",
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Source012 SAR has zero luminance and is excluded. No water identity, sensor alignment or calibrated extent is established.",
+      "explanation": "Read the original source geometry independently of physical-identity and filing caveats.",
+      "correct_option": "B",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "The larger pale components descend from the upper portion, with smaller pale components along the lower edge.",
+            "B": "The larger pale components enter from the left portion, with smaller pale components along the right edge.",
+            "C": "The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
+            "D": "The larger pale components enter from the right portion, with smaller pale components along the left edge."
+          },
+          "correct_option": "C",
+          "ground_truth": "The larger pale components rise from the lower portion, with smaller pale components along the upper edge."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "The larger pale components enter from the left portion, with smaller pale components along the right edge.",
+            "B": "The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
+            "C": "The larger pale components enter from the right portion, with smaller pale components along the left edge.",
+            "D": "The larger pale components descend from the upper portion, with smaller pale components along the lower edge."
+          },
+          "correct_option": "B",
+          "ground_truth": "The larger pale components rise from the lower portion, with smaller pale components along the upper edge."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "The larger pale components enter from the right portion, with smaller pale components along the left edge.",
+            "B": "The larger pale components enter from the left portion, with smaller pale components along the right edge.",
+            "C": "The larger pale components descend from the upper portion, with smaller pale components along the lower edge.",
+            "D": "The larger pale components rise from the lower portion, with smaller pale components along the upper edge."
+          },
+          "correct_option": "D",
+          "ground_truth": "The larger pale components rise from the lower portion, with smaller pale components along the upper edge."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
+            "B": "The larger pale components enter from the left portion, with smaller pale components along the right edge.",
+            "C": "The larger pale components descend from the upper portion, with smaller pale components along the lower edge.",
+            "D": "The larger pale components enter from the right portion, with smaller pale components along the left edge."
+          },
+          "correct_option": "A",
+          "ground_truth": "The larger pale components rise from the lower portion, with smaller pale components along the upper edge."
+        }
+      ],
+      "item_id": "WC-7CF47E133434DD44",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "The evidence review asks one thing: Which regional description matches Harbor Meadow SAR?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "WC1_R005",
+      "mcq_question": "When recording this sample, resolve the following: Which regional description matches Iris Crossing SAR?",
+      "open_question": "Describe the regional appearance of Iris Crossing SAR. Answer in one or two sentences, stating where it lies in the frame.",
+      "options": {
+        "A": "The denser bright group is at lower left, beside a darker area extending up the middle-right.",
+        "B": "The denser bright group is at upper right, beside a darker area extending down the middle-left.",
+        "C": "The denser bright group is at upper left, beside a darker area extending down the middle-right.",
+        "D": "The denser bright group is at lower right, beside a darker area extending up the middle-left."
+      },
+      "ground_truth": "The denser bright group is at upper left, beside a darker area extending down the middle-right.",
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "evidence_slots": [
+        {
+          "round": "SC_WETLAND_S05:R1",
+          "image_index": 0,
+          "image_id": "WC_020:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "clue_rounds": [
+        "SC_WETLAND_S05:R1"
+      ],
+      "reasoning_type": "atomic_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "visual_y1",
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Source012 SAR has zero luminance and is excluded. No water identity, sensor alignment or calibrated extent is established.",
+      "explanation": "Read the original source geometry independently of physical-identity and filing caveats.",
+      "correct_option": "C",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "The denser bright group is at upper left, beside a darker area extending down the middle-right.",
+            "B": "The denser bright group is at lower left, beside a darker area extending up the middle-right.",
+            "C": "The denser bright group is at upper right, beside a darker area extending down the middle-left.",
+            "D": "The denser bright group is at lower right, beside a darker area extending up the middle-left."
+          },
+          "correct_option": "A",
+          "ground_truth": "The denser bright group is at upper left, beside a darker area extending down the middle-right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "The denser bright group is at lower left, beside a darker area extending up the middle-right.",
+            "B": "The denser bright group is at upper right, beside a darker area extending down the middle-left.",
+            "C": "The denser bright group is at upper left, beside a darker area extending down the middle-right.",
+            "D": "The denser bright group is at lower right, beside a darker area extending up the middle-left."
+          },
+          "correct_option": "C",
+          "ground_truth": "The denser bright group is at upper left, beside a darker area extending down the middle-right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "The denser bright group is at lower right, beside a darker area extending up the middle-left.",
+            "B": "The denser bright group is at upper left, beside a darker area extending down the middle-right.",
+            "C": "The denser bright group is at upper right, beside a darker area extending down the middle-left.",
+            "D": "The denser bright group is at lower left, beside a darker area extending up the middle-right."
+          },
+          "correct_option": "B",
+          "ground_truth": "The denser bright group is at upper left, beside a darker area extending down the middle-right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "The denser bright group is at lower right, beside a darker area extending up the middle-left.",
+            "B": "The denser bright group is at upper right, beside a darker area extending down the middle-left.",
+            "C": "The denser bright group is at lower left, beside a darker area extending up the middle-right.",
+            "D": "The denser bright group is at upper left, beside a darker area extending down the middle-right."
+          },
+          "correct_option": "D",
+          "ground_truth": "The denser bright group is at upper left, beside a darker area extending down the middle-right."
+        }
+      ],
+      "item_id": "WC-0D64E173169C066D",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "When recording this sample, resolve the following: Which regional description matches Iris Crossing SAR?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "WC1_R017",
+      "mcq_question": "Using the cited imagery, answer this: Which pair matches the Grove Plateau SAR and Harbor Meadow SAR records?",
+      "open_question": "Describe the Grove Plateau SAR and Harbor Meadow SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For \"First record:\", state where it lies in the frame. For \"Second record:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
+      "options": {
+        "A": "First record: The main dark body expands toward the left edge, with a narrow extension running rightward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
+        "B": "First record: The main dark body expands toward the left edge, with a narrow extension running rightward below center. Second record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge.",
+        "C": "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge.",
+        "D": "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge."
+      },
+      "ground_truth": "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "evidence_slots": [
+        {
+          "round": "WC_S3:R1",
+          "image_index": 0,
+          "image_id": "WC_002:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "WC_S22:R1",
+          "image_index": 0,
+          "image_id": "WC_019:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "clue_rounds": [
+        "WC_S3:R1",
+        "WC_S22:R1"
+      ],
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate",
+      "question_family": "visual_y2",
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Source012 SAR has zero luminance and is excluded. No water identity, sensor alignment or calibrated extent is established.",
+      "explanation": "Read the original source geometry independently of physical-identity and filing caveats.",
+      "option_components": {
+        "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge.": [
+          "The main dark body expands toward the right edge, with a narrow extension running leftward below center.",
+          "The larger pale components rise from the lower portion, with smaller pale components along the upper edge."
+        ],
+        "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge.": [
+          "The main dark body expands toward the right edge, with a narrow extension running leftward below center.",
+          "The larger pale components descend from the upper portion, with smaller pale components along the lower edge."
+        ],
+        "First record: The main dark body expands toward the left edge, with a narrow extension running rightward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge.": [
+          "The main dark body expands toward the left edge, with a narrow extension running rightward below center.",
+          "The larger pale components rise from the lower portion, with smaller pale components along the upper edge."
+        ],
+        "First record: The main dark body expands toward the left edge, with a narrow extension running rightward below center. Second record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge.": [
+          "The main dark body expands toward the left edge, with a narrow extension running rightward below center.",
+          "The larger pale components descend from the upper portion, with smaller pale components along the lower edge."
+        ]
+      },
+      "correct_option": "D",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First record: The main dark body expands toward the left edge, with a narrow extension running rightward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
+            "B": "First record: The main dark body expands toward the left edge, with a narrow extension running rightward below center. Second record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge.",
+            "C": "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
+            "D": "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge."
+          },
+          "correct_option": "C",
+          "ground_truth": "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First record: The main dark body expands toward the left edge, with a narrow extension running rightward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
+            "B": "First record: The main dark body expands toward the left edge, with a narrow extension running rightward below center. Second record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge.",
+            "C": "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge.",
+            "D": "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge."
+          },
+          "correct_option": "D",
+          "ground_truth": "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
+            "B": "First record: The main dark body expands toward the left edge, with a narrow extension running rightward below center. Second record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge.",
+            "C": "First record: The main dark body expands toward the left edge, with a narrow extension running rightward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
+            "D": "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge."
+          },
+          "correct_option": "A",
+          "ground_truth": "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First record: The main dark body expands toward the left edge, with a narrow extension running rightward below center. Second record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge.",
+            "B": "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
+            "C": "First record: The main dark body expands toward the left edge, with a narrow extension running rightward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
+            "D": "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge."
+          },
+          "correct_option": "B",
+          "ground_truth": "First record: The main dark body expands toward the right edge, with a narrow extension running leftward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge."
+        }
+      ],
+      "item_id": "WC-04996B0A7AE71693",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Using the cited imagery, answer this: Which pair matches the Grove Plateau SAR and Harbor Meadow SAR records?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "WC1_R018",
+      "mcq_question": "For archive filing, determine the supported reading: Which pair matches the Harbor Hollow SAR and Iris Crossing SAR records?",
+      "open_question": "Describe the Harbor Hollow SAR and Iris Crossing SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For each part, state where it lies in the frame.",
+      "options": {
+        "A": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right.",
+        "B": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper right, beside a darker area extending down the middle-left.",
+        "C": "First record: Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper right, beside a darker area extending down the middle-left.",
+        "D": "First record: Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right."
+      },
+      "ground_truth": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "evidence_slots": [
+        {
+          "round": "WC_S8:R1",
+          "image_index": 0,
+          "image_id": "WC_007:S1_002",
+          "modality": "SAR"
+        },
+        {
+          "round": "SC_WETLAND_S05:R1",
+          "image_index": 0,
+          "image_id": "WC_020:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "clue_rounds": [
+        "WC_S8:R1",
+        "SC_WETLAND_S05:R1"
+      ],
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate",
+      "question_family": "visual_y2",
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Source012 SAR has zero luminance and is excluded. No water identity, sensor alignment or calibrated extent is established.",
+      "explanation": "Read the original source geometry independently of physical-identity and filing caveats.",
+      "option_components": {
+        "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right.": [
+          "Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right.",
+          "The denser bright group is at upper left, beside a darker area extending down the middle-right."
+        ],
+        "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper right, beside a darker area extending down the middle-left.": [
+          "Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right.",
+          "The denser bright group is at upper right, beside a darker area extending down the middle-left."
+        ],
+        "First record: Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right.": [
+          "Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right.",
+          "The denser bright group is at upper left, beside a darker area extending down the middle-right."
+        ],
+        "First record: Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper right, beside a darker area extending down the middle-left.": [
+          "Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right.",
+          "The denser bright group is at upper right, beside a darker area extending down the middle-left."
+        ]
+      },
+      "correct_option": "A",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First record: Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right.",
+            "B": "First record: Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper right, beside a darker area extending down the middle-left.",
+            "C": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right.",
+            "D": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper right, beside a darker area extending down the middle-left."
+          },
+          "correct_option": "C",
+          "ground_truth": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper right, beside a darker area extending down the middle-left.",
+            "B": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right.",
+            "C": "First record: Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper right, beside a darker area extending down the middle-left.",
+            "D": "First record: Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right."
+          },
+          "correct_option": "B",
+          "ground_truth": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right.",
+            "B": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper right, beside a darker area extending down the middle-left.",
+            "C": "First record: Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper right, beside a darker area extending down the middle-left.",
+            "D": "First record: Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right."
+          },
+          "correct_option": "A",
+          "ground_truth": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper right, beside a darker area extending down the middle-left.",
+            "B": "First record: Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper right, beside a darker area extending down the middle-left.",
+            "C": "First record: Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right.",
+            "D": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right."
+          },
+          "correct_option": "D",
+          "ground_truth": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right."
+        }
+      ],
+      "item_id": "WC-2D2D93C63B7CB9AB",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For archive filing, determine the supported reading: Which pair matches the Harbor Hollow SAR and Iris Crossing SAR records?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "WC1_R019",
+      "mcq_question": "Read the referenced view and select the supported option. Which pair matches the Harbor Ridge SAR and Harbor Crossing SAR records?",
+      "open_question": "Describe the Harbor Ridge SAR and Harbor Crossing SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For each part, state where it lies in the frame.",
+      "options": {
+        "A": "First record: The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+        "B": "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+        "C": "First record: The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge. Second record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left.",
+        "D": "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left."
+      },
+      "ground_truth": "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "evidence_slots": [
+        {
+          "round": "WC_S9:R1",
+          "image_index": 0,
+          "image_id": "WC_008:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "WC_S29:R1",
+          "image_index": 0,
+          "image_id": "WC_026:S1_003",
+          "modality": "SAR"
+        }
+      ],
+      "clue_rounds": [
+        "WC_S9:R1",
+        "WC_S29:R1"
+      ],
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate",
+      "question_family": "visual_y2",
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Source012 SAR has zero luminance and is excluded. No water identity, sensor alignment or calibrated extent is established.",
+      "explanation": "Read the original source geometry independently of physical-identity and filing caveats.",
+      "option_components": {
+        "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.": [
+          "The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge.",
+          "Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right."
+        ],
+        "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left.": [
+          "The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge.",
+          "Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left."
+        ],
+        "First record: The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.": [
+          "The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge.",
+          "Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right."
+        ],
+        "First record: The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge. Second record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left.": [
+          "The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge.",
+          "Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left."
+        ]
+      },
+      "correct_option": "B",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First record: The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+            "B": "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+            "C": "First record: The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge. Second record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left.",
+            "D": "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left."
+          },
+          "correct_option": "B",
+          "ground_truth": "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+            "B": "First record: The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge. Second record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left.",
+            "C": "First record: The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+            "D": "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left."
+          },
+          "correct_option": "A",
+          "ground_truth": "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left.",
+            "B": "First record: The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+            "C": "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+            "D": "First record: The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge. Second record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left."
+          },
+          "correct_option": "C",
+          "ground_truth": "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First record: The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge. Second record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left.",
+            "B": "First record: The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+            "C": "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left.",
+            "D": "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right."
+          },
+          "correct_option": "D",
+          "ground_truth": "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right."
+        }
+      ],
+      "item_id": "WC-DD85B42FA5215193",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Read the referenced view and select the supported option. Which pair matches the Harbor Ridge SAR and Harbor Crossing SAR records?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "WC1_R020",
+      "mcq_question": "The evidence review asks one thing: Which pair matches the Harbor Meadow SAR and Harbor Field SAR records?",
+      "open_question": "Describe the Harbor Meadow SAR and Harbor Field SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For \"First record:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent. For \"Second record:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form.",
+      "options": {
+        "A": "First record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge.",
+        "B": "First record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge. Second record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge.",
+        "C": "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge.",
+        "D": "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge."
+      },
+      "ground_truth": "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "evidence_slots": [
+        {
+          "round": "WC_S22:R1",
+          "image_index": 0,
+          "image_id": "WC_019:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "WC_S35:R1",
+          "image_index": 0,
+          "image_id": "WC_031:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "clue_rounds": [
+        "WC_S22:R1",
+        "WC_S35:R1"
+      ],
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate",
+      "question_family": "visual_y2",
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Source012 SAR has zero luminance and is excluded. No water identity, sensor alignment or calibrated extent is established.",
+      "explanation": "Read the original source geometry independently of physical-identity and filing caveats.",
+      "option_components": {
+        "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge.": [
+          "The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
+          "Dense bright marks lie mainly right of a quieter vertical strip at the left edge."
+        ],
+        "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge.": [
+          "The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
+          "Dense bright marks lie mainly left of a quieter vertical strip at the right edge."
+        ],
+        "First record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge.": [
+          "The larger pale components descend from the upper portion, with smaller pale components along the lower edge.",
+          "Dense bright marks lie mainly right of a quieter vertical strip at the left edge."
+        ],
+        "First record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge. Second record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge.": [
+          "The larger pale components descend from the upper portion, with smaller pale components along the lower edge.",
+          "Dense bright marks lie mainly left of a quieter vertical strip at the right edge."
+        ]
+      },
+      "correct_option": "C",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge. Second record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge.",
+            "B": "First record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge.",
+            "C": "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge.",
+            "D": "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge."
+          },
+          "correct_option": "D",
+          "ground_truth": "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge.",
+            "B": "First record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge.",
+            "C": "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge.",
+            "D": "First record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge. Second record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge."
+          },
+          "correct_option": "A",
+          "ground_truth": "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge.",
+            "B": "First record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge. Second record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge.",
+            "C": "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge.",
+            "D": "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge."
+          },
+          "correct_option": "C",
+          "ground_truth": "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge. Second record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge.",
+            "B": "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge.",
+            "C": "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge.",
+            "D": "First record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge."
+          },
+          "correct_option": "B",
+          "ground_truth": "First record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge."
+        }
+      ],
+      "item_id": "WC-12311D89A6AB04AF",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "The evidence review asks one thing: Which pair matches the Harbor Meadow SAR and Harbor Field SAR records?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "WC1_R021",
+      "mcq_question": "When recording this sample, resolve the following: Which pair matches the Iris Crossing SAR and Harbor Anchor SAR records?",
+      "open_question": "Describe the Iris Crossing SAR and Harbor Anchor SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For each part, state where it lies in the frame.",
+      "options": {
+        "A": "First record: The denser bright group is at upper right, beside a darker area extending down the middle-left. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right.",
+        "B": "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the right of a darker elongated region in the middle-left.",
+        "C": "First record: The denser bright group is at upper right, beside a darker area extending down the middle-left. Second record: A pale broad region lies to the right of a darker elongated region in the middle-left.",
+        "D": "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right."
+      },
+      "ground_truth": "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "evidence_slots": [
+        {
+          "round": "SC_WETLAND_S05:R1",
+          "image_index": 0,
+          "image_id": "WC_020:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "WC_S42:R1",
+          "image_index": 0,
+          "image_id": "WC_038:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "clue_rounds": [
+        "SC_WETLAND_S05:R1",
+        "WC_S42:R1"
+      ],
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate",
+      "question_family": "visual_y2",
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Source012 SAR has zero luminance and is excluded. No water identity, sensor alignment or calibrated extent is established.",
+      "explanation": "Read the original source geometry independently of physical-identity and filing caveats.",
+      "option_components": {
+        "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right.": [
+          "The denser bright group is at upper left, beside a darker area extending down the middle-right.",
+          "A pale broad region lies to the left of a darker elongated region in the middle-right."
+        ],
+        "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the right of a darker elongated region in the middle-left.": [
+          "The denser bright group is at upper left, beside a darker area extending down the middle-right.",
+          "A pale broad region lies to the right of a darker elongated region in the middle-left."
+        ],
+        "First record: The denser bright group is at upper right, beside a darker area extending down the middle-left. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right.": [
+          "The denser bright group is at upper right, beside a darker area extending down the middle-left.",
+          "A pale broad region lies to the left of a darker elongated region in the middle-right."
+        ],
+        "First record: The denser bright group is at upper right, beside a darker area extending down the middle-left. Second record: A pale broad region lies to the right of a darker elongated region in the middle-left.": [
+          "The denser bright group is at upper right, beside a darker area extending down the middle-left.",
+          "A pale broad region lies to the right of a darker elongated region in the middle-left."
+        ]
+      },
+      "correct_option": "D",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First record: The denser bright group is at upper right, beside a darker area extending down the middle-left. Second record: A pale broad region lies to the right of a darker elongated region in the middle-left.",
+            "B": "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right.",
+            "C": "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the right of a darker elongated region in the middle-left.",
+            "D": "First record: The denser bright group is at upper right, beside a darker area extending down the middle-left. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right."
+          },
+          "correct_option": "B",
+          "ground_truth": "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First record: The denser bright group is at upper right, beside a darker area extending down the middle-left. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right.",
+            "B": "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the right of a darker elongated region in the middle-left.",
+            "C": "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right.",
+            "D": "First record: The denser bright group is at upper right, beside a darker area extending down the middle-left. Second record: A pale broad region lies to the right of a darker elongated region in the middle-left."
+          },
+          "correct_option": "C",
+          "ground_truth": "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right.",
+            "B": "First record: The denser bright group is at upper right, beside a darker area extending down the middle-left. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right.",
+            "C": "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the right of a darker elongated region in the middle-left.",
+            "D": "First record: The denser bright group is at upper right, beside a darker area extending down the middle-left. Second record: A pale broad region lies to the right of a darker elongated region in the middle-left."
+          },
+          "correct_option": "A",
+          "ground_truth": "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First record: The denser bright group is at upper right, beside a darker area extending down the middle-left. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right.",
+            "B": "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the right of a darker elongated region in the middle-left.",
+            "C": "First record: The denser bright group is at upper right, beside a darker area extending down the middle-left. Second record: A pale broad region lies to the right of a darker elongated region in the middle-left.",
+            "D": "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right."
+          },
+          "correct_option": "D",
+          "ground_truth": "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right."
+        }
+      ],
+      "item_id": "WC-CAA5357A19A4362C",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "When recording this sample, resolve the following: Which pair matches the Iris Crossing SAR and Harbor Anchor SAR records?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "WC1_R022",
+      "mcq_question": "Choose the interpretation justified by the image record: Which pair matches the Harbor Crossing SAR and Harbor Shelf SAR records?",
+      "open_question": "Describe the Harbor Crossing SAR and Harbor Shelf SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For each part, state where it lies in the frame.",
+      "options": {
+        "A": "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region.",
+        "B": "First record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left. Second record: A broad dark curved band follows the top edge above a rounded lighter region.",
+        "C": "First record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region.",
+        "D": "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the top edge above a rounded lighter region."
+      },
+      "ground_truth": "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "evidence_slots": [
+        {
+          "round": "WC_S29:R1",
+          "image_index": 0,
+          "image_id": "WC_026:S1_003",
+          "modality": "SAR"
+        },
+        {
+          "round": "WC_S46:R1",
+          "image_index": 0,
+          "image_id": "WC_042:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "clue_rounds": [
+        "WC_S29:R1",
+        "WC_S46:R1"
+      ],
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate",
+      "question_family": "visual_y2",
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Source012 SAR has zero luminance and is excluded. No water identity, sensor alignment or calibrated extent is established.",
+      "explanation": "Read the original source geometry independently of physical-identity and filing caveats.",
+      "option_components": {
+        "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region.": [
+          "Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+          "A broad dark curved band follows the bottom edge beneath a rounded lighter region."
+        ],
+        "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the top edge above a rounded lighter region.": [
+          "Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+          "A broad dark curved band follows the top edge above a rounded lighter region."
+        ],
+        "First record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region.": [
+          "Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left.",
+          "A broad dark curved band follows the bottom edge beneath a rounded lighter region."
+        ],
+        "First record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left. Second record: A broad dark curved band follows the top edge above a rounded lighter region.": [
+          "Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left.",
+          "A broad dark curved band follows the top edge above a rounded lighter region."
+        ]
+      },
+      "correct_option": "A",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the top edge above a rounded lighter region.",
+            "B": "First record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left. Second record: A broad dark curved band follows the top edge above a rounded lighter region.",
+            "C": "First record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region.",
+            "D": "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region."
+          },
+          "correct_option": "D",
+          "ground_truth": "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region.",
+            "B": "First record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left. Second record: A broad dark curved band follows the top edge above a rounded lighter region.",
+            "C": "First record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region.",
+            "D": "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the top edge above a rounded lighter region."
+          },
+          "correct_option": "A",
+          "ground_truth": "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left. Second record: A broad dark curved band follows the top edge above a rounded lighter region.",
+            "B": "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the top edge above a rounded lighter region.",
+            "C": "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region.",
+            "D": "First record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region."
+          },
+          "correct_option": "C",
+          "ground_truth": "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the top edge above a rounded lighter region.",
+            "B": "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region.",
+            "C": "First record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left. Second record: A broad dark curved band follows the top edge above a rounded lighter region.",
+            "D": "First record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region."
+          },
+          "correct_option": "B",
+          "ground_truth": "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region."
+        }
+      ],
+      "item_id": "WC-8ED1D5F5375D11DF",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Choose the interpretation justified by the image record: Which pair matches the Harbor Crossing SAR and Harbor Shelf SAR records?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "WC1_R023",
+      "mcq_question": "Start from the archived evidence and decide: Which pair matches the Harbor Field SAR and Harbor Line SAR records?",
+      "open_question": "Describe the Harbor Field SAR and Harbor Line SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For \"First record:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form. For \"Second record:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
+      "options": {
+        "A": "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is right of an irregular pale margin, with bright marks farther to the left.",
+        "B": "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right.",
+        "C": "First record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge. Second record: The large dark region is right of an irregular pale margin, with bright marks farther to the left.",
+        "D": "First record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right."
+      },
+      "ground_truth": "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "evidence_slots": [
+        {
+          "round": "WC_S35:R1",
+          "image_index": 0,
+          "image_id": "WC_031:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "WC_S47:R1",
+          "image_index": 0,
+          "image_id": "WC_043:S1_003",
+          "modality": "SAR"
+        }
+      ],
+      "clue_rounds": [
+        "WC_S35:R1",
+        "WC_S47:R1"
+      ],
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate",
+      "question_family": "visual_y2",
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Source012 SAR has zero luminance and is excluded. No water identity, sensor alignment or calibrated extent is established.",
+      "explanation": "Read the original source geometry independently of physical-identity and filing caveats.",
+      "option_components": {
+        "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right.": [
+          "Dense bright marks lie mainly right of a quieter vertical strip at the left edge.",
+          "The large dark region is left of an irregular pale margin, with bright marks farther to the right."
+        ],
+        "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is right of an irregular pale margin, with bright marks farther to the left.": [
+          "Dense bright marks lie mainly right of a quieter vertical strip at the left edge.",
+          "The large dark region is right of an irregular pale margin, with bright marks farther to the left."
+        ],
+        "First record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right.": [
+          "Dense bright marks lie mainly left of a quieter vertical strip at the right edge.",
+          "The large dark region is left of an irregular pale margin, with bright marks farther to the right."
+        ],
+        "First record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge. Second record: The large dark region is right of an irregular pale margin, with bright marks farther to the left.": [
+          "Dense bright marks lie mainly left of a quieter vertical strip at the right edge.",
+          "The large dark region is right of an irregular pale margin, with bright marks farther to the left."
+        ]
+      },
+      "correct_option": "B",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge. Second record: The large dark region is right of an irregular pale margin, with bright marks farther to the left.",
+            "B": "First record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right.",
+            "C": "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is right of an irregular pale margin, with bright marks farther to the left.",
+            "D": "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right."
+          },
+          "correct_option": "D",
+          "ground_truth": "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge. Second record: The large dark region is right of an irregular pale margin, with bright marks farther to the left.",
+            "B": "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is right of an irregular pale margin, with bright marks farther to the left.",
+            "C": "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right.",
+            "D": "First record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right."
+          },
+          "correct_option": "C",
+          "ground_truth": "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right.",
+            "B": "First record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge. Second record: The large dark region is right of an irregular pale margin, with bright marks farther to the left.",
+            "C": "First record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right.",
+            "D": "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is right of an irregular pale margin, with bright marks farther to the left."
+          },
+          "correct_option": "A",
+          "ground_truth": "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is right of an irregular pale margin, with bright marks farther to the left.",
+            "B": "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right.",
+            "C": "First record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge. Second record: The large dark region is right of an irregular pale margin, with bright marks farther to the left.",
+            "D": "First record: Dense bright marks lie mainly left of a quieter vertical strip at the right edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right."
+          },
+          "correct_option": "B",
+          "ground_truth": "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is left of an irregular pale margin, with bright marks farther to the right."
+        }
+      ],
+      "item_id": "WC-5D48CEC9A968EFAC",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Start from the archived evidence and decide: Which pair matches the Harbor Field SAR and Harbor Line SAR records?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "WC1_R006",
+      "mcq_question": "Choose the interpretation justified by the image record: Which regional description matches Harbor Crossing SAR?",
+      "open_question": "Describe the regional appearance of Harbor Crossing SAR. Answer in one or two sentences, stating where it lies in the frame.",
+      "options": {
+        "A": "Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left.",
+        "B": "Dark ground occupies the middle and bottom, between a pale upper-left region and a pointed pale projection from the bottom.",
+        "C": "Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+        "D": "Dark ground occupies the middle and top, between a pale lower-left region and a pointed pale projection from the top."
+      },
+      "ground_truth": "Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "evidence_slots": [
+        {
+          "round": "WC_S29:R1",
+          "image_index": 0,
+          "image_id": "WC_026:S1_003",
+          "modality": "SAR"
+        }
+      ],
+      "clue_rounds": [
+        "WC_S29:R1"
+      ],
+      "reasoning_type": "atomic_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "visual_y1",
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Source012 SAR has zero luminance and is excluded. No water identity, sensor alignment or calibrated extent is established.",
+      "explanation": "Read the original source geometry independently of physical-identity and filing caveats.",
+      "correct_option": "C",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Dark ground occupies the middle and bottom, between a pale upper-left region and a pointed pale projection from the bottom.",
+            "B": "Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+            "C": "Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left.",
+            "D": "Dark ground occupies the middle and top, between a pale lower-left region and a pointed pale projection from the top."
+          },
+          "correct_option": "B",
+          "ground_truth": "Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+            "B": "Dark ground occupies the middle and top, between a pale lower-left region and a pointed pale projection from the top.",
+            "C": "Dark ground occupies the middle and bottom, between a pale upper-left region and a pointed pale projection from the bottom.",
+            "D": "Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left."
+          },
+          "correct_option": "A",
+          "ground_truth": "Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left.",
+            "B": "Dark ground occupies the middle and bottom, between a pale upper-left region and a pointed pale projection from the bottom.",
+            "C": "Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
+            "D": "Dark ground occupies the middle and top, between a pale lower-left region and a pointed pale projection from the top."
+          },
+          "correct_option": "C",
+          "ground_truth": "Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left.",
+            "B": "Dark ground occupies the middle and top, between a pale lower-left region and a pointed pale projection from the top.",
+            "C": "Dark ground occupies the middle and bottom, between a pale upper-left region and a pointed pale projection from the bottom.",
+            "D": "Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right."
+          },
+          "correct_option": "D",
+          "ground_truth": "Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right."
+        }
+      ],
+      "item_id": "WC-A106921CF6B9C984",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Choose the interpretation justified by the image record: Which regional description matches Harbor Crossing SAR?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "WC1_R007",
+      "mcq_question": "Start from the archived evidence and decide: Which regional description matches Harbor Field SAR?",
+      "open_question": "Describe the regional appearance of Harbor Field SAR. Answer in one or two sentences, stating where it lies in the frame.",
+      "options": {
+        "A": "Dense bright marks lie mainly below a quieter horizontal strip at the upper edge.",
+        "B": "Dense bright marks lie mainly left of a quieter vertical strip at the right edge.",
+        "C": "Dense bright marks lie mainly above a quieter horizontal strip at the lower edge.",
+        "D": "Dense bright marks lie mainly right of a quieter vertical strip at the left edge."
+      },
+      "ground_truth": "Dense bright marks lie mainly right of a quieter vertical strip at the left edge.",
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "evidence_slots": [
+        {
+          "round": "WC_S35:R1",
+          "image_index": 0,
+          "image_id": "WC_031:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "clue_rounds": [
+        "WC_S35:R1"
+      ],
+      "reasoning_type": "atomic_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "visual_y1",
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Source012 SAR has zero luminance and is excluded. No water identity, sensor alignment or calibrated extent is established.",
+      "explanation": "Read the original source geometry independently of physical-identity and filing caveats.",
+      "correct_option": "D",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Dense bright marks lie mainly above a quieter horizontal strip at the lower edge.",
+            "B": "Dense bright marks lie mainly right of a quieter vertical strip at the left edge.",
+            "C": "Dense bright marks lie mainly below a quieter horizontal strip at the upper edge.",
+            "D": "Dense bright marks lie mainly left of a quieter vertical strip at the right edge."
+          },
+          "correct_option": "B",
+          "ground_truth": "Dense bright marks lie mainly right of a quieter vertical strip at the left edge."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Dense bright marks lie mainly below a quieter horizontal strip at the upper edge.",
+            "B": "Dense bright marks lie mainly left of a quieter vertical strip at the right edge.",
+            "C": "Dense bright marks lie mainly above a quieter horizontal strip at the lower edge.",
+            "D": "Dense bright marks lie mainly right of a quieter vertical strip at the left edge."
+          },
+          "correct_option": "D",
+          "ground_truth": "Dense bright marks lie mainly right of a quieter vertical strip at the left edge."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Dense bright marks lie mainly left of a quieter vertical strip at the right edge.",
+            "B": "Dense bright marks lie mainly below a quieter horizontal strip at the upper edge.",
+            "C": "Dense bright marks lie mainly right of a quieter vertical strip at the left edge.",
+            "D": "Dense bright marks lie mainly above a quieter horizontal strip at the lower edge."
+          },
+          "correct_option": "C",
+          "ground_truth": "Dense bright marks lie mainly right of a quieter vertical strip at the left edge."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Dense bright marks lie mainly right of a quieter vertical strip at the left edge.",
+            "B": "Dense bright marks lie mainly left of a quieter vertical strip at the right edge.",
+            "C": "Dense bright marks lie mainly below a quieter horizontal strip at the upper edge.",
+            "D": "Dense bright marks lie mainly above a quieter horizontal strip at the lower edge."
+          },
+          "correct_option": "A",
+          "ground_truth": "Dense bright marks lie mainly right of a quieter vertical strip at the left edge."
+        }
+      ],
+      "item_id": "WC-C812D54632158C15",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Start from the archived evidence and decide: Which regional description matches Harbor Field SAR?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "WC1_R008",
+      "mcq_question": "For this review entry, settle the following question: Which regional description matches Harbor Anchor SAR?",
+      "open_question": "Describe the regional appearance of Harbor Anchor SAR. Answer in one or two sentences, stating where it lies in the frame.",
+      "options": {
+        "A": "A pale broad region lies to the left of a darker elongated region in the middle-right.",
+        "B": "A pale broad region lies below a darker elongated region in the upper middle.",
+        "C": "A pale broad region lies to the right of a darker elongated region in the middle-left.",
+        "D": "A pale broad region lies above a darker elongated region in the lower middle."
+      },
+      "ground_truth": "A pale broad region lies to the left of a darker elongated region in the middle-right.",
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "evidence_slots": [
+        {
+          "round": "WC_S42:R1",
+          "image_index": 0,
+          "image_id": "WC_038:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "clue_rounds": [
+        "WC_S42:R1"
+      ],
+      "reasoning_type": "atomic_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "visual_y1",
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Source012 SAR has zero luminance and is excluded. No water identity, sensor alignment or calibrated extent is established.",
+      "explanation": "Read the original source geometry independently of physical-identity and filing caveats.",
+      "correct_option": "A",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "A pale broad region lies below a darker elongated region in the upper middle.",
+            "B": "A pale broad region lies to the right of a darker elongated region in the middle-left.",
+            "C": "A pale broad region lies to the left of a darker elongated region in the middle-right.",
+            "D": "A pale broad region lies above a darker elongated region in the lower middle."
+          },
+          "correct_option": "C",
+          "ground_truth": "A pale broad region lies to the left of a darker elongated region in the middle-right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "A pale broad region lies below a darker elongated region in the upper middle.",
+            "B": "A pale broad region lies to the right of a darker elongated region in the middle-left.",
+            "C": "A pale broad region lies above a darker elongated region in the lower middle.",
+            "D": "A pale broad region lies to the left of a darker elongated region in the middle-right."
+          },
+          "correct_option": "D",
+          "ground_truth": "A pale broad region lies to the left of a darker elongated region in the middle-right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "A pale broad region lies to the left of a darker elongated region in the middle-right.",
+            "B": "A pale broad region lies below a darker elongated region in the upper middle.",
+            "C": "A pale broad region lies to the right of a darker elongated region in the middle-left.",
+            "D": "A pale broad region lies above a darker elongated region in the lower middle."
+          },
+          "correct_option": "A",
+          "ground_truth": "A pale broad region lies to the left of a darker elongated region in the middle-right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "A pale broad region lies to the right of a darker elongated region in the middle-left.",
+            "B": "A pale broad region lies to the left of a darker elongated region in the middle-right.",
+            "C": "A pale broad region lies above a darker elongated region in the lower middle.",
+            "D": "A pale broad region lies below a darker elongated region in the upper middle."
+          },
+          "correct_option": "B",
+          "ground_truth": "A pale broad region lies to the left of a darker elongated region in the middle-right."
+        }
+      ],
+      "item_id": "WC-06B8729D7107AAB7",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For this review entry, settle the following question: Which regional description matches Harbor Anchor SAR?",
+      "open_question_rewrite": "rewrite"
+    }
+  ]
+}

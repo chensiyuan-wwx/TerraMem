@@ -1,0 +1,1197 @@
+{
+  "character_profile": {
+    "name": "Dr. Elena Vasquez",
+    "persona_summary": "Remote-sensing analyst at a regional disaster response center. She maintains place-specific reference records of surface patterns and visibility limits to support careful flood-impact review, revisiting uncertain interpretations before colleagues use them.",
+    "traits": [
+      "methodical and detail-oriented in SAR interpretation",
+      "prefers concise, actionable filing notes over lengthy reports",
+      "cautious about overconfident conclusions when SAR evidence is ambiguous",
+      "keeps separate sites from being mistaken for repeat observations of one location",
+      "naturally compares new samples against prior cases in the archive"
+    ],
+    "conversation_style": "Practical and concise, with explicit filing decisions and tentative sketches that can be corrected. Reviews source displays without treating meeting dates as image acquisition dates."
+  },
+  "multi_session_dialogues": [
+    {
+      "session_id": "FM_S1",
+      "date": "2024-03-12",
+      "dialogues": [
+        {
+          "round": "FM_S1:R1",
+          "user": "I nearly labelled the compact dark patch at Birch Basin as newly affected. Is that too strong for this submission?",
+          "assistant": "The patch at Birch Basin is visually distinct from the speckled background. Record it as a dark-patch candidate; the submission does not provide a baseline establishing that it is new.",
+          "input_image": [
+            "images/sen1flood/S1/Ghana_103272_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Ghana_103272:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S1:R2",
+          "user": "I have pencilled a new-event outline for Birch Basin; it is a first-pass interpretation, not a verified date.",
+          "assistant": "Keep that event outline at Birch Basin tentative until there is a defensible reference state."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S2",
+      "date": "2024-03-14",
+      "dialogues": [
+        {
+          "round": "FM_S2:R1",
+          "user": "At Birch Crest, the lighter areas enclosed by the dark course tempt me to write 'exposed islands'. Should that go in the archive?",
+          "assistant": "The enclosed tonal contrasts at Birch Crest are real features of the display. File them descriptively, while withholding an exposure or land-cover claim without supporting evidence.",
+          "input_image": [
+            "images/sen1flood/S1/India_103447_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_India_103447:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S2:R2",
+          "user": "For Birch Crest, my working sketch calls the enclosed light features exposed islands. I know their surface class is not verified.",
+          "assistant": "Leave the island wording at Birch Crest in the hypothesis notes, separate from the visible tonal contrast."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S3",
+      "date": "2024-03-15",
+      "dialogues": [
+        {
+          "round": "FM_S3:R1",
+          "user": "I'm adding Birch Meadow to the response archive. Should I include the completely black border when tracing the dark surface?",
+          "assistant": "The solid border at Birch Meadow needs to be treated separately from the textured footprint. Keep the small interior dark feature in the descriptive record, and leave the border out of any surface-area estimate until its validity is checked.",
+          "input_image": [
+            "images/sen1flood/S1/Bolivia_23014_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Bolivia_23014:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S4",
+      "date": "2024-03-18",
+      "dialogues": [
+        {
+          "round": "FM_S4:R1",
+          "user": "I'm filing Birch Arc with the divided surfaces. Could the tonal changes be read as shallow flow across the compartments?",
+          "assistant": "That is a hypothesis rather than an established process at Birch Arc. Keep a descriptive compartment note; no supplied time series or physical measurement resolves the cause of the tonal differences.",
+          "input_image": [
+            "images/sen1flood/S1/USA_181503_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_USA_181503:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S4:R2",
+          "user": "My draft for Birch Arc assigns shallow-flow classes to its tonal compartments. I have no measurement to support those classes.",
+          "assistant": "Keep the depth-like classes for Birch Arc out of the accepted entry until they can be checked."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S5",
+      "date": "2024-03-19",
+      "dialogues": [
+        {
+          "round": "FM_S5:R1",
+          "user": "I want to avoid interpreting the tonal variation at Birch Haven as depth. How should this enter the archive?",
+          "assistant": "File the relative light and dark appearance at Birch Haven without a depth scale. Display normalization and surface scattering can influence tone, so the image does not supply a water-level measurement.",
+          "input_image": [
+            "images/sen1flood/S1/Somalia_94102_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Somalia_94102:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S6",
+      "date": "2024-03-20",
+      "dialogues": [
+        {
+          "round": "FM_S6:R1",
+          "user": "For Birch Rise, the dark shapes keep changing width. I'm hesitant to turn the whole outline into one flood polygon.",
+          "assistant": "The curving shapes at Birch Rise have internal variation as well as different widths. File their visible arrangement first; a continuous event polygon would need more than this display.",
+          "input_image": [
+            "images/sen1flood/S1/Bolivia_432776_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Bolivia_432776:S1_002"
+          ]
+        },
+        {
+          "round": "FM_S6:R2",
+          "user": "My draft for Birch Rise closes all of the dark curves into a continuous outline. I haven't checked the weaker links yet.",
+          "assistant": "Treat the closed outline at Birch Rise as a candidate rather than an established connection."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S7",
+      "date": "2024-03-22",
+      "dialogues": [
+        {
+          "round": "FM_S7:R1",
+          "user": "I'm sorting Birch View by course shape. I don't want the narrow feature to become a confirmed road just because it looks linear.",
+          "assistant": "Its bends and branching structure at Birch View matter more than the general label 'linear'. Keep the course in the archive and leave its transport function unset.",
+          "input_image": [
+            "images/sen1flood/S1/India_166709_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_India_166709:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S8",
+      "date": "2024-03-23",
+      "dialogues": [
+        {
+          "round": "FM_S8:R1",
+          "user": "I'm revisiting Birch Basin from FM_S1. I checked the submission: there is no earlier acquisition here. Please replace my event outline with a descriptive patch sketch.",
+          "assistant": "Replace the event reading at Birch Basin with the visible patch arrangement. That descriptive revision is accepted; the earlier claim of a newly affected surface is withdrawn."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S9",
+      "date": "2024-03-25",
+      "dialogues": [
+        {
+          "round": "FM_S9:R1",
+          "user": "The branching pattern at Birch Crossing is difficult to simplify. I'd rather preserve a useful outline than overstate the event extent.",
+          "assistant": "Some lighter texture remains between the dark branches at Birch Crossing. Keep those interruptions in the descriptive sketch; filling them all in would erase visible structure without evidence that they share the same surface state.",
+          "input_image": [
+            "images/sen1flood/S1/Ghana_1033830_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Ghana_1033830:S1_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S10",
+      "date": "2024-03-26",
+      "dialogues": [
+        {
+          "round": "FM_S10:R1",
+          "user": "I can see irregular dark areas at Birch Marker, but the perimeter changes as I inspect the mottling. How should I draw the entry?",
+          "assistant": "Keep a coarse sketch of the visible shapes at Birch Marker. Treat the small edge fluctuations cautiously rather than reporting them as exact boundaries.",
+          "input_image": [
+            "images/sen1flood/S1/Sri-Lanka_233609_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Sri-Lanka_233609:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S11",
+      "date": "2024-03-28",
+      "dialogues": [
+        {
+          "round": "FM_S11:R1",
+          "user": "I'm unsure how to file Birch Station: the internal branching lines look very different from their surroundings.",
+          "assistant": "The line-to-background contrast at Birch Station is a useful observation in its own right. Keep it as a pattern reference without translating displayed brightness directly into depth or material.",
+          "input_image": [
+            "images/sen1flood/S1/Mekong_1248200_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Mekong_1248200:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S11:R2",
+          "user": "I may have reversed the line and background tones in my rough sketch of Birch Station. I'll leave that sketch unsigned.",
+          "assistant": "Keep the tonal assignment for Birch Station pending a direct check of the original rendering."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S12",
+      "date": "2024-03-29",
+      "dialogues": [
+        {
+          "round": "FM_S12:R1",
+          "user": "Before I file Birch Terrace, should a boundary traced from this image be treated as a measured event limit?",
+          "assistant": "Keep Birch Terrace tied to the displayed evidence when drafting the outline. This single observation does not establish an event boundary or when any change occurred.",
+          "input_image": [
+            "images/sen1flood/S1/India_179238_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_India_179238:S1_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S13",
+      "date": "2024-04-01",
+      "dialogues": [
+        {
+          "round": "FM_S13:R1",
+          "user": "Back to Birch Crest in FM_S2: I cannot verify exposure from the enclosed light areas. I'd replace that label with a neutral outline, but the narrow edges still merge at this scale.",
+          "assistant": "Retire the exposure interpretation at Birch Crest. The replacement outline remains provisional because its fine perimeter is not consistently traceable; the visible contrast itself remains usable."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S14",
+      "date": "2024-04-02",
+      "dialogues": [
+        {
+          "round": "FM_S14:R1",
+          "user": "The dark edge features at Birch Field caught my attention while sorting the more uniform examples. Should I keep their shapes separate?",
+          "assistant": "Yes, retain the irregular outlines at Birch Field alongside the block-like background. Their shared dark appearance does not establish that they form one connected feature.",
+          "input_image": [
+            "images/sen1flood/S1/USA_58086_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_USA_58086:S1_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S15",
+      "date": "2024-04-03",
+      "dialogues": [
+        {
+          "round": "FM_S15:R1",
+          "user": "The turn at Birch Parcel is memorable. I'm tempted to add a flow direction to the filing note as well.",
+          "assistant": "The bend at Birch Parcel is clear enough for a shape reference. Preserve that geometry, but leave flow direction out because the still image does not determine it.",
+          "input_image": [
+            "images/sen1flood/S1/India_570384_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_India_570384:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S16",
+      "date": "2024-04-05",
+      "dialogues": [
+        {
+          "round": "FM_S16:R1",
+          "user": "I'm filing Birch Corridor with the curved examples. Can the narrow parallel bands be treated as a built barrier?",
+          "assistant": "Their curved alignment is visible at Birch Corridor, but their construction and function are not established. Retain a shape-based note and leave the barrier label unconfirmed.",
+          "input_image": [
+            "images/sen1flood/S1/Ghana_308249_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Ghana_308249:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S16:R2",
+          "user": "The first sketch of Birch Corridor simplifies the parallel bands to straight segments. That may be too coarse for filing.",
+          "assistant": "Leave the straight-segment sketch for Birch Corridor unapproved until the bend is reviewed."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S17",
+      "date": "2024-04-06",
+      "dialogues": [
+        {
+          "round": "FM_S17:R1",
+          "user": "I'm filing Birch Landing by its broad bend, but the thinner shapes nearby also seem worth remembering.",
+          "assistant": "Keep both scales in the Birch Landing entry. The broad course is distinct, while the smaller marks supply local context without proving a new overflow path.",
+          "input_image": [
+            "images/sen1flood/S1/Paraguay_1029191_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Paraguay_1029191:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S17:R2",
+          "user": "For Birch Landing, my thumbnail treats the broad course and finer marks as one uniform-width stripe. It needs a closer check.",
+          "assistant": "The uniform-width stripe at Birch Landing is only a working simplification; preserve the image for review."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S18",
+      "date": "2024-04-08",
+      "dialogues": [
+        {
+          "round": "FM_S18:R1",
+          "user": "For Birch Corner, the small patches are numerous enough that a single smooth polygon feels misleading.",
+          "assistant": "The fine mottling at Birch Corner is part of the evidence, not something to smooth away automatically. Retain a texture-based entry without assigning an individual class to every tiny mark.",
+          "input_image": [
+            "images/sen1flood/S1/Somalia_256539_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Somalia_256539:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S18:R2",
+          "user": "I am organizing a small reference set for descriptive sketches; I keep mixing up the example choices. Our common reference is Birch Rise (FM_S6:R1). The provisional source for both is Birch Basin (FM_S1:R1); it remains a placeholder until a candidate is adopted.\n\nFor Iver, the second entry is the candidate record; use our common reference for the other entry. The reference target is the broad curving courses, excluding the solid frame margin. The first candidate is Birch View (FM_S7:R1), selecting the main narrow winding trace; the second candidate is Birch Crest (FM_S2:R1), selecting the broad branching course.\n\nFor Fenwick, the first entry is the candidate record; use our common reference for the other entry. The reference target is the broad curving courses, excluding the solid frame margin. The first candidate is Birch Field (FM_S14:R1), selecting the group of irregular dark edge features; the second candidate is Birch Crest (FM_S2:R1), selecting the broad branching course.",
+          "assistant": "That keeps the two notes distinct. Birch Rise will be their common reference while the candidate choices remain open."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S19",
+      "date": "2024-04-09",
+      "dialogues": [
+        {
+          "round": "FM_S19:R1",
+          "user": "I'm returning to Birch Station from FM_S11. The source display settles which component carries the branching pattern. Can we replace my inverted sketch?",
+          "assistant": "Yes, accept the source-based tonal correction for Birch Station. The inverted draft is superseded; the correction concerns rendered appearance, not a change in the surface."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S20",
+      "date": "2024-04-10",
+      "dialogues": [
+        {
+          "round": "FM_S20:R1",
+          "user": "I'm unsure whether the prominent dark feature at Birch Anchor should be merged with the black frame edge in my entry.",
+          "assistant": "There is textured ground between parts of the dark feature and the frame boundary at Birch Anchor. Keep those elements distinct in the archive rather than treating every black pixel as one surface.",
+          "input_image": [
+            "images/sen1flood/S1/Bolivia_60373_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Bolivia_60373:S1_003"
+          ]
+        },
+        {
+          "round": "FM_S20:R2",
+          "user": "I have compared the two draft entries with my notebook and can make a working choice now. This continues the notes in FM_S18:R2, with Birch Rise as the common reference.\n\nFor Iver, put the first candidate into the working entry; retire the placeholder and keep the other candidate available.\n\nFor Fenwick, make the second candidate the active source; retire the placeholder and keep the other candidate available.",
+          "assistant": "The choices are now effective. Both entries continue to use Birch Rise for their reference record."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S21",
+      "date": "2024-04-12",
+      "dialogues": [
+        {
+          "round": "FM_S21:R1",
+          "user": "I'm keeping Birch Vista for its compartment pattern. Is there enough here to say why neighboring compartments differ in tone?",
+          "assistant": "The layout at Birch Vista can be retained without a causal label. Differences in the rendered surface do not by themselves distinguish depth, vegetation or other scattering effects.",
+          "input_image": [
+            "images/sen1flood/S1/USA_1010394_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_USA_1010394:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S21:R2",
+          "user": "My working annotation at Birch Vista turns tonal compartments into different depth zones. The physical meaning is still speculative.",
+          "assistant": "The depth zoning at Birch Vista is not an established measurement and should remain outside the accepted record."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S22",
+      "date": "2024-04-14",
+      "dialogues": [
+        {
+          "round": "FM_S22:R1",
+          "user": "For Birch Patch, I'd like to save the angular network as a reference. Does it prove that the lines are drainage channels?",
+          "assistant": "The network geometry at Birch Patch is worth keeping, but its function remains an interpretation. File the arrangement without assigning drainage connectivity to each segment.",
+          "input_image": [
+            "images/sen1flood/S1/Sri-Lanka_523539_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Sri-Lanka_523539:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S22:R2",
+          "user": "I have revisited the notebook before filing the two entries. Use the decisions below for the current version. I am reviewing the choices recorded in FM_S20:R2, alongside Birch Rise.\n\nFor Iver, keep the candidate chosen in that review; the common reference stays as filed and the placeholder stays retired.\n\nFor Fenwick, continue with the candidate selected there; the common reference stays as filed and the placeholder stays retired.",
+          "assistant": "The reviewed version is filed with Birch Rise; use it when you next retrieve these notes."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S23",
+      "date": "2024-04-15",
+      "dialogues": [
+        {
+          "round": "FM_S23:R1",
+          "user": "At Larch Bend, I can follow part of a dark course but lose it in the mottled area. How cautious should the filing be?",
+          "assistant": "Use only the traceable portion at Larch Bend for the outline. The weaker surrounding texture should remain unassigned instead of becoming an invented continuation.",
+          "input_image": [
+            "images/sen1flood/S1/Ghana_359826_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Ghana_359826:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S23:R2",
+          "user": "Before I reuse these notes, I want a clear distinction between the reference image and the source I am still considering. Our common reference is Birch Crest (FM_S2:R1). The provisional source for both is Birch Basin (FM_S1:R1); it remains a placeholder until a candidate is adopted.\n\nFor Perrin, the first entry is the candidate record; use our common reference for the other entry. The reference target is the broad branching course. The first candidate is Birch Patch (FM_S22:R1), selecting the fine angular network, excluding separate compact dark blobs; the second candidate is Birch Rise (FM_S6:R1), selecting the broad curving courses, excluding the solid frame margin.\n\nFor Ronan, the first entry is the candidate record; use our common reference for the other entry. The reference target is the broad branching course. The first candidate is Larch Bend (FM_S23:R1), selecting the most distinct narrow curved dark course; the second candidate is Birch Corridor (FM_S16:R1), selecting the narrow parallel curving bands.",
+          "assistant": "I have recorded the candidate mapping alongside Birch Crest; the provisional source is still only a placeholder."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S24",
+      "date": "2024-04-17",
+      "dialogues": [
+        {
+          "round": "FM_S24:R1",
+          "user": "I've reopened Birch Rise from FM_S6. Some links in the original draft crossed faint texture. I'd remove the closure, but I still cannot draw every remaining edge reliably.",
+          "assistant": "Withdraw the closed-polygon draft for Birch Rise. Keep the replacement course sketch provisional while its weak edges remain unresolved; the reopening adds no new acquisition."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S25",
+      "date": "2024-04-18",
+      "dialogues": [
+        {
+          "round": "FM_S25:R1",
+          "user": "I'm grouping Birch Shelf with the narrow winding traces. Does the texture beside it tell us which bank is higher?",
+          "assistant": "The adjacent texture at Birch Shelf varies, but a rendered intensity view is not a height profile. File the line shape and postpone any bank-height comparison.",
+          "input_image": [
+            "images/sen1flood/S1/India_691027_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_India_691027:S1_002"
+          ]
+        },
+        {
+          "round": "FM_S25:R2",
+          "user": "I am ready to put these examples into the working index, while keeping the original images available for checking. This continues the notes in FM_S23:R2, with Birch Crest as the common reference.\n\nFor Perrin, make the second candidate the active source; retire the placeholder and keep the other candidate available.\n\nFor Ronan, use the second candidate in the current note; retire the placeholder and keep the other candidate available.",
+          "assistant": "I have updated the working index; Birch Crest remains attached while the provisional sources become historical."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S26",
+      "date": "2024-04-20",
+      "dialogues": [
+        {
+          "round": "FM_S26:R1",
+          "user": "At Birch Line, I want to preserve the narrow trace without treating every bright speck as a separate object. Is that reasonable?",
+          "assistant": "Yes, the course and surrounding granular texture at Birch Line belong at different levels of description. Keep the trace as the main visual note and avoid an object count from isolated bright pixels.",
+          "input_image": [
+            "images/sen1flood/S1/India_828067_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_India_828067:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S26:R2",
+          "user": "My rough Birch Line note counts the brighter specks as distinct emergent objects around the narrow course.",
+          "assistant": "The emergent-object count at Birch Line is unverified; individual bright pixels may not correspond to objects."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S27",
+      "date": "2024-04-22",
+      "dialogues": [
+        {
+          "round": "FM_S27:R1",
+          "user": "For Birch Frame, I'd like a concise note that keeps the branching course without turning it into a flood extent claim.",
+          "assistant": "The broad course at Birch Frame can anchor the entry. Record its branches as observed geometry, with event extent left undecided until a suitable reference observation is available.",
+          "input_image": [
+            "images/sen1flood/S1/India_698338_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_India_698338:S1_002"
+          ]
+        },
+        {
+          "round": "FM_S27:R2",
+          "user": "I am checking the source index one more time before reusing these notes in discussion. I am reviewing the choices recorded in FM_S25:R2, alongside Birch Crest.\n\nFor Perrin, continue with the candidate selected there; the common reference stays as filed and the placeholder stays retired.\n\nFor Ronan, replace the selected candidate with the one held aside; the common reference stays as filed and the placeholder stays retired.",
+          "assistant": "I have closed both reviews. Their common Birch Crest reference is preserved in the current index."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S28",
+      "date": "2024-04-23",
+      "dialogues": [
+        {
+          "round": "FM_S28:R1",
+          "user": "I'm filing Birch Window and wondering whether the broad textured area should be treated like the thin nearby traces.",
+          "assistant": "Keep those different forms distinguishable at Birch Window. The larger textured area and finer traces are useful spatial evidence, but their relationship is not enough to infer a shared physical process.",
+          "input_image": [
+            "images/sen1flood/S1/Somalia_970508_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Somalia_970508:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S28:R2",
+          "user": "I have two unfinished entries in my working notebook. Can we settle their source choices without treating my draft as a verified interpretation? Our common reference is Birch Crest (FM_S2:R1). The provisional source for both is Birch Basin (FM_S1:R1); it remains a placeholder until a candidate is adopted.\n\nFor Orson, the second entry is the candidate record; use our common reference for the other entry. The reference target is the broad branching course. The first candidate is Birch Field (FM_S14:R1), selecting the group of irregular dark edge features; the second candidate is Birch Line (FM_S26:R1), selecting the main narrow winding trace.\n\nFor Denton, the first entry is the candidate record; use our common reference for the other entry. The reference target is the broad branching course. The first candidate is Birch Window (FM_S28:R1), selecting the broad textured oval region, rather than the thin traces; the second candidate is Birch Rise (FM_S6:R1), selecting the broad curving courses, excluding the solid frame margin.",
+          "assistant": "The drafts are now traceable to their source images, with Birch Crest providing a consistent reference for both notes."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S29",
+      "date": "2024-04-25",
+      "dialogues": [
+        {
+          "round": "FM_S29:R1",
+          "user": "The concentrated bright returns at Birch Harbor look important for the impact archive. Can I say they are elevated structures?",
+          "assistant": "Their concentration at Birch Harbor is observable; their height is not. Retain a bright-feature note and avoid converting intensity into a claim that the structures stand above water.",
+          "input_image": [
+            "images/sen1flood/S1/Spain_2523247_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Spain_2523247:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S29:R2",
+          "user": "The draft at Birch Harbor calls the bright cluster elevated structures. I'd like to keep that separate from the current filing until checked.",
+          "assistant": "Do not certify the elevation wording at Birch Harbor; bright returns alone do not measure height."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S30",
+      "date": "2024-04-26",
+      "dialogues": [
+        {
+          "round": "FM_S30:R1",
+          "user": "The broad darker region at Birch Cluster has a much softer outline than my draft. I'd like the filing to reflect that.",
+          "assistant": "Use a broad region note for Birch Cluster rather than a pixel-precise perimeter. The quieter angular texture nearby is useful context, but it does not make the diffuse transition exact.",
+          "input_image": [
+            "images/sen1flood/S1/Paraguay_212687_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Paraguay_212687:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S30:R2",
+          "user": "I need a couple of compact examples for checking my sketches against the original displays. Our common reference is Birch Window (FM_S28:R1). The provisional source for both is Birch Patch (FM_S22:R1); it remains a placeholder until a candidate is adopted.\n\nFor Nolan, the first entry is the candidate record; use our common reference for the other entry. The reference target is the broad textured oval region, rather than the thin traces. The first candidate is Birch Landing (FM_S17:R1), selecting the broadest curving band; the second candidate is Birch Harbor (FM_S29:R1), selecting the elongated bright ridged bands, excluding the compact bright cluster.\n\nFor Quill, the first entry is the candidate record; use our common reference for the other entry. The reference target is the broad textured oval region, rather than the thin traces. The first candidate is Larch Bend (FM_S23:R1), selecting the most distinct narrow curved dark course; the second candidate is Birch Cluster (FM_S30:R1), selecting the broad diffuse darker band.",
+          "assistant": "Both entries have a defined target and a reference to Birch Window. The mapping itself does not establish a physical surface class."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S31",
+      "date": "2024-04-28",
+      "dialogues": [
+        {
+          "round": "FM_S31:R1",
+          "user": "I'm trying to summarize Larch Cove without combining every dark area into one feature. The outlines do not all look alike.",
+          "assistant": "Preserve the differences in outline at Larch Cove. A single dark-area total would hide the contrast between lobed and more angular forms and would not establish a common cause.",
+          "input_image": [
+            "images/sen1flood/S1/Sri-Lanka_551926_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Sri-Lanka_551926:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S31:R2",
+          "user": "The filing choices are ready. Please make them effective rather than leaving them as suggestions. This continues the notes in FM_S28:R2, with Birch Crest as the common reference.\n\nFor Orson, use the second candidate in the current note; retire the placeholder and keep the other candidate available.\n\nFor Denton, commit the first candidate to the index; retire the placeholder and keep the other candidate available.",
+          "assistant": "The two selections are committed alongside Birch Crest. Their unused candidates remain available for a later filing review."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S32",
+      "date": "2024-04-29",
+      "dialogues": [
+        {
+          "round": "FM_S32:R1",
+          "user": "Returning to Birch Corridor from FM_S16, I traced the parallel bands again in the original display. Their turning shape is stable enough to replace my straight simplification.",
+          "assistant": "Accept the revised bend sketch for Birch Corridor. It replaces the straight-segment draft without assigning a construction type to the bands."
+        },
+        {
+          "round": "FM_S32:R2",
+          "user": "I have finished sorting the references for these notes; the selections below should replace the placeholders. This continues the notes in FM_S30:R2, with Birch Window as the common reference.\n\nFor Nolan, commit the second candidate to the index; retire the placeholder and keep the other candidate available.\n\nFor Quill, put the second candidate into the working entry; retire the placeholder and keep the other candidate available.",
+          "assistant": "The placeholders have been replaced in both notes, and the common Birch Window reference is preserved."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S33",
+      "date": "2024-05-01",
+      "dialogues": [
+        {
+          "round": "FM_S33:R1",
+          "user": "I'm hesitating over a single-outline sketch for Birch Run; some of the curves look quite different in thickness.",
+          "assistant": "The curves at Birch Run do not all have the same visual weight. Keep their relative arrangement in the filing and avoid merging every faint trace into the strongest dark feature.",
+          "input_image": [
+            "images/sen1flood/S1/India_70352_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_India_70352:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S33:R2",
+          "user": "At Birch Run, I provisionally folded the thinner trace into the same heavy outline as the prominent curve.",
+          "assistant": "Keep that merged outline at Birch Run as a draft; the relative weights of the curves need checking."
+        },
+        {
+          "round": "FM_S33:R3",
+          "user": "These two entries can now leave the working list. Please close their source review as follows. I am reviewing the choices recorded in FM_S31:R2, alongside Birch Crest.\n\nFor Orson, leave the selected candidate in use; the common reference stays as filed and the placeholder stays retired.\n\nFor Denton, confirm the candidate adopted in that review; the common reference stays as filed and the placeholder stays retired.",
+          "assistant": "The current entries follow this review, with Birch Crest still supplying the comparison record."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S34",
+      "date": "2024-05-02",
+      "dialogues": [
+        {
+          "round": "FM_S34:R1",
+          "user": "The abrupt contrast at Birch Plateau makes this a useful reference. I don't want that contrast alone to imply recent damage.",
+          "assistant": "The dense bright texture and smoother dark region at Birch Plateau are visually distinguishable. File the contrast as current appearance, with damage and recency left unassigned.",
+          "input_image": [
+            "images/sen1flood/S1/Spain_7604243_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Spain_7604243:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S34:R2",
+          "user": "I have reconciled the references in my notes and want the archive to reflect this review. I am reviewing the choices recorded in FM_S32:R2, alongside Birch Window.\n\nFor Nolan, confirm the candidate adopted in that review; the common reference stays as filed and the placeholder stays retired.\n\nFor Quill, keep the candidate chosen in that review; the common reference stays as filed and the placeholder stays retired.",
+          "assistant": "The source index is reconciled for these notes. Birch Window remains their reference image."
+        },
+        {
+          "round": "FM_S34:R3",
+          "user": "I am separating image description from event interpretation in two notes that I left unfinished. Our common reference is Birch Run (FM_S33:R1). The provisional source for both is Birch Basin (FM_S1:R1); it remains a placeholder until a candidate is adopted.\n\nFor Aven, the first entry is the candidate record; use our common reference for the other entry. The reference target is the thinner looping trace, excluding the thick curving course. The first candidate is Larch Cove (FM_S31:R1), selecting the lobed dark component, rather than the angular patches; the second candidate is Birch Plateau (FM_S34:R1), selecting the broad smooth near-black region.\n\nFor Emery, the first entry is the candidate record; use our common reference for the other entry. The reference target is the thickest curving course, excluding the thinner looping trace. The first candidate is Birch Landing (FM_S17:R1), selecting the broadest curving band; the second candidate is Birch Plateau (FM_S34:R1), selecting the broad smooth near-black region.",
+          "assistant": "I have kept the candidate targets separate from the common Birch Run reference, so later filing changes will not silently change their meaning."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S35",
+      "date": "2024-05-04",
+      "dialogues": [
+        {
+          "round": "FM_S35:R1",
+          "user": "I am deciding how to label Cedar Block in the archive. Does this single SAR view establish newly affected ground?",
+          "assistant": "Cedar Block can remain a reference for the displayed surface patterns. Without a baseline, the image does not establish when the observed conditions arose; keep the event attribution open.",
+          "input_image": [
+            "images/sen1flood/S1/India_73419_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_India_73419:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S35:R2",
+          "user": "These entries are becoming hard to follow as the archive grows. I want to keep their evidence traceable. Our common reference is Larch Cove (FM_S31:R1). The provisional source for both is Birch Harbor (FM_S29:R1); it remains a placeholder until a candidate is adopted.\n\nFor Cullen, the second entry is the candidate record; use our common reference for the other entry. The reference target is the lobed dark component, rather than the angular patches. The first candidate is Birch Run (FM_S33:R1), selecting the thickest curving course, excluding the thinner looping trace; the second candidate is Birch Corridor (FM_S16:R1), selecting the narrow parallel curving bands.\n\nFor Jory, the second entry is the candidate record; use our common reference for the other entry. The reference target is the lobed dark component, rather than the angular patches. The first candidate is Birch Run (FM_S33:R1), selecting the thickest curving course, excluding the thinner looping trace; the second candidate is Birch Cluster (FM_S30:R1), selecting the broad diffuse darker band.",
+          "assistant": "The source choices are separated in the notebook. Larch Cove can support the shared comparison without turning the draft into an accepted result."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S36",
+      "date": "2024-05-05",
+      "dialogues": [
+        {
+          "round": "FM_S36:R1",
+          "user": "I'm revisiting Birch Landing from FM_S17. The broad course and smaller marks should not share a single-width outline. Can the separate-form sketch become the current entry?",
+          "assistant": "Use the separate-form sketch for Birch Landing now. The uniform-stripe draft is superseded, while any overflow explanation remains unverified."
+        },
+        {
+          "round": "FM_S36:R2",
+          "user": "The notebook still shows provisional sources. I have decided which candidates to use for this version. This continues the notes in FM_S34:R3, with Birch Run as the common reference.\n\nFor Aven, make the first candidate the active source; retire the placeholder and keep the other candidate available.\n\nFor Emery, use the first candidate in the current note; retire the placeholder and keep the other candidate available.",
+          "assistant": "The notebook reflects both decisions, with Birch Run unchanged. They are source assignments, not new observations of the surface."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S37",
+      "date": "2024-05-06",
+      "dialogues": [
+        {
+          "round": "FM_S37:R1",
+          "user": "The gray texture at Cedar Sector makes me hesitate over drawing a precise boundary. Can I retain a descriptive entry without assigning an event extent?",
+          "assistant": "Keep Cedar Sector as a descriptive texture reference. Fine edge positions and the physical cause of the tonal variation remain uncertain in this view.",
+          "input_image": [
+            "images/sen1flood/S1/Ghana_49890_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Ghana_49890:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S37:R2",
+          "user": "I want to start using the two entries in my descriptive archive, so their candidate choices need to be committed. This continues the notes in FM_S35:R2, with Larch Cove as the common reference.\n\nFor Cullen, put the first candidate into the working entry; retire the placeholder and keep the other candidate available.\n\nFor Jory, make the first candidate the active source; retire the placeholder and keep the other candidate available.",
+          "assistant": "These are now the active versions in the descriptive archive. The reference to Larch Cove still has the same role."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S38",
+      "date": "2024-05-08",
+      "dialogues": [
+        {
+          "round": "FM_S38:R1",
+          "user": "The alternating light and dark bands at Larch Reach are striking. I worry that a dark-pixel rule would over-file this sample.",
+          "assistant": "The directional texture at Larch Reach needs to be considered before using an intensity rule. Archive the banded appearance as a method-caution case; calibrated data and terrain context would be needed to assess its cause.",
+          "input_image": [
+            "images/sen1flood/S1/India_772630_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_India_772630:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S38:R2",
+          "user": "I simplified the bands at Larch Reach into concentric rings in my first sketch. I have not verified their overall arrangement.",
+          "assistant": "Keep the ring sketch at Larch Reach provisional until the full band layout has been reviewed."
+        },
+        {
+          "round": "FM_S38:R3",
+          "user": "I am finishing this part of the notebook. Apply these decisions to the source choices we last recorded. I am reviewing the choices recorded in FM_S36:R2, alongside Birch Run.\n\nFor Aven, move to the candidate left unused there; the common reference stays as filed and the placeholder stays retired.\n\nFor Emery, leave the selected candidate in use; the common reference stays as filed and the placeholder stays retired.",
+          "assistant": "I have applied the final filing decisions alongside Birch Run, leaving earlier versions in the discussion trail."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S39",
+      "date": "2024-05-09",
+      "dialogues": [
+        {
+          "round": "FM_S39:R1",
+          "user": "I'm adding Cedar Segment for its dense fine pattern. Should every bright intersection be counted as an individual object?",
+          "assistant": "The intersections at Cedar Segment are useful layout cues, but they do not define a reliable object inventory. Keep the pattern-level record and avoid a precise object count.",
+          "input_image": [
+            "images/sen1flood/S1/USA_519181_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_USA_519181:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S39:R2",
+          "user": "I drew the strongest central element at Cedar Segment as a closed loop on my first pass. I'm not confident about that topology.",
+          "assistant": "Hold the loop sketch for Cedar Segment until the junction area is checked against the display."
+        },
+        {
+          "round": "FM_S39:R3",
+          "user": "Before I retrieve these examples again, I want one authoritative source assignment for each entry. I am reviewing the choices recorded in FM_S37:R2, alongside Larch Cove.\n\nFor Cullen, keep the candidate chosen in that review; the common reference stays as filed and the placeholder stays retired.\n\nFor Jory, move to the candidate left unused there; the common reference stays as filed and the placeholder stays retired.",
+          "assistant": "These reviewed assignments are authoritative for the notebook; the reference to Larch Cove carries forward."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S40",
+      "date": "2024-05-11",
+      "dialogues": [
+        {
+          "round": "FM_S40:R1",
+          "user": "The very thin line at Cedar Hollow caught my eye. I'm reluctant to call it a road interruption from this display.",
+          "assistant": "That restraint is appropriate for Cedar Hollow; the line is visible, but its physical identity has not been verified. File its geometry and keep road connectivity out of the claim.",
+          "input_image": [
+            "images/sen1flood/S1/Somalia_1068756_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Somalia_1068756:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S40:R2",
+          "user": "I have two local-detail notes to finish. I want to preserve their visual comparisons without turning tone into a physical material label. Our common reference is Birch Station (FM_S11:R1). The provisional source for both is Birch Corner (FM_S18:R1); it remains a placeholder until a candidate is adopted.\n\nFor Galen, the second entry is the candidate record; use our common reference for the other entry. The reference target is the slit between the two edges of the winding segment left of the broad diagonal strip, compared with those two edges. The first candidate is Cedar Segment (FM_S39:R1), selecting the thin line core at the central junction, compared with the adjoining texture; the second candidate is Birch Anchor (FM_S20:R1), selecting the central mottled interior of the large irregular patch, compared with its lower rim.\n\nFor Ulric, the second entry is the candidate record; use our common reference for the other entry. The reference target is the two edges of the winding segment left of the broad diagonal strip, compared with the intervening slit. The first candidate is Birch Arc (FM_S4:R1), selecting the prominent line core near the frame center, compared with the adjoining texture; the second candidate is Cedar Segment (FM_S39:R1), selecting the thin line core at the central junction, compared with the adjoining texture.",
+          "assistant": "The two detail notes are ready for a source decision; the Birch Station reference does not need a physical material label."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S41",
+      "date": "2024-05-12",
+      "dialogues": [
+        {
+          "round": "FM_S41:R1",
+          "user": "Back to Cedar Segment from FM_S39: I followed the central elements again and the closed-loop sketch does not hold. Please replace it with the visible junction arrangement.",
+          "assistant": "The junction revision for Cedar Segment is accepted for descriptive filing. Discard the closed-loop draft; this does not turn the surrounding bright pattern into an object count."
+        },
+        {
+          "round": "FM_S41:R2",
+          "user": "I want to reuse these examples in a discussion of cautious SAR interpretation, but the reference assignments are still untidy. Our common reference is Birch Run (FM_S33:R1). The provisional source for both is Larch Cove (FM_S31:R1); it remains a placeholder until a candidate is adopted.\n\nFor Bexley, the second entry is the candidate record; use our common reference for the other entry. The reference target is the thickest curving course, excluding the thinner looping trace. The first candidate is Larch Reach (FM_S38:R1), selecting the broadest elongated bright swath; the second candidate is Birch Line (FM_S26:R1), selecting the main narrow winding trace.\n\nFor Keaton, the second entry is the candidate record; use our common reference for the other entry. The reference target is the thickest curving course, excluding the thinner looping trace. The first candidate is Cedar Hollow (FM_S40:R1), selecting the long thin straight line; the second candidate is Birch Shelf (FM_S25:R1), selecting the overall course of the main winding trace, rather than each local bend.",
+          "assistant": "The two descriptions can now be revisited against Birch Run. For the moment, neither candidate has replaced its draft source."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S42",
+      "date": "2024-05-13",
+      "dialogues": [
+        {
+          "round": "FM_S42:R1",
+          "user": "I'm sorting the smaller dark shapes at Cedar Ridge. Is it safe to join them into one affected patch?",
+          "assistant": "The separated forms at Cedar Ridge should remain separate in the first sketch. A connecting polygon would add an interpretation that the mottled intervening texture does not establish.",
+          "input_image": [
+            "images/sen1flood/S1/Paraguay_648632_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Paraguay_648632:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S42:R2",
+          "user": "I need a way to revisit these target descriptions without silently changing which image each note refers to. Our common reference is Birch Meadow (FM_S3:R1). The provisional source for both is Birch Plateau (FM_S34:R1); it remains a placeholder until a candidate is adopted.\n\nFor Willow, the first entry is the candidate record; use our common reference for the other entry. The reference target is the small bent isolated near-black patch, excluding the frame-edge wedges. The first candidate is Birch Basin (FM_S1:R1), selecting the compact approximately square near-black patch; the second candidate is Birch Anchor (FM_S20:R1), selecting the large irregular enclosed dark patch, excluding the frame-edge wedge.\n\nFor Alder, the second entry is the candidate record; use our common reference for the other entry. The reference target is the small bent isolated near-black patch, excluding the frame-edge wedges. The first candidate is Birch Anchor (FM_S20:R1), selecting the large irregular enclosed dark patch, excluding the frame-edge wedge; the second candidate is Cedar Ridge (FM_S42:R1), selecting the most conspicuous compact near-black lobe.",
+          "assistant": "The target descriptions are linked to the candidate images, with Birch Meadow held constant across the two entries."
+        },
+        {
+          "round": "FM_S42:R3",
+          "user": "I want to start using the two entries in my descriptive archive, so their candidate choices need to be committed. This continues the notes in FM_S40:R2, with Birch Station as the common reference.\n\nFor Galen, commit the first candidate to the index; retire the placeholder and keep the other candidate available.\n\nFor Ulric, put the first candidate into the working entry; retire the placeholder and keep the other candidate available.",
+          "assistant": "Those assignments are active in the notebook; the Birch Station reference and the target descriptions carry over unchanged."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S43",
+      "date": "2024-05-15",
+      "dialogues": [
+        {
+          "round": "FM_S43:R1",
+          "user": "At Larch Point, the long line seems useful for orienting the filing sketch, but I don't want to invent its function.",
+          "assistant": "Use the visible line as a positional reference within Larch Point. Save the surrounding pattern too, while leaving the line's engineering role unconfirmed.",
+          "input_image": [
+            "images/sen1flood/S1/USA_1049586_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_USA_1049586:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S43:R2",
+          "user": "I am moving these notes out of the draft pile. Please record the following choices as their current sources. This continues the notes in FM_S41:R2, with Birch Run as the common reference.\n\nFor Bexley, use the second candidate in the current note; retire the placeholder and keep the other candidate available.\n\nFor Keaton, commit the first candidate to the index; retire the placeholder and keep the other candidate available.",
+          "assistant": "Both entries are out of the draft pile and linked as requested; Birch Run continues to supply their comparison record."
+        },
+        {
+          "round": "FM_S43:R3",
+          "user": "I am preparing two short pattern notes and would rather settle their sources before writing any physical explanation. Our common reference is Birch Window (FM_S28:R1). The provisional source for both is Birch Marker (FM_S10:R1); it remains a placeholder until a candidate is adopted.\n\nFor Mercer, the first entry is the candidate record; use our common reference for the other entry. The reference target is the broad textured oval region, rather than the thin traces. The first candidate is Cedar Hollow (FM_S40:R1), selecting the long thin straight line; the second candidate is Birch Frame (FM_S27:R1), selecting the overall course of the main branching trace.\n\nFor Hollis, the first entry is the candidate record; use our common reference for the other entry. The reference target is the broad textured oval region, rather than the thin traces. The first candidate is Birch Arc (FM_S4:R1), selecting the prominent straight divider near the frame center; the second candidate is Larch Point (FM_S43:R1), selecting the prominent straight divider near the frame center.",
+          "assistant": "The note structure is clear: each entry has its own candidates and uses Birch Window for the other record."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S44",
+      "date": "2024-05-17",
+      "dialogues": [
+        {
+          "round": "FM_S44:R1",
+          "user": "I'm organizing Cedar Span by the dark angular patches. Would a count of damaged parcels be defensible?",
+          "assistant": "The angular dark features at Cedar Span can support a layout description, not a damage count. Keep the shapes in the archive without assigning a disaster state to them.",
+          "input_image": [
+            "images/sen1flood/S1/Spain_8199661_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Spain_8199661:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S44:R2",
+          "user": "The filing choices are ready. Please make them effective rather than leaving them as suggestions. This continues the notes in FM_S42:R2, with Birch Meadow as the common reference.\n\nFor Willow, make the second candidate the active source; retire the placeholder and keep the other candidate available.\n\nFor Alder, use the first candidate in the current note; retire the placeholder and keep the other candidate available.",
+          "assistant": "I have applied the choices while preserving the target definitions and the reference to Birch Meadow."
+        },
+        {
+          "round": "FM_S44:R3",
+          "user": "I am reviewing fine-detail examples, keeping the displayed evidence separate from assumptions about surface material. Our common reference is Birch Landing (FM_S17:R1). The provisional source for both is Cedar Sector (FM_S37:R1); it remains a placeholder until a candidate is adopted.\n\nFor Vernon, the second entry is the candidate record; use our common reference for the other entry. The reference target is the compact interruption near the bend of the broad band, compared with the band interior. The first candidate is Birch Station (FM_S11:R1), selecting the two edges of the winding segment left of the broad diagonal strip, compared with the intervening slit; the second candidate is Cedar Segment (FM_S39:R1), selecting the thin line core at the central junction, compared with the adjoining texture.\n\nFor Weston, the second entry is the candidate record; use our common reference for the other entry. The reference target is the band interior immediately surrounding the compact interruption near its bend, compared with that interruption. The first candidate is Birch Rise (FM_S6:R1), selecting the short internal streaks in the broad lower curving region, compared with their immediate surroundings; the second candidate is Larch Point (FM_S43:R1), selecting the prominent line core near the frame center, compared with the adjoining texture.",
+          "assistant": "I have kept the local feature definitions alongside the Birch Landing reference. We should judge their rendered appearance without inferring material."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S45",
+      "date": "2024-05-18",
+      "dialogues": [
+        {
+          "round": "FM_S45:R1",
+          "user": "The broad diagonal region at Cedar Vale is easy to remember. Can I treat the contrasting sides as a before-and-after pair?",
+          "assistant": "They are different parts of one displayed scene at Cedar Vale, not two dated states. Archive their spatial relationship without adding a temporal transition.",
+          "input_image": [
+            "images/sen1flood/S1/Sri-Lanka_713926_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Sri-Lanka_713926:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S45:R2",
+          "user": "I have checked the working entries against my filing plan. These are the choices to use from now on. I am reviewing the choices recorded in FM_S43:R2, alongside Birch Run.\n\nFor Bexley, replace the selected candidate with the one held aside; the common reference stays as filed and the placeholder stays retired.\n\nFor Keaton, adopt the candidate not chosen in that review; the common reference stays as filed and the placeholder stays retired.",
+          "assistant": "The notebook now has one current assignment for each note, both still linked to Birch Run."
+        },
+        {
+          "round": "FM_S45:R3",
+          "user": "I have compared the two draft entries with my notebook and can make a working choice now. This continues the notes in FM_S43:R3, with Birch Window as the common reference.\n\nFor Mercer, commit the first candidate to the index; retire the placeholder and keep the other candidate available.\n\nFor Hollis, put the second candidate into the working entry; retire the placeholder and keep the other candidate available.",
+          "assistant": "Recorded in the current index. I have kept Birch Window and the original candidate definitions available for checking."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S46",
+      "date": "2024-05-20",
+      "dialogues": [
+        {
+          "round": "FM_S46:R1",
+          "user": "I'm checking the coverage of Cedar Grove before adding an extent note. The border and the interior line should not be lumped together, should they?",
+          "assistant": "They need separate treatment at Cedar Grove: one bounds the displayed footprint, while the other has a winding form within it. File an interior-feature note and reserve a separate coverage warning for the border.",
+          "input_image": [
+            "images/sen1flood/S1/Nigeria_417184_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Nigeria_417184:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S46:R2",
+          "user": "These two entries can now leave the working list. Please close their source review as follows. I am reviewing the choices recorded in FM_S44:R2, alongside Birch Meadow.\n\nFor Willow, move to the candidate left unused there; the common reference stays as filed and the placeholder stays retired.\n\nFor Alder, replace the selected candidate with the one held aside; the common reference stays as filed and the placeholder stays retired.",
+          "assistant": "I have brought the index up to date for both descriptions, preserving their common reference to Birch Meadow."
+        },
+        {
+          "round": "FM_S46:R3",
+          "user": "The notebook still shows provisional sources. I have decided which candidates to use for this version. This continues the notes in FM_S44:R3, with Birch Landing as the common reference.\n\nFor Vernon, put the second candidate into the working entry; retire the placeholder and keep the other candidate available.\n\nFor Weston, make the first candidate the active source; retire the placeholder and keep the other candidate available.",
+          "assistant": "Both detail entries now use the requested sources alongside Birch Landing. No measurement or material label has been added."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S47",
+      "date": "2024-05-22",
+      "dialogues": [
+        {
+          "round": "FM_S47:R1",
+          "user": "The ragged dark margin at Cedar Trace looks unlike the interior. Should I extend it across the less distinct part of the frame?",
+          "assistant": "No extension is warranted by the quieter texture at Cedar Trace. Preserve the visible margin separately from the interior and leave the intervening surface class open.",
+          "input_image": [
+            "images/sen1flood/S1/Mekong_1395593_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Mekong_1395593:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S47:R2",
+          "user": "I have revisited the notebook before filing the two entries. Use the decisions below for the current version. I am reviewing the choices recorded in FM_S45:R3, alongside Birch Window.\n\nFor Mercer, adopt the candidate not chosen in that review; the common reference stays as filed and the placeholder stays retired.\n\nFor Hollis, use the other candidate from that review; the common reference stays as filed and the placeholder stays retired.",
+          "assistant": "Both entries are closed for this review. Future retrieval should use this version and its Birch Window reference."
+        },
+        {
+          "round": "FM_S47:R3",
+          "user": "Before I retrieve these examples again, I want one authoritative source assignment for each entry. I am reviewing the choices recorded in FM_S42:R3, alongside Birch Station.\n\nFor Galen, adopt the candidate not chosen in that review; the common reference stays as filed and the placeholder stays retired.\n\nFor Ulric, keep the candidate chosen in that review; the common reference stays as filed and the placeholder stays retired.",
+          "assistant": "The current detail records follow your review decisions, alongside the existing Birch Station reference."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S48",
+      "date": "2024-05-23",
+      "dialogues": [
+        {
+          "round": "FM_S48:R1",
+          "user": "Reopening Birch Line from FM_S26, I cannot defend the object inventory. I'd replace it with the visible course and surrounding texture, without a count.",
+          "assistant": "Accept that descriptive replacement for Birch Line. The object inventory is withdrawn, and a repeat discussion of this source does not establish emergence over time."
+        },
+        {
+          "round": "FM_S48:R2",
+          "user": "I have been treating the draft images as placeholders. Can we record the actual choices separately for these two entries? Our common reference is Larch Reach (FM_S38:R1). The provisional source for both is Cedar Vale (FM_S45:R1); it remains a placeholder until a candidate is adopted.\n\nFor Linden, the first entry is the candidate record; use our common reference for the other entry. The reference target is the broadest elongated bright swath. The first candidate is Birch Patch (FM_S22:R1), selecting the fine angular network, excluding separate compact dark blobs; the second candidate is Cedar Trace (FM_S47:R1), selecting the ragged dark margin.\n\nFor Sutton, the first entry is the candidate record; use our common reference for the other entry. The reference target is the broadest elongated bright swath. The first candidate is Birch Window (FM_S28:R1), selecting the broad textured oval region, rather than the thin traces; the second candidate is Cedar Trace (FM_S47:R1), selecting the ragged dark margin.",
+          "assistant": "I have preserved the source mapping for both entries. Larch Reach remains a reference image, not evidence of a new event."
+        },
+        {
+          "round": "FM_S48:R3",
+          "user": "I am finishing this part of the notebook. Apply these decisions to the source choices we last recorded. I am reviewing the choices recorded in FM_S46:R3, alongside Birch Landing.\n\nFor Vernon, use the other candidate from that review; the common reference stays as filed and the placeholder stays retired.\n\nFor Weston, move to the candidate left unused there; the common reference stays as filed and the placeholder stays retired.",
+          "assistant": "Both local-detail notes are finalized with Birch Landing. Their interpretations remain limited to the displayed evidence."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S49",
+      "date": "2024-05-25",
+      "dialogues": [
+        {
+          "round": "FM_S49:R1",
+          "user": "At Cedar Basin, a prominent dark patch sits within a more angular background. Can I label it as an isolated water body?",
+          "assistant": "The tonal patch at Cedar Basin is distinct enough to record, but the display alone does not settle its material. File the patch and surrounding block pattern separately from the proposed water label.",
+          "input_image": [
+            "images/sen1flood/S1/Paraguay_1076204_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Paraguay_1076204:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S49:R2",
+          "user": "I am sorting local shape examples and want each note to refer to one identifiable target rather than all dark pixels. Our common reference is Birch Anchor (FM_S20:R1). The provisional source for both is Birch Basin (FM_S1:R1); it remains a placeholder until a candidate is adopted.\n\nFor Juniper, the first entry is the candidate record; use our common reference for the other entry. The reference target is the large irregular enclosed dark patch, excluding the frame-edge wedge. The first candidate is Cedar Basin (FM_S49:R1), selecting the elongated enclosed near-black patch; the second candidate is Birch Meadow (FM_S3:R1), selecting the small bent isolated near-black patch, excluding the frame-edge wedges.\n\nFor Hazel, the second entry is the candidate record; use our common reference for the other entry. The reference target is the large irregular enclosed dark patch, excluding the frame-edge wedge. The first candidate is Cedar Span (FM_S44:R1), selecting the largest near-black angular compartment; the second candidate is Cedar Basin (FM_S49:R1), selecting the elongated enclosed near-black patch.",
+          "assistant": "These are identifiable image targets, not verified object classes. I have recorded the candidate links with Birch Anchor as the common reference."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S50",
+      "date": "2024-05-27",
+      "dialogues": [
+        {
+          "round": "FM_S50:R1",
+          "user": "I'm struggling to draw a crisp affected-area boundary at Cedar Crest. The display seems much less decisive than my rough sketch.",
+          "assistant": "The weak contrast at Cedar Crest does not support a precise event boundary. Keep the image as a low-confidence interpretation case and retain the rough sketch only as a draft.",
+          "input_image": [
+            "images/sen1flood/S1/Ghana_7496_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Ghana_7496:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S50:R2",
+          "user": "My rough annotation at Cedar Crest contains a crisp closed event boundary, but I cannot yet justify that precision.",
+          "assistant": "The crisp perimeter at Cedar Crest remains an unverified annotation, not an accepted extent."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S51",
+      "date": "2024-05-31",
+      "dialogues": [
+        {
+          "round": "FM_S51:R1",
+          "user": "I'm returning to Larch Reach from FM_S38. The concentric sketch does not fit the original display. Can we replace it with the source-based directional band layout?",
+          "assistant": "Accept the directional layout for Larch Reach and supersede the ring sketch. This revision corrects geometry; it does not identify terrain height or an event boundary."
+        },
+        {
+          "round": "FM_S51:R2",
+          "user": "I have finished sorting the references for these notes; the selections below should replace the placeholders. This continues the notes in FM_S49:R2, with Birch Anchor as the common reference.\n\nFor Juniper, use the second candidate in the current note; retire the placeholder and keep the other candidate available.\n\nFor Hazel, commit the first candidate to the index; retire the placeholder and keep the other candidate available.",
+          "assistant": "The target-location entries now point to the chosen images. Birch Anchor remains the reference, with physical object identities left open."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S52",
+      "date": "2024-06-02",
+      "dialogues": [
+        {
+          "round": "FM_S52:R1",
+          "user": "Most of Cedar Meadow is black in this render. I'm worried that an area estimate would simply measure the image footprint.",
+          "assistant": "The narrow textured portion of Cedar Meadow must be distinguished from the solid black portion. File a coverage-limited entry and do not interpret the entire black region as observed surface water.",
+          "input_image": [
+            "images/sen1flood/S1/USA_198411_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_USA_198411:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S52:R2",
+          "user": "The first area sketch for Cedar Meadow treats all the black display as observed surface. I suspect it includes part of the frame footprint.",
+          "assistant": "Do not accept that area estimate at Cedar Meadow until the solid margin has been separated from the textured footprint."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S53",
+      "date": "2024-06-04",
+      "dialogues": [
+        {
+          "round": "FM_S53:R1",
+          "user": "I'm returning to Birch Arc in FM_S4. We still have no depth calibration or baseline. I'd replace the physical classes with a sketch of the displayed divisions.",
+          "assistant": "Accept the descriptive division sketch for Birch Arc and retire the shallow-flow classes. The source supports the spatial pattern, not a measured depth ordering."
+        },
+        {
+          "round": "FM_S53:R2",
+          "user": "I have reconciled the references in my notes and want the archive to reflect this review. I am reviewing the choices recorded in FM_S51:R2, alongside Birch Anchor.\n\nFor Juniper, replace the selected candidate with the one held aside; the common reference stays as filed and the placeholder stays retired.\n\nFor Hazel, confirm the candidate adopted in that review; the common reference stays as filed and the placeholder stays retired.",
+          "assistant": "The target notes are filed in their reviewed state with Birch Anchor; no semantic object labels were inferred."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S54",
+      "date": "2024-06-06",
+      "dialogues": [
+        {
+          "round": "FM_S54:R1",
+          "user": "Revisiting Birch Harbor from FM_S29, I am dropping the elevation label. A neutral group outline seems better, although the speckled margins still prevent a stable membership count.",
+          "assistant": "The elevation draft for Birch Harbor is withdrawn. Leave the replacement group outline provisional: concentration is visible, but individual membership and edge placement are still uncertain."
+        },
+        {
+          "round": "FM_S54:R2",
+          "user": "Before I reuse these detail notes, I want the source choices and the interpretation limits written down together. Our common reference is Birch Arc (FM_S4:R1). The provisional source for both is Birch Haven (FM_S5:R1); it remains a placeholder until a candidate is adopted.\n\nFor Yarrow, the second entry is the candidate record; use our common reference for the other entry. The reference target is the prominent line core near the frame center, compared with the adjoining texture. The first candidate is Larch Point (FM_S43:R1), selecting the prominent line core near the frame center, compared with the adjoining texture; the second candidate is Birch Landing (FM_S17:R1), selecting the compact interruption near the bend of the broad band, compared with the band interior.\n\nFor Tavistock, the second entry is the candidate record; use our common reference for the other entry. The reference target is the adjoining texture beside the prominent line near the frame center, compared with that line core. The first candidate is Cedar Basin (FM_S49:R1), selecting the local light feature at the lower end of the elongated near-black patch; the second candidate is Birch Landing (FM_S17:R1), selecting the compact interruption near the bend of the broad band.",
+          "assistant": "Both detail notes now have explicit candidate targets and a common link to Birch Arc, with their source choices still pending."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S55",
+      "date": "2024-06-08",
+      "dialogues": [
+        {
+          "round": "FM_S55:R1",
+          "user": "I'm back at Birch Run from FM_S33. The original view supports distinguishing the curves instead of tracing them all at one weight. I'd replace my merged version.",
+          "assistant": "Accept the differentiated curve sketch for Birch Run. It supersedes the merged outline, without implying that any of the courses moved between these discussions."
+        },
+        {
+          "round": "FM_S55:R2",
+          "user": "I am ready to put these examples into the working index, while keeping the original images available for checking. This continues the notes in FM_S48:R2, with Larch Reach as the common reference.\n\nFor Linden, put the second candidate into the working entry; retire the placeholder and keep the other candidate available.\n\nFor Sutton, make the second candidate the active source; retire the placeholder and keep the other candidate available.",
+          "assistant": "The filing decisions are in force for both notes. Their common Larch Reach reference has not been reinterpreted."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S56",
+      "date": "2024-06-10",
+      "dialogues": [
+        {
+          "round": "FM_S56:R1",
+          "user": "I've revisited Cedar Crest from FM_S50. The weak contrast does not support that perimeter. Please replace it with a broad low-confidence contrast note.",
+          "assistant": "Use the broad contrast note as the accepted description for Cedar Crest. The crisp event perimeter is rejected; accepting the note does not validate an affected-area measurement."
+        },
+        {
+          "round": "FM_S56:R2",
+          "user": "I am moving these notes out of the draft pile. Please record the following choices as their current sources. This continues the notes in FM_S54:R2, with Birch Arc as the common reference.\n\nFor Yarrow, make the first candidate the active source; retire the placeholder and keep the other candidate available.\n\nFor Tavistock, use the second candidate in the current note; retire the placeholder and keep the other candidate available.",
+          "assistant": "The updated sources are filed with the existing Birch Arc reference; the unchosen images are still part of the review trail."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S57",
+      "date": "2024-06-12",
+      "dialogues": [
+        {
+          "round": "FM_S57:R1",
+          "user": "Revisiting Birch Vista in FM_S21, I am dropping those depth zones. I have a replacement divider sketch, but several faint segments cannot be traced consistently in this render.",
+          "assistant": "Withdraw the physical zoning at Birch Vista. The replacement divider sketch remains provisional because the faint connections are unresolved; accepting a layout hypothesis would not measure depth."
+        },
+        {
+          "round": "FM_S57:R2",
+          "user": "I am checking the source index one more time before reusing these notes in discussion. I am reviewing the choices recorded in FM_S55:R2, alongside Larch Reach.\n\nFor Linden, keep the candidate chosen in that review; the common reference stays as filed and the placeholder stays retired.\n\nFor Sutton, move to the candidate left unused there; the common reference stays as filed and the placeholder stays retired.",
+          "assistant": "The source review is recorded with Larch Reach; it changes the filing state, not the date or meaning of the imagery."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S58",
+      "date": "2024-06-14",
+      "dialogues": [
+        {
+          "round": "FM_S58:R1",
+          "user": "I'm back at Cedar Meadow from FM_S52. The all-black area sketch cannot be defended. Please replace it with a coverage-limited entry based only on the textured portion.",
+          "assistant": "Accept the coverage-limited description for Cedar Meadow and reject the earlier whole-black-area estimate. The cause of the missing-looking margin still requires source metadata; it is not a measured surface extent."
+        },
+        {
+          "round": "FM_S58:R2",
+          "user": "I have checked the working entries against my filing plan. These are the choices to use from now on. I am reviewing the choices recorded in FM_S56:R2, alongside Birch Arc.\n\nFor Yarrow, continue with the candidate selected there; the common reference stays as filed and the placeholder stays retired.\n\nFor Tavistock, leave the selected candidate in use; the common reference stays as filed and the placeholder stays retired.",
+          "assistant": "The reviewed detail assignments are in the index, with the same target definitions and Birch Arc reference."
+        }
+      ]
+    }
+  ]
+}

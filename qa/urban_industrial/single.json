@@ -1,0 +1,1380 @@
+{
+  "questions": [
+    {
+      "question_id": "UI1_Q001",
+      "item_id": "UI1-AA25E11A3CB3C0EB",
+      "open_question": "Describe the SAR reference for Flint Shelf (UI_S1). Answer in one or two sentences, stating where it lies in the frame.",
+      "mcq_question": "Using the cited imagery, answer this: Which description matches the SAR reference for Flint Shelf (UI_S1)?",
+      "options": {
+        "A": "A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge.",
+        "B": "A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge.",
+        "C": "A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge.",
+        "D": "A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge."
+      },
+      "correct_option": "D",
+      "ground_truth": "A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge.",
+      "clue_rounds": [
+        "UI_S1:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "question_family": "atomic_visual_retrieval",
+      "explanation": "Retrieve the two specified visual attributes from one SAR source; each distractor changes at least one attribute.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S1:R1",
+          "image_index": 0
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge.",
+            "B": "A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge.",
+            "C": "A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge.",
+            "D": "A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge."
+          },
+          "correct_option": "C",
+          "ground_truth": "A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge.",
+            "B": "A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge.",
+            "C": "A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge.",
+            "D": "A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge."
+          },
+          "correct_option": "B",
+          "ground_truth": "A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge.",
+            "B": "A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge.",
+            "C": "A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge.",
+            "D": "A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge."
+          },
+          "correct_option": "A",
+          "ground_truth": "A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge.",
+            "B": "A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge.",
+            "C": "A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge.",
+            "D": "A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge."
+          },
+          "correct_option": "D",
+          "ground_truth": "A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge."
+        }
+      ],
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Using the cited imagery, answer this: Which description matches the SAR reference for Flint Shelf (UI_S1)?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI1_Q006",
+      "item_id": "UI1-39EE9671E6C21C54",
+      "open_question": "In the SAR record for Grove Block (UI_S11:R1), how would you describe the taper and lower end of the main dark patch?",
+      "mcq_question": "In the SAR record for Grove Block (UI_S11:R1), how would you describe the taper and lower end of the main dark patch?",
+      "options": {
+        "A": "The patch widens toward its upper end and narrows to a rounded lower end.",
+        "B": "The patch narrows toward its upper end and widens to a sharply pointed lower end.",
+        "C": "The patch widens toward its upper end and narrows to a sharply pointed lower end.",
+        "D": "The patch narrows toward its upper end and widens to a rounded lower end."
+      },
+      "correct_option": "A",
+      "ground_truth": "The patch widens toward its upper end and narrows to a rounded lower end.",
+      "clue_rounds": [
+        "UI_S11:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "question_family": "atomic_visual_retrieval",
+      "explanation": "Retrieve one local visual observation from the single specified image slot.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S11:R1",
+          "image_index": 0
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "The patch widens toward its upper end and narrows to a sharply pointed lower end.",
+            "B": "The patch narrows toward its upper end and widens to a rounded lower end.",
+            "C": "The patch widens toward its upper end and narrows to a rounded lower end.",
+            "D": "The patch narrows toward its upper end and widens to a sharply pointed lower end."
+          },
+          "correct_option": "C",
+          "ground_truth": "The patch widens toward its upper end and narrows to a rounded lower end."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "The patch narrows toward its upper end and widens to a rounded lower end.",
+            "B": "The patch widens toward its upper end and narrows to a rounded lower end.",
+            "C": "The patch narrows toward its upper end and widens to a sharply pointed lower end.",
+            "D": "The patch widens toward its upper end and narrows to a sharply pointed lower end."
+          },
+          "correct_option": "B",
+          "ground_truth": "The patch widens toward its upper end and narrows to a rounded lower end."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "The patch widens toward its upper end and narrows to a rounded lower end.",
+            "B": "The patch narrows toward its upper end and widens to a sharply pointed lower end.",
+            "C": "The patch widens toward its upper end and narrows to a sharply pointed lower end.",
+            "D": "The patch narrows toward its upper end and widens to a rounded lower end."
+          },
+          "correct_option": "A",
+          "ground_truth": "The patch widens toward its upper end and narrows to a rounded lower end."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "The patch narrows toward its upper end and widens to a sharply pointed lower end.",
+            "B": "The patch widens toward its upper end and narrows to a sharply pointed lower end.",
+            "C": "The patch narrows toward its upper end and widens to a rounded lower end.",
+            "D": "The patch widens toward its upper end and narrows to a rounded lower end."
+          },
+          "correct_option": "D",
+          "ground_truth": "The patch widens toward its upper end and narrows to a rounded lower end."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "fine_detail_discrimination",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "UI1_Q002",
+      "item_id": "UI1-913C5F8C516BB744",
+      "open_question": "Describe the SAR reference for Flint Line (UI_S2). Answer in one or two sentences, stating where it lies in the frame.",
+      "mcq_question": "For archive filing, determine the supported reading: Which description matches the SAR reference for Flint Line (UI_S2)?",
+      "options": {
+        "A": "Fine gray mottling contains a lighter band near the lower-right corner. A faint dark near-vertical division lies toward the right.",
+        "B": "Fine gray mottling contains a lighter band near the upper-left corner. A faint dark near-vertical division lies toward the right.",
+        "C": "Fine gray mottling contains a lighter band near the upper-left corner. A faint dark near-vertical division lies toward the left.",
+        "D": "Fine gray mottling contains a lighter band near the lower-right corner. A faint dark near-vertical division lies toward the left."
+      },
+      "correct_option": "B",
+      "ground_truth": "Fine gray mottling contains a lighter band near the upper-left corner. A faint dark near-vertical division lies toward the right.",
+      "clue_rounds": [
+        "UI_S2:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "question_family": "atomic_visual_retrieval",
+      "explanation": "Retrieve the two specified visual attributes from one SAR source; each distractor changes at least one attribute.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S2:R1",
+          "image_index": 0
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Fine gray mottling contains a lighter band near the upper-left corner. A faint dark near-vertical division lies toward the right.",
+            "B": "Fine gray mottling contains a lighter band near the upper-left corner. A faint dark near-vertical division lies toward the left.",
+            "C": "Fine gray mottling contains a lighter band near the lower-right corner. A faint dark near-vertical division lies toward the left.",
+            "D": "Fine gray mottling contains a lighter band near the lower-right corner. A faint dark near-vertical division lies toward the right."
+          },
+          "correct_option": "A",
+          "ground_truth": "Fine gray mottling contains a lighter band near the upper-left corner. A faint dark near-vertical division lies toward the right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Fine gray mottling contains a lighter band near the upper-left corner. A faint dark near-vertical division lies toward the left.",
+            "B": "Fine gray mottling contains a lighter band near the lower-right corner. A faint dark near-vertical division lies toward the left.",
+            "C": "Fine gray mottling contains a lighter band near the lower-right corner. A faint dark near-vertical division lies toward the right.",
+            "D": "Fine gray mottling contains a lighter band near the upper-left corner. A faint dark near-vertical division lies toward the right."
+          },
+          "correct_option": "D",
+          "ground_truth": "Fine gray mottling contains a lighter band near the upper-left corner. A faint dark near-vertical division lies toward the right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Fine gray mottling contains a lighter band near the lower-right corner. A faint dark near-vertical division lies toward the left.",
+            "B": "Fine gray mottling contains a lighter band near the lower-right corner. A faint dark near-vertical division lies toward the right.",
+            "C": "Fine gray mottling contains a lighter band near the upper-left corner. A faint dark near-vertical division lies toward the right.",
+            "D": "Fine gray mottling contains a lighter band near the upper-left corner. A faint dark near-vertical division lies toward the left."
+          },
+          "correct_option": "C",
+          "ground_truth": "Fine gray mottling contains a lighter band near the upper-left corner. A faint dark near-vertical division lies toward the right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Fine gray mottling contains a lighter band near the lower-right corner. A faint dark near-vertical division lies toward the right.",
+            "B": "Fine gray mottling contains a lighter band near the upper-left corner. A faint dark near-vertical division lies toward the right.",
+            "C": "Fine gray mottling contains a lighter band near the upper-left corner. A faint dark near-vertical division lies toward the left.",
+            "D": "Fine gray mottling contains a lighter band near the lower-right corner. A faint dark near-vertical division lies toward the left."
+          },
+          "correct_option": "B",
+          "ground_truth": "Fine gray mottling contains a lighter band near the upper-left corner. A faint dark near-vertical division lies toward the right."
+        }
+      ],
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For archive filing, determine the supported reading: Which description matches the SAR reference for Flint Line (UI_S2)?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI1_Q003",
+      "item_id": "UI1-D6DC8E2593224547",
+      "open_question": "Describe the SAR reference for Flint Window (UI_S4). Answer in one or two sentences, stating where it lies in the frame.",
+      "mcq_question": "Read the referenced view and select the supported option. Which description matches the SAR reference for Flint Window (UI_S4)?",
+      "options": {
+        "A": "Mostly even gray mottling contains a faint darker near-horizontal division below center. A weak brighter diagonal enters from the lower-left portion.",
+        "B": "Mostly even gray mottling contains a faint darker near-horizontal division below center. A weak brighter diagonal enters from the upper-right portion.",
+        "C": "Mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the lower-left portion.",
+        "D": "Mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the upper-right portion."
+      },
+      "correct_option": "C",
+      "ground_truth": "Mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the lower-left portion.",
+      "clue_rounds": [
+        "UI_S4:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "question_family": "atomic_visual_retrieval",
+      "explanation": "Retrieve the two specified visual attributes from one SAR source; each distractor changes at least one attribute.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S4:R1",
+          "image_index": 0
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Mostly even gray mottling contains a faint darker near-horizontal division below center. A weak brighter diagonal enters from the upper-right portion.",
+            "B": "Mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the lower-left portion.",
+            "C": "Mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the upper-right portion.",
+            "D": "Mostly even gray mottling contains a faint darker near-horizontal division below center. A weak brighter diagonal enters from the lower-left portion."
+          },
+          "correct_option": "B",
+          "ground_truth": "Mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the lower-left portion."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the lower-left portion.",
+            "B": "Mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the upper-right portion.",
+            "C": "Mostly even gray mottling contains a faint darker near-horizontal division below center. A weak brighter diagonal enters from the lower-left portion.",
+            "D": "Mostly even gray mottling contains a faint darker near-horizontal division below center. A weak brighter diagonal enters from the upper-right portion."
+          },
+          "correct_option": "A",
+          "ground_truth": "Mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the lower-left portion."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the upper-right portion.",
+            "B": "Mostly even gray mottling contains a faint darker near-horizontal division below center. A weak brighter diagonal enters from the lower-left portion.",
+            "C": "Mostly even gray mottling contains a faint darker near-horizontal division below center. A weak brighter diagonal enters from the upper-right portion.",
+            "D": "Mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the lower-left portion."
+          },
+          "correct_option": "D",
+          "ground_truth": "Mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the lower-left portion."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Mostly even gray mottling contains a faint darker near-horizontal division below center. A weak brighter diagonal enters from the lower-left portion.",
+            "B": "Mostly even gray mottling contains a faint darker near-horizontal division below center. A weak brighter diagonal enters from the upper-right portion.",
+            "C": "Mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the lower-left portion.",
+            "D": "Mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the upper-right portion."
+          },
+          "correct_option": "C",
+          "ground_truth": "Mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the lower-left portion."
+        }
+      ],
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Read the referenced view and select the supported option. Which description matches the SAR reference for Flint Window (UI_S4)?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI1_Q005",
+      "item_id": "UI1-0961ACF0163C19AE",
+      "open_question": "Describe the SAR reference for Flint Plateau (UI_S10). Answer in one or two sentences, stating where it lies in the frame.",
+      "mcq_question": "The evidence review asks one thing: Which description matches the SAR reference for Flint Plateau (UI_S10)?",
+      "options": {
+        "A": "A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-left area below it.",
+        "B": "A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-right area below it.",
+        "C": "A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-left area below it.",
+        "D": "A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it."
+      },
+      "correct_option": "D",
+      "ground_truth": "A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it.",
+      "clue_rounds": [
+        "UI_S10:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "question_family": "atomic_visual_retrieval",
+      "explanation": "Retrieve the two specified visual attributes from one SAR source; each distractor changes at least one attribute.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S10:R1",
+          "image_index": 0
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-left area below it.",
+            "B": "A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it.",
+            "C": "A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-left area below it.",
+            "D": "A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-right area below it."
+          },
+          "correct_option": "B",
+          "ground_truth": "A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it.",
+            "B": "A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-left area below it.",
+            "C": "A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-right area below it.",
+            "D": "A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-left area below it."
+          },
+          "correct_option": "A",
+          "ground_truth": "A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-left area below it.",
+            "B": "A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-right area below it.",
+            "C": "A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-left area below it.",
+            "D": "A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it."
+          },
+          "correct_option": "D",
+          "ground_truth": "A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-right area below it.",
+            "B": "A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-left area below it.",
+            "C": "A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it.",
+            "D": "A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-left area below it."
+          },
+          "correct_option": "C",
+          "ground_truth": "A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it."
+        }
+      ],
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "The evidence review asks one thing: Which description matches the SAR reference for Flint Plateau (UI_S10)?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI1_Q008",
+      "item_id": "UI1-1E67DEA1028F1619",
+      "open_question": "Describe the SAR view of Flint Shelf (UI_S1) with the SAR view of Flint Run (UI_S9). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Using the cited imagery, answer this: Which option combines the SAR view of Flint Shelf (UI_S1) with the SAR view of Flint Run (UI_S9), in that order?",
+      "options": {
+        "A": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side.",
+        "B": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side.",
+        "C": "First view: A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge. Second view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side.",
+        "D": "First view: A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge. Second view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side."
+      },
+      "correct_option": "A",
+      "ground_truth": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side.",
+      "clue_rounds": [
+        "UI_S1:R1",
+        "UI_S9:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_independent_images",
+      "question_family": "cross_memory_association",
+      "explanation": "Both independent image memories are required: each correct component appears in two choices. Same-place paired items combine SAR and optical evidence and are Y2. The full comparison is not prewritten in dialogue.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S1:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S9:R1",
+          "image_index": 0
+        }
+      ],
+      "association_scope": "cross_session",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge. Second view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side.",
+            "B": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side.",
+            "C": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side.",
+            "D": "First view: A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge. Second view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side.",
+            "B": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side.",
+            "C": "First view: A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge. Second view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side.",
+            "D": "First view: A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge. Second view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side.",
+            "B": "First view: A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge. Second view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side.",
+            "C": "First view: A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge. Second view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side.",
+            "D": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge. Second view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side.",
+            "B": "First view: A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge. Second view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side.",
+            "C": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side.",
+            "D": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Using the cited imagery, answer this: Which option combines the SAR view of Flint Shelf (UI_S1) with the SAR view of Flint Run (UI_S9), in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI1_Q010",
+      "item_id": "UI1-27772F7367DD8496",
+      "open_question": "Recall the internal shape of the main pale patch in the SAR record for Flint Shelf (UI_S1:R1) and the taper and lower end of the main dark patch in the SAR record for Grove Block (UI_S11:R1). Describe those two details. Give your answer as 2 parts, each beginning with its label: \"First detail:\", \"Second detail:\". For \"First detail:\", state its relative size or extent. For \"Second detail:\", state its shape or boundary form.",
+      "mcq_question": "Recall the internal shape of the main pale patch in the SAR record for Flint Shelf (UI_S1:R1) and the taper and lower end of the main dark patch in the SAR record for Grove Block (UI_S11:R1). Which pair of descriptions matches those two details, in that order?",
+      "options": {
+        "A": "First detail: A narrow dark slit separates a broad left lobe from a thinner right prong. Second detail: The patch widens toward its upper end and narrows to a rounded lower end.",
+        "B": "First detail: A narrow dark slit separates a thin left prong from a broader right lobe. Second detail: The patch widens toward its upper end and narrows to a rounded lower end.",
+        "C": "First detail: A narrow dark slit separates a broad left lobe from a thinner right prong. Second detail: The patch widens toward its upper end and narrows to a sharply pointed lower end.",
+        "D": "First detail: A narrow dark slit separates a thin left prong from a broader right lobe. Second detail: The patch widens toward its upper end and narrows to a sharply pointed lower end."
+      },
+      "correct_option": "B",
+      "ground_truth": "First detail: A narrow dark slit separates a thin left prong from a broader right lobe. Second detail: The patch widens toward its upper end and narrows to a rounded lower end.",
+      "clue_rounds": [
+        "UI_S1:R1",
+        "UI_S11:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_independent_images",
+      "question_family": "cross_memory_association",
+      "explanation": "Associate two independently sourced local geometric details. Each component appears in two choices; either component alone leaves two candidates. The pair uses different places; image necessity must also be checked against all companion views in the complete history.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S1:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S11:R1",
+          "image_index": 0
+        }
+      ],
+      "association_scope": "cross_session",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First detail: A narrow dark slit separates a thin left prong from a broader right lobe. Second detail: The patch widens toward its upper end and narrows to a rounded lower end.",
+            "B": "First detail: A narrow dark slit separates a broad left lobe from a thinner right prong. Second detail: The patch widens toward its upper end and narrows to a sharply pointed lower end.",
+            "C": "First detail: A narrow dark slit separates a thin left prong from a broader right lobe. Second detail: The patch widens toward its upper end and narrows to a sharply pointed lower end.",
+            "D": "First detail: A narrow dark slit separates a broad left lobe from a thinner right prong. Second detail: The patch widens toward its upper end and narrows to a rounded lower end."
+          },
+          "correct_option": "A",
+          "ground_truth": "First detail: A narrow dark slit separates a thin left prong from a broader right lobe. Second detail: The patch widens toward its upper end and narrows to a rounded lower end."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First detail: A narrow dark slit separates a broad left lobe from a thinner right prong. Second detail: The patch widens toward its upper end and narrows to a sharply pointed lower end.",
+            "B": "First detail: A narrow dark slit separates a thin left prong from a broader right lobe. Second detail: The patch widens toward its upper end and narrows to a sharply pointed lower end.",
+            "C": "First detail: A narrow dark slit separates a broad left lobe from a thinner right prong. Second detail: The patch widens toward its upper end and narrows to a rounded lower end.",
+            "D": "First detail: A narrow dark slit separates a thin left prong from a broader right lobe. Second detail: The patch widens toward its upper end and narrows to a rounded lower end."
+          },
+          "correct_option": "D",
+          "ground_truth": "First detail: A narrow dark slit separates a thin left prong from a broader right lobe. Second detail: The patch widens toward its upper end and narrows to a rounded lower end."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First detail: A narrow dark slit separates a thin left prong from a broader right lobe. Second detail: The patch widens toward its upper end and narrows to a sharply pointed lower end.",
+            "B": "First detail: A narrow dark slit separates a broad left lobe from a thinner right prong. Second detail: The patch widens toward its upper end and narrows to a rounded lower end.",
+            "C": "First detail: A narrow dark slit separates a thin left prong from a broader right lobe. Second detail: The patch widens toward its upper end and narrows to a rounded lower end.",
+            "D": "First detail: A narrow dark slit separates a broad left lobe from a thinner right prong. Second detail: The patch widens toward its upper end and narrows to a sharply pointed lower end."
+          },
+          "correct_option": "C",
+          "ground_truth": "First detail: A narrow dark slit separates a thin left prong from a broader right lobe. Second detail: The patch widens toward its upper end and narrows to a rounded lower end."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First detail: A narrow dark slit separates a broad left lobe from a thinner right prong. Second detail: The patch widens toward its upper end and narrows to a rounded lower end.",
+            "B": "First detail: A narrow dark slit separates a thin left prong from a broader right lobe. Second detail: The patch widens toward its upper end and narrows to a rounded lower end.",
+            "C": "First detail: A narrow dark slit separates a broad left lobe from a thinner right prong. Second detail: The patch widens toward its upper end and narrows to a sharply pointed lower end.",
+            "D": "First detail: A narrow dark slit separates a thin left prong from a broader right lobe. Second detail: The patch widens toward its upper end and narrows to a sharply pointed lower end."
+          },
+          "correct_option": "B",
+          "ground_truth": "First detail: A narrow dark slit separates a thin left prong from a broader right lobe. Second detail: The patch widens toward its upper end and narrows to a rounded lower end."
+        }
+      ],
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Recall the internal shape of the main pale patch in the SAR record for Flint Shelf (UI_S1:R1) and the taper and lower end of the main dark patch in the SAR record for Grove Block (UI_S11:R1). Which pair of descriptions matches those two details, in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI1_Q012",
+      "item_id": "UI1-3E758029A9246B91",
+      "open_question": "Describe the SAR view of Flint Harbor (UI_S5) with the SAR view of Norwood Reach (UI_S13). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "Which option combines the SAR view of Flint Harbor (UI_S5) with the SAR view of Norwood Reach (UI_S13), in that order?",
+      "options": {
+        "A": "First view: An elongated bright band lies above and right of center. Smaller bright points extend down the right side into the lower portion. Second view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge.",
+        "B": "First view: An elongated bright band lies below and left of center. Smaller bright points extend up the left side into the upper portion. Second view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge.",
+        "C": "First view: An elongated bright band lies above and right of center. Smaller bright points extend down the right side into the lower portion. Second view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge.",
+        "D": "First view: An elongated bright band lies below and left of center. Smaller bright points extend up the left side into the upper portion. Second view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge."
+      },
+      "correct_option": "C",
+      "ground_truth": "First view: An elongated bright band lies above and right of center. Smaller bright points extend down the right side into the lower portion. Second view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge.",
+      "clue_rounds": [
+        "UI_S5:R1",
+        "UI_S13:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_independent_images",
+      "question_family": "cross_memory_association",
+      "explanation": "Both independent image memories are required: each correct component appears in two choices. Same-place paired items combine SAR and optical evidence and are Y2. The full comparison is not prewritten in dialogue.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S5:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S13:R1",
+          "image_index": 0
+        }
+      ],
+      "association_scope": "cross_session",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: An elongated bright band lies above and right of center. Smaller bright points extend down the right side into the lower portion. Second view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge.",
+            "B": "First view: An elongated bright band lies below and left of center. Smaller bright points extend up the left side into the upper portion. Second view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge.",
+            "C": "First view: An elongated bright band lies above and right of center. Smaller bright points extend down the right side into the lower portion. Second view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge.",
+            "D": "First view: An elongated bright band lies below and left of center. Smaller bright points extend up the left side into the upper portion. Second view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: An elongated bright band lies above and right of center. Smaller bright points extend down the right side into the lower portion. Second view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: An elongated bright band lies below and left of center. Smaller bright points extend up the left side into the upper portion. Second view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge.",
+            "B": "First view: An elongated bright band lies above and right of center. Smaller bright points extend down the right side into the lower portion. Second view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge.",
+            "C": "First view: An elongated bright band lies below and left of center. Smaller bright points extend up the left side into the upper portion. Second view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge.",
+            "D": "First view: An elongated bright band lies above and right of center. Smaller bright points extend down the right side into the lower portion. Second view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: An elongated bright band lies above and right of center. Smaller bright points extend down the right side into the lower portion. Second view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: An elongated bright band lies above and right of center. Smaller bright points extend down the right side into the lower portion. Second view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge.",
+            "B": "First view: An elongated bright band lies below and left of center. Smaller bright points extend up the left side into the upper portion. Second view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge.",
+            "C": "First view: An elongated bright band lies above and right of center. Smaller bright points extend down the right side into the lower portion. Second view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge.",
+            "D": "First view: An elongated bright band lies below and left of center. Smaller bright points extend up the left side into the upper portion. Second view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: An elongated bright band lies above and right of center. Smaller bright points extend down the right side into the lower portion. Second view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: An elongated bright band lies below and left of center. Smaller bright points extend up the left side into the upper portion. Second view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge.",
+            "B": "First view: An elongated bright band lies above and right of center. Smaller bright points extend down the right side into the lower portion. Second view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge.",
+            "C": "First view: An elongated bright band lies below and left of center. Smaller bright points extend up the left side into the upper portion. Second view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge.",
+            "D": "First view: An elongated bright band lies above and right of center. Smaller bright points extend down the right side into the lower portion. Second view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: An elongated bright band lies above and right of center. Smaller bright points extend down the right side into the lower portion. Second view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Which option combines the SAR view of Flint Harbor (UI_S5) with the SAR view of Norwood Reach (UI_S13), in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI1_Q015",
+      "item_id": "UI1-F088C0B7A008FE6B",
+      "open_question": "Describe the SAR view of Flint Run (UI_S9) with the SAR view of Grove Ridge (UI_S16). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "For archive filing, determine the supported reading: Which option combines the SAR view of Flint Run (UI_S9) with the SAR view of Grove Ridge (UI_S16), in that order?",
+      "options": {
+        "A": "First view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side. Second view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it.",
+        "B": "First view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side. Second view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it.",
+        "C": "First view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side. Second view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it.",
+        "D": "First view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side. Second view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it."
+      },
+      "correct_option": "D",
+      "ground_truth": "First view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side. Second view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it.",
+      "clue_rounds": [
+        "UI_S9:R1",
+        "UI_S16:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_independent_images",
+      "question_family": "cross_memory_association",
+      "explanation": "Both independent image memories are required: each correct component appears in two choices. Same-place paired items combine SAR and optical evidence and are Y2. The full comparison is not prewritten in dialogue.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S9:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S16:R1",
+          "image_index": 0
+        }
+      ],
+      "association_scope": "cross_session",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side. Second view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it.",
+            "B": "First view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side. Second view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it.",
+            "C": "First view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side. Second view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it.",
+            "D": "First view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side. Second view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side. Second view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side. Second view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it.",
+            "B": "First view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side. Second view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it.",
+            "C": "First view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side. Second view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it.",
+            "D": "First view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side. Second view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side. Second view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side. Second view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it.",
+            "B": "First view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side. Second view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it.",
+            "C": "First view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side. Second view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it.",
+            "D": "First view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side. Second view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side. Second view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side. Second view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it.",
+            "B": "First view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side. Second view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it.",
+            "C": "First view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side. Second view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it.",
+            "D": "First view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side. Second view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side. Second view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For archive filing, determine the supported reading: Which option combines the SAR view of Flint Run (UI_S9) with the SAR view of Grove Ridge (UI_S16), in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI1_Q016",
+      "item_id": "UI1-CF1939FB697F2255",
+      "open_question": "Describe the SAR view of Flint Plateau (UI_S10) with the SAR view of Norwood Point (UI_S17). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its relative size or extent.",
+      "mcq_question": "Which option combines the SAR view of Flint Plateau (UI_S10) with the SAR view of Norwood Point (UI_S17), in that order?",
+      "options": {
+        "A": "First view: A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Second view: Several small bright points form a loose group near the lower middle. The upper portion is mostly gray mottling without an equally bright group.",
+        "B": "First view: A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Second view: Several small bright points form a loose group near the upper middle. The lower portion is mostly gray mottling without an equally bright group.",
+        "C": "First view: A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-left area below it. Second view: Several small bright points form a loose group near the upper middle. The lower portion is mostly gray mottling without an equally bright group.",
+        "D": "First view: A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-left area below it. Second view: Several small bright points form a loose group near the lower middle. The upper portion is mostly gray mottling without an equally bright group."
+      },
+      "correct_option": "A",
+      "ground_truth": "First view: A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Second view: Several small bright points form a loose group near the lower middle. The upper portion is mostly gray mottling without an equally bright group.",
+      "clue_rounds": [
+        "UI_S10:R1",
+        "UI_S17:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_independent_images",
+      "question_family": "cross_memory_association",
+      "explanation": "Both independent image memories are required: each correct component appears in two choices. Same-place paired items combine SAR and optical evidence and are Y2. The full comparison is not prewritten in dialogue.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S10:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S17:R1",
+          "image_index": 0
+        }
+      ],
+      "association_scope": "cross_session",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Second view: Several small bright points form a loose group near the upper middle. The lower portion is mostly gray mottling without an equally bright group.",
+            "B": "First view: A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-left area below it. Second view: Several small bright points form a loose group near the upper middle. The lower portion is mostly gray mottling without an equally bright group.",
+            "C": "First view: A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-left area below it. Second view: Several small bright points form a loose group near the lower middle. The upper portion is mostly gray mottling without an equally bright group.",
+            "D": "First view: A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Second view: Several small bright points form a loose group near the lower middle. The upper portion is mostly gray mottling without an equally bright group."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Second view: Several small bright points form a loose group near the lower middle. The upper portion is mostly gray mottling without an equally bright group."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-left area below it. Second view: Several small bright points form a loose group near the upper middle. The lower portion is mostly gray mottling without an equally bright group.",
+            "B": "First view: A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-left area below it. Second view: Several small bright points form a loose group near the lower middle. The upper portion is mostly gray mottling without an equally bright group.",
+            "C": "First view: A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Second view: Several small bright points form a loose group near the lower middle. The upper portion is mostly gray mottling without an equally bright group.",
+            "D": "First view: A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Second view: Several small bright points form a loose group near the upper middle. The lower portion is mostly gray mottling without an equally bright group."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Second view: Several small bright points form a loose group near the lower middle. The upper portion is mostly gray mottling without an equally bright group."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-left area below it. Second view: Several small bright points form a loose group near the lower middle. The upper portion is mostly gray mottling without an equally bright group.",
+            "B": "First view: A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Second view: Several small bright points form a loose group near the lower middle. The upper portion is mostly gray mottling without an equally bright group.",
+            "C": "First view: A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Second view: Several small bright points form a loose group near the upper middle. The lower portion is mostly gray mottling without an equally bright group.",
+            "D": "First view: A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-left area below it. Second view: Several small bright points form a loose group near the upper middle. The lower portion is mostly gray mottling without an equally bright group."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Second view: Several small bright points form a loose group near the lower middle. The upper portion is mostly gray mottling without an equally bright group."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Second view: Several small bright points form a loose group near the lower middle. The upper portion is mostly gray mottling without an equally bright group.",
+            "B": "First view: A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Second view: Several small bright points form a loose group near the upper middle. The lower portion is mostly gray mottling without an equally bright group.",
+            "C": "First view: A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-left area below it. Second view: Several small bright points form a loose group near the upper middle. The lower portion is mostly gray mottling without an equally bright group.",
+            "D": "First view: A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-left area below it. Second view: Several small bright points form a loose group near the lower middle. The upper portion is mostly gray mottling without an equally bright group."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Second view: Several small bright points form a loose group near the lower middle. The upper portion is mostly gray mottling without an equally bright group."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Which option combines the SAR view of Flint Plateau (UI_S10) with the SAR view of Norwood Point (UI_S17), in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI1_Q019",
+      "item_id": "UI1-9F4683632450B730",
+      "open_question": "Describe the SAR view of Norwood Reach (UI_S13) with the SAR view of Grove Plain (UI_S21). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent. For \"Second view:\", state where it lies in the frame.",
+      "mcq_question": "Which option combines the SAR view of Norwood Reach (UI_S13) with the SAR view of Grove Plain (UI_S21), in that order?",
+      "options": {
+        "A": "First view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge. Second view: Bright points form an oblique belt across the lower-middle portion. A thin dark diagonal cuts toward the left edge beside a broader dark upper-right region.",
+        "B": "First view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge. Second view: Bright points form an oblique belt across the upper-middle portion. A thin dark diagonal cuts toward the right edge beside a broader dark lower-left region.",
+        "C": "First view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge. Second view: Bright points form an oblique belt across the upper-middle portion. A thin dark diagonal cuts toward the right edge beside a broader dark lower-left region.",
+        "D": "First view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge. Second view: Bright points form an oblique belt across the lower-middle portion. A thin dark diagonal cuts toward the left edge beside a broader dark upper-right region."
+      },
+      "correct_option": "B",
+      "ground_truth": "First view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge. Second view: Bright points form an oblique belt across the upper-middle portion. A thin dark diagonal cuts toward the right edge beside a broader dark lower-left region.",
+      "clue_rounds": [
+        "UI_S13:R1",
+        "UI_S21:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_independent_images",
+      "question_family": "cross_memory_association",
+      "explanation": "Both independent image memories are required: each correct component appears in two choices. Same-place paired items combine SAR and optical evidence and are Y2. The full comparison is not prewritten in dialogue.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S13:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S21:R1",
+          "image_index": 0
+        }
+      ],
+      "association_scope": "cross_session",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge. Second view: Bright points form an oblique belt across the lower-middle portion. A thin dark diagonal cuts toward the left edge beside a broader dark upper-right region.",
+            "B": "First view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge. Second view: Bright points form an oblique belt across the lower-middle portion. A thin dark diagonal cuts toward the left edge beside a broader dark upper-right region.",
+            "C": "First view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge. Second view: Bright points form an oblique belt across the upper-middle portion. A thin dark diagonal cuts toward the right edge beside a broader dark lower-left region.",
+            "D": "First view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge. Second view: Bright points form an oblique belt across the upper-middle portion. A thin dark diagonal cuts toward the right edge beside a broader dark lower-left region."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge. Second view: Bright points form an oblique belt across the upper-middle portion. A thin dark diagonal cuts toward the right edge beside a broader dark lower-left region."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge. Second view: Bright points form an oblique belt across the lower-middle portion. A thin dark diagonal cuts toward the left edge beside a broader dark upper-right region.",
+            "B": "First view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge. Second view: Bright points form an oblique belt across the upper-middle portion. A thin dark diagonal cuts toward the right edge beside a broader dark lower-left region.",
+            "C": "First view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge. Second view: Bright points form an oblique belt across the upper-middle portion. A thin dark diagonal cuts toward the right edge beside a broader dark lower-left region.",
+            "D": "First view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge. Second view: Bright points form an oblique belt across the lower-middle portion. A thin dark diagonal cuts toward the left edge beside a broader dark upper-right region."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge. Second view: Bright points form an oblique belt across the upper-middle portion. A thin dark diagonal cuts toward the right edge beside a broader dark lower-left region."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge. Second view: Bright points form an oblique belt across the upper-middle portion. A thin dark diagonal cuts toward the right edge beside a broader dark lower-left region.",
+            "B": "First view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge. Second view: Bright points form an oblique belt across the upper-middle portion. A thin dark diagonal cuts toward the right edge beside a broader dark lower-left region.",
+            "C": "First view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge. Second view: Bright points form an oblique belt across the lower-middle portion. A thin dark diagonal cuts toward the left edge beside a broader dark upper-right region.",
+            "D": "First view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge. Second view: Bright points form an oblique belt across the lower-middle portion. A thin dark diagonal cuts toward the left edge beside a broader dark upper-right region."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge. Second view: Bright points form an oblique belt across the upper-middle portion. A thin dark diagonal cuts toward the right edge beside a broader dark lower-left region."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge. Second view: Bright points form an oblique belt across the upper-middle portion. A thin dark diagonal cuts toward the right edge beside a broader dark lower-left region.",
+            "B": "First view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge. Second view: Bright points form an oblique belt across the lower-middle portion. A thin dark diagonal cuts toward the left edge beside a broader dark upper-right region.",
+            "C": "First view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge. Second view: Bright points form an oblique belt across the lower-middle portion. A thin dark diagonal cuts toward the left edge beside a broader dark upper-right region.",
+            "D": "First view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge. Second view: Bright points form an oblique belt across the upper-middle portion. A thin dark diagonal cuts toward the right edge beside a broader dark lower-left region."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge. Second view: Bright points form an oblique belt across the upper-middle portion. A thin dark diagonal cuts toward the right edge beside a broader dark lower-left region."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Which option combines the SAR view of Norwood Reach (UI_S13) with the SAR view of Grove Plain (UI_S21), in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI1_Q022",
+      "item_id": "UI1-A5AAFE35FDAAD58D",
+      "open_question": "Describe the SAR view of Grove Ridge (UI_S16) with the SAR view of Grove Crest (UI_S24). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Read the referenced view and select the supported option. Which option combines the SAR view of Grove Ridge (UI_S16) with the SAR view of Grove Crest (UI_S24), in that order?",
+      "options": {
+        "A": "First view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it. Second view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height.",
+        "B": "First view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it. Second view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height.",
+        "C": "First view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it. Second view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height.",
+        "D": "First view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it. Second view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height."
+      },
+      "correct_option": "C",
+      "ground_truth": "First view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it. Second view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height.",
+      "clue_rounds": [
+        "UI_S16:R1",
+        "UI_S24:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_independent_images",
+      "question_family": "cross_memory_association",
+      "explanation": "Both independent image memories are required: each correct component appears in two choices. Same-place paired items combine SAR and optical evidence and are Y2. The full comparison is not prewritten in dialogue.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S16:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S24:R1",
+          "image_index": 0
+        }
+      ],
+      "association_scope": "cross_session",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it. Second view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height.",
+            "B": "First view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it. Second view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height.",
+            "C": "First view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it. Second view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height.",
+            "D": "First view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it. Second view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it. Second view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it. Second view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height.",
+            "B": "First view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it. Second view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height.",
+            "C": "First view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it. Second view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height.",
+            "D": "First view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it. Second view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it. Second view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it. Second view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height.",
+            "B": "First view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it. Second view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height.",
+            "C": "First view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it. Second view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height.",
+            "D": "First view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it. Second view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it. Second view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it. Second view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height.",
+            "B": "First view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it. Second view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height.",
+            "C": "First view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it. Second view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height.",
+            "D": "First view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it. Second view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it. Second view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Read the referenced view and select the supported option. Which option combines the SAR view of Grove Ridge (UI_S16) with the SAR view of Grove Crest (UI_S24), in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "Q0043",
+      "item_id": "UI1-DAAFF34F3E7B1C0E",
+      "open_question": "After UI_S8, which source observation and active interpretation record belong together for Flint Window?",
+      "mcq_question": "After UI_S8, which source observation and active interpretation record belong together for Flint Window?",
+      "options": {
+        "A": "SAR: A faint dark near-horizontal division lies below the middle of the gray mottling. Current record: The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn.",
+        "B": "SAR: A faint dark near-horizontal division lies below the middle of the gray mottling. Current record: The corridor interpretation is withdrawn; the regular-parcel interpretation remains tentative.",
+        "C": "SAR: A faint dark near-horizontal division lies above the middle of the gray mottling. Current record: The corridor interpretation is withdrawn; the regular-parcel interpretation remains tentative.",
+        "D": "SAR: A faint dark near-horizontal division lies above the middle of the gray mottling. Current record: The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn."
+      },
+      "correct_option": "D",
+      "ground_truth": "SAR: A faint dark near-horizontal division lies above the middle of the gray mottling. Current record: The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn.",
+      "clue_rounds": [
+        "UI_S4:R1",
+        "UI_S4:R2",
+        "UI_S8:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y3",
+      "reasoning_type": "state_update",
+      "memory_operation": "revise_interpretation",
+      "question_family": "state_update",
+      "explanation": "Use UI_S4:R2 to recover which interpretation or drawing scope belonged to each entry, then apply the selective edit in UI_S8:R1. Inspect the SAR source for the stated local geometry or layout. The four options balance the visual conclusion and updated record in a 2-by-2 combination; neither component alone identifies the answer.",
+      "temporal_interpretation_guard": "Interpretation and annotation revision on existing imagery. Discussion dates are not acquisition dates; SAR and optical views are not a before/after pair. No physical change, new object or verified material is inferred.",
+      "evidence_slots": [
+        {
+          "round": "UI_S4:R1",
+          "image_index": 0
+        }
+      ],
+      "update_subtype": "partial_retraction",
+      "supersedes_round": "UI_S4:R2",
+      "update_round": "UI_S8:R1",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "SAR: A faint dark near-horizontal division lies above the middle of the gray mottling. Current record: The corridor interpretation is withdrawn; the regular-parcel interpretation remains tentative.",
+            "B": "SAR: A faint dark near-horizontal division lies above the middle of the gray mottling. Current record: The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn.",
+            "C": "SAR: A faint dark near-horizontal division lies below the middle of the gray mottling. Current record: The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn.",
+            "D": "SAR: A faint dark near-horizontal division lies below the middle of the gray mottling. Current record: The corridor interpretation is withdrawn; the regular-parcel interpretation remains tentative."
+          },
+          "correct_option": "B",
+          "ground_truth": "SAR: A faint dark near-horizontal division lies above the middle of the gray mottling. Current record: The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "SAR: A faint dark near-horizontal division lies above the middle of the gray mottling. Current record: The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn.",
+            "B": "SAR: A faint dark near-horizontal division lies below the middle of the gray mottling. Current record: The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn.",
+            "C": "SAR: A faint dark near-horizontal division lies below the middle of the gray mottling. Current record: The corridor interpretation is withdrawn; the regular-parcel interpretation remains tentative.",
+            "D": "SAR: A faint dark near-horizontal division lies above the middle of the gray mottling. Current record: The corridor interpretation is withdrawn; the regular-parcel interpretation remains tentative."
+          },
+          "correct_option": "A",
+          "ground_truth": "SAR: A faint dark near-horizontal division lies above the middle of the gray mottling. Current record: The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "SAR: A faint dark near-horizontal division lies below the middle of the gray mottling. Current record: The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn.",
+            "B": "SAR: A faint dark near-horizontal division lies below the middle of the gray mottling. Current record: The corridor interpretation is withdrawn; the regular-parcel interpretation remains tentative.",
+            "C": "SAR: A faint dark near-horizontal division lies above the middle of the gray mottling. Current record: The corridor interpretation is withdrawn; the regular-parcel interpretation remains tentative.",
+            "D": "SAR: A faint dark near-horizontal division lies above the middle of the gray mottling. Current record: The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn."
+          },
+          "correct_option": "D",
+          "ground_truth": "SAR: A faint dark near-horizontal division lies above the middle of the gray mottling. Current record: The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "SAR: A faint dark near-horizontal division lies below the middle of the gray mottling. Current record: The corridor interpretation is withdrawn; the regular-parcel interpretation remains tentative.",
+            "B": "SAR: A faint dark near-horizontal division lies above the middle of the gray mottling. Current record: The corridor interpretation is withdrawn; the regular-parcel interpretation remains tentative.",
+            "C": "SAR: A faint dark near-horizontal division lies above the middle of the gray mottling. Current record: The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn.",
+            "D": "SAR: A faint dark near-horizontal division lies below the middle of the gray mottling. Current record: The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn."
+          },
+          "correct_option": "C",
+          "ground_truth": "SAR: A faint dark near-horizontal division lies above the middle of the gray mottling. Current record: The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn."
+        }
+      ],
+      "initial_record": {
+        "round": "UI_S4:R2",
+        "bindings": {
+          "main caption": "corridor interpretation",
+          "margin": "regular-parcel interpretation"
+        },
+        "status": "both unresolved"
+      },
+      "revision_operation": "withdraw_b",
+      "current_record": "The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn.",
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "revision_or_conflict_resolution",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "Q0046",
+      "item_id": "UI1-1E5ED8DE7E5A577D",
+      "open_question": "For Grove Block, which source description and remaining review scope match the decision in UI_S43?",
+      "mcq_question": "For Grove Block, which source description and remaining review scope match the decision in UI_S43?",
+      "options": {
+        "A": "SAR: The main dark patch broadens at its upper end and tapers toward a narrower rounded bottom. Current record: Material identification is outside the current scope; boundary tracing remains provisional.",
+        "B": "SAR: The main dark patch broadens at its upper end and tapers toward a narrower rounded bottom. Current record: Material identification remains provisional; boundary tracing is outside the current scope.",
+        "C": "SAR: The main dark patch narrows at its upper end and widens toward a broader rounded bottom. Current record: Material identification remains provisional; boundary tracing is outside the current scope.",
+        "D": "SAR: The main dark patch narrows at its upper end and widens toward a broader rounded bottom. Current record: Material identification is outside the current scope; boundary tracing remains provisional."
+      },
+      "correct_option": "A",
+      "ground_truth": "SAR: The main dark patch broadens at its upper end and tapers toward a narrower rounded bottom. Current record: Material identification is outside the current scope; boundary tracing remains provisional.",
+      "clue_rounds": [
+        "UI_S11:R1",
+        "UI_S11:R2",
+        "UI_S43:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y3",
+      "reasoning_type": "state_update",
+      "memory_operation": "revise_interpretation",
+      "question_family": "state_update",
+      "explanation": "Use UI_S11:R2 to recover which interpretation or drawing scope belonged to each entry, then apply the selective edit in UI_S43:R1. Inspect the SAR source for the stated local geometry or layout. The four options balance the visual conclusion and updated record in a 2-by-2 combination; neither component alone identifies the answer.",
+      "temporal_interpretation_guard": "Interpretation and annotation revision on existing imagery. Discussion dates are not acquisition dates; SAR and optical views are not a before/after pair. No physical change, new object or verified material is inferred.",
+      "evidence_slots": [
+        {
+          "round": "UI_S11:R1",
+          "image_index": 0
+        }
+      ],
+      "update_subtype": "scope_narrowing",
+      "supersedes_round": "UI_S11:R2",
+      "update_round": "UI_S43:R1",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "SAR: The main dark patch broadens at its upper end and tapers toward a narrower rounded bottom. Current record: Material identification is outside the current scope; boundary tracing remains provisional.",
+            "B": "SAR: The main dark patch broadens at its upper end and tapers toward a narrower rounded bottom. Current record: Material identification remains provisional; boundary tracing is outside the current scope.",
+            "C": "SAR: The main dark patch narrows at its upper end and widens toward a broader rounded bottom. Current record: Material identification remains provisional; boundary tracing is outside the current scope.",
+            "D": "SAR: The main dark patch narrows at its upper end and widens toward a broader rounded bottom. Current record: Material identification is outside the current scope; boundary tracing remains provisional."
+          },
+          "correct_option": "A",
+          "ground_truth": "SAR: The main dark patch broadens at its upper end and tapers toward a narrower rounded bottom. Current record: Material identification is outside the current scope; boundary tracing remains provisional."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "SAR: The main dark patch broadens at its upper end and tapers toward a narrower rounded bottom. Current record: Material identification remains provisional; boundary tracing is outside the current scope.",
+            "B": "SAR: The main dark patch narrows at its upper end and widens toward a broader rounded bottom. Current record: Material identification remains provisional; boundary tracing is outside the current scope.",
+            "C": "SAR: The main dark patch narrows at its upper end and widens toward a broader rounded bottom. Current record: Material identification is outside the current scope; boundary tracing remains provisional.",
+            "D": "SAR: The main dark patch broadens at its upper end and tapers toward a narrower rounded bottom. Current record: Material identification is outside the current scope; boundary tracing remains provisional."
+          },
+          "correct_option": "D",
+          "ground_truth": "SAR: The main dark patch broadens at its upper end and tapers toward a narrower rounded bottom. Current record: Material identification is outside the current scope; boundary tracing remains provisional."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "SAR: The main dark patch narrows at its upper end and widens toward a broader rounded bottom. Current record: Material identification remains provisional; boundary tracing is outside the current scope.",
+            "B": "SAR: The main dark patch narrows at its upper end and widens toward a broader rounded bottom. Current record: Material identification is outside the current scope; boundary tracing remains provisional.",
+            "C": "SAR: The main dark patch broadens at its upper end and tapers toward a narrower rounded bottom. Current record: Material identification is outside the current scope; boundary tracing remains provisional.",
+            "D": "SAR: The main dark patch broadens at its upper end and tapers toward a narrower rounded bottom. Current record: Material identification remains provisional; boundary tracing is outside the current scope."
+          },
+          "correct_option": "C",
+          "ground_truth": "SAR: The main dark patch broadens at its upper end and tapers toward a narrower rounded bottom. Current record: Material identification is outside the current scope; boundary tracing remains provisional."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "SAR: The main dark patch narrows at its upper end and widens toward a broader rounded bottom. Current record: Material identification is outside the current scope; boundary tracing remains provisional.",
+            "B": "SAR: The main dark patch broadens at its upper end and tapers toward a narrower rounded bottom. Current record: Material identification is outside the current scope; boundary tracing remains provisional.",
+            "C": "SAR: The main dark patch broadens at its upper end and tapers toward a narrower rounded bottom. Current record: Material identification remains provisional; boundary tracing is outside the current scope.",
+            "D": "SAR: The main dark patch narrows at its upper end and widens toward a broader rounded bottom. Current record: Material identification remains provisional; boundary tracing is outside the current scope."
+          },
+          "correct_option": "B",
+          "ground_truth": "SAR: The main dark patch broadens at its upper end and tapers toward a narrower rounded bottom. Current record: Material identification is outside the current scope; boundary tracing remains provisional."
+        }
+      ],
+      "initial_record": {
+        "round": "UI_S11:R2",
+        "bindings": {
+          "main review heading": "material identification",
+          "supplementary heading": "boundary tracing"
+        },
+        "status": "both unresolved"
+      },
+      "revision_operation": "withdraw_a",
+      "current_record": "Material identification is outside the current scope; boundary tracing remains provisional.",
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "revision_or_conflict_resolution",
+        "fine_detail_discrimination",
+        "cross_session_binding",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "UI1_Q047",
+      "item_id": "UI1-A5E7E9F7BC6E8E2F",
+      "open_question": "Which visual description and hypothesis disposition form the current record for Grove Basin after UI_S51?",
+      "mcq_question": "Which visual description and hypothesis disposition form the current record for Grove Basin after UI_S51?",
+      "options": {
+        "A": "SAR: A faint darker irregular patch lies around the middle of the gray mottling. Current record: The object-count hypothesis is withdrawn; the regular-spacing hypothesis remains unresolved.",
+        "B": "SAR: A faint darker irregular patch lies around the middle of the gray mottling. Current record: The object-count hypothesis remains unresolved; the regular-spacing hypothesis is withdrawn.",
+        "C": "SAR: A faint darker irregular patch lies along the top edge of the gray mottling. Current record: The object-count hypothesis is withdrawn; the regular-spacing hypothesis remains unresolved.",
+        "D": "SAR: A faint darker irregular patch lies along the top edge of the gray mottling. Current record: The object-count hypothesis remains unresolved; the regular-spacing hypothesis is withdrawn."
+      },
+      "correct_option": "B",
+      "ground_truth": "SAR: A faint darker irregular patch lies around the middle of the gray mottling. Current record: The object-count hypothesis remains unresolved; the regular-spacing hypothesis is withdrawn.",
+      "clue_rounds": [
+        "UI_S23:R1",
+        "UI_S23:R2",
+        "UI_S51:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y3",
+      "reasoning_type": "state_update",
+      "memory_operation": "revise_interpretation",
+      "question_family": "state_update",
+      "explanation": "Use UI_S23:R2 to recover which interpretation or drawing scope belonged to each entry, then apply the selective edit in UI_S51:R1. Inspect the SAR source for the stated local geometry or layout. The four options balance the visual conclusion and updated record in a 2-by-2 combination; neither component alone identifies the answer.",
+      "temporal_interpretation_guard": "Interpretation and annotation revision on existing imagery. Discussion dates are not acquisition dates; SAR and optical views are not a before/after pair. No physical change, new object or verified material is inferred.",
+      "evidence_slots": [
+        {
+          "round": "UI_S23:R1",
+          "image_index": 0
+        }
+      ],
+      "update_subtype": "partial_retraction",
+      "supersedes_round": "UI_S23:R2",
+      "update_round": "UI_S51:R1",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "SAR: A faint darker irregular patch lies along the top edge of the gray mottling. Current record: The object-count hypothesis is withdrawn; the regular-spacing hypothesis remains unresolved.",
+            "B": "SAR: A faint darker irregular patch lies along the top edge of the gray mottling. Current record: The object-count hypothesis remains unresolved; the regular-spacing hypothesis is withdrawn.",
+            "C": "SAR: A faint darker irregular patch lies around the middle of the gray mottling. Current record: The object-count hypothesis is withdrawn; the regular-spacing hypothesis remains unresolved.",
+            "D": "SAR: A faint darker irregular patch lies around the middle of the gray mottling. Current record: The object-count hypothesis remains unresolved; the regular-spacing hypothesis is withdrawn."
+          },
+          "correct_option": "D",
+          "ground_truth": "SAR: A faint darker irregular patch lies around the middle of the gray mottling. Current record: The object-count hypothesis remains unresolved; the regular-spacing hypothesis is withdrawn."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "SAR: A faint darker irregular patch lies along the top edge of the gray mottling. Current record: The object-count hypothesis remains unresolved; the regular-spacing hypothesis is withdrawn.",
+            "B": "SAR: A faint darker irregular patch lies around the middle of the gray mottling. Current record: The object-count hypothesis is withdrawn; the regular-spacing hypothesis remains unresolved.",
+            "C": "SAR: A faint darker irregular patch lies around the middle of the gray mottling. Current record: The object-count hypothesis remains unresolved; the regular-spacing hypothesis is withdrawn.",
+            "D": "SAR: A faint darker irregular patch lies along the top edge of the gray mottling. Current record: The object-count hypothesis is withdrawn; the regular-spacing hypothesis remains unresolved."
+          },
+          "correct_option": "C",
+          "ground_truth": "SAR: A faint darker irregular patch lies around the middle of the gray mottling. Current record: The object-count hypothesis remains unresolved; the regular-spacing hypothesis is withdrawn."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "SAR: A faint darker irregular patch lies around the middle of the gray mottling. Current record: The object-count hypothesis is withdrawn; the regular-spacing hypothesis remains unresolved.",
+            "B": "SAR: A faint darker irregular patch lies around the middle of the gray mottling. Current record: The object-count hypothesis remains unresolved; the regular-spacing hypothesis is withdrawn.",
+            "C": "SAR: A faint darker irregular patch lies along the top edge of the gray mottling. Current record: The object-count hypothesis is withdrawn; the regular-spacing hypothesis remains unresolved.",
+            "D": "SAR: A faint darker irregular patch lies along the top edge of the gray mottling. Current record: The object-count hypothesis remains unresolved; the regular-spacing hypothesis is withdrawn."
+          },
+          "correct_option": "B",
+          "ground_truth": "SAR: A faint darker irregular patch lies around the middle of the gray mottling. Current record: The object-count hypothesis remains unresolved; the regular-spacing hypothesis is withdrawn."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "SAR: A faint darker irregular patch lies around the middle of the gray mottling. Current record: The object-count hypothesis remains unresolved; the regular-spacing hypothesis is withdrawn.",
+            "B": "SAR: A faint darker irregular patch lies along the top edge of the gray mottling. Current record: The object-count hypothesis is withdrawn; the regular-spacing hypothesis remains unresolved.",
+            "C": "SAR: A faint darker irregular patch lies along the top edge of the gray mottling. Current record: The object-count hypothesis remains unresolved; the regular-spacing hypothesis is withdrawn.",
+            "D": "SAR: A faint darker irregular patch lies around the middle of the gray mottling. Current record: The object-count hypothesis is withdrawn; the regular-spacing hypothesis remains unresolved."
+          },
+          "correct_option": "A",
+          "ground_truth": "SAR: A faint darker irregular patch lies around the middle of the gray mottling. Current record: The object-count hypothesis remains unresolved; the regular-spacing hypothesis is withdrawn."
+        }
+      ],
+      "initial_record": {
+        "round": "UI_S23:R2",
+        "bindings": {
+          "first line": "object-count hypothesis",
+          "second line": "regular-spacing hypothesis"
+        },
+        "status": "both unresolved"
+      },
+      "revision_operation": "withdraw_b",
+      "current_record": "The object-count hypothesis remains unresolved; the regular-spacing hypothesis is withdrawn.",
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "revision_or_conflict_resolution",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "high_lexical_option_similarity"
+      ]
+    }
+  ]
+}

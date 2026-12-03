@@ -1,0 +1,1337 @@
+{
+  "questions": [
+    {
+      "question_id": "AG1_X1_CUR_002",
+      "open_question": "In the archived RGB view of Aster Reach, describe the organization of the entire frame. Answer in one or two sentences, stating where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "Using the cited imagery, answer this: In the archived RGB view of Aster Reach, which description best matches the organization of the entire frame?",
+      "options": {
+        "A": "A broad irregular pale area occupies the center-right, bordered by darker green compartments to its left and below.",
+        "B": "Two similarly large pale areas occupy opposite sides of a straight dark-green band running down the center.",
+        "C": "A broad irregular pale area occupies the lower-left corner, while darker green compartments fill the center and upper right.",
+        "D": "A narrow pale strip follows the left edge, while a continuous dark-green mass fills the center and right."
+      },
+      "correct_option": "A",
+      "ground_truth": "A broad irregular pale area occupies the center-right, bordered by darker green compartments to its left and below.",
+      "clue_rounds": [
+        "AG_S3:R1"
+      ],
+      "target_X": "X1",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "scene_configuration",
+      "evidence_slots": [
+        {
+          "round": "AG_S3:R1",
+          "image_index": 0,
+          "image_id": "AG_002:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "explanation": "Retrieve the spatial organization across the whole optical frame; the filing text does not give this arrangement.",
+      "temporal_interpretation_guard": "Session dates are discussion dates; no acquisition time or physical change is inferred.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Two similarly large pale areas occupy opposite sides of a straight dark-green band running down the center.",
+            "B": "A narrow pale strip follows the left edge, while a continuous dark-green mass fills the center and right.",
+            "C": "A broad irregular pale area occupies the center-right, bordered by darker green compartments to its left and below.",
+            "D": "A broad irregular pale area occupies the lower-left corner, while darker green compartments fill the center and upper right."
+          },
+          "correct_option": "C",
+          "ground_truth": "A broad irregular pale area occupies the center-right, bordered by darker green compartments to its left and below."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "A broad irregular pale area occupies the lower-left corner, while darker green compartments fill the center and upper right.",
+            "B": "Two similarly large pale areas occupy opposite sides of a straight dark-green band running down the center.",
+            "C": "A narrow pale strip follows the left edge, while a continuous dark-green mass fills the center and right.",
+            "D": "A broad irregular pale area occupies the center-right, bordered by darker green compartments to its left and below."
+          },
+          "correct_option": "D",
+          "ground_truth": "A broad irregular pale area occupies the center-right, bordered by darker green compartments to its left and below."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Two similarly large pale areas occupy opposite sides of a straight dark-green band running down the center.",
+            "B": "A broad irregular pale area occupies the center-right, bordered by darker green compartments to its left and below.",
+            "C": "A narrow pale strip follows the left edge, while a continuous dark-green mass fills the center and right.",
+            "D": "A broad irregular pale area occupies the lower-left corner, while darker green compartments fill the center and upper right."
+          },
+          "correct_option": "B",
+          "ground_truth": "A broad irregular pale area occupies the center-right, bordered by darker green compartments to its left and below."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "A broad irregular pale area occupies the center-right, bordered by darker green compartments to its left and below.",
+            "B": "Two similarly large pale areas occupy opposite sides of a straight dark-green band running down the center.",
+            "C": "A broad irregular pale area occupies the lower-left corner, while darker green compartments fill the center and upper right.",
+            "D": "A narrow pale strip follows the left edge, while a continuous dark-green mass fills the center and right."
+          },
+          "correct_option": "A",
+          "ground_truth": "A broad irregular pale area occupies the center-right, bordered by darker green compartments to its left and below."
+        }
+      ],
+      "item_id": "CUR-9744A1863C714685",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "scene_level_evidence",
+        "single_session_evidence"
+      ],
+      "open_question_original": "Using the cited imagery, answer this: In the archived RGB view of Aster Reach, which description best matches the organization of the entire frame?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG_Q12",
+      "open_question": "Describe the archived view of Aster Basin. Answer in one or two sentences, stating where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "When recording this sample, resolve the following: Which visual filing best matches Aster Basin?",
+      "options": {
+        "A": "A broad tan area with a straight white band across the center.",
+        "B": "A broad dark-green area with a pale curving line near the left edge.",
+        "C": "A broad dark-green area with a pale curving line near the right edge.",
+        "D": "Alternating circular green and brown units with no peripheral pale line."
+      },
+      "correct_option": "B",
+      "ground_truth": "A broad dark-green area with a pale curving line near the left edge.",
+      "clue_rounds": [
+        "AG_S12:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "visible_spatial_evidence",
+        "single_session_retrieval"
+      ],
+      "explanation": "Evidence: AG_S12:R1. Supported observation: A broad dark-green area with a pale curving line near the left edge.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "A broad dark-green area with a pale curving line near the left edge.",
+            "B": "Alternating circular green and brown units with no peripheral pale line.",
+            "C": "A broad tan area with a straight white band across the center.",
+            "D": "A broad dark-green area with a pale curving line near the right edge."
+          },
+          "correct_option": "A",
+          "ground_truth": "A broad dark-green area with a pale curving line near the left edge."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "A broad tan area with a straight white band across the center.",
+            "B": "A broad dark-green area with a pale curving line near the left edge.",
+            "C": "A broad dark-green area with a pale curving line near the right edge.",
+            "D": "Alternating circular green and brown units with no peripheral pale line."
+          },
+          "correct_option": "B",
+          "ground_truth": "A broad dark-green area with a pale curving line near the left edge."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "A broad dark-green area with a pale curving line near the right edge.",
+            "B": "Alternating circular green and brown units with no peripheral pale line.",
+            "C": "A broad dark-green area with a pale curving line near the left edge.",
+            "D": "A broad tan area with a straight white band across the center."
+          },
+          "correct_option": "C",
+          "ground_truth": "A broad dark-green area with a pale curving line near the left edge."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Alternating circular green and brown units with no peripheral pale line.",
+            "B": "A broad tan area with a straight white band across the center.",
+            "C": "A broad dark-green area with a pale curving line near the right edge.",
+            "D": "A broad dark-green area with a pale curving line near the left edge."
+          },
+          "correct_option": "D",
+          "ground_truth": "A broad dark-green area with a pale curving line near the left edge."
+        }
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S12:R1",
+          "image_index": 0,
+          "image_id": "AG_011:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "item_id": "AGR-9EC7E36059210A7C",
+      "open_question_original": "When recording this sample, resolve the following: Which visual filing best matches Aster Basin?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG_Q16",
+      "target_X": "X3",
+      "target_Y": "Y1",
+      "mcq_question": "In the archived RGB view of Aster Meadow, where is the broad tan parcel containing a small greener inset near its upper edge?",
+      "open_question": "In the archived RGB view of Aster Meadow, where is the broad tan parcel containing a small greener inset near its upper edge?",
+      "options": {
+        "A": "In the upper-left corner of the view.",
+        "B": "Along the middle of the right frame edge.",
+        "C": "In the lower-left half of the view.",
+        "D": "In the upper-right half of the view."
+      },
+      "correct_option": "C",
+      "ground_truth": "In the lower-left half of the view.",
+      "clue_rounds": [
+        "AG_S14:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S14:R1",
+          "image_index": 0,
+          "image_id": "AG_013:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "difficulty": "medium",
+      "question_family": "individual_instance_localization",
+      "difficulty_factors": [
+        "source_image_required",
+        "matched_visual_alternatives"
+      ],
+      "explanation": "Reviewed directly against the specified source image slots. The correct visual alternatives are: In the lower-left half of the view.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "In the lower-left half of the view.",
+            "B": "Along the middle of the right frame edge.",
+            "C": "In the upper-right half of the view.",
+            "D": "In the upper-left corner of the view."
+          },
+          "correct_option": "A",
+          "ground_truth": "In the lower-left half of the view."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "In the upper-right half of the view.",
+            "B": "In the lower-left half of the view.",
+            "C": "In the upper-left corner of the view.",
+            "D": "Along the middle of the right frame edge."
+          },
+          "correct_option": "B",
+          "ground_truth": "In the lower-left half of the view."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "In the upper-left corner of the view.",
+            "B": "Along the middle of the right frame edge.",
+            "C": "In the lower-left half of the view.",
+            "D": "In the upper-right half of the view."
+          },
+          "correct_option": "C",
+          "ground_truth": "In the lower-left half of the view."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Along the middle of the right frame edge.",
+            "B": "In the upper-right half of the view.",
+            "C": "In the upper-left corner of the view.",
+            "D": "In the lower-left half of the view."
+          },
+          "correct_option": "D",
+          "ground_truth": "In the lower-left half of the view."
+        }
+      ],
+      "item_id": "AGR-CE72AAA36C853CAA"
+    },
+    {
+      "question_id": "AG_Q38",
+      "target_X": "X4",
+      "target_Y": "Y1",
+      "mcq_question": "In Birch Point, which description fits the tan-to-dark interface in the saved detail?",
+      "open_question": "In Birch Point, describe the tan-to-dark interface in the saved detail. Answer in one or two sentences, stating where it lies in the frame and its shape or boundary form.",
+      "options": {
+        "A": "It remains straight from top to bottom of the detail.",
+        "B": "Its lower end turns into a flatter, nearly horizontal segment.",
+        "C": "It consists of a repeated zigzag from top to bottom.",
+        "D": "Its upper end turns into a flatter, nearly horizontal segment."
+      },
+      "correct_option": "D",
+      "ground_truth": "Its upper end turns into a flatter, nearly horizontal segment.",
+      "clue_rounds": [
+        "AG_S52:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S52:R1",
+          "image_index": 0,
+          "image_id": "AG_046:S2_001_crop_center_right",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "difficulty": "medium",
+      "question_family": "fine_boundary_detail",
+      "difficulty_factors": [
+        "source_image_required",
+        "matched_visual_alternatives"
+      ],
+      "explanation": "Reviewed directly against the specified source image slots. The correct visual alternatives are: Its upper end turns into a flatter, nearly horizontal segment.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Its upper end turns into a flatter, nearly horizontal segment.",
+            "B": "It remains straight from top to bottom of the detail.",
+            "C": "Its lower end turns into a flatter, nearly horizontal segment.",
+            "D": "It consists of a repeated zigzag from top to bottom."
+          },
+          "correct_option": "A",
+          "ground_truth": "Its upper end turns into a flatter, nearly horizontal segment."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Its lower end turns into a flatter, nearly horizontal segment.",
+            "B": "Its upper end turns into a flatter, nearly horizontal segment.",
+            "C": "It consists of a repeated zigzag from top to bottom.",
+            "D": "It remains straight from top to bottom of the detail."
+          },
+          "correct_option": "B",
+          "ground_truth": "Its upper end turns into a flatter, nearly horizontal segment."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "It consists of a repeated zigzag from top to bottom.",
+            "B": "It remains straight from top to bottom of the detail.",
+            "C": "Its upper end turns into a flatter, nearly horizontal segment.",
+            "D": "Its lower end turns into a flatter, nearly horizontal segment."
+          },
+          "correct_option": "C",
+          "ground_truth": "Its upper end turns into a flatter, nearly horizontal segment."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "It remains straight from top to bottom of the detail.",
+            "B": "Its lower end turns into a flatter, nearly horizontal segment.",
+            "C": "It consists of a repeated zigzag from top to bottom.",
+            "D": "Its upper end turns into a flatter, nearly horizontal segment."
+          },
+          "correct_option": "D",
+          "ground_truth": "Its upper end turns into a flatter, nearly horizontal segment."
+        }
+      ],
+      "item_id": "AGR-399E4E0CFC538125",
+      "open_question_original": "In Birch Point, which description fits the tan-to-dark interface in the saved detail?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG1_X1_CUR_034",
+      "open_question": "In the archived RGB view of Aster Window, describe the organization of the entire frame. Answer in one or two sentences, stating where it lies in the frame, its texture, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "For archive filing, determine the supported reading: In the archived RGB view of Aster Window, which description best matches the organization of the entire frame?",
+      "options": {
+        "A": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right.",
+        "B": "An irregular pale ribbon follows the lower edge, with broad dark-green cover above and patchier olive compartments confined to the lower left.",
+        "C": "An irregular pale ribbon crosses the upper third horizontally, with broad dark-green cover below and patchier olive compartments above.",
+        "D": "An irregular pale ribbon follows the far-right edge, with broad dark-green cover through the middle and patchier olive compartments on the left."
+      },
+      "correct_option": "A",
+      "ground_truth": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right.",
+      "clue_rounds": [
+        "AG_S35:R1"
+      ],
+      "target_X": "X1",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "scene_configuration",
+      "evidence_slots": [
+        {
+          "round": "AG_S35:R1",
+          "image_index": 0,
+          "image_id": "AG_034:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "explanation": "Retrieve the spatial organization across the whole optical frame; the filing text does not give this arrangement.",
+      "temporal_interpretation_guard": "Session dates are discussion dates; no acquisition time or physical change is inferred.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "An irregular pale ribbon follows the lower edge, with broad dark-green cover above and patchier olive compartments confined to the lower left.",
+            "B": "An irregular pale ribbon crosses the upper third horizontally, with broad dark-green cover below and patchier olive compartments above.",
+            "C": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right.",
+            "D": "An irregular pale ribbon follows the far-right edge, with broad dark-green cover through the middle and patchier olive compartments on the left."
+          },
+          "correct_option": "C",
+          "ground_truth": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "An irregular pale ribbon follows the lower edge, with broad dark-green cover above and patchier olive compartments confined to the lower left.",
+            "B": "An irregular pale ribbon crosses the upper third horizontally, with broad dark-green cover below and patchier olive compartments above.",
+            "C": "An irregular pale ribbon follows the far-right edge, with broad dark-green cover through the middle and patchier olive compartments on the left.",
+            "D": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right."
+          },
+          "correct_option": "D",
+          "ground_truth": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "An irregular pale ribbon follows the lower edge, with broad dark-green cover above and patchier olive compartments confined to the lower left.",
+            "B": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right.",
+            "C": "An irregular pale ribbon crosses the upper third horizontally, with broad dark-green cover below and patchier olive compartments above.",
+            "D": "An irregular pale ribbon follows the far-right edge, with broad dark-green cover through the middle and patchier olive compartments on the left."
+          },
+          "correct_option": "B",
+          "ground_truth": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right.",
+            "B": "An irregular pale ribbon follows the lower edge, with broad dark-green cover above and patchier olive compartments confined to the lower left.",
+            "C": "An irregular pale ribbon crosses the upper third horizontally, with broad dark-green cover below and patchier olive compartments above.",
+            "D": "An irregular pale ribbon follows the far-right edge, with broad dark-green cover through the middle and patchier olive compartments on the left."
+          },
+          "correct_option": "A",
+          "ground_truth": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right."
+        }
+      ],
+      "item_id": "CUR-20B2C4F76097F65A",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "scene_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For archive filing, determine the supported reading: In the archived RGB view of Aster Window, which description best matches the organization of the entire frame?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG_Q19",
+      "target_X": "X3",
+      "target_Y": "Y2",
+      "mcq_question": "For Aster Trace, locate the large enclosed green pond-like body; for Aster Terrace, locate the isolated compact near-black pond-like body. Which pair matches the two archived RGB views?",
+      "open_question": "For Aster Trace, locate the large enclosed green pond-like body; for Aster Terrace, locate the isolated compact near-black pond-like body. Describe the two archived RGB views. Give your answer as 2 parts, each beginning with its label: \"Aster Trace:\", \"Aster Terrace:\". For each part, state where it lies in the frame.",
+      "options": {
+        "A": "Aster Trace: In the lower-left portion. Aster Terrace: Below center and right of the larger dark-green strip.",
+        "B": "Aster Trace: In the upper-right portion. Aster Terrace: Below center and right of the larger dark-green strip.",
+        "C": "Aster Trace: In the upper-right portion. Aster Terrace: Above center and right of the larger dark-green strip.",
+        "D": "Aster Trace: In the lower-left portion. Aster Terrace: Above center and right of the larger dark-green strip."
+      },
+      "correct_option": "B",
+      "ground_truth": "Aster Trace: In the upper-right portion. Aster Terrace: Below center and right of the larger dark-green strip.",
+      "clue_rounds": [
+        "AG_S11:R1",
+        "AG_S22:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S11:R1",
+          "image_index": 0,
+          "image_id": "AG_010:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "AG_S22:R1",
+          "image_index": 0,
+          "image_id": "AG_022:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "reasoning_type": "cross_memory_visual_association",
+      "memory_operation": "association",
+      "difficulty": "medium",
+      "question_family": "individual_instance_localization",
+      "difficulty_factors": [
+        "source_image_required",
+        "matched_visual_alternatives",
+        "independent_evidence_components"
+      ],
+      "explanation": "Reviewed directly against the specified source image slots. The correct visual alternatives are: Aster Trace: In the upper-right portion. Aster Terrace: Below center and right of the larger dark-green strip.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Aster Trace: In the upper-right portion. Aster Terrace: Below center and right of the larger dark-green strip.",
+            "B": "Aster Trace: In the lower-left portion. Aster Terrace: Above center and right of the larger dark-green strip.",
+            "C": "Aster Trace: In the lower-left portion. Aster Terrace: Below center and right of the larger dark-green strip.",
+            "D": "Aster Trace: In the upper-right portion. Aster Terrace: Above center and right of the larger dark-green strip."
+          },
+          "correct_option": "A",
+          "ground_truth": "Aster Trace: In the upper-right portion. Aster Terrace: Below center and right of the larger dark-green strip."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Aster Trace: In the lower-left portion. Aster Terrace: Below center and right of the larger dark-green strip.",
+            "B": "Aster Trace: In the upper-right portion. Aster Terrace: Below center and right of the larger dark-green strip.",
+            "C": "Aster Trace: In the upper-right portion. Aster Terrace: Above center and right of the larger dark-green strip.",
+            "D": "Aster Trace: In the lower-left portion. Aster Terrace: Above center and right of the larger dark-green strip."
+          },
+          "correct_option": "B",
+          "ground_truth": "Aster Trace: In the upper-right portion. Aster Terrace: Below center and right of the larger dark-green strip."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Aster Trace: In the upper-right portion. Aster Terrace: Above center and right of the larger dark-green strip.",
+            "B": "Aster Trace: In the lower-left portion. Aster Terrace: Above center and right of the larger dark-green strip.",
+            "C": "Aster Trace: In the upper-right portion. Aster Terrace: Below center and right of the larger dark-green strip.",
+            "D": "Aster Trace: In the lower-left portion. Aster Terrace: Below center and right of the larger dark-green strip."
+          },
+          "correct_option": "C",
+          "ground_truth": "Aster Trace: In the upper-right portion. Aster Terrace: Below center and right of the larger dark-green strip."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Aster Trace: In the lower-left portion. Aster Terrace: Above center and right of the larger dark-green strip.",
+            "B": "Aster Trace: In the lower-left portion. Aster Terrace: Below center and right of the larger dark-green strip.",
+            "C": "Aster Trace: In the upper-right portion. Aster Terrace: Above center and right of the larger dark-green strip.",
+            "D": "Aster Trace: In the upper-right portion. Aster Terrace: Below center and right of the larger dark-green strip."
+          },
+          "correct_option": "D",
+          "ground_truth": "Aster Trace: In the upper-right portion. Aster Terrace: Below center and right of the larger dark-green strip."
+        }
+      ],
+      "item_id": "AGR-B708660334CFF825",
+      "open_question_original": "For Aster Trace, locate the large enclosed green pond-like body; for Aster Terrace, locate the isolated compact near-black pond-like body. Describe which pair matches the two archived RGB views?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG_Q20",
+      "target_X": "X3",
+      "target_Y": "Y2",
+      "mcq_question": "For Aster Crest, locate the vivid green L-shaped parcel beside the broad diagonal corridor; for Aster Parcel, locate the large orange-tan rectangular parcel. Which pair matches the two archived RGB views?",
+      "open_question": "For Aster Crest, locate the vivid green L-shaped parcel beside the broad diagonal corridor; for Aster Parcel, locate the large orange-tan rectangular parcel. Describe the two archived RGB views. Give your answer as 2 parts, each beginning with its label: \"Aster Crest:\", \"Aster Parcel:\". For each part, state where it lies in the frame.",
+      "options": {
+        "A": "Aster Crest: On the lower-right side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right.",
+        "B": "Aster Crest: On the lower-right side of the corridor. Aster Parcel: Above and left of center, with its long axis rising to the right.",
+        "C": "Aster Crest: On the upper-left side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right.",
+        "D": "Aster Crest: On the upper-left side of the corridor. Aster Parcel: Above and left of center, with its long axis rising to the right."
+      },
+      "correct_option": "C",
+      "ground_truth": "Aster Crest: On the upper-left side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right.",
+      "clue_rounds": [
+        "AG_S13:R1",
+        "AG_S24:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S13:R1",
+          "image_index": 0,
+          "image_id": "AG_012:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "AG_S24:R1",
+          "image_index": 0,
+          "image_id": "AG_023:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "reasoning_type": "cross_memory_visual_association",
+      "memory_operation": "association",
+      "difficulty": "medium",
+      "question_family": "individual_instance_localization",
+      "difficulty_factors": [
+        "source_image_required",
+        "matched_visual_alternatives",
+        "independent_evidence_components"
+      ],
+      "explanation": "Reviewed directly against the specified source image slots. The correct visual alternatives are: Aster Crest: On the upper-left side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Aster Crest: On the upper-left side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right.",
+            "B": "Aster Crest: On the lower-right side of the corridor. Aster Parcel: Above and left of center, with its long axis rising to the right.",
+            "C": "Aster Crest: On the upper-left side of the corridor. Aster Parcel: Above and left of center, with its long axis rising to the right.",
+            "D": "Aster Crest: On the lower-right side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right."
+          },
+          "correct_option": "A",
+          "ground_truth": "Aster Crest: On the upper-left side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Aster Crest: On the upper-left side of the corridor. Aster Parcel: Above and left of center, with its long axis rising to the right.",
+            "B": "Aster Crest: On the upper-left side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right.",
+            "C": "Aster Crest: On the lower-right side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right.",
+            "D": "Aster Crest: On the lower-right side of the corridor. Aster Parcel: Above and left of center, with its long axis rising to the right."
+          },
+          "correct_option": "B",
+          "ground_truth": "Aster Crest: On the upper-left side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Aster Crest: On the lower-right side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right.",
+            "B": "Aster Crest: On the lower-right side of the corridor. Aster Parcel: Above and left of center, with its long axis rising to the right.",
+            "C": "Aster Crest: On the upper-left side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right.",
+            "D": "Aster Crest: On the upper-left side of the corridor. Aster Parcel: Above and left of center, with its long axis rising to the right."
+          },
+          "correct_option": "C",
+          "ground_truth": "Aster Crest: On the upper-left side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Aster Crest: On the lower-right side of the corridor. Aster Parcel: Above and left of center, with its long axis rising to the right.",
+            "B": "Aster Crest: On the upper-left side of the corridor. Aster Parcel: Above and left of center, with its long axis rising to the right.",
+            "C": "Aster Crest: On the lower-right side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right.",
+            "D": "Aster Crest: On the upper-left side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right."
+          },
+          "correct_option": "D",
+          "ground_truth": "Aster Crest: On the upper-left side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right."
+        }
+      ],
+      "item_id": "AGR-327116915F80737C",
+      "open_question_original": "For Aster Crest, locate the vivid green L-shaped parcel beside the broad diagonal corridor; for Aster Parcel, locate the large orange-tan rectangular parcel. Describe which pair matches the two archived RGB views?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG_Q21",
+      "target_X": "X3",
+      "target_Y": "Y2",
+      "mcq_question": "For Aster Marker, locate the compact pair of brightest roof-like marks; for Aster Anchor, locate the largest bright rectangular roof-like unit. Which pair matches the two archived RGB views?",
+      "open_question": "For Aster Marker, locate the compact pair of brightest roof-like marks; for Aster Anchor, locate the largest bright rectangular roof-like unit. Describe the two archived RGB views. Give your answer as 2 parts, each beginning with its label: \"Aster Marker:\", \"Aster Anchor:\". For each part, state where it lies in the frame.",
+      "options": {
+        "A": "Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Right of center, above the small detached pale rectangles.",
+        "B": "Aster Marker: Right of the near-vertical pale corridor. Aster Anchor: Right of center, above the small detached pale rectangles.",
+        "C": "Aster Marker: Right of the near-vertical pale corridor. Aster Anchor: Left of center, above the small detached pale rectangles.",
+        "D": "Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Left of center, above the small detached pale rectangles."
+      },
+      "correct_option": "D",
+      "ground_truth": "Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Left of center, above the small detached pale rectangles.",
+      "clue_rounds": [
+        "AG_S20:R1",
+        "AG_S28:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S20:R1",
+          "image_index": 0,
+          "image_id": "AG_019:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "AG_S28:R1",
+          "image_index": 0,
+          "image_id": "AG_028:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "reasoning_type": "cross_memory_visual_association",
+      "memory_operation": "association",
+      "difficulty": "medium",
+      "question_family": "individual_instance_localization",
+      "difficulty_factors": [
+        "source_image_required",
+        "matched_visual_alternatives",
+        "independent_evidence_components"
+      ],
+      "explanation": "Reviewed directly against the specified source image slots. The correct visual alternatives are: Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Left of center, above the small detached pale rectangles.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Left of center, above the small detached pale rectangles.",
+            "B": "Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Right of center, above the small detached pale rectangles.",
+            "C": "Aster Marker: Right of the near-vertical pale corridor. Aster Anchor: Right of center, above the small detached pale rectangles.",
+            "D": "Aster Marker: Right of the near-vertical pale corridor. Aster Anchor: Left of center, above the small detached pale rectangles."
+          },
+          "correct_option": "A",
+          "ground_truth": "Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Left of center, above the small detached pale rectangles."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Aster Marker: Right of the near-vertical pale corridor. Aster Anchor: Right of center, above the small detached pale rectangles.",
+            "B": "Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Left of center, above the small detached pale rectangles.",
+            "C": "Aster Marker: Right of the near-vertical pale corridor. Aster Anchor: Left of center, above the small detached pale rectangles.",
+            "D": "Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Right of center, above the small detached pale rectangles."
+          },
+          "correct_option": "B",
+          "ground_truth": "Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Left of center, above the small detached pale rectangles."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Aster Marker: Right of the near-vertical pale corridor. Aster Anchor: Left of center, above the small detached pale rectangles.",
+            "B": "Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Right of center, above the small detached pale rectangles.",
+            "C": "Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Left of center, above the small detached pale rectangles.",
+            "D": "Aster Marker: Right of the near-vertical pale corridor. Aster Anchor: Right of center, above the small detached pale rectangles."
+          },
+          "correct_option": "C",
+          "ground_truth": "Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Left of center, above the small detached pale rectangles."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Right of center, above the small detached pale rectangles.",
+            "B": "Aster Marker: Right of the near-vertical pale corridor. Aster Anchor: Right of center, above the small detached pale rectangles.",
+            "C": "Aster Marker: Right of the near-vertical pale corridor. Aster Anchor: Left of center, above the small detached pale rectangles.",
+            "D": "Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Left of center, above the small detached pale rectangles."
+          },
+          "correct_option": "D",
+          "ground_truth": "Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Left of center, above the small detached pale rectangles."
+        }
+      ],
+      "item_id": "AGR-2D3BE072DB4A9205",
+      "open_question_original": "For Aster Marker, locate the compact pair of brightest roof-like marks; for Aster Anchor, locate the largest bright rectangular roof-like unit. Describe which pair matches the two archived RGB views?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG_Q23",
+      "target_X": "X3",
+      "target_Y": "Y2",
+      "mcq_question": "For Aster Station, locate the two long light roof-like units above the main mixed-tone cluster; for Birch Span, locate the broad dark-green oblique parcel. Which pair matches the two archived RGB views?",
+      "open_question": "For Aster Station, locate the two long light roof-like units above the main mixed-tone cluster; for Birch Span, locate the broad dark-green oblique parcel. Describe the two archived RGB views. Give your answer as 2 parts, each beginning with its label: \"Aster Station:\", \"Birch Span:\". For \"Aster Station:\", state where it lies in the frame. For \"Birch Span:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its relative size or extent.",
+      "options": {
+        "A": "Aster Station: Both lie left of the image center. Birch Span: Left of the large near-vertical tan parcel on the right.",
+        "B": "Aster Station: Both lie right of the image center. Birch Span: Left of the large near-vertical tan parcel on the right.",
+        "C": "Aster Station: Both lie left of the image center. Birch Span: Right of the large near-vertical tan parcel on the left.",
+        "D": "Aster Station: Both lie right of the image center. Birch Span: Right of the large near-vertical tan parcel on the left."
+      },
+      "correct_option": "A",
+      "ground_truth": "Aster Station: Both lie left of the image center. Birch Span: Left of the large near-vertical tan parcel on the right.",
+      "clue_rounds": [
+        "AG_S21:R1",
+        "AG_S48:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S21:R1",
+          "image_index": 0,
+          "image_id": "AG_020:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "AG_S48:R1",
+          "image_index": 0,
+          "image_id": "AG_047:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "reasoning_type": "cross_memory_visual_association",
+      "memory_operation": "association",
+      "difficulty": "medium",
+      "question_family": "individual_instance_localization",
+      "difficulty_factors": [
+        "source_image_required",
+        "matched_visual_alternatives",
+        "independent_evidence_components"
+      ],
+      "explanation": "Reviewed directly against the specified source image slots. The correct visual alternatives are: Aster Station: Both lie left of the image center. Birch Span: Left of the large near-vertical tan parcel on the right.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Aster Station: Both lie left of the image center. Birch Span: Left of the large near-vertical tan parcel on the right.",
+            "B": "Aster Station: Both lie right of the image center. Birch Span: Left of the large near-vertical tan parcel on the right.",
+            "C": "Aster Station: Both lie left of the image center. Birch Span: Right of the large near-vertical tan parcel on the left.",
+            "D": "Aster Station: Both lie right of the image center. Birch Span: Right of the large near-vertical tan parcel on the left."
+          },
+          "correct_option": "A",
+          "ground_truth": "Aster Station: Both lie left of the image center. Birch Span: Left of the large near-vertical tan parcel on the right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Aster Station: Both lie left of the image center. Birch Span: Right of the large near-vertical tan parcel on the left.",
+            "B": "Aster Station: Both lie left of the image center. Birch Span: Left of the large near-vertical tan parcel on the right.",
+            "C": "Aster Station: Both lie right of the image center. Birch Span: Right of the large near-vertical tan parcel on the left.",
+            "D": "Aster Station: Both lie right of the image center. Birch Span: Left of the large near-vertical tan parcel on the right."
+          },
+          "correct_option": "B",
+          "ground_truth": "Aster Station: Both lie left of the image center. Birch Span: Left of the large near-vertical tan parcel on the right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Aster Station: Both lie right of the image center. Birch Span: Right of the large near-vertical tan parcel on the left.",
+            "B": "Aster Station: Both lie right of the image center. Birch Span: Left of the large near-vertical tan parcel on the right.",
+            "C": "Aster Station: Both lie left of the image center. Birch Span: Left of the large near-vertical tan parcel on the right.",
+            "D": "Aster Station: Both lie left of the image center. Birch Span: Right of the large near-vertical tan parcel on the left."
+          },
+          "correct_option": "C",
+          "ground_truth": "Aster Station: Both lie left of the image center. Birch Span: Left of the large near-vertical tan parcel on the right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Aster Station: Both lie right of the image center. Birch Span: Left of the large near-vertical tan parcel on the right.",
+            "B": "Aster Station: Both lie left of the image center. Birch Span: Right of the large near-vertical tan parcel on the left.",
+            "C": "Aster Station: Both lie right of the image center. Birch Span: Right of the large near-vertical tan parcel on the left.",
+            "D": "Aster Station: Both lie left of the image center. Birch Span: Left of the large near-vertical tan parcel on the right."
+          },
+          "correct_option": "D",
+          "ground_truth": "Aster Station: Both lie left of the image center. Birch Span: Left of the large near-vertical tan parcel on the right."
+        }
+      ],
+      "item_id": "AGR-A8A9F84CDD990E2E",
+      "open_question_original": "For Aster Station, locate the two long light roof-like units above the main mixed-tone cluster; for Birch Span, locate the broad dark-green oblique parcel. Describe which pair matches the two archived RGB views?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG_Q24",
+      "open_question": "Describe Aster Vista and Aster Patch. Give your answer as 2 parts, each beginning with its label: \"Aster Vista:\", \"Aster Patch:\". For \"Aster Vista:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form. For \"Aster Patch:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "Using the cited imagery, answer this: Which comparison is supported for Aster Vista and Aster Patch?",
+      "options": {
+        "A": "Aster Vista: A green parcel mosaic is crossed by a near-horizontal pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+        "B": "Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+        "C": "Aster Vista: A green parcel mosaic is crossed by a near-horizontal pale line that meets several side lines toward the lower middle. Aster Patch: A straight horizontal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+        "D": "Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight horizontal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half."
+      },
+      "correct_option": "B",
+      "ground_truth": "Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+      "clue_rounds": [
+        "AG_S29:R1",
+        "AG_S30:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_visual_association",
+      "memory_operation": "association",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "visible_spatial_evidence",
+        "separate_session_binding"
+      ],
+      "explanation": "Evidence: AG_S29:R1, AG_S30:R1. Supported observation: Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+            "B": "Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight horizontal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+            "C": "Aster Vista: A green parcel mosaic is crossed by a near-horizontal pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+            "D": "Aster Vista: A green parcel mosaic is crossed by a near-horizontal pale line that meets several side lines toward the lower middle. Aster Patch: A straight horizontal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half."
+          },
+          "correct_option": "A",
+          "ground_truth": "Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Aster Vista: A green parcel mosaic is crossed by a near-horizontal pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+            "B": "Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+            "C": "Aster Vista: A green parcel mosaic is crossed by a near-horizontal pale line that meets several side lines toward the lower middle. Aster Patch: A straight horizontal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+            "D": "Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight horizontal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half."
+          },
+          "correct_option": "B",
+          "ground_truth": "Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Aster Vista: A green parcel mosaic is crossed by a near-horizontal pale line that meets several side lines toward the lower middle. Aster Patch: A straight horizontal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+            "B": "Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight horizontal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+            "C": "Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+            "D": "Aster Vista: A green parcel mosaic is crossed by a near-horizontal pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half."
+          },
+          "correct_option": "C",
+          "ground_truth": "Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight horizontal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+            "B": "Aster Vista: A green parcel mosaic is crossed by a near-horizontal pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+            "C": "Aster Vista: A green parcel mosaic is crossed by a near-horizontal pale line that meets several side lines toward the lower middle. Aster Patch: A straight horizontal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
+            "D": "Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half."
+          },
+          "correct_option": "D",
+          "ground_truth": "Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half."
+        }
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S29:R1",
+          "image_index": 0,
+          "image_id": "AG_027:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "AG_S30:R1",
+          "image_index": 0,
+          "image_id": "AG_029:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "item_id": "AGR-474BF55EC2DBF6F9",
+      "open_question_original": "Using the cited imagery, answer this: Which comparison is supported for Aster Vista and Aster Patch?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG_Q26",
+      "open_question": "Describe Aster Line and Aster Frame. Give your answer as 2 parts, each beginning with its label: \"Aster Line:\", \"Aster Frame:\". For \"Aster Line:\", state where it lies in the frame. For \"Aster Frame:\", state where it lies in the frame and its tone or brightness relative to its surroundings.",
+      "mcq_question": "For archive filing, determine the supported reading: Which comparison is supported for Aster Line and Aster Frame?",
+      "options": {
+        "A": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Dark brown and black haze obscures much of the frame, leaving diffuse green patches visible below.",
+        "B": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the upper-left portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below.",
+        "C": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below.",
+        "D": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the upper-left portion. Aster Frame: Dark brown and black haze obscures much of the frame, leaving diffuse green patches visible below."
+      },
+      "correct_option": "C",
+      "ground_truth": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below.",
+      "clue_rounds": [
+        "AG_S33:R1",
+        "AG_S34:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_visual_association",
+      "memory_operation": "association",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "visible_spatial_evidence",
+        "separate_session_binding"
+      ],
+      "explanation": "Evidence: AG_S33:R1, AG_S34:R1. Supported observation: Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below.",
+            "B": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the upper-left portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below.",
+            "C": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the upper-left portion. Aster Frame: Dark brown and black haze obscures much of the frame, leaving diffuse green patches visible below.",
+            "D": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Dark brown and black haze obscures much of the frame, leaving diffuse green patches visible below."
+          },
+          "correct_option": "A",
+          "ground_truth": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the upper-left portion. Aster Frame: Dark brown and black haze obscures much of the frame, leaving diffuse green patches visible below.",
+            "B": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below.",
+            "C": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Dark brown and black haze obscures much of the frame, leaving diffuse green patches visible below.",
+            "D": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the upper-left portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below."
+          },
+          "correct_option": "B",
+          "ground_truth": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Dark brown and black haze obscures much of the frame, leaving diffuse green patches visible below.",
+            "B": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the upper-left portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below.",
+            "C": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below.",
+            "D": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the upper-left portion. Aster Frame: Dark brown and black haze obscures much of the frame, leaving diffuse green patches visible below."
+          },
+          "correct_option": "C",
+          "ground_truth": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the upper-left portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below.",
+            "B": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the upper-left portion. Aster Frame: Dark brown and black haze obscures much of the frame, leaving diffuse green patches visible below.",
+            "C": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Dark brown and black haze obscures much of the frame, leaving diffuse green patches visible below.",
+            "D": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below."
+          },
+          "correct_option": "D",
+          "ground_truth": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below."
+        }
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S33:R1",
+          "image_index": 0,
+          "image_id": "AG_032:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "AG_S34:R1",
+          "image_index": 0,
+          "image_id": "AG_033:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "item_id": "AGR-2A0EEE49BCFB183E",
+      "open_question_original": "For archive filing, determine the supported reading: Which comparison is supported for Aster Line and Aster Frame?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG_Q28",
+      "open_question": "Describe Aster Cluster and Aster Cove. Give your answer as 2 parts, each beginning with its label: \"Aster Cluster:\", \"Aster Cove:\". For \"Aster Cluster:\", state where it lies in the frame. For \"Aster Cove:\", state its shape or boundary form.",
+      "mcq_question": "Read the referenced view and select the supported option. Which comparison is supported for Aster Cluster and Aster Cove?",
+      "options": {
+        "A": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an concentric ring around a small pale central cluster.",
+        "B": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the top. Aster Cove: Long alternating green and tan parcels form an concentric ring around a small pale central cluster.",
+        "C": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the top. Aster Cove: Long alternating green and tan parcels form an irregular patchwork around a small pale central cluster.",
+        "D": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an irregular patchwork around a small pale central cluster."
+      },
+      "correct_option": "D",
+      "ground_truth": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an irregular patchwork around a small pale central cluster.",
+      "clue_rounds": [
+        "AG_S37:R1",
+        "AG_S38:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_visual_association",
+      "memory_operation": "association",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "visible_spatial_evidence",
+        "separate_session_binding"
+      ],
+      "explanation": "Evidence: AG_S37:R1, AG_S38:R1. Supported observation: Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an irregular patchwork around a small pale central cluster.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an irregular patchwork around a small pale central cluster.",
+            "B": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an concentric ring around a small pale central cluster.",
+            "C": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the top. Aster Cove: Long alternating green and tan parcels form an concentric ring around a small pale central cluster.",
+            "D": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the top. Aster Cove: Long alternating green and tan parcels form an irregular patchwork around a small pale central cluster."
+          },
+          "correct_option": "A",
+          "ground_truth": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an irregular patchwork around a small pale central cluster."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the top. Aster Cove: Long alternating green and tan parcels form an concentric ring around a small pale central cluster.",
+            "B": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an irregular patchwork around a small pale central cluster.",
+            "C": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the top. Aster Cove: Long alternating green and tan parcels form an irregular patchwork around a small pale central cluster.",
+            "D": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an concentric ring around a small pale central cluster."
+          },
+          "correct_option": "B",
+          "ground_truth": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an irregular patchwork around a small pale central cluster."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the top. Aster Cove: Long alternating green and tan parcels form an irregular patchwork around a small pale central cluster.",
+            "B": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an concentric ring around a small pale central cluster.",
+            "C": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an irregular patchwork around a small pale central cluster.",
+            "D": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the top. Aster Cove: Long alternating green and tan parcels form an concentric ring around a small pale central cluster."
+          },
+          "correct_option": "C",
+          "ground_truth": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an irregular patchwork around a small pale central cluster."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an concentric ring around a small pale central cluster.",
+            "B": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the top. Aster Cove: Long alternating green and tan parcels form an concentric ring around a small pale central cluster.",
+            "C": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the top. Aster Cove: Long alternating green and tan parcels form an irregular patchwork around a small pale central cluster.",
+            "D": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an irregular patchwork around a small pale central cluster."
+          },
+          "correct_option": "D",
+          "ground_truth": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an irregular patchwork around a small pale central cluster."
+        }
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S37:R1",
+          "image_index": 0,
+          "image_id": "AG_036:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "AG_S38:R1",
+          "image_index": 0,
+          "image_id": "AG_037:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "item_id": "AGR-2A7BF92CFDFF7DBE",
+      "open_question_original": "Read the referenced view and select the supported option. Which comparison is supported for Aster Cluster and Aster Cove?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG_Q1",
+      "open_question": "After the review of Aster Block, which junction layout and final sketch status are current?",
+      "mcq_question": "After the review of Aster Block, which junction layout and final sketch status are current?",
+      "options": {
+        "A": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the lower middle. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
+        "B": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the upper right. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+        "C": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the lower middle. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+        "D": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the upper right. Current review state: The revised sketch remains accepted; the earlier draft is superseded."
+      },
+      "correct_option": "A",
+      "ground_truth": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the lower middle. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
+      "clue_rounds": [
+        "AG_S1:R1",
+        "AG_S1:R2",
+        "AG_GRID_REVIEW_02:R1",
+        "AG_GRID_REVIEW_02:R2"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y3",
+      "reasoning_type": "interpretation_revision_with_conflict_resolution",
+      "memory_operation": "update_and_resolve",
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "image_required",
+        "independent_visual_components",
+        "cross_session_update"
+      ],
+      "explanation": "The specified image slot(s) support the selected visible attributes. The complete review sequence decides which interpretation is current; no physical change or new acquisition is asserted.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the lower middle. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
+            "B": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the upper right. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+            "C": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the lower middle. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+            "D": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the upper right. Current review state: The revised sketch remains accepted; the earlier draft is superseded."
+          },
+          "correct_option": "A",
+          "ground_truth": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the lower middle. Current review state: The revised sketch remains accepted; the earlier draft is superseded."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the lower middle. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+            "B": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the lower middle. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
+            "C": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the upper right. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
+            "D": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the upper right. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded."
+          },
+          "correct_option": "B",
+          "ground_truth": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the lower middle. Current review state: The revised sketch remains accepted; the earlier draft is superseded."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the upper right. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
+            "B": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the upper right. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+            "C": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the lower middle. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
+            "D": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the lower middle. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded."
+          },
+          "correct_option": "C",
+          "ground_truth": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the lower middle. Current review state: The revised sketch remains accepted; the earlier draft is superseded."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the upper right. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+            "B": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the lower middle. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+            "C": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the upper right. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
+            "D": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the lower middle. Current review state: The revised sketch remains accepted; the earlier draft is superseded."
+          },
+          "correct_option": "D",
+          "ground_truth": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the lower middle. Current review state: The revised sketch remains accepted; the earlier draft is superseded."
+        }
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S1:R1",
+          "image_index": 0,
+          "image_id": "AG_000:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "item_id": "AGR-4F6AB6573A3B2A21",
+      "question_family": "regional_layout",
+      "update_subtype": "interpretation_revision_with_conflict_resolution"
+    },
+    {
+      "question_id": "AG_Q10",
+      "open_question": "For Aster Terrace, which broad parcel-and-cover arrangement belongs with the final reviewed-sketch status?",
+      "mcq_question": "For Aster Terrace, which broad parcel-and-cover arrangement belongs with the final reviewed-sketch status?",
+      "options": {
+        "A": "Regional arrangement: Angular parcels and pale junctions occupy the lower part, while darker sinuous cover extends across the middle and upper part. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
+        "B": "Regional arrangement: Angular parcels and pale junctions occupy the upper part, while darker sinuous cover extends across the middle and lower part. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+        "C": "Regional arrangement: Angular parcels and pale junctions occupy the lower part, while darker sinuous cover extends across the middle and upper part. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+        "D": "Regional arrangement: Angular parcels and pale junctions occupy the upper part, while darker sinuous cover extends across the middle and lower part. Current review state: The revised sketch remains accepted; the earlier draft is superseded."
+      },
+      "correct_option": "B",
+      "ground_truth": "Regional arrangement: Angular parcels and pale junctions occupy the upper part, while darker sinuous cover extends across the middle and lower part. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+      "clue_rounds": [
+        "AG_S22:R1",
+        "AG_S22:R4",
+        "AG_S54:R1",
+        "AG_S54:R2",
+        "AG_S54:R3"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y3",
+      "reasoning_type": "interpretation_revision_with_conflict_resolution",
+      "memory_operation": "update_and_resolve",
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "image_required",
+        "independent_visual_components",
+        "cross_session_update"
+      ],
+      "explanation": "The specified image slot(s) support the selected visible attributes. The complete review sequence decides which interpretation is current; no physical change or new acquisition is asserted.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Regional arrangement: Angular parcels and pale junctions occupy the upper part, while darker sinuous cover extends across the middle and lower part. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+            "B": "Regional arrangement: Angular parcels and pale junctions occupy the upper part, while darker sinuous cover extends across the middle and lower part. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
+            "C": "Regional arrangement: Angular parcels and pale junctions occupy the lower part, while darker sinuous cover extends across the middle and upper part. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
+            "D": "Regional arrangement: Angular parcels and pale junctions occupy the lower part, while darker sinuous cover extends across the middle and upper part. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded."
+          },
+          "correct_option": "A",
+          "ground_truth": "Regional arrangement: Angular parcels and pale junctions occupy the upper part, while darker sinuous cover extends across the middle and lower part. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Regional arrangement: Angular parcels and pale junctions occupy the lower part, while darker sinuous cover extends across the middle and upper part. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
+            "B": "Regional arrangement: Angular parcels and pale junctions occupy the upper part, while darker sinuous cover extends across the middle and lower part. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+            "C": "Regional arrangement: Angular parcels and pale junctions occupy the lower part, while darker sinuous cover extends across the middle and upper part. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+            "D": "Regional arrangement: Angular parcels and pale junctions occupy the upper part, while darker sinuous cover extends across the middle and lower part. Current review state: The revised sketch remains accepted; the earlier draft is superseded."
+          },
+          "correct_option": "B",
+          "ground_truth": "Regional arrangement: Angular parcels and pale junctions occupy the upper part, while darker sinuous cover extends across the middle and lower part. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Regional arrangement: Angular parcels and pale junctions occupy the lower part, while darker sinuous cover extends across the middle and upper part. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+            "B": "Regional arrangement: Angular parcels and pale junctions occupy the upper part, while darker sinuous cover extends across the middle and lower part. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
+            "C": "Regional arrangement: Angular parcels and pale junctions occupy the upper part, while darker sinuous cover extends across the middle and lower part. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+            "D": "Regional arrangement: Angular parcels and pale junctions occupy the lower part, while darker sinuous cover extends across the middle and upper part. Current review state: The revised sketch remains accepted; the earlier draft is superseded."
+          },
+          "correct_option": "C",
+          "ground_truth": "Regional arrangement: Angular parcels and pale junctions occupy the upper part, while darker sinuous cover extends across the middle and lower part. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Regional arrangement: Angular parcels and pale junctions occupy the upper part, while darker sinuous cover extends across the middle and lower part. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
+            "B": "Regional arrangement: Angular parcels and pale junctions occupy the lower part, while darker sinuous cover extends across the middle and upper part. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
+            "C": "Regional arrangement: Angular parcels and pale junctions occupy the lower part, while darker sinuous cover extends across the middle and upper part. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded.",
+            "D": "Regional arrangement: Angular parcels and pale junctions occupy the upper part, while darker sinuous cover extends across the middle and lower part. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded."
+          },
+          "correct_option": "D",
+          "ground_truth": "Regional arrangement: Angular parcels and pale junctions occupy the upper part, while darker sinuous cover extends across the middle and lower part. Current review state: The revised sketch is provisional after clearance was withdrawn; the earlier draft stays superseded."
+        }
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S22:R1",
+          "image_index": 0,
+          "image_id": "AG_022:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "item_id": "AGR-7F34DFBBED800A63",
+      "question_family": "regional_layout",
+      "update_subtype": "interpretation_revision_with_conflict_resolution"
+    },
+    {
+      "question_id": "X1Y3_001",
+      "target_X": "X1",
+      "target_Y": "Y3",
+      "mcq_question": "After the recorded update to review slot SC_AGRICULTURE-REF-01, which pair describes its superseded reference and its current reference at whole-scene level?",
+      "open_question": "After the recorded update to review slot SC_AGRICULTURE-REF-01, describe its superseded reference and its current reference at whole-scene level. Give your answer as 2 parts, each beginning with its label: \"Superseded scene:\", \"Current scene:\". For \"Superseded scene:\", state where it lies in the frame, its texture and its shape or boundary form. For \"Current scene:\", state its relative size or extent.",
+      "options": {
+        "A": "Superseded scene: A regular green parcel mosaic with nearly equal square units throughout. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block.",
+        "B": "Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with many equal darker blocks.",
+        "C": "Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block.",
+        "D": "Superseded scene: A regular green parcel mosaic with nearly equal square units throughout. Current scene: An orange-tan open scene combines fine scattered dark marks with many equal darker blocks."
+      },
+      "correct_option": "C",
+      "ground_truth": "Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block.",
+      "clue_rounds": [
+        "SC_AGRICULTURE_S01:R1",
+        "SC_AGRICULTURE_S12:R1",
+        "SC_AGRICULTURE_S13:R1",
+        "AG_S1:R1",
+        "AG_S47:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S1:R1",
+          "image_index": 0,
+          "image_id": "AG_000:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "AG_S47:R1",
+          "image_index": 0,
+          "image_id": "AG_046:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "reasoning_type": "archive_reference_update",
+      "memory_operation": "update_and_resolve",
+      "difficulty": "hard",
+      "question_family": "whole_scene_appearance",
+      "difficulty_factors": [
+        "source_image_required",
+        "matched_visual_alternatives",
+        "independent_evidence_components"
+      ],
+      "explanation": "Reviewed directly against the specified source image slots. The retained review chain determines the current interpretation status; it does not represent a new acquisition. The correct visual alternatives are: Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block.",
+            "B": "Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with many equal darker blocks.",
+            "C": "Superseded scene: A regular green parcel mosaic with nearly equal square units throughout. Current scene: An orange-tan open scene combines fine scattered dark marks with many equal darker blocks.",
+            "D": "Superseded scene: A regular green parcel mosaic with nearly equal square units throughout. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block."
+          },
+          "correct_option": "A",
+          "ground_truth": "Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Superseded scene: A regular green parcel mosaic with nearly equal square units throughout. Current scene: An orange-tan open scene combines fine scattered dark marks with many equal darker blocks.",
+            "B": "Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block.",
+            "C": "Superseded scene: A regular green parcel mosaic with nearly equal square units throughout. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block.",
+            "D": "Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with many equal darker blocks."
+          },
+          "correct_option": "B",
+          "ground_truth": "Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Superseded scene: A regular green parcel mosaic with nearly equal square units throughout. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block.",
+            "B": "Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with many equal darker blocks.",
+            "C": "Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block.",
+            "D": "Superseded scene: A regular green parcel mosaic with nearly equal square units throughout. Current scene: An orange-tan open scene combines fine scattered dark marks with many equal darker blocks."
+          },
+          "correct_option": "C",
+          "ground_truth": "Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with many equal darker blocks.",
+            "B": "Superseded scene: A regular green parcel mosaic with nearly equal square units throughout. Current scene: An orange-tan open scene combines fine scattered dark marks with many equal darker blocks.",
+            "C": "Superseded scene: A regular green parcel mosaic with nearly equal square units throughout. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block.",
+            "D": "Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block."
+          },
+          "correct_option": "D",
+          "ground_truth": "Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block."
+        }
+      ],
+      "item_id": "AGR-E3DAC488023A6B7E",
+      "update_subtype": "reference_replacement",
+      "open_question_original": "After the recorded update to review slot SC_AGRICULTURE-REF-01, which pair describes its superseded reference and its current reference at whole-scene level?",
+      "open_question_rewrite": "rewrite"
+    }
+  ]
+}

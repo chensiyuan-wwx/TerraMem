@@ -1,0 +1,1736 @@
+{
+  "questions": [
+    {
+      "question_id": "FR2_X1_CUR_034",
+      "open_question": "In the archived RGB view of Dover Vale, describe the organization of the entire frame. Answer in one or two sentences, stating where it lies in the frame.",
+      "mcq_question": "Start from the archived evidence and decide: In the archived RGB view of Dover Vale, which description best matches the organization of the entire frame?",
+      "options": {
+        "A": "A large dark rounded area meets the right edge, a curved tan belt lies to its left, and a separate angular pale patch occupies the upper left.",
+        "B": "A large dark rounded area meets the left edge, a curved tan belt lies to its right, and a separate angular pale patch occupies the lower left.",
+        "C": "A large dark rounded area meets the lower edge, a curved tan belt lies above it, and a separate angular pale patch occupies the upper right.",
+        "D": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right."
+      },
+      "correct_option": "D",
+      "ground_truth": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right.",
+      "clue_rounds": [
+        "FR_S38:R1"
+      ],
+      "target_X": "X1",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "scene_configuration",
+      "evidence_slots": [
+        {
+          "round": "FR_S38:R1",
+          "image_index": 1,
+          "image_id": "FR_034:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "explanation": "Retrieve the spatial organization across the whole optical frame; the filing text does not give this arrangement.",
+      "temporal_interpretation_guard": "Session dates are discussion dates; no acquisition time or physical change is inferred.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "A large dark rounded area meets the right edge, a curved tan belt lies to its left, and a separate angular pale patch occupies the upper left.",
+            "B": "A large dark rounded area meets the left edge, a curved tan belt lies to its right, and a separate angular pale patch occupies the lower left.",
+            "C": "A large dark rounded area meets the lower edge, a curved tan belt lies above it, and a separate angular pale patch occupies the upper right.",
+            "D": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right."
+          },
+          "correct_option": "D",
+          "ground_truth": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "A large dark rounded area meets the left edge, a curved tan belt lies to its right, and a separate angular pale patch occupies the lower left.",
+            "B": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right.",
+            "C": "A large dark rounded area meets the right edge, a curved tan belt lies to its left, and a separate angular pale patch occupies the upper left.",
+            "D": "A large dark rounded area meets the lower edge, a curved tan belt lies above it, and a separate angular pale patch occupies the upper right."
+          },
+          "correct_option": "B",
+          "ground_truth": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right.",
+            "B": "A large dark rounded area meets the left edge, a curved tan belt lies to its right, and a separate angular pale patch occupies the lower left.",
+            "C": "A large dark rounded area meets the right edge, a curved tan belt lies to its left, and a separate angular pale patch occupies the upper left.",
+            "D": "A large dark rounded area meets the lower edge, a curved tan belt lies above it, and a separate angular pale patch occupies the upper right."
+          },
+          "correct_option": "A",
+          "ground_truth": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "A large dark rounded area meets the left edge, a curved tan belt lies to its right, and a separate angular pale patch occupies the lower left.",
+            "B": "A large dark rounded area meets the lower edge, a curved tan belt lies above it, and a separate angular pale patch occupies the upper right.",
+            "C": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right.",
+            "D": "A large dark rounded area meets the right edge, a curved tan belt lies to its left, and a separate angular pale patch occupies the upper left."
+          },
+          "correct_option": "C",
+          "ground_truth": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right."
+        }
+      ],
+      "item_id": "CUR-2FBB4A5E758C79E5",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "scene_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Start from the archived evidence and decide: In the archived RGB view of Dover Vale, which description best matches the organization of the entire frame?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FR2_DETAIL_Y1_RGB_035",
+      "item_id": "Y3-8F9A5B2CF588A768",
+      "open_question": "In Dover Grove RGB, describe the pale diagonal at the darker near-vertical division left of center.",
+      "mcq_question": "In Dover Grove RGB, which description matches the pale diagonal at the darker near-vertical division left of center?",
+      "options": {
+        "A": "The pale trace remains continuous through the meeting, with dark arms above and below.",
+        "B": "The pale trace turns along the dark division and does not continue diagonally beyond it.",
+        "C": "The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+        "D": "The pale trace forks into parallel branches around the dark division."
+      },
+      "correct_option": "A",
+      "ground_truth": "The pale trace remains continuous through the meeting, with dark arms above and below.",
+      "clue_rounds": [
+        "FR_S39:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "visual_detail",
+      "explanation": "Retrieve the specified visible evidence. Rendered tone is not a calibrated physical measurement.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S39:R1",
+          "image_index": 1,
+          "image_id": "FR_035:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "The pale trace forks into parallel branches around the dark division.",
+            "B": "The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+            "C": "The pale trace turns along the dark division and does not continue diagonally beyond it.",
+            "D": "The pale trace remains continuous through the meeting, with dark arms above and below."
+          },
+          "correct_option": "D",
+          "ground_truth": "The pale trace remains continuous through the meeting, with dark arms above and below."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "The pale trace forks into parallel branches around the dark division.",
+            "B": "The pale trace turns along the dark division and does not continue diagonally beyond it.",
+            "C": "The pale trace remains continuous through the meeting, with dark arms above and below.",
+            "D": "The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below."
+          },
+          "correct_option": "C",
+          "ground_truth": "The pale trace remains continuous through the meeting, with dark arms above and below."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "The pale trace turns along the dark division and does not continue diagonally beyond it.",
+            "B": "The pale trace remains continuous through the meeting, with dark arms above and below.",
+            "C": "The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+            "D": "The pale trace forks into parallel branches around the dark division."
+          },
+          "correct_option": "B",
+          "ground_truth": "The pale trace remains continuous through the meeting, with dark arms above and below."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "The pale trace remains continuous through the meeting, with dark arms above and below.",
+            "B": "The pale trace turns along the dark division and does not continue diagonally beyond it.",
+            "C": "The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+            "D": "The pale trace forks into parallel branches around the dark division."
+          },
+          "correct_option": "A",
+          "ground_truth": "The pale trace remains continuous through the meeting, with dark arms above and below."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "fine_detail_discrimination",
+        "single_session_evidence"
+      ]
+    },
+    {
+      "question_id": "FR2_LAYOUT_Y1_000",
+      "item_id": "Y3-92696088B4DE3909",
+      "open_question": "In the archived RGB view of Cedar Arc, where is the broad dark-brown compartment?",
+      "mcq_question": "For archive filing, determine the supported reading: In the archived RGB view of Cedar Arc, where is the broad dark-brown compartment?",
+      "options": {
+        "A": "Along the far left edge.",
+        "B": "Below the center.",
+        "C": "Above the center.",
+        "D": "Along the far right edge."
+      },
+      "correct_option": "B",
+      "ground_truth": "Below the center.",
+      "clue_rounds": [
+        "FR_S1:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "visual_layout",
+      "explanation": "Retrieve the specified visible evidence. Rendered tone is not a calibrated physical measurement.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S1:R1",
+          "image_index": 1,
+          "image_id": "FR_000:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Along the far left edge.",
+            "B": "Along the far right edge.",
+            "C": "Below the center.",
+            "D": "Above the center."
+          },
+          "correct_option": "C",
+          "ground_truth": "Below the center."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Along the far left edge.",
+            "B": "Below the center.",
+            "C": "Above the center.",
+            "D": "Along the far right edge."
+          },
+          "correct_option": "B",
+          "ground_truth": "Below the center."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Along the far right edge.",
+            "B": "Above the center.",
+            "C": "Along the far left edge.",
+            "D": "Below the center."
+          },
+          "correct_option": "D",
+          "ground_truth": "Below the center."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Below the center.",
+            "B": "Along the far left edge.",
+            "C": "Along the far right edge.",
+            "D": "Above the center."
+          },
+          "correct_option": "A",
+          "ground_truth": "Below the center."
+        }
+      ],
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence"
+      ],
+      "open_question_original": "For archive filing, determine the supported reading: In the archived RGB view of Cedar Arc, where is the broad dark-brown compartment?",
+      "open_question_rewrite": "preamble_only"
+    },
+    {
+      "question_id": "FR2_X1_EXP_037",
+      "open_question": "Recall the entire RGB frame of Dover Basin. Describe its scene-wide organization. Answer in one or two sentences, stating where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "What should the archive record here? Recall the entire RGB frame of Dover Basin. Which scene-wide organization best matches it?",
+      "options": {
+        "A": "Dark and light compartments form a dense repeated checkerboard across most of the frame.",
+        "B": "Lighter compartments form the broad background around a limited group of elongated dark textured patches.",
+        "C": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments.",
+        "D": "Dark and light compartments form broad concentric bands across most of the frame."
+      },
+      "correct_option": "C",
+      "ground_truth": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments.",
+      "clue_rounds": [
+        "FR_S41:R1"
+      ],
+      "target_X": "X1",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "scene_configuration",
+      "evidence_slots": [
+        {
+          "round": "FR_S41:R1",
+          "image_index": 1,
+          "image_id": "FR_037:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "explanation": "Retrieve the organization of the full scene, rather than a named domain or one local feature.",
+      "temporal_interpretation_guard": "Session dates are discussion dates; no claim is made about acquisition time or physical change.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Dark and light compartments form broad concentric bands across most of the frame.",
+            "B": "Dark and light compartments form a dense repeated checkerboard across most of the frame.",
+            "C": "Lighter compartments form the broad background around a limited group of elongated dark textured patches.",
+            "D": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments."
+          },
+          "correct_option": "D",
+          "ground_truth": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments.",
+            "B": "Lighter compartments form the broad background around a limited group of elongated dark textured patches.",
+            "C": "Dark and light compartments form broad concentric bands across most of the frame.",
+            "D": "Dark and light compartments form a dense repeated checkerboard across most of the frame."
+          },
+          "correct_option": "A",
+          "ground_truth": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Lighter compartments form the broad background around a limited group of elongated dark textured patches.",
+            "B": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments.",
+            "C": "Dark and light compartments form broad concentric bands across most of the frame.",
+            "D": "Dark and light compartments form a dense repeated checkerboard across most of the frame."
+          },
+          "correct_option": "B",
+          "ground_truth": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Dark and light compartments form a dense repeated checkerboard across most of the frame.",
+            "B": "Lighter compartments form the broad background around a limited group of elongated dark textured patches.",
+            "C": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments.",
+            "D": "Dark and light compartments form broad concentric bands across most of the frame."
+          },
+          "correct_option": "C",
+          "ground_truth": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments."
+        }
+      ],
+      "item_id": "EXP-064F43287999D468",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "scene_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "What should the archive record here? Recall the entire RGB frame of Dover Basin. Which scene-wide organization best matches it?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FR2_X1_EXP_043",
+      "open_question": "Recall the entire RGB frame of Dover View. Describe its scene-wide organization. Answer in one or two sentences, stating where it lies in the frame, its texture, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "Image-based decision for this item: Recall the entire RGB frame of Dover View. Which scene-wide organization best matches it?",
+      "options": {
+        "A": "Green cover forms small separated islands within angular openings extending across the interior.",
+        "B": "Green cover forms narrow parallel strips between angular openings throughout the frame.",
+        "C": "Green cover forms a peripheral belt surrounding one broad angular opening across the interior.",
+        "D": "Green cover forms a broad connected interior, with angular openings concentrated around its margins."
+      },
+      "correct_option": "D",
+      "ground_truth": "Green cover forms a broad connected interior, with angular openings concentrated around its margins.",
+      "clue_rounds": [
+        "FR_S48:R1"
+      ],
+      "target_X": "X1",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "scene_configuration",
+      "evidence_slots": [
+        {
+          "round": "FR_S48:R1",
+          "image_index": 1,
+          "image_id": "FR_043:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "explanation": "Retrieve the organization of the full scene, rather than a named domain or one local feature.",
+      "temporal_interpretation_guard": "Session dates are discussion dates; no claim is made about acquisition time or physical change.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Green cover forms small separated islands within angular openings extending across the interior.",
+            "B": "Green cover forms narrow parallel strips between angular openings throughout the frame.",
+            "C": "Green cover forms a peripheral belt surrounding one broad angular opening across the interior.",
+            "D": "Green cover forms a broad connected interior, with angular openings concentrated around its margins."
+          },
+          "correct_option": "D",
+          "ground_truth": "Green cover forms a broad connected interior, with angular openings concentrated around its margins."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Green cover forms a broad connected interior, with angular openings concentrated around its margins.",
+            "B": "Green cover forms narrow parallel strips between angular openings throughout the frame.",
+            "C": "Green cover forms a peripheral belt surrounding one broad angular opening across the interior.",
+            "D": "Green cover forms small separated islands within angular openings extending across the interior."
+          },
+          "correct_option": "A",
+          "ground_truth": "Green cover forms a broad connected interior, with angular openings concentrated around its margins."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Green cover forms small separated islands within angular openings extending across the interior.",
+            "B": "Green cover forms a peripheral belt surrounding one broad angular opening across the interior.",
+            "C": "Green cover forms a broad connected interior, with angular openings concentrated around its margins.",
+            "D": "Green cover forms narrow parallel strips between angular openings throughout the frame."
+          },
+          "correct_option": "C",
+          "ground_truth": "Green cover forms a broad connected interior, with angular openings concentrated around its margins."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Green cover forms small separated islands within angular openings extending across the interior.",
+            "B": "Green cover forms a broad connected interior, with angular openings concentrated around its margins.",
+            "C": "Green cover forms narrow parallel strips between angular openings throughout the frame.",
+            "D": "Green cover forms a peripheral belt surrounding one broad angular opening across the interior."
+          },
+          "correct_option": "B",
+          "ground_truth": "Green cover forms a broad connected interior, with angular openings concentrated around its margins."
+        }
+      ],
+      "item_id": "EXP-BEE1D77E917342B2",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "scene_level_evidence",
+        "single_session_evidence"
+      ],
+      "open_question_original": "Image-based decision for this item: Recall the entire RGB frame of Dover View. Which scene-wide organization best matches it?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FR2_X3Y2_SP_091",
+      "mcq_question": "Using the earlier SAR view archived in FR_S24:R1 and the separate RGB record of Cedar Shelf, which pair correctly recalls the scene-wide SAR texture and the long direction of the single dark-green wedge enclosed by tan parcels in the upper half in the color view?",
+      "open_question": "Using the earlier SAR view archived in FR_S24:R1 and the separate RGB record of Cedar Shelf, describe the scene-wide SAR texture and the long direction of the single dark-green wedge enclosed by tan parcels in the upper half in the color view. Give your answer as 2 parts, each beginning with its label: \"SAR scene:\", \"RGB instance:\". For \"SAR scene:\", state its texture and its relative size or extent. For \"RGB instance:\", state where it lies in the frame.",
+      "target_X": "X3",
+      "target_Y": "Y2",
+      "options": {
+        "A": "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from upper left toward lower right.",
+        "B": "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from lower left toward upper right.",
+        "C": "SAR scene: Large near-white saturated expanses dominate, leaving relatively dark mottling as narrow remnants; RGB instance: Its long direction runs from upper left toward lower right.",
+        "D": "SAR scene: Large near-white saturated expanses dominate, leaving relatively dark mottling as narrow remnants; RGB instance: Its long direction runs from lower left toward upper right."
+      },
+      "ground_truth": "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from upper left toward lower right.",
+      "correct_option": "A",
+      "clue_rounds": [
+        "FR_S24:R1",
+        "FR_S19:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "FR_S24:R1",
+          "image_index": 0,
+          "image_id": "FR_022:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "FR_S19:R1",
+          "image_index": 1,
+          "image_id": "FR_017:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_separate_source_memories",
+      "question_family": "bounded_instance_record",
+      "option_components": {
+        "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from upper left toward lower right.": [
+          "The overall frame is relatively dark and mottled, without large near-white saturated expanses.",
+          "Its long direction runs from upper left toward lower right."
+        ],
+        "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from lower left toward upper right.": [
+          "The overall frame is relatively dark and mottled, without large near-white saturated expanses.",
+          "Its long direction runs from lower left toward upper right."
+        ],
+        "SAR scene: Large near-white saturated expanses dominate, leaving relatively dark mottling as narrow remnants; RGB instance: Its long direction runs from upper left toward lower right.": [
+          "Large near-white saturated expanses dominate, leaving relatively dark mottling as narrow remnants.",
+          "Its long direction runs from upper left toward lower right."
+        ],
+        "SAR scene: Large near-white saturated expanses dominate, leaving relatively dark mottling as narrow remnants; RGB instance: Its long direction runs from lower left toward upper right.": [
+          "Large near-white saturated expanses dominate, leaving relatively dark mottling as narrow remnants.",
+          "Its long direction runs from lower left toward upper right."
+        ]
+      },
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Rendered tone does not establish material, land use, or a calibrated quantity.",
+      "explanation": "Inspect the SAR frame's overall texture and the bounded RGB instance in the separate source.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from lower left toward upper right.",
+            "B": "SAR scene: Large near-white saturated expanses dominate, leaving relatively dark mottling as narrow remnants; RGB instance: Its long direction runs from lower left toward upper right.",
+            "C": "SAR scene: Large near-white saturated expanses dominate, leaving relatively dark mottling as narrow remnants; RGB instance: Its long direction runs from upper left toward lower right.",
+            "D": "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from upper left toward lower right."
+          },
+          "correct_option": "D",
+          "ground_truth": "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from upper left toward lower right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "SAR scene: Large near-white saturated expanses dominate, leaving relatively dark mottling as narrow remnants; RGB instance: Its long direction runs from lower left toward upper right.",
+            "B": "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from upper left toward lower right.",
+            "C": "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from lower left toward upper right.",
+            "D": "SAR scene: Large near-white saturated expanses dominate, leaving relatively dark mottling as narrow remnants; RGB instance: Its long direction runs from upper left toward lower right."
+          },
+          "correct_option": "B",
+          "ground_truth": "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from upper left toward lower right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from lower left toward upper right.",
+            "B": "SAR scene: Large near-white saturated expanses dominate, leaving relatively dark mottling as narrow remnants; RGB instance: Its long direction runs from upper left toward lower right.",
+            "C": "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from upper left toward lower right.",
+            "D": "SAR scene: Large near-white saturated expanses dominate, leaving relatively dark mottling as narrow remnants; RGB instance: Its long direction runs from lower left toward upper right."
+          },
+          "correct_option": "C",
+          "ground_truth": "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from upper left toward lower right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from upper left toward lower right.",
+            "B": "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from lower left toward upper right.",
+            "C": "SAR scene: Large near-white saturated expanses dominate, leaving relatively dark mottling as narrow remnants; RGB instance: Its long direction runs from upper left toward lower right.",
+            "D": "SAR scene: Large near-white saturated expanses dominate, leaving relatively dark mottling as narrow remnants; RGB instance: Its long direction runs from lower left toward upper right."
+          },
+          "correct_option": "A",
+          "ground_truth": "SAR scene: The overall frame is relatively dark and mottled, without large near-white saturated expanses; RGB instance: Its long direction runs from upper left toward lower right."
+        }
+      ],
+      "item_id": "SP-1B1874C5F7608841",
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "instance_level_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Using the earlier SAR view archived in FR_S24:R1 and the separate RGB record of Cedar Shelf, which pair correctly recalls the scene-wide SAR texture and the long direction of the single dark-green wedge enclosed by tan parcels in the upper half in the color view?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FR2_DETAIL_Y2_001",
+      "item_id": "Y3-B1D7C70A5AAE7B30",
+      "open_question": "Recall the radar rim along the right side of the lower-left dark patch in Cedar Field VV and the regional optical arrangement in Cedar Anchor RGB. Describe both observations.",
+      "mcq_question": "Recall the radar rim along the right side of the lower-left dark patch in Cedar Field VV and the regional optical arrangement in Cedar Anchor RGB. Which pair matches both sources?",
+      "options": {
+        "A": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the lower right lies beside crossing pale lines within a green background.",
+        "B": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background.",
+        "C": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background.",
+        "D": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: A black elongated patch in the lower right lies beside crossing pale lines within a green background."
+      },
+      "correct_option": "B",
+      "ground_truth": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background.",
+      "clue_rounds": [
+        "FR_S10:R1",
+        "FR_S15:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "visual_detail",
+      "explanation": "Retrieve the specified visible evidence. Rendered tone is not a calibrated physical measurement.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S10:R1",
+          "image_index": 0,
+          "image_id": "FR_008:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "FR_S15:R1",
+          "image_index": 1,
+          "image_id": "FR_013:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background.",
+            "B": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background.",
+            "C": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the lower right lies beside crossing pale lines within a green background.",
+            "D": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: A black elongated patch in the lower right lies beside crossing pale lines within a green background."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: A black elongated patch in the lower right lies beside crossing pale lines within a green background.",
+            "B": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the lower right lies beside crossing pale lines within a green background.",
+            "C": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background.",
+            "D": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the lower right lies beside crossing pale lines within a green background.",
+            "B": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background.",
+            "C": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background.",
+            "D": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: A black elongated patch in the lower right lies beside crossing pale lines within a green background."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: A black elongated patch in the lower right lies beside crossing pale lines within a green background.",
+            "B": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the lower right lies beside crossing pale lines within a green background.",
+            "C": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background.",
+            "D": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background."
+        }
+      ],
+      "option_components": {
+        "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background.": [
+          "The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area.",
+          "A black elongated patch in the upper left lies beside crossing pale lines within a green background."
+        ],
+        "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: A black elongated patch in the lower right lies beside crossing pale lines within a green background.": [
+          "The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area.",
+          "A black elongated patch in the lower right lies beside crossing pale lines within a green background."
+        ],
+        "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: A black elongated patch in the upper left lies beside crossing pale lines within a green background.": [
+          "The conspicuous near-white streaks extend leftward from the rim into the dark patch.",
+          "A black elongated patch in the upper left lies beside crossing pale lines within a green background."
+        ],
+        "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: A black elongated patch in the lower right lies beside crossing pale lines within a green background.": [
+          "The conspicuous near-white streaks extend leftward from the rim into the dark patch.",
+          "A black elongated patch in the lower right lies beside crossing pale lines within a green background."
+        ]
+      },
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "FR2_X3Y2_SP_093",
+      "mcq_question": "Using the earlier SAR view archived in FR_S36:R1 and the separate RGB record of Dover Basin, which pair correctly recalls the scene-wide SAR texture and the two adjoining pale compartments near the center, one compact and one elongated in the color view?",
+      "open_question": "Using the earlier SAR view archived in FR_S36:R1 and the separate RGB record of Dover Basin, describe the scene-wide SAR texture and the two adjoining pale compartments near the center, one compact and one elongated in the color view. Give your answer as 2 parts, each beginning with its label: \"SAR scene:\", \"RGB instance:\". For \"SAR scene:\", state its tone or brightness relative to its surroundings and its shape or boundary form. For \"RGB instance:\", state where it lies in the frame.",
+      "target_X": "X3",
+      "target_Y": "Y2",
+      "options": {
+        "A": "SAR scene: Near-black areas occupy most of the frame despite a few gray granular areas and bright streaks; RGB instance: The elongated compartment lies below the compact compartment.",
+        "B": "SAR scene: Near-black areas occupy most of the frame despite a few gray granular areas and bright streaks; RGB instance: The elongated compartment lies above the compact compartment.",
+        "C": "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies below the compact compartment.",
+        "D": "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies above the compact compartment."
+      },
+      "ground_truth": "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies below the compact compartment.",
+      "correct_option": "C",
+      "clue_rounds": [
+        "FR_S36:R1",
+        "FR_S41:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "FR_S36:R1",
+          "image_index": 0,
+          "image_id": "FR_032:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "FR_S41:R1",
+          "image_index": 1,
+          "image_id": "FR_037:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_separate_source_memories",
+      "question_family": "bounded_instance_record",
+      "option_components": {
+        "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies below the compact compartment.": [
+          "Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks.",
+          "The elongated compartment lies below the compact compartment."
+        ],
+        "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies above the compact compartment.": [
+          "Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks.",
+          "The elongated compartment lies above the compact compartment."
+        ],
+        "SAR scene: Near-black areas occupy most of the frame despite a few gray granular areas and bright streaks; RGB instance: The elongated compartment lies below the compact compartment.": [
+          "Near-black areas occupy most of the frame despite a few gray granular areas and bright streaks.",
+          "The elongated compartment lies below the compact compartment."
+        ],
+        "SAR scene: Near-black areas occupy most of the frame despite a few gray granular areas and bright streaks; RGB instance: The elongated compartment lies above the compact compartment.": [
+          "Near-black areas occupy most of the frame despite a few gray granular areas and bright streaks.",
+          "The elongated compartment lies above the compact compartment."
+        ]
+      },
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Rendered tone does not establish material, land use, or a calibrated quantity.",
+      "explanation": "Inspect the SAR frame's overall texture and the bounded RGB instance in the separate source.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies below the compact compartment.",
+            "B": "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies above the compact compartment.",
+            "C": "SAR scene: Near-black areas occupy most of the frame despite a few gray granular areas and bright streaks; RGB instance: The elongated compartment lies above the compact compartment.",
+            "D": "SAR scene: Near-black areas occupy most of the frame despite a few gray granular areas and bright streaks; RGB instance: The elongated compartment lies below the compact compartment."
+          },
+          "correct_option": "A",
+          "ground_truth": "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies below the compact compartment."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "SAR scene: Near-black areas occupy most of the frame despite a few gray granular areas and bright streaks; RGB instance: The elongated compartment lies below the compact compartment.",
+            "B": "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies above the compact compartment.",
+            "C": "SAR scene: Near-black areas occupy most of the frame despite a few gray granular areas and bright streaks; RGB instance: The elongated compartment lies above the compact compartment.",
+            "D": "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies below the compact compartment."
+          },
+          "correct_option": "D",
+          "ground_truth": "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies below the compact compartment."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "SAR scene: Near-black areas occupy most of the frame despite a few gray granular areas and bright streaks; RGB instance: The elongated compartment lies below the compact compartment.",
+            "B": "SAR scene: Near-black areas occupy most of the frame despite a few gray granular areas and bright streaks; RGB instance: The elongated compartment lies above the compact compartment.",
+            "C": "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies below the compact compartment.",
+            "D": "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies above the compact compartment."
+          },
+          "correct_option": "C",
+          "ground_truth": "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies below the compact compartment."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "SAR scene: Near-black areas occupy most of the frame despite a few gray granular areas and bright streaks; RGB instance: The elongated compartment lies below the compact compartment.",
+            "B": "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies below the compact compartment.",
+            "C": "SAR scene: Near-black areas occupy most of the frame despite a few gray granular areas and bright streaks; RGB instance: The elongated compartment lies above the compact compartment.",
+            "D": "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies above the compact compartment."
+          },
+          "correct_option": "B",
+          "ground_truth": "SAR scene: Gray granular areas occupy most of the frame despite a conspicuous dark band and bright streaks; RGB instance: The elongated compartment lies below the compact compartment."
+        }
+      ],
+      "item_id": "SP-FC7D0B44947C16DA",
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "instance_level_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Using the earlier SAR view archived in FR_S36:R1 and the separate RGB record of Dover Basin, which pair correctly recalls the scene-wide SAR texture and the two adjoining pale compartments near the center, one compact and one elongated in the color view?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FR2_DETAIL_Y2_004",
+      "item_id": "Y3-2D2E383951030269",
+      "open_question": "Recall the bright area below center and slightly left of the midline in Cedar Line VV and the pale feature near the lower-left margin in Cedar Corner RGB. Describe both observations.",
+      "mcq_question": "Recall the bright area below center and slightly left of the midline in Cedar Line VV and the pale feature near the lower-left margin in Cedar Corner RGB. Which pair matches both sources?",
+      "options": {
+        "A": "First view: One continuous near-white slab fills the group without gray separations. Second view: A short oblique segment meets a steeper descending segment at a kink.",
+        "B": "First view: One continuous near-white slab fills the group without gray separations. Second view: A short oblique segment joins the descending segment through a closed loop.",
+        "C": "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment joins the descending segment through a closed loop.",
+        "D": "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment meets a steeper descending segment at a kink."
+      },
+      "correct_option": "D",
+      "ground_truth": "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment meets a steeper descending segment at a kink.",
+      "clue_rounds": [
+        "FR_S20:R1",
+        "FR_S14:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "visual_detail",
+      "explanation": "Retrieve the specified visible evidence. Rendered tone is not a calibrated physical measurement.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S20:R1",
+          "image_index": 0,
+          "image_id": "FR_018:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "FR_S14:R1",
+          "image_index": 1,
+          "image_id": "FR_012:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: One continuous near-white slab fills the group without gray separations. Second view: A short oblique segment meets a steeper descending segment at a kink.",
+            "B": "First view: One continuous near-white slab fills the group without gray separations. Second view: A short oblique segment joins the descending segment through a closed loop.",
+            "C": "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment joins the descending segment through a closed loop.",
+            "D": "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment meets a steeper descending segment at a kink."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment meets a steeper descending segment at a kink."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: One continuous near-white slab fills the group without gray separations. Second view: A short oblique segment meets a steeper descending segment at a kink.",
+            "B": "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment meets a steeper descending segment at a kink.",
+            "C": "First view: One continuous near-white slab fills the group without gray separations. Second view: A short oblique segment joins the descending segment through a closed loop.",
+            "D": "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment joins the descending segment through a closed loop."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment meets a steeper descending segment at a kink."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment meets a steeper descending segment at a kink.",
+            "B": "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment joins the descending segment through a closed loop.",
+            "C": "First view: One continuous near-white slab fills the group without gray separations. Second view: A short oblique segment joins the descending segment through a closed loop.",
+            "D": "First view: One continuous near-white slab fills the group without gray separations. Second view: A short oblique segment meets a steeper descending segment at a kink."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment meets a steeper descending segment at a kink."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment joins the descending segment through a closed loop.",
+            "B": "First view: One continuous near-white slab fills the group without gray separations. Second view: A short oblique segment joins the descending segment through a closed loop.",
+            "C": "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment meets a steeper descending segment at a kink.",
+            "D": "First view: One continuous near-white slab fills the group without gray separations. Second view: A short oblique segment meets a steeper descending segment at a kink."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment meets a steeper descending segment at a kink."
+        }
+      ],
+      "option_components": {
+        "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment meets a steeper descending segment at a kink.": [
+          "Separate near-white cores remain visible within the gray surroundings.",
+          "A short oblique segment meets a steeper descending segment at a kink."
+        ],
+        "First view: Separate near-white cores remain visible within the gray surroundings. Second view: A short oblique segment joins the descending segment through a closed loop.": [
+          "Separate near-white cores remain visible within the gray surroundings.",
+          "A short oblique segment joins the descending segment through a closed loop."
+        ],
+        "First view: One continuous near-white slab fills the group without gray separations. Second view: A short oblique segment meets a steeper descending segment at a kink.": [
+          "One continuous near-white slab fills the group without gray separations.",
+          "A short oblique segment meets a steeper descending segment at a kink."
+        ],
+        "First view: One continuous near-white slab fills the group without gray separations. Second view: A short oblique segment joins the descending segment through a closed loop.": [
+          "One continuous near-white slab fills the group without gray separations.",
+          "A short oblique segment joins the descending segment through a closed loop."
+        ]
+      },
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources"
+      ]
+    },
+    {
+      "question_id": "FR2_DETAIL_Y2_009",
+      "item_id": "Y3-9DC514CE4D6E23A0",
+      "open_question": "Recall the radar rim along the right side of the lower-left dark patch in Cedar Field VV and the pale diagonal at the darker near-vertical division left of center in Dover Grove RGB. Describe both observations.",
+      "mcq_question": "Recall the radar rim along the right side of the lower-left dark patch in Cedar Field VV and the pale diagonal at the darker near-vertical division left of center in Dover Grove RGB. Which pair matches both sources?",
+      "options": {
+        "A": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+        "B": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+        "C": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+        "D": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: The pale trace remains continuous through the meeting, with dark arms above and below."
+      },
+      "correct_option": "A",
+      "ground_truth": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+      "clue_rounds": [
+        "FR_S10:R1",
+        "FR_S39:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "visual_detail",
+      "explanation": "Retrieve the specified visible evidence. Rendered tone is not a calibrated physical measurement.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S10:R1",
+          "image_index": 0,
+          "image_id": "FR_008:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "FR_S39:R1",
+          "image_index": 1,
+          "image_id": "FR_035:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+            "B": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+            "C": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+            "D": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace remains continuous through the meeting, with dark arms above and below."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+            "B": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+            "C": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+            "D": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: The pale trace remains continuous through the meeting, with dark arms above and below."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace remains continuous through the meeting, with dark arms above and below."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+            "B": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+            "C": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+            "D": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace remains continuous through the meeting, with dark arms above and below."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+            "B": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+            "C": "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+            "D": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace remains continuous through the meeting, with dark arms above and below."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace remains continuous through the meeting, with dark arms above and below."
+        }
+      ],
+      "option_components": {
+        "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.": [
+          "The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area.",
+          "The pale trace remains continuous through the meeting, with dark arms above and below."
+        ],
+        "First view: The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.": [
+          "The conspicuous near-white streaks extend rightward from the rim into the adjacent gray area.",
+          "The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below."
+        ],
+        "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.": [
+          "The conspicuous near-white streaks extend leftward from the rim into the dark patch.",
+          "The pale trace remains continuous through the meeting, with dark arms above and below."
+        ],
+        "First view: The conspicuous near-white streaks extend leftward from the rim into the dark patch. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.": [
+          "The conspicuous near-white streaks extend leftward from the rim into the dark patch.",
+          "The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below."
+        ]
+      },
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "FR2_Q001",
+      "item_id": "Y3-5FB4E6984375787D",
+      "open_question": "Describe the first place's SAR view and the second place's optical view for Cedar Arc (FR_S1) and Cedar Haven (FR_S2). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state its tone or brightness relative to its surroundings. For \"Second view:\", state where it lies in the frame.",
+      "mcq_question": "Using the cited imagery, answer this: Which description combines the first place's SAR view and the second place's optical view for Cedar Arc (FR_S1) and Cedar Haven (FR_S2), in that order?",
+      "options": {
+        "A": "First view: The lower-central gray region is darker overall than the broad region toward the lower right. Second view: A pointed bright white patch lies above and right of center among brown-gray strips.",
+        "B": "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips.",
+        "C": "First view: The lower-central gray region is darker overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips.",
+        "D": "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies above and right of center among brown-gray strips."
+      },
+      "correct_option": "B",
+      "ground_truth": "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips.",
+      "clue_rounds": [
+        "FR_S1:R1",
+        "FR_S2:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "visual_layout",
+      "explanation": "Retrieve the specified visible evidence. Rendered tone is not a calibrated physical measurement.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S1:R1",
+          "image_index": 0,
+          "image_id": "FR_000:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "FR_S2:R1",
+          "image_index": 1,
+          "image_id": "FR_001:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: The lower-central gray region is darker overall than the broad region toward the lower right. Second view: A pointed bright white patch lies above and right of center among brown-gray strips.",
+            "B": "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips.",
+            "C": "First view: The lower-central gray region is darker overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips.",
+            "D": "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies above and right of center among brown-gray strips."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies above and right of center among brown-gray strips.",
+            "B": "First view: The lower-central gray region is darker overall than the broad region toward the lower right. Second view: A pointed bright white patch lies above and right of center among brown-gray strips.",
+            "C": "First view: The lower-central gray region is darker overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips.",
+            "D": "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies above and right of center among brown-gray strips.",
+            "B": "First view: The lower-central gray region is darker overall than the broad region toward the lower right. Second view: A pointed bright white patch lies above and right of center among brown-gray strips.",
+            "C": "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips.",
+            "D": "First view: The lower-central gray region is darker overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips.",
+            "B": "First view: The lower-central gray region is darker overall than the broad region toward the lower right. Second view: A pointed bright white patch lies above and right of center among brown-gray strips.",
+            "C": "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies above and right of center among brown-gray strips.",
+            "D": "First view: The lower-central gray region is darker overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips."
+        }
+      ],
+      "option_components": {
+        "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips.": [
+          "The lower-central gray region is lighter overall than the broad region toward the lower right.",
+          "A pointed bright white patch lies below and left of center among brown-gray strips."
+        ],
+        "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies above and right of center among brown-gray strips.": [
+          "The lower-central gray region is lighter overall than the broad region toward the lower right.",
+          "A pointed bright white patch lies above and right of center among brown-gray strips."
+        ],
+        "First view: The lower-central gray region is darker overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips.": [
+          "The lower-central gray region is darker overall than the broad region toward the lower right.",
+          "A pointed bright white patch lies below and left of center among brown-gray strips."
+        ],
+        "First view: The lower-central gray region is darker overall than the broad region toward the lower right. Second view: A pointed bright white patch lies above and right of center among brown-gray strips.": [
+          "The lower-central gray region is darker overall than the broad region toward the lower right.",
+          "A pointed bright white patch lies above and right of center among brown-gray strips."
+        ]
+      },
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Using the cited imagery, answer this: Which description combines the first place's SAR view and the second place's optical view for Cedar Arc (FR_S1) and Cedar Haven (FR_S2), in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FR2_Q003",
+      "item_id": "Y3-4B4FF7956C205211",
+      "open_question": "Retrieve the first place's SAR view and the second place's optical view for Cedar Crossing (FR_S5) and Cedar Marker (FR_S6). Describe them in the listed order. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame and its tone or brightness relative to its surroundings. For \"Second view:\", state where it lies in the frame.",
+      "mcq_question": "Using the cited imagery, answer this: Retrieve the first place's SAR view and the second place's optical view for Cedar Crossing (FR_S5) and Cedar Marker (FR_S6). Which paired description matches them in the listed order?",
+      "options": {
+        "A": "First view: The narrow near-vertical trace left of center is brighter than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the lower middle, among branching pale lines.",
+        "B": "First view: The narrow near-vertical trace left of center is brighter than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines.",
+        "C": "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines.",
+        "D": "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the lower middle, among branching pale lines."
+      },
+      "correct_option": "C",
+      "ground_truth": "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines.",
+      "clue_rounds": [
+        "FR_S5:R1",
+        "FR_S6:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "visual_layout",
+      "explanation": "Retrieve the specified visible evidence. Rendered tone is not a calibrated physical measurement.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S5:R1",
+          "image_index": 0,
+          "image_id": "FR_004:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "FR_S6:R1",
+          "image_index": 1,
+          "image_id": "FR_005:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: The narrow near-vertical trace left of center is brighter than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the lower middle, among branching pale lines.",
+            "B": "First view: The narrow near-vertical trace left of center is brighter than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines.",
+            "C": "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines.",
+            "D": "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the lower middle, among branching pale lines."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: The narrow near-vertical trace left of center is brighter than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the lower middle, among branching pale lines.",
+            "B": "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines.",
+            "C": "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the lower middle, among branching pale lines.",
+            "D": "First view: The narrow near-vertical trace left of center is brighter than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: The narrow near-vertical trace left of center is brighter than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines.",
+            "B": "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the lower middle, among branching pale lines.",
+            "C": "First view: The narrow near-vertical trace left of center is brighter than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the lower middle, among branching pale lines.",
+            "D": "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines.",
+            "B": "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the lower middle, among branching pale lines.",
+            "C": "First view: The narrow near-vertical trace left of center is brighter than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines.",
+            "D": "First view: The narrow near-vertical trace left of center is brighter than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the lower middle, among branching pale lines."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines."
+        }
+      ],
+      "option_components": {
+        "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines.": [
+          "The narrow near-vertical trace left of center is darker than its adjacent gray surroundings.",
+          "A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines."
+        ],
+        "First view: The narrow near-vertical trace left of center is darker than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the lower middle, among branching pale lines.": [
+          "The narrow near-vertical trace left of center is darker than its adjacent gray surroundings.",
+          "A narrow bending green feature traverses brown/dark terrain near the lower middle, among branching pale lines."
+        ],
+        "First view: The narrow near-vertical trace left of center is brighter than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines.": [
+          "The narrow near-vertical trace left of center is brighter than its adjacent gray surroundings.",
+          "A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines."
+        ],
+        "First view: The narrow near-vertical trace left of center is brighter than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the lower middle, among branching pale lines.": [
+          "The narrow near-vertical trace left of center is brighter than its adjacent gray surroundings.",
+          "A narrow bending green feature traverses brown/dark terrain near the lower middle, among branching pale lines."
+        ]
+      },
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Using the cited imagery, answer this: Retrieve the first place's SAR view and the second place's optical view for Cedar Crossing (FR_S5) and Cedar Marker (FR_S6). Which paired description matches them in the listed order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FR2_X1Y3_SP_027",
+      "mcq_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R1, which pair describes the overall composition of its primary RGB source and the primary SAR appearance for the Cedar Crossing cover reference note? Use the opening ledger and subsequent review to resolve the current sources.",
+      "open_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R1, describe the overall composition of its primary RGB source and the primary SAR appearance for the Cedar Crossing cover reference note. Use the opening ledger and subsequent review to resolve the current sources. Give your answer as 2 parts, each beginning with its label: \"Current RGB:\", \"Current SAR:\". For \"Current RGB:\", state its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent. For \"Current SAR:\", state its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
+      "target_X": "X1",
+      "target_Y": "Y3",
+      "options": {
+        "A": "Current RGB: Green and tan compartments produce a repeated angular mosaic over most of the frame; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+        "B": "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+        "C": "Current RGB: Green and tan compartments produce a repeated angular mosaic over most of the frame; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks.",
+        "D": "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks."
+      },
+      "ground_truth": "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks.",
+      "correct_option": "D",
+      "clue_rounds": [
+        "FOREST_REFERENCE_LEDGER:R1",
+        "FOREST_REFERENCE_IMAGES:R1",
+        "FOREST_REFERENCE_CORRECTION:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "FOREST_REFERENCE_IMAGES:R1",
+          "image_index": 0,
+          "image_id": "FR_004:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "FOREST_REFERENCE_LEDGER:R1",
+          "image_index": 0,
+          "image_id": "FR_000:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "reasoning_type": "state_update",
+      "memory_operation": "apply_relative_source_update_then_retrieve_visual_evidence",
+      "question_family": "whole_scene_record",
+      "option_components": {
+        "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks.": [
+          "A largely connected dark-green expanse contains sparse, isolated tan openings.",
+          "Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks."
+        ],
+        "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.": [
+          "A largely connected dark-green expanse contains sparse, isolated tan openings.",
+          "Dark granular texture covers nearly the entire frame, apart from a small very bright portion."
+        ],
+        "Current RGB: Green and tan compartments produce a repeated angular mosaic over most of the frame; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks.": [
+          "Green and tan compartments produce a repeated angular mosaic over most of the frame.",
+          "Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks."
+        ],
+        "Current RGB: Green and tan compartments produce a repeated angular mosaic over most of the frame; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.": [
+          "Green and tan compartments produce a repeated angular mosaic over most of the frame.",
+          "Dark granular texture covers nearly the entire frame, apart from a small very bright portion."
+        ]
+      },
+      "temporal_interpretation_guard": "Discussion dates record evidence arrival and filing review, not acquisition dates or physical change. The card compares explicitly separate archive locations.",
+      "explanation": "Recover the opening primary and comparison-only assignments for each modality, apply only the exchanges specified by the later review, and inspect the now-primary RGB and SAR sources. Alternative descriptions are real observations of the comparison-only candidates. The opening state gives a different answer; the later relative instruction without that state cannot identify the current sources.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Current RGB: Green and tan compartments produce a repeated angular mosaic over most of the frame; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+            "B": "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks.",
+            "C": "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+            "D": "Current RGB: Green and tan compartments produce a repeated angular mosaic over most of the frame; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks."
+          },
+          "correct_option": "B",
+          "ground_truth": "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks.",
+            "B": "Current RGB: Green and tan compartments produce a repeated angular mosaic over most of the frame; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+            "C": "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+            "D": "Current RGB: Green and tan compartments produce a repeated angular mosaic over most of the frame; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks."
+          },
+          "correct_option": "A",
+          "ground_truth": "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+            "B": "Current RGB: Green and tan compartments produce a repeated angular mosaic over most of the frame; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+            "C": "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks.",
+            "D": "Current RGB: Green and tan compartments produce a repeated angular mosaic over most of the frame; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks."
+          },
+          "correct_option": "C",
+          "ground_truth": "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Current RGB: Green and tan compartments produce a repeated angular mosaic over most of the frame; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+            "B": "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+            "C": "Current RGB: Green and tan compartments produce a repeated angular mosaic over most of the frame; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks.",
+            "D": "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks."
+          },
+          "correct_option": "D",
+          "ground_truth": "Current RGB: A largely connected dark-green expanse contains sparse, isolated tan openings; Current SAR: Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks."
+        }
+      ],
+      "item_id": "SP-D20A3A3D9BE43F34",
+      "update_subtype": "delayed_evidence_source_role_correction",
+      "supersedes_round": "FOREST_REFERENCE_LEDGER:R1",
+      "update_round": "FOREST_REFERENCE_CORRECTION:R1",
+      "current_status": "source_roles_corrected",
+      "source_state_update": {
+        "initial_primary": "Cedar Crossing",
+        "initial_comparison": "Dover Arc",
+        "current_primary": "Cedar Crossing",
+        "candidate_names": [
+          "Cedar Crossing",
+          "Dover Arc"
+        ],
+        "candidate_descriptions": [
+          "A largely connected dark-green expanse contains sparse, isolated tan openings.",
+          "Green and tan compartments produce a repeated angular mosaic over most of the frame."
+        ],
+        "candidate_image_indices": [
+          0,
+          1
+        ],
+        "candidate_image_ids": [
+          "FR_004:S2_001",
+          "FR_040:S2_001"
+        ],
+        "arrival_round": "FOREST_REFERENCE_IMAGES:R1",
+        "operation": "exchange_selected_source_roles",
+        "initial_index": 0,
+        "current_index": 0,
+        "exchange_modalities": [
+          "SAR"
+        ],
+        "sar_candidate_names": [
+          "Cedar Arc",
+          "Cedar Corner"
+        ],
+        "sar_candidate_descriptions": [
+          "Mid-gray mottling is pervasive, with darker compartments and sparse compact bright marks.",
+          "Dark granular texture covers nearly the entire frame, apart from a small very bright portion."
+        ],
+        "sar_candidate_image_ids": [
+          "FR_000:S1_001",
+          "FR_012:S1_001"
+        ],
+        "sar_candidate_image_indices": [
+          0,
+          1
+        ],
+        "sar_initial_index": 1,
+        "sar_current_index": 0
+      },
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "revision_or_conflict_resolution",
+        "scene_level_evidence",
+        "mixed_sensor_evidence",
+        "extended_evidence_chain",
+        "cross_session_binding",
+        "multiple_visual_sources"
+      ],
+      "open_question_original": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R1, which pair describes the overall composition of its primary RGB source and the primary SAR appearance for the Cedar Crossing cover reference note? Use the opening ledger and subsequent review to resolve the current sources.",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FR2_X1Y3_SP_029",
+      "mcq_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R3, which pair describes the overall composition of its primary RGB source and the primary SAR appearance for the Cedar Window tonal overview note? Use the opening ledger and subsequent review to resolve the current sources.",
+      "open_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R3, describe the overall composition of its primary RGB source and the primary SAR appearance for the Cedar Window tonal overview note. Use the opening ledger and subsequent review to resolve the current sources. Give your answer as 2 parts, each beginning with its label: \"Current RGB:\", \"Current SAR:\". For \"Current RGB:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture and its relative size or extent. For \"Current SAR:\", state its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
+      "target_X": "X1",
+      "target_Y": "Y3",
+      "options": {
+        "A": "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Elongated bright streaks are widespread within the gray texture.",
+        "B": "Current RGB: Muted brown and olive textures dominate, while vivid green occupies only a limited share of the scene; Current SAR: Elongated bright streaks are widespread within the gray texture.",
+        "C": "Current RGB: Muted brown and olive textures dominate, while vivid green occupies only a limited share of the scene; Current SAR: Gray texture occupies most of the frame, while very bright returns form a small scattered fraction.",
+        "D": "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Gray texture occupies most of the frame, while very bright returns form a small scattered fraction."
+      },
+      "ground_truth": "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Elongated bright streaks are widespread within the gray texture.",
+      "correct_option": "A",
+      "clue_rounds": [
+        "FOREST_REFERENCE_LEDGER:R3",
+        "FOREST_REFERENCE_IMAGES:R3",
+        "FOREST_REFERENCE_CORRECTION:R3"
+      ],
+      "evidence_slots": [
+        {
+          "round": "FOREST_REFERENCE_IMAGES:R3",
+          "image_index": 1,
+          "image_id": "FR_020:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "FOREST_REFERENCE_LEDGER:R3",
+          "image_index": 0,
+          "image_id": "FR_006:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "reasoning_type": "state_update",
+      "memory_operation": "apply_relative_source_update_then_retrieve_visual_evidence",
+      "question_family": "whole_scene_record",
+      "option_components": {
+        "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Elongated bright streaks are widespread within the gray texture.": [
+          "Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas.",
+          "Elongated bright streaks are widespread within the gray texture."
+        ],
+        "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Gray texture occupies most of the frame, while very bright returns form a small scattered fraction.": [
+          "Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas.",
+          "Gray texture occupies most of the frame, while very bright returns form a small scattered fraction."
+        ],
+        "Current RGB: Muted brown and olive textures dominate, while vivid green occupies only a limited share of the scene; Current SAR: Elongated bright streaks are widespread within the gray texture.": [
+          "Muted brown and olive textures dominate, while vivid green occupies only a limited share of the scene.",
+          "Elongated bright streaks are widespread within the gray texture."
+        ],
+        "Current RGB: Muted brown and olive textures dominate, while vivid green occupies only a limited share of the scene; Current SAR: Gray texture occupies most of the frame, while very bright returns form a small scattered fraction.": [
+          "Muted brown and olive textures dominate, while vivid green occupies only a limited share of the scene.",
+          "Gray texture occupies most of the frame, while very bright returns form a small scattered fraction."
+        ]
+      },
+      "temporal_interpretation_guard": "Discussion dates record evidence arrival and filing review, not acquisition dates or physical change. The card compares explicitly separate archive locations.",
+      "explanation": "Recover the opening primary and comparison-only assignments for each modality, apply only the exchanges specified by the later review, and inspect the now-primary RGB and SAR sources. Alternative descriptions are real observations of the comparison-only candidates. The opening state gives a different answer; the later relative instruction without that state cannot identify the current sources.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Elongated bright streaks are widespread within the gray texture.",
+            "B": "Current RGB: Muted brown and olive textures dominate, while vivid green occupies only a limited share of the scene; Current SAR: Elongated bright streaks are widespread within the gray texture.",
+            "C": "Current RGB: Muted brown and olive textures dominate, while vivid green occupies only a limited share of the scene; Current SAR: Gray texture occupies most of the frame, while very bright returns form a small scattered fraction.",
+            "D": "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Gray texture occupies most of the frame, while very bright returns form a small scattered fraction."
+          },
+          "correct_option": "A",
+          "ground_truth": "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Elongated bright streaks are widespread within the gray texture."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Current RGB: Muted brown and olive textures dominate, while vivid green occupies only a limited share of the scene; Current SAR: Elongated bright streaks are widespread within the gray texture.",
+            "B": "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Gray texture occupies most of the frame, while very bright returns form a small scattered fraction.",
+            "C": "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Elongated bright streaks are widespread within the gray texture.",
+            "D": "Current RGB: Muted brown and olive textures dominate, while vivid green occupies only a limited share of the scene; Current SAR: Gray texture occupies most of the frame, while very bright returns form a small scattered fraction."
+          },
+          "correct_option": "C",
+          "ground_truth": "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Elongated bright streaks are widespread within the gray texture."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Current RGB: Muted brown and olive textures dominate, while vivid green occupies only a limited share of the scene; Current SAR: Elongated bright streaks are widespread within the gray texture.",
+            "B": "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Elongated bright streaks are widespread within the gray texture.",
+            "C": "Current RGB: Muted brown and olive textures dominate, while vivid green occupies only a limited share of the scene; Current SAR: Gray texture occupies most of the frame, while very bright returns form a small scattered fraction.",
+            "D": "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Gray texture occupies most of the frame, while very bright returns form a small scattered fraction."
+          },
+          "correct_option": "B",
+          "ground_truth": "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Elongated bright streaks are widespread within the gray texture."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Current RGB: Muted brown and olive textures dominate, while vivid green occupies only a limited share of the scene; Current SAR: Gray texture occupies most of the frame, while very bright returns form a small scattered fraction.",
+            "B": "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Gray texture occupies most of the frame, while very bright returns form a small scattered fraction.",
+            "C": "Current RGB: Muted brown and olive textures dominate, while vivid green occupies only a limited share of the scene; Current SAR: Elongated bright streaks are widespread within the gray texture.",
+            "D": "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Elongated bright streaks are widespread within the gray texture."
+          },
+          "correct_option": "D",
+          "ground_truth": "Current RGB: Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas; Current SAR: Elongated bright streaks are widespread within the gray texture."
+        }
+      ],
+      "item_id": "SP-AFD4D8A524B16372",
+      "update_subtype": "delayed_evidence_source_role_correction",
+      "supersedes_round": "FOREST_REFERENCE_LEDGER:R3",
+      "update_round": "FOREST_REFERENCE_CORRECTION:R3",
+      "current_status": "source_roles_corrected",
+      "source_state_update": {
+        "initial_primary": "Cedar Marker",
+        "initial_comparison": "Cedar Window",
+        "current_primary": "Cedar Window",
+        "candidate_names": [
+          "Cedar Window",
+          "Cedar Marker"
+        ],
+        "candidate_descriptions": [
+          "Dark subdued green dominates the frame; brighter green and tan occupy smaller bounded areas.",
+          "Muted brown and olive textures dominate, while vivid green occupies only a limited share of the scene."
+        ],
+        "candidate_image_indices": [
+          1,
+          0
+        ],
+        "candidate_image_ids": [
+          "FR_020:S2_001",
+          "FR_005:S2_001"
+        ],
+        "arrival_round": "FOREST_REFERENCE_IMAGES:R3",
+        "operation": "exchange_selected_source_roles",
+        "initial_index": 1,
+        "current_index": 0,
+        "exchange_modalities": [
+          "Optical/RGB",
+          "SAR"
+        ],
+        "sar_candidate_names": [
+          "Cedar Station",
+          "Cedar Line"
+        ],
+        "sar_candidate_descriptions": [
+          "Elongated bright streaks are widespread within the gray texture.",
+          "Gray texture occupies most of the frame, while very bright returns form a small scattered fraction."
+        ],
+        "sar_candidate_image_ids": [
+          "FR_006:S1_001",
+          "FR_018:S1_001"
+        ],
+        "sar_candidate_image_indices": [
+          0,
+          1
+        ],
+        "sar_initial_index": 1,
+        "sar_current_index": 0
+      },
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "revision_or_conflict_resolution",
+        "scene_level_evidence",
+        "mixed_sensor_evidence",
+        "extended_evidence_chain",
+        "cross_session_binding",
+        "multiple_visual_sources"
+      ],
+      "open_question_original": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R3, which pair describes the overall composition of its primary RGB source and the primary SAR appearance for the Cedar Window tonal overview note? Use the opening ledger and subsequent review to resolve the current sources.",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FR2_X1Y3_SP_031",
+      "mcq_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R5, which pair describes the overall composition of its primary RGB source and the primary SAR appearance for the Dover Meadow surface mixture note? Use the opening ledger and subsequent review to resolve the current sources.",
+      "open_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R5, describe the overall composition of its primary RGB source and the primary SAR appearance for the Dover Meadow surface mixture note. Use the opening ledger and subsequent review to resolve the current sources. Give your answer as 2 parts, each beginning with its label: \"Current RGB:\", \"Current SAR:\". For \"Current RGB:\", state its tone or brightness relative to its surroundings, its texture and its relative size or extent. For \"Current SAR:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture and its relative size or extent.",
+      "target_X": "X1",
+      "target_Y": "Y3",
+      "options": {
+        "A": "Current RGB: Dark brown-green and near-black surfaces dominate together; pale surfaces occupy very little of the frame; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part.",
+        "B": "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part.",
+        "C": "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+        "D": "Current RGB: Dark brown-green and near-black surfaces dominate together; pale surfaces occupy very little of the frame; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion."
+      },
+      "ground_truth": "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part.",
+      "correct_option": "B",
+      "clue_rounds": [
+        "FOREST_REFERENCE_LEDGER:R5",
+        "FOREST_REFERENCE_IMAGES:R5",
+        "FOREST_REFERENCE_CORRECTION:R5"
+      ],
+      "evidence_slots": [
+        {
+          "round": "FOREST_REFERENCE_IMAGES:R5",
+          "image_index": 0,
+          "image_id": "FR_034:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "FOREST_REFERENCE_LEDGER:R5",
+          "image_index": 0,
+          "image_id": "FR_008:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "reasoning_type": "state_update",
+      "memory_operation": "apply_relative_source_update_then_retrieve_visual_evidence",
+      "question_family": "whole_scene_record",
+      "option_components": {
+        "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part.": [
+          "Large tan and pale surfaces recur throughout a mixed dark-green and brown scene.",
+          "Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part."
+        ],
+        "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.": [
+          "Large tan and pale surfaces recur throughout a mixed dark-green and brown scene.",
+          "Dark granular texture covers nearly the entire frame, apart from a small very bright portion."
+        ],
+        "Current RGB: Dark brown-green and near-black surfaces dominate together; pale surfaces occupy very little of the frame; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part.": [
+          "Dark brown-green and near-black surfaces dominate together; pale surfaces occupy very little of the frame.",
+          "Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part."
+        ],
+        "Current RGB: Dark brown-green and near-black surfaces dominate together; pale surfaces occupy very little of the frame; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.": [
+          "Dark brown-green and near-black surfaces dominate together; pale surfaces occupy very little of the frame.",
+          "Dark granular texture covers nearly the entire frame, apart from a small very bright portion."
+        ]
+      },
+      "temporal_interpretation_guard": "Discussion dates record evidence arrival and filing review, not acquisition dates or physical change. The card compares explicitly separate archive locations.",
+      "explanation": "Recover the opening primary and comparison-only assignments for each modality, apply only the exchanges specified by the later review, and inspect the now-primary RGB and SAR sources. Alternative descriptions are real observations of the comparison-only candidates. The opening state gives a different answer; the later relative instruction without that state cannot identify the current sources.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Current RGB: Dark brown-green and near-black surfaces dominate together; pale surfaces occupy very little of the frame; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part.",
+            "B": "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part.",
+            "C": "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+            "D": "Current RGB: Dark brown-green and near-black surfaces dominate together; pale surfaces occupy very little of the frame; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion."
+          },
+          "correct_option": "B",
+          "ground_truth": "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+            "B": "Current RGB: Dark brown-green and near-black surfaces dominate together; pale surfaces occupy very little of the frame; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part.",
+            "C": "Current RGB: Dark brown-green and near-black surfaces dominate together; pale surfaces occupy very little of the frame; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+            "D": "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part."
+          },
+          "correct_option": "D",
+          "ground_truth": "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part.",
+            "B": "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+            "C": "Current RGB: Dark brown-green and near-black surfaces dominate together; pale surfaces occupy very little of the frame; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+            "D": "Current RGB: Dark brown-green and near-black surfaces dominate together; pale surfaces occupy very little of the frame; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part."
+          },
+          "correct_option": "A",
+          "ground_truth": "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion.",
+            "B": "Current RGB: Dark brown-green and near-black surfaces dominate together; pale surfaces occupy very little of the frame; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part.",
+            "C": "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part.",
+            "D": "Current RGB: Dark brown-green and near-black surfaces dominate together; pale surfaces occupy very little of the frame; Current SAR: Dark granular texture covers nearly the entire frame, apart from a small very bright portion."
+          },
+          "correct_option": "C",
+          "ground_truth": "Current RGB: Large tan and pale surfaces recur throughout a mixed dark-green and brown scene; Current SAR: Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part."
+        }
+      ],
+      "item_id": "SP-A96FFBA9715DC848",
+      "update_subtype": "delayed_evidence_source_role_correction",
+      "supersedes_round": "FOREST_REFERENCE_LEDGER:R5",
+      "update_round": "FOREST_REFERENCE_CORRECTION:R5",
+      "current_status": "source_roles_corrected",
+      "source_state_update": {
+        "initial_primary": "Dover Meadow",
+        "initial_comparison": "Dover Vale",
+        "current_primary": "Dover Vale",
+        "candidate_names": [
+          "Dover Meadow",
+          "Dover Vale"
+        ],
+        "candidate_descriptions": [
+          "Dark brown-green and near-black surfaces dominate together; pale surfaces occupy very little of the frame.",
+          "Large tan and pale surfaces recur throughout a mixed dark-green and brown scene."
+        ],
+        "candidate_image_indices": [
+          1,
+          0
+        ],
+        "candidate_image_ids": [
+          "FR_039:S2_001",
+          "FR_034:S2_001"
+        ],
+        "arrival_round": "FOREST_REFERENCE_IMAGES:R5",
+        "operation": "exchange_selected_source_roles",
+        "initial_index": 0,
+        "current_index": 1,
+        "exchange_modalities": [
+          "Optical/RGB"
+        ],
+        "sar_candidate_names": [
+          "Cedar Field",
+          "Cedar Corner"
+        ],
+        "sar_candidate_descriptions": [
+          "Gray texture occupies most of the frame, with near-black texture forming a smaller substantial part.",
+          "Dark granular texture covers nearly the entire frame, apart from a small very bright portion."
+        ],
+        "sar_candidate_image_ids": [
+          "FR_008:S1_001",
+          "FR_012:S1_001"
+        ],
+        "sar_candidate_image_indices": [
+          0,
+          1
+        ],
+        "sar_initial_index": 0,
+        "sar_current_index": 0
+      },
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "revision_or_conflict_resolution",
+        "scene_level_evidence",
+        "mixed_sensor_evidence",
+        "extended_evidence_chain",
+        "cross_session_binding",
+        "multiple_visual_sources"
+      ],
+      "open_question_original": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R5, which pair describes the overall composition of its primary RGB source and the primary SAR appearance for the Dover Meadow surface mixture note? Use the opening ledger and subsequent review to resolve the current sources.",
+      "open_question_rewrite": "rewrite"
+    }
+  ]
+}

@@ -1,0 +1,966 @@
+{
+  "character_profile": {
+    "name": "Elena Marchetti",
+    "persona_summary": "An environmental remote-sensing analyst maintaining a reference archive of surface patterns, who returns to revise uncertain boundary sketches and interpretation notes. Uses SAR and optical renderings, distinguishing visible margins, obscured surfaces and sensor display limitations.",
+    "traits": [
+      "cautious about inferred connections",
+      "keeps practical filing notes",
+      "checks tentative outlines against original sources",
+      "does not confuse interpretation updates with physical change"
+    ],
+    "conversation_style": "Concise image-specific working questions, with filing context and explicit returns to earlier sketches."
+  },
+  "multi_session_dialogues": [
+    {
+      "session_id": "WC_S1",
+      "date": "2024-01-01",
+      "dialogues": [
+        {
+          "round": "WC_S1:R1",
+          "user": "I'm filing Grove Cove, but the radar rendering is very dark. Should my archive note stop short of tracing a boundary? I have supplied the SAR and optical views together.",
+          "assistant": "The dim speckled appearance at Grove Cove leaves little basis for a confident regional outline. Keep a visibility-limited reference rather than drawing an unsupported edge. The optical rendering of Grove Cove is also nearly black, so it cannot confirm the location of a proposed green-blue margin.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/000_S2A_MSIL2A_20180413T95032_43_49_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/000_S2A_MSIL2A_20180413T95032_43_49_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_000:S1_001",
+            "WC_000:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S3",
+      "date": "2024-01-05",
+      "dialogues": [
+        {
+          "round": "WC_S3:R1",
+          "user": "I only have SAR for Grove Plateau at this session. For filing, I pencilled in a small isolated dark patch lies below the main elongated dark area. as a tentative prediction; hydrological identity still needs checking. Keep the prediction open until RGB arrives.",
+          "assistant": "For Grove Plateau, the radar intensity pattern is an observation; the pending color-view placement is a prediction. File this SAR source and leave the optical draft unapproved.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/002_S2A_MSIL2A_20180527T093041_71_19_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_002:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S4",
+      "date": "2024-01-09",
+      "dialogues": [
+        {
+          "round": "WC_S4:R1",
+          "user": "The subtle lines at Harbor Block are hard to follow. I don't want to file them as a complete drainage network without checking. I have supplied the SAR and optical views together.",
+          "assistant": "Only weak linear variation can be distinguished in the radar of Harbor Block. Retain a cautious texture-and-line entry without connecting uncertain segments into a network. Bright optical coverage at Harbor Block obscures substantial ground detail, so apparent sensor differences should not be read as different physical extents.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/003_S2A_MSIL2A_20180205T100211_77_43_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/003_S2A_MSIL2A_20180205T100211_77_43_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_003:S1_001",
+            "WC_003:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S5",
+      "date": "2024-01-13",
+      "dialogues": [
+        {
+          "round": "WC_S5:R1",
+          "user": "I am hesitating over Harbor Sector: does this dark rendering really support a sharp two-zone filing? I have supplied the SAR and optical views together.",
+          "assistant": "The sparse dim returns at Harbor Sector do not establish a crisp division into two large regimes. File it as a low-visibility case and withhold a strong boundary claim. The blue-gray optical view of Harbor Sector does not expose a clear green-brown margin to match to a supposed radar division.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/004_S2A_MSIL2A_20170813T112121_7_90_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/004_S2A_MSIL2A_20170813T112121_7_90_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_004:S1_001",
+            "WC_004:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S6",
+      "date": "2024-01-17",
+      "dialogues": [
+        {
+          "round": "WC_S6:R1",
+          "user": "For Harbor Reach, I want the archive to acknowledge the grain without inventing a dominant edge. Is that useful enough? I have supplied the SAR and optical views together.",
+          "assistant": "The dark granular texture at Harbor Reach is a valid reference even without a clear regional boundary. Keep a low-contrast entry and leave extent measurements unset. The optical of Harbor Reach is similarly dark and diffuse; it does not supply a sharp edge missing from the radar description.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/005_S2B_MSIL2A_20180511T100029_25_63_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/005_S2B_MSIL2A_20180511T100029_25_63_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_005:S1_001",
+            "WC_005:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S8",
+      "date": "2024-01-21",
+      "dialogues": [
+        {
+          "round": "WC_S8:R1",
+          "user": "I only have SAR for Harbor Hollow at this session. For filing, I pencilled in elongated dark openings lie in the lower portion below denser green texture. as a tentative prediction; continuity of the dark traces still needs checking. Keep the prediction open until RGB arrives.",
+          "assistant": "For Harbor Hollow, similar radar tones do not certify the geometry that will appear in color. File this SAR source and leave the optical draft unapproved.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/007_S2A_MSIL2A_20170905T95032_6_19_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_007:S1_001"
+          ]
+        },
+        {
+          "user": "The RGB for Grove Plateau has now arrived, after the SAR-only visit in WC_S3. Please recheck the earlier optical prediction against this source before updating the archive.",
+          "assistant": "The new color evidence at Grove Plateau supersedes the earlier predicted placement. Use this source for the optical arrangement, retaining the radar record independently.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/002_S2A_MSIL2A_20180527T093041_71_19_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_002:S2_001"
+          ],
+          "round": "WC_S8:R2"
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S9",
+      "date": "2024-01-25",
+      "dialogues": [
+        {
+          "round": "WC_S9:R1",
+          "user": "I only have SAR for Harbor Ridge at this session. For filing, I pencilled in a pale trace runs down the left side beside the dark lower-right area. as a tentative prediction; the origin of contrasting regions still needs checking. Keep the prediction open until RGB arrives.",
+          "assistant": "For Harbor Ridge, there is no color trace to inspect yet, so retain the proposed position as an unchecked note. File this SAR source and leave the optical draft unapproved.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/008_S2A_MSIL2A_20170905T95032_18_5_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_008:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S10",
+      "date": "2024-01-29",
+      "dialogues": [
+        {
+          "round": "WC_S10:R1",
+          "user": "The Harbor Point radar seems more evenly dark than my earlier draft suggested. What is the conservative filing basis? I have supplied the SAR and optical views together.",
+          "assistant": "The scene at Harbor Point has weak broad variation within granular dark-gray texture. Keep that limited contrast on record without promoting it to a crisp polygon boundary. The nearly uniform dark optical rendering at Harbor Point offers no independently traceable large polygon boundary.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/009_S2B_MSIL2A_20170906T101019_35_2_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/009_S2B_MSIL2A_20170906T101019_35_2_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_009:S1_001",
+            "WC_009:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S50",
+      "date": "2024-01-29",
+      "dialogues": [
+        {
+          "round": "WC_S50:R1",
+          "user": "Returning to Grove Plateau, which limitation should stay with the source filing?",
+          "assistant": "For Grove Plateau, a shape record does not supply calibrated reflectance or backscatter."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S11",
+      "date": "2024-02-02",
+      "dialogues": [
+        {
+          "round": "WC_S11:R1",
+          "user": "While sorting Harbor Span, I keep returning to the faint linear variation. Can I save that as a descriptive reference? I have attached SAR and RGB for separate source records.",
+          "assistant": "At Harbor Span, visible linework can be sketched separately from its function. Preserve the display as the reference and avoid assigning drainage or transport roles from these traces. Keep the color rendering as its own appearance reference; cross-sensor pixel alignment is unverified.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/010_S2B_MSIL2A_20180525T094029_83_38_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/010_S2B_MSIL2A_20180525T094029_83_38_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_010:S1_001",
+            "WC_010:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S51",
+      "date": "2024-02-02",
+      "dialogues": [
+        {
+          "round": "WC_S51:R1",
+          "user": "Returning to Harbor Hollow, which limitation should stay with the source filing?",
+          "assistant": "For Harbor Hollow, physical surface identity remains unverified without independent evidence."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S13",
+      "date": "2024-02-06",
+      "dialogues": [
+        {
+          "round": "WC_S13:R1",
+          "user": "I'm trying to file Merrin Point, but the supplied SAR looks black. Can it support any boundary statement? I have supplied the SAR and optical views together.",
+          "assistant": "The supplied SAR at Merrin Point has a uniformly zero luminance channel, so no spatial return pattern can be read from it. Keep the asset with a rendering limitation; do not infer a ground boundary or treat alpha values as calibrated radar evidence. Only the dark-blue optical rendering at Merrin Point has usable visual texture here; the black SAR asset cannot provide a second surface interpretation.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/012_S2B_MSIL2A_20180127T102259_10_71_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/012_S2B_MSIL2A_20180127T102259_10_71_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_012:S1_001",
+            "WC_012:S2_001"
+          ]
+        },
+        {
+          "user": "The RGB for Harbor Hollow has now arrived, after the SAR-only visit in WC_S8. Please recheck the earlier optical prediction against this source before updating the archive.",
+          "assistant": "The new color evidence at Harbor Hollow supersedes the earlier predicted placement. Revise the optical sketch from the newly visible geometry, without inferring a ground change.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/007_S2A_MSIL2A_20170905T95032_6_19_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_007:S2_001"
+          ],
+          "round": "WC_S13:R2"
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S15",
+      "date": "2024-02-10",
+      "dialogues": [
+        {
+          "round": "WC_S15:R1",
+          "user": "For Merrin Parcel, the dark edge and fine trace seem distinct in scale. I want to preserve both without calling every line a channel. I have supplied the SAR and optical views together.",
+          "assistant": "The two scales at Merrin Parcel can be recorded as separate appearance features. File the broader edge contrast alongside the finer trace, keeping physical function unverified. The optical green ground and thin pale lines at Merrin Parcel supply a separate spatial view without confirming that each radar trace is a channel.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/014_S2B_MSIL2A_20170930T095019_38_73_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/014_S2B_MSIL2A_20170930T095019_38_73_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_014:S1_001",
+            "WC_014:S2_001"
+          ]
+        },
+        {
+          "user": "The RGB for Harbor Ridge has now arrived, after the SAR-only visit in WC_S9. Please recheck the earlier optical prediction against this source before updating the archive.",
+          "assistant": "The new color evidence at Harbor Ridge supersedes the earlier predicted placement. The source now controls the optical trace sketch; transport function remains unconfirmed.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/008_S2A_MSIL2A_20170905T95032_18_5_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_008:S2_001"
+          ],
+          "round": "WC_S15:R2"
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S52",
+      "date": "2024-02-10",
+      "dialogues": [
+        {
+          "round": "WC_S52:R1",
+          "user": "Returning to Harbor Point, which limitation should stay with the source filing?",
+          "assistant": "For Harbor Point, the display cannot supply an acquisition-time sequence."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S16",
+      "date": "2024-02-14",
+      "dialogues": [
+        {
+          "round": "WC_S16:R1",
+          "user": "I'm adding Merrin Corner for the curved dark margin. Would a careful outline be safer than a precise area estimate? I have supplied the SAR and optical views together.",
+          "assistant": "A descriptive margin is justified at Merrin Corner, whereas a precise area would depend on choices about ambiguous edge pixels. Retain the curvature and leave exact extent unmeasured. Bright optical coverage at Merrin Corner conceals part of the dark-green transition, making an exact paired area comparison unreliable.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/015_S2A_MSIL2A_20170905T095031_14_55_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/015_S2A_MSIL2A_20170905T095031_14_55_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_015:S1_001",
+            "WC_015:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S53",
+      "date": "2024-02-14",
+      "dialogues": [
+        {
+          "round": "WC_S53:R1",
+          "user": "Returning to Harbor Span, which limitation should stay with the source filing?",
+          "assistant": "For Harbor Span, no connectivity measurement was performed on the underlying raster."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S17",
+      "date": "2024-02-18",
+      "dialogues": [
+        {
+          "round": "WC_S17:R1",
+          "user": "The dim Harbor Trace rendering makes small tonal differences hard to trust. How should I file this without overstating detail? I have supplied the SAR and optical views together.",
+          "assistant": "Only weak contrast is recoverable from the radar display of Harbor Trace. Keep it as a limited-detail example and defer fine boundary or patch-count claims. Faint oblique optical streaking at Harbor Trace can be retained as display texture without assigning a water roughness or wind measurement.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/016_S2A_MSIL2A_20180529T115401_37_69_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/016_S2A_MSIL2A_20180529T115401_37_69_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_016:S1_001",
+            "WC_016:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S18",
+      "date": "2024-02-22",
+      "dialogues": [
+        {
+          "round": "WC_S18:R1",
+          "user": "I want to file the darker local feature at Harbor Basin without assuming it is open water. Is the contrast itself enough? I have supplied the SAR and optical views together.",
+          "assistant": "The local low-return form at Harbor Basin supplies a useful recognition cue. Record its relative appearance and avoid converting darkness alone into a water confirmation. The optical at Harbor Basin is very dark and lacks a confident land edge, so it cannot turn the local radar darkness into a verified water polygon.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/017_S2A_MSIL2A_20171002T112111_4_65_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/017_S2A_MSIL2A_20171002T112111_4_65_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_017:S1_001",
+            "WC_017:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S19",
+      "date": "2024-02-26",
+      "dialogues": [
+        {
+          "round": "WC_S19:R1",
+          "user": "For Harbor Crest, I see broad gray variation rather than a clean edge. The archive should not imply a measured habitat split. I have supplied the SAR and optical views together.",
+          "assistant": "The regional contrasts at Harbor Crest are real display features, but their ecological interpretation is unresolved. File their arrangement with the transition left descriptive. At Harbor Crest, white optical coverage fragments the visible surface; the radar does not restore the colors hidden beneath it.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/018_S2B_MSIL2A_20180204T94161_6_58_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/018_S2B_MSIL2A_20180204T94161_6_58_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_018:S1_001",
+            "WC_018:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S20",
+      "date": "2024-03-01",
+      "dialogues": [
+        {
+          "round": "WC_S20:R1",
+          "user": "I only have SAR for Harbor Meadow at this session. For filing, I pencilled in the largest green-brown group lies toward the lower right, with smaller isolated patches in the dark area to its left. as a tentative prediction; membership of the pale groups still needs checking. Keep the prediction open until RGB arrives.",
+          "assistant": "For Harbor Meadow, the grouping belongs to the radar record; its optical counterpart is still undelivered. File this SAR source and leave the optical draft unapproved.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/019_S2B_MSIL2A_20170814T100029_68_33_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_019:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S21",
+      "date": "2024-03-05",
+      "dialogues": [
+        {
+          "round": "WC_S21:R1",
+          "user": "I only have SAR for Iris Crossing at this session. For filing, I pencilled in thin pale horizontal elements pass across the lower part of the dark region beside the built-up-looking texture. as a tentative prediction; individual structure counts still needs checking. Keep the prediction open until RGB arrives.",
+          "assistant": "For Iris Crossing, record the clustered returns without approving the proposed pale optical linework. File this SAR source and leave the optical draft unapproved.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/020_S2A_MSIL2A_20180526T100031_36_78_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_020:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S54",
+      "date": "2024-03-05",
+      "dialogues": [
+        {
+          "round": "WC_S54:R1",
+          "user": "Returning to Harbor Meadow, which limitation should stay with the source filing?",
+          "assistant": "For Harbor Meadow, the appearance record does not establish individual object membership."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S22",
+      "date": "2024-03-09",
+      "dialogues": [
+        {
+          "round": "WC_S22:R1",
+          "user": "For Harbor Haven, I'm hesitating over a multi-zone label because the darker texture is quite subdued. I have supplied the SAR and optical views together.",
+          "assistant": "The display of Harbor Haven does not support sharply segmented large regions. File a weak-contrast texture reference rather than imposing a categorical partition. The dark optical view of Harbor Haven gives no basis for upgrading subdued radar variation to a set of sharply colored zones.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/021_S2B_MSIL2A_20170814T100029_85_82_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/021_S2B_MSIL2A_20170814T100029_85_82_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_021:S1_001",
+            "WC_021:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S23",
+      "date": "2024-03-13",
+      "dialogues": [
+        {
+          "round": "WC_S23:R1",
+          "user": "I am revisiting my first impression of Harbor Arc before filing it. Do the gray variations justify overlapping outlined areas? I have supplied the SAR and optical views together.",
+          "assistant": "The mottling at Harbor Arc is too weakly structured for a confident overlap diagram. Retain the continuous texture and leave distinct lobe boundaries unconfirmed. The optical of Harbor Arc is almost black, so no overlapping surface regions can be confidently delineated from that rendering.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/022_S2A_MSIL2A_20180413T95032_15_56_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/022_S2A_MSIL2A_20180413T95032_15_56_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_022:S1_001",
+            "WC_022:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S24",
+      "date": "2024-03-17",
+      "dialogues": [
+        {
+          "round": "WC_S24:R1",
+          "user": "I'm adding Iris Marker for the narrow dark edge feature. Should the archive keep its position without naming its origin? I have supplied the SAR and optical views together.",
+          "assistant": "Its contrast with the lighter ground at Iris Marker provides a visible spatial cue. File the edge feature and avoid assigning an erosional or constructed origin. White optical patches obscure part of Iris Marker; their boundaries are visibility limits, not an alternate measurement of the dark radar feature's extent.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/023_S2A_MSIL2A_20171101T094131_32_48_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/023_S2A_MSIL2A_20171101T094131_32_48_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_023:S1_001",
+            "WC_023:S2_001"
+          ]
+        },
+        {
+          "user": "The RGB for Harbor Meadow has now arrived, after the SAR-only visit in WC_S20. Please recheck the earlier optical prediction against this source before updating the archive.",
+          "assistant": "The new color evidence at Harbor Meadow supersedes the earlier predicted placement. The separate sensor records now support a source-based entry rather than an extrapolated color map.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/019_S2B_MSIL2A_20170814T100029_68_33_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_019:S2_001"
+          ],
+          "round": "WC_S24:R2"
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S25",
+      "date": "2024-03-21",
+      "dialogues": [
+        {
+          "round": "WC_S25:R1",
+          "user": "I'm filing Harbor View by the weak gray organization; what interpretation should I avoid? I have attached SAR and RGB for separate source records.",
+          "assistant": "At Harbor View, subtle variation is observable without justifying a categorical partition. Retain the source at its displayed scale rather than tracing surveyed parcel boundaries. Keep the color rendering as its own appearance reference; cross-sensor pixel alignment is unverified.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/024_S2B_MSIL2A_20170709T094029_66_70_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/024_S2B_MSIL2A_20170709T094029_66_70_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_024:S1_001",
+            "WC_024:S2_001"
+          ]
+        },
+        {
+          "user": "The RGB for Iris Crossing has now arrived, after the SAR-only visit in WC_S21. Please recheck the earlier optical prediction against this source before updating the archive.",
+          "assistant": "The new color evidence at Iris Crossing supersedes the earlier predicted placement. Save the visible linework as a color-view description without matching every radar peak to an object.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/020_S2A_MSIL2A_20180526T100031_36_78_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_020:S2_001"
+          ],
+          "round": "WC_S25:R2"
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S26",
+      "date": "2024-03-25",
+      "dialogues": [
+        {
+          "round": "WC_S26:R1",
+          "user": "The compact bright mark at Harbor Rise stands out, but I hesitate to call it a structure. What should the archive say? I have supplied the SAR and optical views together.",
+          "assistant": "The mark at Harbor Rise is a localized strong display return within less conspicuous texture. File it as a bright feature while withholding an object name and footprint. Extensive white optical coverage at Harbor Rise prevents using apparent bright regions as a reliable second estimate of water extent.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/025_S2A_MSIL2A_20180318T093031_57_38_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/025_S2A_MSIL2A_20180318T093031_57_38_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_025:S1_001",
+            "WC_025:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S27",
+      "date": "2024-03-29",
+      "dialogues": [
+        {
+          "round": "WC_S27:R1",
+          "user": "I only have SAR for Harbor Crossing at this session. For filing, I pencilled in diffuse bright patches overlap the lower-left side of a broad dark region between green margins. as a tentative prediction; exact margin placement still needs checking. Keep the prediction open until RGB arrives.",
+          "assistant": "For Harbor Crossing, a display contrast cannot decide the positions of bright color coverage in a missing view. File this SAR source and leave the optical draft unapproved.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/026_S2A_MSIL2A_20170905T095031_8_77_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_026:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S55",
+      "date": "2024-03-29",
+      "dialogues": [
+        {
+          "round": "WC_S55:R1",
+          "user": "Returning to Harbor Rise, which limitation should stay with the source filing?",
+          "assistant": "For Harbor Rise, a bright return alone does not provide a structure footprint."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S28",
+      "date": "2024-04-02",
+      "dialogues": [
+        {
+          "round": "WC_S28:R1",
+          "user": "For Merrin Shelf, I want the edge region and isolated patches kept distinct on the archive card. I have supplied the SAR and optical views together.",
+          "assistant": "The attached pale margin and separate brighter patches at Merrin Shelf have different visible relationships to the dark background. File those relationships without inferring that all patches share one origin. The optical of Merrin Shelf distinguishes a green-brown margin and isolated patches against a dark expanse, without establishing their origin or chronology.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/027_S2B_MSIL2A_20170924T093019_29_82_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/027_S2B_MSIL2A_20170924T093019_29_82_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_027:S1_001",
+            "WC_027:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S56",
+      "date": "2024-04-02",
+      "dialogues": [
+        {
+          "round": "WC_S56:R1",
+          "user": "Returning to Harbor Crossing, which limitation should stay with the source filing?",
+          "assistant": "For Harbor Crossing, the source has not been georeferenced as a surveyed boundary."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S29",
+      "date": "2024-04-06",
+      "dialogues": [
+        {
+          "round": "WC_S29:R1",
+          "user": "The weak bands at Harbor Station caught my eye while filing. Do they justify a traced shoreline? I have supplied the SAR and optical views together.",
+          "assistant": "The display at Harbor Station offers texture variation rather than a clearly delineated land edge. Keep a banded-texture reference without constructing a shoreline through the grain. Repeated fine optical stripes at Harbor Station do not create a visible land-edge outline where the frame contains only surface texture.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/028_S2A_MSIL2A_20170613T101031_43_41_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/028_S2A_MSIL2A_20170613T101031_43_41_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_028:S1_001",
+            "WC_028:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S30",
+      "date": "2024-04-10",
+      "dialogues": [
+        {
+          "round": "WC_S30:R1",
+          "user": "I want the Harbor Marker entry to preserve the subdued irregular variation without claiming more than the source shows. I have attached SAR and RGB for separate source records.",
+          "assistant": "The Harbor Marker display offers weak spatial cues without confirming isolated objects. Keep an appearance note and avoid promoting an uncalibrated contrast to a material label. Keep the color rendering as its own appearance reference; cross-sensor pixel alignment is unverified.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/029_S2B_MSIL2A_20170924T93020_89_6_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/029_S2B_MSIL2A_20170924T93020_89_6_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_029:S1_001",
+            "WC_029:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S31",
+      "date": "2024-04-14",
+      "dialogues": [
+        {
+          "round": "WC_S31:R1",
+          "user": "For Harbor Terrace, should I keep a modest texture entry instead of a sharp transition that I cannot follow? I have supplied the SAR and optical views together.",
+          "assistant": "Yes, the weakly varying gray display at Harbor Terrace supports a texture-based filing. Leave any precise regional split unapproved until it can be traced from stronger evidence. A largely uniform dark optical view at Harbor Terrace does not support a sharply placed green-blue transition.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/030_S2B_MSIL2A_20170906T101019_15_42_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/030_S2B_MSIL2A_20170906T101019_15_42_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_030:S1_001",
+            "WC_030:S2_001"
+          ]
+        },
+        {
+          "user": "The RGB for Harbor Crossing has now arrived, after the SAR-only visit in WC_S27. Please recheck the earlier optical prediction against this source before updating the archive.",
+          "assistant": "The new color evidence at Harbor Crossing supersedes the earlier predicted placement. Keep the observed color placement and its visibility limits separate from an exact boundary claim.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/026_S2A_MSIL2A_20170905T095031_8_77_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_026:S2_001"
+          ],
+          "round": "WC_S31:R2"
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S32",
+      "date": "2024-04-18",
+      "dialogues": [
+        {
+          "round": "WC_S32:R1",
+          "user": "I only have SAR for Harbor Field at this session. For filing, I pencilled in dense pale and reddish marks occupy the left portion beside a green strip along the right. as a tentative prediction; calibration of the return density still needs checking. Keep the prediction open until RGB arrives.",
+          "assistant": "For Harbor Field, radar returns and color marks need independent appearance records, even at the same named place. File this SAR source and leave the optical draft unapproved.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/031_S2A_MSIL2A_20170803T094031_32_22_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_031:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S34",
+      "date": "2024-04-22",
+      "dialogues": [
+        {
+          "round": "WC_S34:R1",
+          "user": "The Harbor Corridor radar lacks the dark central feature I expected. What should remain in the entry? I have supplied the SAR and optical views together.",
+          "assistant": "The displayed texture at Harbor Corridor is largely light gray with subtle elongated variations. Retain that source-based observation and avoid adding a central dark region from expectation. Fine pale optical curves at Harbor Corridor can be described separately from the subtle SAR texture rather than assuming every curve has a matching return.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/033_S2B_MSIL2A_20170709T094029_35_26_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/033_S2B_MSIL2A_20170709T094029_35_26_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_033:S1_001",
+            "WC_033:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S57",
+      "date": "2024-04-22",
+      "dialogues": [
+        {
+          "round": "WC_S57:R1",
+          "user": "Returning to Harbor Field, which limitation should stay with the source filing?",
+          "assistant": "For Harbor Field, regional contrast is not a calibrated density estimate."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S36",
+      "date": "2024-04-26",
+      "dialogues": [
+        {
+          "round": "WC_S36:R1",
+          "user": "I'm adding Harbor Landing, but I cannot confidently follow a continuous dark shoreline in the radar. Is a texture-only note acceptable? I have supplied the SAR and optical views together.",
+          "assistant": "The oblique tonal variation at Harbor Landing is usable even without a resolved shoreline. Keep a texture reference and leave a continuous boundary untraced. The tiny optical pale mark at Harbor Landing is a local observation; it does not supply a continuous shoreline for the radar filing.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/035_S2B_MSIL2A_20180511T100029_59_16_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/035_S2B_MSIL2A_20180511T100029_59_16_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_035:S1_001",
+            "WC_035:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S37",
+      "date": "2024-04-30",
+      "dialogues": [
+        {
+          "round": "WC_S37:R1",
+          "user": "For Harbor Corner, the small dark edge indentation seems more defensible than a broad central low-return area. I want to check my filing. I have supplied the SAR and optical views together.",
+          "assistant": "The radar at Harbor Corner is mainly gray, with a local edge contrast worth keeping. Archive that limited feature instead of assuming a large central dark region. Bright optical coverage at Harbor Corner prevents a complete ground interpretation, even though the radar itself has usable texture.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/036_S2A_MSIL2A_20171101T094131_67_23_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/036_S2A_MSIL2A_20171101T094131_67_23_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_036:S1_001",
+            "WC_036:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S39",
+      "date": "2024-05-04",
+      "dialogues": [
+        {
+          "round": "WC_S39:R1",
+          "user": "I only have SAR for Harbor Anchor at this session. For filing, I pencilled in a pale tan angular opening lies at the upper left beside green ground and the large dark area. as a tentative prediction; survey status of the tonal edge still needs checking. Keep the prediction open until RGB arrives.",
+          "assistant": "For Harbor Anchor, the tonal edge can be filed, but the position of the color opening must wait for its source. File this SAR source and leave the optical draft unapproved.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/038_S2B_MSIL2A_20180525T094029_40_88_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_038:S1_001"
+          ]
+        },
+        {
+          "user": "The RGB for Harbor Field has now arrived, after the SAR-only visit in WC_S32. Please recheck the earlier optical prediction against this source before updating the archive.",
+          "assistant": "The new color evidence at Harbor Field supersedes the earlier predicted placement. Replace the predicted arrangement with the color-source record, while leaving density uncalibrated.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/031_S2A_MSIL2A_20170803T094031_32_22_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_031:S2_001"
+          ],
+          "round": "WC_S39:R2"
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S40",
+      "date": "2024-05-08",
+      "dialogues": [
+        {
+          "round": "WC_S40:R1",
+          "user": "The Flint Bend radar has weak tonal variation. I hesitate to file it as two sharply separated regimes. I have supplied the SAR and optical views together.",
+          "assistant": "The rendered texture at Flint Bend does not justify a crisp two-region split. Keep a subdued-pattern entry and leave sharp boundary claims unresolved. The optical of Flint Bend is also largely dark and does not verify a crisp split between distinct green and blue surfaces.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/039_S2B_MSIL2A_20180511T100029_59_54_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/039_S2B_MSIL2A_20180511T100029_59_54_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_039:S1_001",
+            "WC_039:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S58",
+      "date": "2024-05-08",
+      "dialogues": [
+        {
+          "round": "WC_S58:R1",
+          "user": "Returning to Harbor Anchor, which limitation should stay with the source filing?",
+          "assistant": "For Harbor Anchor, the apparent margin has no legal boundary status."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S41",
+      "date": "2024-05-12",
+      "dialogues": [
+        {
+          "round": "WC_S41:R1",
+          "user": "I'm filing Harbor Patch, but the radar display is nearly black. Are there really enough visible lines to record a connected network? I have supplied the SAR and optical views together.",
+          "assistant": "The very dim marks at Harbor Patch do not establish reliable connecting geometry. Keep a visibility-limited reference without tracing a network from the scattered specks. Faint optical streaks at Harbor Patch are visible as texture, but neither rendering establishes the supposed connecting network.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/040_S2A_MSIL2A_20180529T115401_34_43_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/040_S2A_MSIL2A_20180529T115401_34_43_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_040:S1_001",
+            "WC_040:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S43",
+      "date": "2024-05-16",
+      "dialogues": [
+        {
+          "round": "WC_S43:R1",
+          "user": "I'm uncertain how strongly to interpret the curved dark band at Harbor Shelf; help me keep the filing defensible. I have attached SAR and RGB for separate source records.",
+          "assistant": "The Harbor Shelf shape belongs to this one source view; it does not establish rise or retreat. Archive the displayed region with acquisition history left unassigned. Keep the color rendering as its own appearance reference; cross-sensor pixel alignment is unverified.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/042_S2A_MSIL2A_20180413T95032_17_22_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/042_S2A_MSIL2A_20180413T95032_17_22_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_042:S1_001",
+            "WC_042:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S44",
+      "date": "2024-05-20",
+      "dialogues": [
+        {
+          "round": "WC_S44:R1",
+          "user": "I only have SAR for Harbor Line at this session. For filing, I pencilled in bright white coverage borders the large dark region chiefly on the left and at the lower-right edge. as a tentative prediction; the physical identity of the dark margin still needs checking. Keep the prediction open until RGB arrives.",
+          "assistant": "For Harbor Line, the intensity margin does not locate white optical coverage before that view arrives. File this SAR source and leave the optical draft unapproved.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/043_S2A_MSIL2A_20171101T94132_14_50_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_043:S1_001"
+          ]
+        },
+        {
+          "user": "The RGB for Harbor Anchor has now arrived, after the SAR-only visit in WC_S39. Please recheck the earlier optical prediction against this source before updating the archive.",
+          "assistant": "The new color evidence at Harbor Anchor supersedes the earlier predicted placement. Use the newly supplied view to locate the color opening without calling it a surveyed feature.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/038_S2B_MSIL2A_20180525T094029_40_88_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_038:S2_001"
+          ],
+          "round": "WC_S44:R2"
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S45",
+      "date": "2024-05-24",
+      "dialogues": [
+        {
+          "round": "WC_S45:R1",
+          "user": "For Harbor Frame, I'm struggling to identify the dramatic margin mentioned in my draft. Should I instead file the faint divisions? I have supplied the SAR and optical views together.",
+          "assistant": "The radar at Harbor Frame has weak internal organization rather than a dominant near-black boundary. Preserve those subtle divisions and avoid an exaggerated regional split. Optical green-brown angular areas at Harbor Frame add color organization without proving a strong black margin in the radar.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/044_S2B_MSIL2A_20180521T100029_60_69_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/044_S2B_MSIL2A_20180521T100029_60_69_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_044:S1_001",
+            "WC_044:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S46",
+      "date": "2024-05-28",
+      "dialogues": [
+        {
+          "round": "WC_S46:R1",
+          "user": "I'm filing Harbor Window as a mostly even dark-gray view with one local contrast. I don't want to over-segment it. I have supplied the SAR and optical views together.",
+          "assistant": "The local brightening at Harbor Window can be kept without partitioning the entire frame. Archive a mostly granular texture entry with that limited exception. The optical of Harbor Window is almost entirely white, so most of its ground appearance remains unavailable despite the SAR texture.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/045_S2A_MSIL2A_20180510T94032_0_17_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/045_S2A_MSIL2A_20180510T94032_0_17_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_045:S1_001",
+            "WC_045:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S59",
+      "date": "2024-05-28",
+      "dialogues": [
+        {
+          "round": "WC_S59:R1",
+          "user": "Returning to Harbor Line, which limitation should stay with the source filing?",
+          "assistant": "For Harbor Line, a local sketch cannot recover unavailable pixels."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S47",
+      "date": "2024-06-01",
+      "dialogues": [
+        {
+          "round": "WC_S47:R1",
+          "user": "For Harbor Stone, I want to keep the weak banding without turning it into sharply different surface classes. I have supplied the SAR and optical views together.",
+          "assistant": "The radar texture at Harbor Stone varies subtly across the view. Retain the banded appearance and leave categorical compartments out of the filing. The optical at Harbor Stone shows repeated dark texture bands rather than sharply different color compartments, limiting any claim of categorical sensor disagreement.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/046_S2B_MSIL2A_20170818T112109_66_82_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/046_S2B_MSIL2A_20170818T112109_66_82_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_046:S1_001",
+            "WC_046:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S49",
+      "date": "2024-06-05",
+      "dialogues": [
+        {
+          "round": "WC_S49:R1",
+          "user": "I'm adding Grove Point for the small dark feature and the larger edge contrast. Is it sensible to keep their geometry without naming them? I have supplied the SAR and optical views together.",
+          "assistant": "Those dark forms at Grove Point can serve as spatial references. File their relative placement while withholding a specific object or water-body identity. At Grove Point, white optical coverage interrupts the ground beside pale lines; the dark radar features should not automatically inherit those optical outlines.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/048_S2A_MSIL2A_20171101T094131_17_18_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/048_S2A_MSIL2A_20171101T094131_17_18_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_048:S1_001",
+            "WC_048:S2_001"
+          ]
+        },
+        {
+          "user": "The RGB for Harbor Line has now arrived, after the SAR-only visit in WC_S44. Please recheck the earlier optical prediction against this source before updating the archive.",
+          "assistant": "The new color evidence at Harbor Line supersedes the earlier predicted placement. Replace the speculative color-margin account, keeping covered ground unresolved.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/043_S2A_MSIL2A_20171101T94132_14_50_S2_RGB.png"
+          ],
+          "image_id": [
+            "WC_043:S2_001"
+          ],
+          "round": "WC_S49:R2"
+        }
+      ]
+    }
+  ]
+}

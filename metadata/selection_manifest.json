@@ -1,0 +1,3910 @@
+[
+  {
+    "qa_id": "agriculture__single__AG1_X1_CUR_002",
+    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "question_id": "AG1_X1_CUR_002",
+    "item_id": "CUR-9744A1863C714685",
+    "source_correct_option": "B",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/002_S2B_MSIL2A_20180525T94030_13_55_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__single__AG_Q12",
+    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "question_id": "AG_Q12",
+    "item_id": "AGR-9EC7E36059210A7C",
+    "source_correct_option": "C",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/011_S2A_MSIL2A_20171002T94032_86_79_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__single__AG_Q16",
+    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "question_id": "AG_Q16",
+    "item_id": "AGR-CE72AAA36C853CAA",
+    "source_correct_option": "A",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/013_S2B_MSIL2A_20180220T114339_16_44_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__single__AG_Q38",
+    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "question_id": "AG_Q38",
+    "item_id": "AGR-399E4E0CFC538125",
+    "source_correct_option": "D",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/derived/dialogues-one/agriculture/crops/AG_046_center_right_crop.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__single__AG1_X1_CUR_034",
+    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "question_id": "AG1_X1_CUR_034",
+    "item_id": "CUR-20B2C4F76097F65A",
+    "source_correct_option": "B",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/034_S2A_MSIL2A_20170701T093031_17_51_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__single__AG_Q19",
+    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "question_id": "AG_Q19",
+    "item_id": "AGR-B708660334CFF825",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/010_S2B_MSIL2A_20180515T112110_5_50_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Agriculture/s2/022_S2B_MSIL2A_20170927T094019_72_86_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__single__AG_Q20",
+    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "question_id": "AG_Q20",
+    "item_id": "AGR-327116915F80737C",
+    "source_correct_option": "B",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/012_S2B_MSIL2A_20170924T093019_37_34_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Agriculture/s2/023_S2A_MSIL2A_20170717T113321_26_85_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__single__AG_Q21",
+    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "question_id": "AG_Q21",
+    "item_id": "AGR-2D3BE072DB4A9205",
+    "source_correct_option": "A",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/019_S2B_MSIL2A_20170914T93030_9_43_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Agriculture/s2/028_S2B_MSIL2A_20171112T114339_20_83_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__single__AG_Q23",
+    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "question_id": "AG_Q23",
+    "item_id": "AGR-A8A9F84CDD990E2E",
+    "source_correct_option": "D",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/020_S2B_MSIL2A_20171219T095409_65_43_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Agriculture/s2/047_S2B_MSIL2A_20180421T100030_42_81_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__single__AG_Q24",
+    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "question_id": "AG_Q24",
+    "item_id": "AGR-474BF55EC2DBF6F9",
+    "source_correct_option": "A",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/027_S2A_MSIL2A_20170617T113321_16_3_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Agriculture/s2/029_S2B_MSIL2A_20170924T93021_22_50_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__single__AG_Q26",
+    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "question_id": "AG_Q26",
+    "item_id": "AGR-2A0EEE49BCFB183E",
+    "source_correct_option": "C",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/032_S2A_MSIL2A_20171221T112501_15_49_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Agriculture/s2/033_S2B_MSIL2A_20171015T104010_3_74_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__single__AG_Q28",
+    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "question_id": "AG_Q28",
+    "item_id": "AGR-2A7BF92CFDFF7DBE",
+    "source_correct_option": "B",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/036_S2A_MSIL2A_20180430T094031_90_46_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Agriculture/s2/037_S2B_MSIL2A_20180422T093029_3_85_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__single__AG_Q1",
+    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "question_id": "AG_Q1",
+    "item_id": "AGR-4F6AB6573A3B2A21",
+    "source_correct_option": "B",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/000_S2B_MSIL2A_20170906T101020_89_67_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__single__AG_Q10",
+    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "question_id": "AG_Q10",
+    "item_id": "AGR-7F34DFBBED800A63",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/022_S2B_MSIL2A_20170927T094019_72_86_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__single__X1Y3_001",
+    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "question_id": "X1Y3_001",
+    "item_id": "AGR-E3DAC488023A6B7E",
+    "source_correct_option": "D",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/000_S2B_MSIL2A_20170906T101020_89_67_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Agriculture/s2/046_S2A_MSIL2A_20170813T112121_52_85_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "flood__single__FM1_Y1_001",
+    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "question_id": "FM1_Y1_001",
+    "item_id": "FM1-1419D0664F8A2A0C",
+    "source_correct_option": "A",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/USA_181503_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__single__FM1_Y1_004",
+    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "question_id": "FM1_Y1_004",
+    "item_id": "FM1-374DC663426A3E67",
+    "source_correct_option": "D",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Bolivia_23014_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__single__FM1_Y1_009",
+    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "question_id": "FM1_Y1_009",
+    "item_id": "FM1-3AD576354A5AE0BD",
+    "source_correct_option": "A",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Paraguay_1076204_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__single__FM1_Y1_002",
+    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "question_id": "FM1_Y1_002",
+    "item_id": "FM1-F288F2F942BEB35C",
+    "source_correct_option": "B",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/USA_1049586_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__single__FM1_Y1_005",
+    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "question_id": "FM1_Y1_005",
+    "item_id": "FM1-28A5779137B33B54",
+    "source_correct_option": "D",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Bolivia_60373_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__single__FM1_Q001",
+    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "question_id": "FM1_Q001",
+    "item_id": "FM1-1DD35C3C805A0452",
+    "source_correct_option": "B",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Ghana_1033830_S1Hand.png",
+      "images/sen1flood/S1/Sri-Lanka_713926_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__single__FM1_Q002",
+    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "question_id": "FM1_Q002",
+    "item_id": "FM1-C1E225B7789AF057",
+    "source_correct_option": "D",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Spain_2523247_S1Hand.png",
+      "images/sen1flood/S1/Spain_7604243_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__single__FM1_Q003",
+    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "question_id": "FM1_Q003",
+    "item_id": "FM1-6DA46328007EFC53",
+    "source_correct_option": "A",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/India_103447_S1Hand.png",
+      "images/sen1flood/S1/India_828067_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__single__FM1_Q004",
+    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "question_id": "FM1_Q004",
+    "item_id": "FM1-7093114531CC6478",
+    "source_correct_option": "C",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/India_70352_S1Hand.png",
+      "images/sen1flood/S1/USA_1010394_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__single__FM1_Q007",
+    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "question_id": "FM1_Q007",
+    "item_id": "FM1-80C92E8489E9BC9D",
+    "source_correct_option": "B",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/India_166709_S1Hand.png",
+      "images/sen1flood/S1/India_698338_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__single__FM1_Q008",
+    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "question_id": "FM1_Q008",
+    "item_id": "FM1-CF3DD4E840DD9060",
+    "source_correct_option": "C",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/USA_181503_S1Hand.png",
+      "images/sen1flood/S1/USA_58086_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__single__FM1_Q011",
+    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "question_id": "FM1_Q011",
+    "item_id": "FM1-3500231B0F798DF5",
+    "source_correct_option": "B",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/India_772630_S1Hand.png",
+      "images/sen1flood/S1/Paraguay_1076204_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__single__FM1_Q013",
+    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "question_id": "FM1_Q013",
+    "item_id": "FM1-2CF937A54B08CD10",
+    "source_correct_option": "B",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Somalia_94102_S1Hand.png",
+      "images/sen1flood/S1/Somalia_970508_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__single__FM1_Q014",
+    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "question_id": "FM1_Q014",
+    "item_id": "FM1-D65DCB5EC04B51B4",
+    "source_correct_option": "A",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Paraguay_1029191_S1Hand.png",
+      "images/sen1flood/S1/USA_1049586_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__single__FM1_Q016",
+    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "question_id": "FM1_Q016",
+    "item_id": "FM1-6E6ABB0D023DE502",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/India_73419_S1Hand.png",
+      "images/sen1flood/S1/Ghana_7496_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "forest__single__FR1_X1_CUR_034",
+    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "question_id": "FR1_X1_CUR_034",
+    "item_id": "CUR-AFF0454CF47B580F",
+    "source_correct_option": "D",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/034_S2A_MSIL2A_20170704T112111_7_43_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__single__X1Y1_007",
+    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "question_id": "X1Y1_007",
+    "item_id": "FR-8DC651095C786EBD",
+    "source_correct_option": "A",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/038_S2A_MSIL2A_20180413T095031_87_61_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__single__FR1_Q027",
+    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "question_id": "FR1_Q027",
+    "item_id": "FR-831947893A458451",
+    "source_correct_option": "C",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/000_S2B_MSIL2A_20171015T104010_9_78_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__single__FR1_X1_EXP_037",
+    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "question_id": "FR1_X1_EXP_037",
+    "item_id": "EXP-AA8C77F5EDC218AC",
+    "source_correct_option": "C",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/037_S2A_MSIL2A_20180526T100031_61_40_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__single__FR1_X1_EXP_043",
+    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "question_id": "FR1_X1_EXP_043",
+    "item_id": "EXP-3AC6BE4367DA9233",
+    "source_correct_option": "B",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/043_S2A_MSIL2A_20180527T093041_26_22_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__single__FR1_DETAIL_Y2_005",
+    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "question_id": "FR1_DETAIL_Y2_005",
+    "item_id": "FR-A58B85205669A33B",
+    "source_correct_option": "D",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/014_S2B_MSIL2A_20170831T095029_23_28_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Forest/s2/038_S2A_MSIL2A_20180413T095031_87_61_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__single__FR1_DETAIL_Y2_010",
+    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "question_id": "FR1_DETAIL_Y2_010",
+    "item_id": "FR-A310E221B996862C",
+    "source_correct_option": "D",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/038_S2A_MSIL2A_20180413T095031_87_61_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Forest/s2/008_S2B_MSIL2A_20180525T94030_7_45_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__single__FR1_X3Y2_SP_060",
+    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "question_id": "FR1_X3Y2_SP_060",
+    "item_id": "SP-71A9823AB20CA6E9",
+    "source_correct_option": "C",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/037_S2A_MSIL2A_20180526T100031_61_40_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Forest/s2/040_S2A_MSIL2A_20170816T095031_79_62_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__single__FR1_DETAIL_Y2_001",
+    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "question_id": "FR1_DETAIL_Y2_001",
+    "item_id": "FR-D572A88C68ACAFA1",
+    "source_correct_option": "A",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/003_S2B_MSIL2A_20170930T095019_37_12_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Forest/s2/020_S2A_MSIL2A_20170905T095031_71_29_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__single__FR1_DETAIL_Y2_002",
+    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "question_id": "FR1_DETAIL_Y2_002",
+    "item_id": "FR-971D1EC0A505F411",
+    "source_correct_option": "A",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/004_S2A_MSIL2A_20180507T093041_15_2_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Forest/s2/023_S2B_MSIL2A_20180525T94031_18_55_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__single__FR1_DETAIL_Y2_003",
+    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "question_id": "FR1_DETAIL_Y2_003",
+    "item_id": "FR-6491C6B37C9BDD06",
+    "source_correct_option": "B",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/008_S2B_MSIL2A_20180525T94030_7_45_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Forest/s2/032_S2B_MSIL2A_20170808T094029_9_59_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__single__FR1_DETAIL_Y2_004",
+    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "question_id": "FR1_DETAIL_Y2_004",
+    "item_id": "FR-576CB5ACEFED9E75",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/012_S2B_MSIL2A_20170914T093029_70_59_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Forest/s2/035_S2B_MSIL2A_20180522T093029_19_74_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__single__FR1_Y3_ADD_001",
+    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "question_id": "FR1_Y3_ADD_001",
+    "item_id": "FR-A2C25065D591E8D8",
+    "source_correct_option": "B",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/012_S2B_MSIL2A_20170914T093029_70_59_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__single__FR1_Y3_ADD_007",
+    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "question_id": "FR1_Y3_ADD_007",
+    "item_id": "FR-8CD9C966DB9A471A",
+    "source_correct_option": "D",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/032_S2B_MSIL2A_20170808T094029_9_59_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__single__FR1_Y3_ADD_008",
+    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "question_id": "FR1_Y3_ADD_008",
+    "item_id": "FR-B7287A413479E96C",
+    "source_correct_option": "B",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/042_S2B_MSIL2A_20180204T94160_59_9_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__single__GL1_X1_CUR_003",
+    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "question_id": "GL1_X1_CUR_003",
+    "item_id": "CUR-F04CA4268D089C2B",
+    "source_correct_option": "C",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/003_S2A_MSIL2A_20170818T103021_68_79_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__single__GL1_X1_EXP_021",
+    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "question_id": "GL1_X1_EXP_021",
+    "item_id": "EXP-52E6531714EDD9F9",
+    "source_correct_option": "C",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/021_S2A_MSIL2A_20180506T100031_4_85_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__single__GL1_X1_EXP_030",
+    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "question_id": "GL1_X1_EXP_030",
+    "item_id": "EXP-91CBEED942FF73C4",
+    "source_correct_option": "A",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/030_S2A_MSIL2A_20170818T103021_66_89_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__single__GL1_R017",
+    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "question_id": "GL1_R017",
+    "item_id": "GL-5707FE165350C8BE",
+    "source_correct_option": "A",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/002_S2A_MSIL2A_20170818T103021_22_89_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/021_S2A_MSIL2A_20180506T100031_4_85_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__single__GL1_R019",
+    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "question_id": "GL1_R019",
+    "item_id": "GL-07FC44AEE4DCB0AC",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/010_S2B_MSIL2A_20180220T114339_75_88_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/025_S2B_MSIL2A_20180421T100029_2_30_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__single__GL1_R021",
+    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "question_id": "GL1_R021",
+    "item_id": "GL-B893512182F540AC",
+    "source_correct_option": "D",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/015_S2A_MSIL2A_20180529T115401_52_69_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/033_S2A_MSIL2A_20180506T100031_16_84_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__single__GL1_R022",
+    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "question_id": "GL1_R022",
+    "item_id": "GL-5F6E4345311D1A3A",
+    "source_correct_option": "C",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/021_S2A_MSIL2A_20180506T100031_4_85_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/034_S2B_MSIL2A_20180502T093039_45_12_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__single__GL1_R024",
+    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "question_id": "GL1_R024",
+    "item_id": "GL-F97DFF6C2430E7E7",
+    "source_correct_option": "A",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/025_S2B_MSIL2A_20180421T100029_2_30_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/039_S2B_MSIL2A_20180421T100029_48_8_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__single__GL1_R026",
+    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "question_id": "GL1_R026",
+    "item_id": "GL-603D1C619A8F7F22",
+    "source_correct_option": "A",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/033_S2A_MSIL2A_20180506T100031_16_84_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/041_S2B_MSIL2A_20180421T100029_3_6_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__single__GL1_R027",
+    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "question_id": "GL1_R027",
+    "item_id": "GL-3DC62EBE788B2503",
+    "source_correct_option": "D",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/034_S2B_MSIL2A_20180502T093039_45_12_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/045_S2A_MSIL2A_20171208T093351_31_80_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__single__GL1_R060",
+    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "question_id": "GL1_R060",
+    "item_id": "GL-26832BCAE426085B",
+    "source_correct_option": "C",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/028_S2B_MSIL2A_20180515T112110_13_18_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__single__GL1_R049",
+    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "question_id": "GL1_R049",
+    "item_id": "GL-3167702AF74F9B1C",
+    "source_correct_option": "C",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/002_S2A_MSIL2A_20170818T103021_22_89_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__single__GL1_R050",
+    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "question_id": "GL1_R050",
+    "item_id": "GL-96E6CD683FBFA121",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/004_S2A_MSIL2A_20170613T101031_85_89_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__single__GL1_R028",
+    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "question_id": "GL1_R028",
+    "item_id": "GL-2DC976FAE71E2A7E",
+    "source_correct_option": "A",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/035_S2A_MSIL2A_20180413T095031_4_50_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/002_S2A_MSIL2A_20170818T103021_22_89_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__single__GL1_R029",
+    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "question_id": "GL1_R029",
+    "item_id": "GL-4E05AD3C52326FDA",
+    "source_correct_option": "B",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/039_S2B_MSIL2A_20180421T100029_48_8_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/004_S2A_MSIL2A_20170613T101031_85_89_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__single__SH1_X1_CUR_020",
+    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "question_id": "SH1_X1_CUR_020",
+    "item_id": "CUR-9168565E39CF80E6",
+    "source_correct_option": "B",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/020_S2B_MSIL2A_20170818T112109_44_49_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__single__SH1_X1_EXP_030",
+    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "question_id": "SH1_X1_EXP_030",
+    "item_id": "EXP-87FA3361C518BC21",
+    "source_correct_option": "A",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/030_S2A_MSIL2A_20180225T114351_46_53_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__single__SH1_X3_EXP_028",
+    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "question_id": "SH1_X3_EXP_028",
+    "item_id": "EXP-F09EEF488DB91076",
+    "source_correct_option": "D",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/028_S2A_MSIL2A_20170617T113321_56_15_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__single__SH1_X3_EXP_030",
+    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "question_id": "SH1_X3_EXP_030",
+    "item_id": "EXP-129D9DAF90384183",
+    "source_correct_option": "C",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/030_S2A_MSIL2A_20180225T114351_46_53_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__single__SH1_R017",
+    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "question_id": "SH1_R017",
+    "item_id": "SH-32F7C790931023F8",
+    "source_correct_option": "B",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/000_S2A_MSIL2A_20171201T112431_31_65_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/011_S2A_MSIL2A_20170704T112111_36_8_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__single__SH1_R033",
+    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "question_id": "SH1_R033",
+    "item_id": "SH-3EE333400BEC823A",
+    "source_correct_option": "D",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/009_S2B_MSIL2A_20180326T112109_28_63_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/005_S2A_MSIL2A_20171201T112431_57_47_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__single__SH1_R019",
+    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "question_id": "SH1_R019",
+    "item_id": "SH-37A769EC0C0EC815",
+    "source_correct_option": "A",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/003_S2B_MSIL2A_20180326T112109_51_37_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/016_S2B_MSIL2A_20180421T114349_45_55_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__single__SH1_R020",
+    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "question_id": "SH1_R020",
+    "item_id": "SH-0225977F46EF7392",
+    "source_correct_option": "A",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/004_S2B_MSIL2A_20170911T092019_31_7_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/018_S2A_MSIL2A_20171121T112351_17_21_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__single__SH1_R021",
+    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "question_id": "SH1_R021",
+    "item_id": "SH-3D487D00DAABBB55",
+    "source_correct_option": "C",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/007_S2B_MSIL2A_20170802T092029_51_20_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/019_S2A_MSIL2A_20171201T112431_88_76_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__single__SH1_R022",
+    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "question_id": "SH1_R022",
+    "item_id": "SH-3802696FBC7B2097",
+    "source_correct_option": "C",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/008_S2A_MSIL2A_20170617T113321_37_68_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/022_S2B_MSIL2A_20180326T112109_15_18_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__single__SH1_R023",
+    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "question_id": "SH1_R023",
+    "item_id": "SH-931E1D78C25648DD",
+    "source_correct_option": "D",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/009_S2B_MSIL2A_20180326T112109_28_63_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/026_S2B_MSIL2A_20170818T112109_71_66_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__single__SH1_R049",
+    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "question_id": "SH1_R049",
+    "item_id": "SH-383B54FCF3B0CE64",
+    "source_correct_option": "D",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/003_S2B_MSIL2A_20180326T112109_51_37_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__single__SH1_R050",
+    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "question_id": "SH1_R050",
+    "item_id": "SH-CCE9F5E8B88AACA4",
+    "source_correct_option": "A",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/007_S2B_MSIL2A_20170802T092029_51_20_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__single__SH1_R051",
+    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "question_id": "SH1_R051",
+    "item_id": "SH-2D515957E20F4371",
+    "source_correct_option": "A",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/008_S2A_MSIL2A_20170617T113321_37_68_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__single__SH1_R026",
+    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "question_id": "SH1_R026",
+    "item_id": "SH-09C1AFFC4222B1B4",
+    "source_correct_option": "B",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/016_S2B_MSIL2A_20180421T114349_45_55_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/029_S2A_MSIL2A_20171002T112112_20_14_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__single__UI1_Q001",
+    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "question_id": "UI1_Q001",
+    "item_id": "UI1-AA25E11A3CB3C0EB",
+    "source_correct_option": "C",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/000_S2A_MSIL2A_20170905T095031_44_66_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__single__UI1_Q006",
+    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "question_id": "UI1_Q006",
+    "item_id": "UI1-39EE9671E6C21C54",
+    "source_correct_option": "C",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/009_S2B_MSIL2A_20180515T112109_53_36_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__single__UI1_Q002",
+    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "question_id": "UI1_Q002",
+    "item_id": "UI1-913C5F8C516BB744",
+    "source_correct_option": "A",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/001_S2B_MSIL2A_20180502T093039_43_55_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__single__UI1_Q003",
+    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "question_id": "UI1_Q003",
+    "item_id": "UI1-D6DC8E2593224547",
+    "source_correct_option": "B",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/003_S2B_MSIL2A_20180422T093029_26_77_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__single__UI1_Q005",
+    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "question_id": "UI1_Q005",
+    "item_id": "UI1-0961ACF0163C19AE",
+    "source_correct_option": "B",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/008_S2A_MSIL2A_20171002T094031_52_67_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__single__UI1_Q008",
+    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "question_id": "UI1_Q008",
+    "item_id": "UI1-1E67DEA1028F1619",
+    "source_correct_option": "B",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/000_S2A_MSIL2A_20170905T095031_44_66_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/007_S2B_MSIL2A_20180326T112109_39_77_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__single__UI1_Q010",
+    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "question_id": "UI1_Q010",
+    "item_id": "UI1-27772F7367DD8496",
+    "source_correct_option": "A",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/000_S2A_MSIL2A_20170905T095031_44_66_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/009_S2B_MSIL2A_20180515T112109_53_36_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__single__UI1_Q012",
+    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "question_id": "UI1_Q012",
+    "item_id": "UI1-3E758029A9246B91",
+    "source_correct_option": "A",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/004_S2B_MSIL2A_20180506T105029_84_27_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/011_S2A_MSIL2A_20180225T114351_12_18_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__single__UI1_Q015",
+    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "question_id": "UI1_Q015",
+    "item_id": "UI1-F088C0B7A008FE6B",
+    "source_correct_option": "D",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/007_S2B_MSIL2A_20180326T112109_39_77_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/014_S2A_MSIL2A_20171208T093351_57_30_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__single__UI1_Q016",
+    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "question_id": "UI1_Q016",
+    "item_id": "UI1-CF1939FB697F2255",
+    "source_correct_option": "D",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/008_S2A_MSIL2A_20171002T094031_52_67_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/015_S2A_MSIL2A_20170613T101032_53_72_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__single__UI1_Q019",
+    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "question_id": "UI1_Q019",
+    "item_id": "UI1-9F4683632450B730",
+    "source_correct_option": "C",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/011_S2A_MSIL2A_20180225T114351_12_18_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/018_S2A_MSIL2A_20180506T100031_70_51_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__single__UI1_Q022",
+    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "question_id": "UI1_Q022",
+    "item_id": "UI1-A5AAFE35FDAAD58D",
+    "source_correct_option": "B",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/014_S2A_MSIL2A_20171208T093351_57_30_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/021_S2A_MSIL2A_20180506T100031_79_25_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__single__Q0043",
+    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "question_id": "Q0043",
+    "item_id": "UI1-DAAFF34F3E7B1C0E",
+    "source_correct_option": "B",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/003_S2B_MSIL2A_20180422T093029_26_77_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__single__Q0046",
+    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "question_id": "Q0046",
+    "item_id": "UI1-1E5ED8DE7E5A577D",
+    "source_correct_option": "A",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/009_S2B_MSIL2A_20180515T112109_53_36_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__single__UI1_Q047",
+    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "question_id": "UI1_Q047",
+    "item_id": "UI1-A5E7E9F7BC6E8E2F",
+    "source_correct_option": "D",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/020_S2B_MSIL2A_20180515T112109_90_47_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__single__WC1_R001",
+    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "question_id": "WC1_R001",
+    "item_id": "WC-61EF52E6F395E688",
+    "source_correct_option": "D",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/002_S2A_MSIL2A_20180527T093041_71_19_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__single__WC1_R002",
+    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "question_id": "WC1_R002",
+    "item_id": "WC-86A45195EB15A853",
+    "source_correct_option": "C",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/007_S2A_MSIL2A_20170905T95032_6_19_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__single__WC1_R003",
+    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "question_id": "WC1_R003",
+    "item_id": "WC-5E26F7721D411E54",
+    "source_correct_option": "A",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/008_S2A_MSIL2A_20170905T95032_18_5_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__single__WC1_R004",
+    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "question_id": "WC1_R004",
+    "item_id": "WC-7CF47E133434DD44",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/019_S2B_MSIL2A_20170814T100029_68_33_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__single__WC1_R005",
+    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "question_id": "WC1_R005",
+    "item_id": "WC-0D64E173169C066D",
+    "source_correct_option": "D",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/020_S2A_MSIL2A_20180526T100031_36_78_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__single__WC1_R017",
+    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "question_id": "WC1_R017",
+    "item_id": "WC-04996B0A7AE71693",
+    "source_correct_option": "C",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/002_S2A_MSIL2A_20180527T093041_71_19_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/019_S2B_MSIL2A_20170814T100029_68_33_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__single__WC1_R018",
+    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "question_id": "WC1_R018",
+    "item_id": "WC-2D2D93C63B7CB9AB",
+    "source_correct_option": "C",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/007_S2A_MSIL2A_20170905T95032_6_19_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/020_S2A_MSIL2A_20180526T100031_36_78_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__single__WC1_R019",
+    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "question_id": "WC1_R019",
+    "item_id": "WC-DD85B42FA5215193",
+    "source_correct_option": "A",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/008_S2A_MSIL2A_20170905T95032_18_5_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/026_S2A_MSIL2A_20170905T095031_8_77_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__single__WC1_R020",
+    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "question_id": "WC1_R020",
+    "item_id": "WC-12311D89A6AB04AF",
+    "source_correct_option": "C",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/019_S2B_MSIL2A_20170814T100029_68_33_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/031_S2A_MSIL2A_20170803T094031_32_22_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__single__WC1_R021",
+    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "question_id": "WC1_R021",
+    "item_id": "WC-CAA5357A19A4362C",
+    "source_correct_option": "B",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/020_S2A_MSIL2A_20180526T100031_36_78_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/038_S2B_MSIL2A_20180525T094029_40_88_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__single__WC1_R022",
+    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "question_id": "WC1_R022",
+    "item_id": "WC-8ED1D5F5375D11DF",
+    "source_correct_option": "C",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/026_S2A_MSIL2A_20170905T095031_8_77_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/042_S2A_MSIL2A_20180413T95032_17_22_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__single__WC1_R023",
+    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "question_id": "WC1_R023",
+    "item_id": "WC-5D48CEC9A968EFAC",
+    "source_correct_option": "D",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/031_S2A_MSIL2A_20170803T094031_32_22_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/043_S2A_MSIL2A_20171101T94132_14_50_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__single__WC1_R006",
+    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "question_id": "WC1_R006",
+    "item_id": "WC-A106921CF6B9C984",
+    "source_correct_option": "A",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/026_S2A_MSIL2A_20170905T095031_8_77_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__single__WC1_R007",
+    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "question_id": "WC1_R007",
+    "item_id": "WC-C812D54632158C15",
+    "source_correct_option": "D",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/031_S2A_MSIL2A_20170803T094031_32_22_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__single__WC1_R008",
+    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "question_id": "WC1_R008",
+    "item_id": "WC-06B8729D7107AAB7",
+    "source_correct_option": "D",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/038_S2B_MSIL2A_20180525T094029_40_88_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__dual__AG2_Q015",
+    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "question_id": "AG2_Q015",
+    "item_id": "Y3-EDE641E44F294F93",
+    "source_correct_option": "D",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/000_S2B_MSIL2A_20170906T101020_89_67_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__dual__AG2_X1_CUR_034",
+    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "question_id": "AG2_X1_CUR_034",
+    "item_id": "CUR-66DF6539A4FC274B",
+    "source_correct_option": "B",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/034_S2A_MSIL2A_20170701T093031_17_51_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__dual__AG2_Q022",
+    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "question_id": "AG2_Q022",
+    "item_id": "Y3-2549B676BE4CBA11",
+    "source_correct_option": "D",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s1/010_S2B_MSIL2A_20180515T112110_5_50_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__dual__AG2_Q036",
+    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "question_id": "AG2_Q036",
+    "item_id": "Y3-508AEA256EEAC873",
+    "source_correct_option": "A",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/000_S2B_MSIL2A_20170906T101020_89_67_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__dual__AG2_X1_EXP_031",
+    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "question_id": "AG2_X1_EXP_031",
+    "item_id": "EXP-D5F418A6E04C0EEB",
+    "source_correct_option": "D",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/031_S2B_MSIL2A_20180421T114349_83_23_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__dual__AG2_Q006",
+    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "question_id": "AG2_Q006",
+    "item_id": "Y3-E9CE09BABB2DB906",
+    "source_correct_option": "C",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/008_S2A_MSIL2A_20170701T093031_23_2_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Agriculture/s1/008_S2A_MSIL2A_20170701T093031_23_2_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__dual__AG2_Q005",
+    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "question_id": "AG2_Q005",
+    "item_id": "Y3-812897EC677CAAFD",
+    "source_correct_option": "C",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/005_S2A_MSIL2A_20170701T093031_27_2_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Agriculture/s1/005_S2A_MSIL2A_20170701T093031_27_2_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__dual__AG2_Q008",
+    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "question_id": "AG2_Q008",
+    "item_id": "Y3-CDCF29477012AE5E",
+    "source_correct_option": "D",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/011_S2A_MSIL2A_20171002T94032_86_79_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Agriculture/s1/011_S2A_MSIL2A_20171002T94032_86_79_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__dual__AG2_Q009",
+    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "question_id": "AG2_Q009",
+    "item_id": "Y3-C3890A5059901B14",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/013_S2B_MSIL2A_20180220T114339_16_44_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Agriculture/s1/013_S2B_MSIL2A_20180220T114339_16_44_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__dual__AG2_Q010",
+    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "question_id": "AG2_Q010",
+    "item_id": "Y3-8C8916A66403F089",
+    "source_correct_option": "A",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/016_S2B_MSIL2A_20180201T093219_59_5_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Agriculture/s1/016_S2B_MSIL2A_20180201T093219_59_5_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__dual__AG2_Q019",
+    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "question_id": "AG2_Q019",
+    "item_id": "Y3-B7C19EA9702EDE27",
+    "source_correct_option": "A",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/019_S2B_MSIL2A_20170914T93030_9_43_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Agriculture/s1/019_S2B_MSIL2A_20170914T93030_9_43_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__dual__AG2_Q026",
+    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "question_id": "AG2_Q026",
+    "item_id": "Y3-E646EB39ED3588FF",
+    "source_correct_option": "C",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s1/002_S2B_MSIL2A_20180525T94030_13_55_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Agriculture/s2/013_S2B_MSIL2A_20180220T114339_16_44_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__dual__AG2_Q004",
+    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "question_id": "AG2_Q004",
+    "item_id": "Y3-C14F24603DB4A998",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s1/004_S2A_MSIL2A_20171208T093351_27_35_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__dual__AG2_Q016",
+    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "question_id": "AG2_Q016",
+    "item_id": "Y3-EDE6606E2F5C0946",
+    "source_correct_option": "B",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s1/001_S2A_MSIL2A_20171201T112431_38_61_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "agriculture__dual__AG2_Q023",
+    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "question_id": "AG2_Q023",
+    "item_id": "Y3-C9011EECF7DB5D3E",
+    "source_correct_option": "A",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Agriculture/s2/019_S2B_MSIL2A_20170914T93030_9_43_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "flood__dual__FM2_Y1_001",
+    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "question_id": "FM2_Y1_001",
+    "item_id": "Y3-701CAFFCD982D1C0",
+    "source_correct_option": "A",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/USA_181503_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__dual__FM2_Y1_004",
+    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "question_id": "FM2_Y1_004",
+    "item_id": "Y3-5878005AA1536FD3",
+    "source_correct_option": "D",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S2/USA_181503_S2Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__dual__FM2_Y1_011",
+    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "question_id": "FM2_Y1_011",
+    "item_id": "Y3-E92B3AF486647373",
+    "source_correct_option": "A",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S2/USA_181503_S2Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__dual__FM2_Y1_008",
+    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "question_id": "FM2_Y1_008",
+    "item_id": "Y3-1749BCD3D7FCE698",
+    "source_correct_option": "B",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Ghana_103272_S1Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__dual__FM2_Q009",
+    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "question_id": "FM2_Q009",
+    "item_id": "Y3-1404D5B2A369DBAC",
+    "source_correct_option": "D",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Bolivia_432776_S1Hand.png",
+      "images/sen1flood/S2/Paraguay_212687_S2Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__dual__FM2_Q032",
+    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "question_id": "FM2_Q032",
+    "item_id": "Y3-5E5A0C41B2359D2F",
+    "source_correct_option": "A",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Sri-Lanka_551926_S1Hand.png",
+      "images/sen1flood/S2/India_70352_S2Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__dual__FM2_Q037",
+    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "question_id": "FM2_Q037",
+    "item_id": "Y3-77D938E2AA4F9FFC",
+    "source_correct_option": "D",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Bolivia_432776_S1Hand.png",
+      "images/sen1flood/S2/Nigeria_529525_S2Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__dual__FM2_Q010",
+    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "question_id": "FM2_Q010",
+    "item_id": "Y3-5626EF90610C6F32",
+    "source_correct_option": "C",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Ghana_103272_S1Hand.png",
+      "images/sen1flood/S2/USA_181503_S2Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__dual__FM2_Q016",
+    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "question_id": "FM2_Q016",
+    "item_id": "Y3-CA26972BEB104B39",
+    "source_correct_option": "C",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Ghana_49890_S1Hand.png",
+      "images/sen1flood/S2/Paraguay_648632_S2Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__dual__FM2_Q017",
+    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "question_id": "FM2_Q017",
+    "item_id": "Y3-D923344DCB74F408",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/USA_994009_S1Hand.png",
+      "images/sen1flood/S2/Spain_8199661_S2Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__dual__FM2_Q022",
+    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "question_id": "FM2_Q022",
+    "item_id": "Y3-1EA677627E41FCE0",
+    "source_correct_option": "D",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Bolivia_432776_S1Hand.png",
+      "images/sen1flood/S2/Paraguay_1029191_S2Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__dual__FM2_Q024",
+    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "question_id": "FM2_Q024",
+    "item_id": "Y3-1299860E34D586BF",
+    "source_correct_option": "C",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/USA_519181_S1Hand.png",
+      "images/sen1flood/S2/Paraguay_648632_S2Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__dual__FM2_Q027",
+    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "question_id": "FM2_Q027",
+    "item_id": "Y3-D0110DBE6F37D297",
+    "source_correct_option": "B",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Mekong_1248200_S1Hand.png",
+      "images/sen1flood/S2/Ghana_359826_S2Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__dual__FM2_Q034",
+    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "question_id": "FM2_Q034",
+    "item_id": "Y3-CC5C0F19B19707FF",
+    "source_correct_option": "A",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Ghana_103272_S1Hand.png",
+      "images/sen1flood/S2/USA_181503_S2Hand.png"
+    ]
+  },
+  {
+    "qa_id": "flood__dual__FM2_Q035",
+    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "question_id": "FM2_Q035",
+    "item_id": "Y3-D9FADCCD93B55097",
+    "source_correct_option": "D",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/sen1flood/S1/Paraguay_212687_S1Hand.png",
+      "images/sen1flood/S2/USA_994009_S2Hand.png"
+    ]
+  },
+  {
+    "qa_id": "forest__dual__FR2_X1_CUR_034",
+    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "question_id": "FR2_X1_CUR_034",
+    "item_id": "CUR-2FBB4A5E758C79E5",
+    "source_correct_option": "C",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/034_S2A_MSIL2A_20170704T112111_7_43_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__dual__FR2_DETAIL_Y1_RGB_035",
+    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "question_id": "FR2_DETAIL_Y1_RGB_035",
+    "item_id": "Y3-8F9A5B2CF588A768",
+    "source_correct_option": "C",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/035_S2B_MSIL2A_20180522T093029_19_74_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__dual__FR2_LAYOUT_Y1_000",
+    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "question_id": "FR2_LAYOUT_Y1_000",
+    "item_id": "Y3-92696088B4DE3909",
+    "source_correct_option": "D",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/000_S2B_MSIL2A_20171015T104010_9_78_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__dual__FR2_X1_EXP_037",
+    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "question_id": "FR2_X1_EXP_037",
+    "item_id": "EXP-064F43287999D468",
+    "source_correct_option": "C",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/037_S2A_MSIL2A_20180526T100031_61_40_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__dual__FR2_X1_EXP_043",
+    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "question_id": "FR2_X1_EXP_043",
+    "item_id": "EXP-BEE1D77E917342B2",
+    "source_correct_option": "C",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/043_S2A_MSIL2A_20180527T093041_26_22_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__dual__FR2_X3Y2_SP_091",
+    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "question_id": "FR2_X3Y2_SP_091",
+    "item_id": "SP-1B1874C5F7608841",
+    "source_correct_option": "C",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s1/022_S2B_MSIL2A_20180525T094029_12_88_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Forest/s2/017_S2B_MSIL2A_20180521T100029_43_63_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__dual__FR2_DETAIL_Y2_001",
+    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "question_id": "FR2_DETAIL_Y2_001",
+    "item_id": "Y3-B1D7C70A5AAE7B30",
+    "source_correct_option": "C",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s1/008_S2B_MSIL2A_20180525T94030_7_45_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Forest/s2/013_S2B_MSIL2A_20170709T094029_89_82_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__dual__FR2_X3Y2_SP_093",
+    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "question_id": "FR2_X3Y2_SP_093",
+    "item_id": "SP-FC7D0B44947C16DA",
+    "source_correct_option": "C",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s1/032_S2B_MSIL2A_20170808T094029_9_59_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Forest/s2/037_S2A_MSIL2A_20180526T100031_61_40_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__dual__FR2_DETAIL_Y2_004",
+    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "question_id": "FR2_DETAIL_Y2_004",
+    "item_id": "Y3-2D2E383951030269",
+    "source_correct_option": "A",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s1/018_S2A_MSIL2A_20180413T095031_21_18_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Forest/s2/012_S2B_MSIL2A_20170914T093029_70_59_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__dual__FR2_DETAIL_Y2_009",
+    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "question_id": "FR2_DETAIL_Y2_009",
+    "item_id": "Y3-9DC514CE4D6E23A0",
+    "source_correct_option": "D",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s1/008_S2B_MSIL2A_20180525T94030_7_45_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Forest/s2/035_S2B_MSIL2A_20180522T093029_19_74_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__dual__FR2_Q001",
+    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "question_id": "FR2_Q001",
+    "item_id": "Y3-5FB4E6984375787D",
+    "source_correct_option": "A",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s1/000_S2B_MSIL2A_20171015T104010_9_78_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Forest/s2/001_S2B_MSIL2A_20180204T94160_73_53_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__dual__FR2_Q003",
+    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "question_id": "FR2_Q003",
+    "item_id": "Y3-4B4FF7956C205211",
+    "source_correct_option": "C",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s1/004_S2A_MSIL2A_20180507T093041_15_2_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Forest/s2/005_S2B_MSIL2A_20180224T112109_24_81_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "forest__dual__FR2_X1Y3_SP_027",
+    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "question_id": "FR2_X1Y3_SP_027",
+    "item_id": "SP-D20A3A3D9BE43F34",
+    "source_correct_option": "A",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/004_S2A_MSIL2A_20180507T093041_15_2_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Forest/s1/000_S2B_MSIL2A_20171015T104010_9_78_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "forest__dual__FR2_X1Y3_SP_029",
+    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "question_id": "FR2_X1Y3_SP_029",
+    "item_id": "SP-AFD4D8A524B16372",
+    "source_correct_option": "C",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/020_S2A_MSIL2A_20170905T095031_71_29_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Forest/s1/006_S2A_MSIL2A_20171002T112112_20_63_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "forest__dual__FR2_X1Y3_SP_031",
+    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "question_id": "FR2_X1Y3_SP_031",
+    "item_id": "SP-A96FFBA9715DC848",
+    "source_correct_option": "D",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Forest/s2/034_S2A_MSIL2A_20170704T112111_7_43_S2_RGB.png",
+      "images/bigearthnet_small_subset_split/Forest/s1/008_S2B_MSIL2A_20180525T94030_7_45_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__dual__GL2_X1_CUR_003",
+    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "question_id": "GL2_X1_CUR_003",
+    "item_id": "CUR-E04BC1EB04EBBFB3",
+    "source_correct_option": "A",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/003_S2A_MSIL2A_20170818T103021_68_79_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__dual__GL2_X1_EXP_030",
+    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "question_id": "GL2_X1_EXP_030",
+    "item_id": "EXP-5CE0F50E1FE8E216",
+    "source_correct_option": "C",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s2/030_S2A_MSIL2A_20170818T103021_66_89_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__dual__GL2_R021",
+    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "question_id": "GL2_R021",
+    "item_id": "Y3-7C734E3ABEB7546A",
+    "source_correct_option": "B",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s1/006_S2A_MSIL2A_20170613T101031_84_87_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/033_S2A_MSIL2A_20180506T100031_16_84_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__dual__GL2_R022",
+    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "question_id": "GL2_R022",
+    "item_id": "Y3-012175CD2BCF5A36",
+    "source_correct_option": "C",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s1/007_S2B_MSIL2A_20180421T100029_27_19_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/034_S2B_MSIL2A_20180502T093039_45_12_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__dual__GL2_R024",
+    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "question_id": "GL2_R024",
+    "item_id": "Y3-6CBA0769A079C233",
+    "source_correct_option": "C",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s1/014_S2B_MSIL2A_20180421T100029_48_7_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/039_S2B_MSIL2A_20180421T100029_48_8_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__dual__GL2_R026",
+    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "question_id": "GL2_R026",
+    "item_id": "Y3-72DDC40616566E86",
+    "source_correct_option": "D",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s1/019_S2B_MSIL2A_20180421T100029_5_27_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/041_S2B_MSIL2A_20180421T100029_3_6_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__dual__GL2_R027",
+    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "question_id": "GL2_R027",
+    "item_id": "Y3-37C765E3F3C97829",
+    "source_correct_option": "D",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s1/020_S2B_MSIL2A_20180201T093219_62_21_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/045_S2A_MSIL2A_20171208T093351_31_80_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__dual__GL2_R028",
+    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "question_id": "GL2_R028",
+    "item_id": "Y3-A713B74D15C87B7C",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s1/022_S2A_MSIL2A_20171208T093351_6_35_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/002_S2A_MSIL2A_20170818T103021_22_89_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__dual__GL2_R029",
+    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "question_id": "GL2_R029",
+    "item_id": "Y3-82579409C0C93A26",
+    "source_correct_option": "A",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s1/001_S2A_MSIL2A_20171208T093351_0_24_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/004_S2A_MSIL2A_20170613T101031_85_89_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__dual__GL2_R031",
+    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "question_id": "GL2_R031",
+    "item_id": "Y3-C6828175866D9131",
+    "source_correct_option": "B",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s1/003_S2A_MSIL2A_20170818T103021_68_79_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/011_S2A_MSIL2A_20180529T115401_44_90_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__dual__GL2_R051",
+    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "question_id": "GL2_R051",
+    "item_id": "Y3-FBC29C5892EB4357",
+    "source_correct_option": "D",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s1/033_S2A_MSIL2A_20180506T100031_16_84_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/033_S2A_MSIL2A_20180506T100031_16_84_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__dual__GL2_R060",
+    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "question_id": "GL2_R060",
+    "item_id": "Y3-EB1B86547BFFDD59",
+    "source_correct_option": "A",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s1/038_S2A_MSIL2A_20170818T103021_64_75_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/038_S2A_MSIL2A_20170818T103021_64_75_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__dual__GL2_R030",
+    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "question_id": "GL2_R030",
+    "item_id": "Y3-E9F4AB3603C62627",
+    "source_correct_option": "D",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s1/002_S2A_MSIL2A_20170818T103021_22_89_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/010_S2B_MSIL2A_20180220T114339_75_88_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__dual__GL2_R032",
+    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "question_id": "GL2_R032",
+    "item_id": "Y3-690A98188759697D",
+    "source_correct_option": "A",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s1/004_S2A_MSIL2A_20170613T101031_85_89_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/015_S2A_MSIL2A_20180529T115401_52_69_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "grassland__dual__GL2_R055",
+    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "question_id": "GL2_R055",
+    "item_id": "Y3-5DD8CE793AB47852",
+    "source_correct_option": "A",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Grassland/s1/003_S2A_MSIL2A_20170818T103021_68_79_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Grassland/s2/003_S2A_MSIL2A_20170818T103021_68_79_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__dual__SH2_X1_CUR_020",
+    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "question_id": "SH2_X1_CUR_020",
+    "item_id": "CUR-C13BC02E91FFCEE7",
+    "source_correct_option": "D",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/020_S2B_MSIL2A_20170818T112109_44_49_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__dual__SH2_X1_EXP_030",
+    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "question_id": "SH2_X1_EXP_030",
+    "item_id": "EXP-6479795A6DEB795D",
+    "source_correct_option": "D",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/030_S2A_MSIL2A_20180225T114351_46_53_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__dual__SH2_X3_EXP_028",
+    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "question_id": "SH2_X3_EXP_028",
+    "item_id": "EXP-0120C5069AD8DC65",
+    "source_correct_option": "C",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/028_S2A_MSIL2A_20170617T113321_56_15_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__dual__SH2_X3_EXP_030",
+    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "question_id": "SH2_X3_EXP_030",
+    "item_id": "EXP-BAF1ED2493743B23",
+    "source_correct_option": "D",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/030_S2A_MSIL2A_20180225T114351_46_53_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__dual__SH2_R017",
+    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "question_id": "SH2_R017",
+    "item_id": "Y3-7ED2DA90853F2614",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s1/000_S2A_MSIL2A_20171201T112431_31_65_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/011_S2A_MSIL2A_20170704T112111_36_8_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__dual__SH2_R033",
+    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "question_id": "SH2_R033",
+    "item_id": "Y3-DCAF1AA30F0681A8",
+    "source_correct_option": "D",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s1/007_S2B_MSIL2A_20170802T092029_51_20_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/005_S2A_MSIL2A_20171201T112431_57_47_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__dual__SH2_R019",
+    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "question_id": "SH2_R019",
+    "item_id": "Y3-31EA8738358B251E",
+    "source_correct_option": "A",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s1/002_S2B_MSIL2A_20180421T114349_66_15_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/016_S2B_MSIL2A_20180421T114349_45_55_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__dual__SH2_R020",
+    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "question_id": "SH2_R020",
+    "item_id": "Y3-5F0A7B7BF3B37CAC",
+    "source_correct_option": "A",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s1/004_S2B_MSIL2A_20170911T092019_31_7_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/018_S2A_MSIL2A_20171121T112351_17_21_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__dual__SH2_R021",
+    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "question_id": "SH2_R021",
+    "item_id": "Y3-8972D87850E063CA",
+    "source_correct_option": "C",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s1/006_S2B_MSIL2A_20171112T114339_74_5_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/019_S2A_MSIL2A_20171201T112431_88_76_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__dual__SH2_R022",
+    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "question_id": "SH2_R022",
+    "item_id": "Y3-267CBBA5538514CB",
+    "source_correct_option": "C",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s1/007_S2B_MSIL2A_20170802T092029_51_20_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/022_S2B_MSIL2A_20180326T112109_15_18_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__dual__SH2_R024",
+    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "question_id": "SH2_R024",
+    "item_id": "Y3-349FC4BAB7F832E1",
+    "source_correct_option": "A",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s1/009_S2B_MSIL2A_20180326T112109_28_63_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/027_S2B_MSIL2A_20170818T112109_80_55_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__dual__SH2_R049",
+    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "question_id": "SH2_R049",
+    "item_id": "Y3-9FBAD4F820F457A8",
+    "source_correct_option": "D",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s1/000_S2A_MSIL2A_20171201T112431_31_65_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/000_S2A_MSIL2A_20171201T112431_31_65_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__dual__SH2_R050",
+    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "question_id": "SH2_R050",
+    "item_id": "Y3-1D279096651226DC",
+    "source_correct_option": "A",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s1/003_S2B_MSIL2A_20180326T112109_51_37_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/003_S2B_MSIL2A_20180326T112109_51_37_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__dual__SH2_R051",
+    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "question_id": "SH2_R051",
+    "item_id": "Y3-CF3ABB24FD7DA12B",
+    "source_correct_option": "A",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s1/007_S2B_MSIL2A_20170802T092029_51_20_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/007_S2B_MSIL2A_20170802T092029_51_20_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "shrub__dual__SH2_R025",
+    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "question_id": "SH2_R025",
+    "item_id": "Y3-78133404DA4B87C6",
+    "source_correct_option": "A",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s1/011_S2A_MSIL2A_20170704T112111_36_8_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Shrub_Heathland/s2/028_S2A_MSIL2A_20170617T113321_56_15_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__dual__UI2_X1_CUR_044",
+    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "question_id": "UI2_X1_CUR_044",
+    "item_id": "CUR-C90A5F86BB8F594B",
+    "source_correct_option": "C",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s2/044_S2B_MSIL2A_20180521T100029_37_58_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__dual__UI2_Y1_001",
+    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "question_id": "UI2_Y1_001",
+    "item_id": "Y3-B7D3E02897EA3459",
+    "source_correct_option": "A",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s2/001_S2B_MSIL2A_20180502T093039_43_55_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__dual__UI2_X3_EXP_039",
+    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "question_id": "UI2_X3_EXP_039",
+    "item_id": "EXP-C36CEFBD9CEEB691",
+    "source_correct_option": "C",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s2/039_S2A_MSIL2A_20180225T114351_28_51_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__dual__UI2_Y1_007",
+    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "question_id": "UI2_Y1_007",
+    "item_id": "Y3-D222D74F7E7EDB5C",
+    "source_correct_option": "D",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s2/019_S2B_MSIL2A_20180224T112109_7_28_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__dual__UI2_Y1_012",
+    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "question_id": "UI2_Y1_012",
+    "item_id": "Y3-955958F1451A2126",
+    "source_correct_option": "A",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s2/014_S2A_MSIL2A_20171208T093351_57_30_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__dual__UI2_Q002",
+    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "question_id": "UI2_Q002",
+    "item_id": "Y3-3B6167E80EB8D0BA",
+    "source_correct_option": "D",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/002_S2B_MSIL2A_20171219T095409_64_62_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s2/002_S2B_MSIL2A_20171219T095409_64_62_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__dual__UI2_Q023",
+    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "question_id": "UI2_Q023",
+    "item_id": "Y3-F65BA1BE6D66D5A5",
+    "source_correct_option": "C",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/002_S2B_MSIL2A_20171219T095409_64_62_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s2/011_S2A_MSIL2A_20180225T114351_12_18_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__dual__UI2_Q019",
+    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "question_id": "UI2_Q019",
+    "item_id": "Y3-F08C9054BC8721CA",
+    "source_correct_option": "C",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/045_S2A_MSIL2A_20170701T093031_73_82_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s2/014_S2A_MSIL2A_20171208T093351_57_30_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__dual__UI2_Q029",
+    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "question_id": "UI2_Q029",
+    "item_id": "Y3-A035CB14D145D099",
+    "source_correct_option": "A",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/010_S2A_MSIL2A_20180508T104031_20_71_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s2/018_S2A_MSIL2A_20180506T100031_70_51_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__dual__UI2_Q028",
+    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "question_id": "UI2_Q028",
+    "item_id": "Y3-D928F431DB72F613",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/009_S2B_MSIL2A_20180515T112109_53_36_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s2/022_S2A_MSIL2A_20180508T104032_20_81_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__dual__UI2_Q038",
+    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "question_id": "UI2_Q038",
+    "item_id": "Y3-5C2DD8AE2B5EE24B",
+    "source_correct_option": "C",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/021_S2A_MSIL2A_20180506T100031_79_25_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s2/028_S2A_MSIL2A_20170818T103021_7_51_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__dual__UI2_X4Y2_004",
+    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "question_id": "UI2_X4Y2_004",
+    "item_id": "Y3-A8784A0928ECA1AD",
+    "source_correct_option": "D",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/029_S2B_MSIL2A_20180422T093029_28_87_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s2/043_S2A_MSIL2A_20180225T114351_11_82_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__dual__UI2_Y3_013",
+    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "question_id": "UI2_Y3_013",
+    "item_id": "Y3-083069B785031789",
+    "source_correct_option": "D",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/019_S2B_MSIL2A_20180224T112109_7_28_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s2/019_S2B_MSIL2A_20180224T112109_7_28_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__dual__UI2_Y3_014",
+    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "question_id": "UI2_Y3_014",
+    "item_id": "Y3-3AEFE343CE4D26B0",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/040_S2A_MSIL2A_20170818T103021_50_44_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s2/040_S2A_MSIL2A_20170818T103021_50_44_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "urban_industrial__dual__UI2_Y3_015",
+    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "question_id": "UI2_Y3_015",
+    "item_id": "Y3-52C11E197123E531",
+    "source_correct_option": "A",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s1/043_S2A_MSIL2A_20180225T114351_11_82_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Urban_Industrial/s2/043_S2A_MSIL2A_20180225T114351_11_82_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__dual__WC2_R001",
+    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "question_id": "WC2_R001",
+    "item_id": "Y3-176A0A1E6F5E0E01",
+    "source_correct_option": "B",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/002_S2A_MSIL2A_20180527T093041_71_19_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__dual__WC2_R002",
+    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "question_id": "WC2_R002",
+    "item_id": "Y3-C35AF66BF2949759",
+    "source_correct_option": "C",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/007_S2A_MSIL2A_20170905T95032_6_19_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__dual__WC2_R003",
+    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "question_id": "WC2_R003",
+    "item_id": "Y3-5AD424ABAEC0E07B",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/008_S2A_MSIL2A_20170905T95032_18_5_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__dual__WC2_R004",
+    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "question_id": "WC2_R004",
+    "item_id": "Y3-A75997B8C935F75B",
+    "source_correct_option": "A",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/019_S2B_MSIL2A_20170814T100029_68_33_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__dual__WC2_R005",
+    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "question_id": "WC2_R005",
+    "item_id": "Y3-8A872BBE41DDA311",
+    "source_correct_option": "D",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R3",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/020_S2A_MSIL2A_20180526T100031_36_78_S1_VV.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__dual__WC2_R017",
+    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "question_id": "WC2_R017",
+    "item_id": "Y3-24FFE929A4947AF1",
+    "source_correct_option": "A",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/002_S2A_MSIL2A_20180527T093041_71_19_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/010_S2B_MSIL2A_20180525T094029_83_38_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__dual__WC2_R018",
+    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "question_id": "WC2_R018",
+    "item_id": "Y3-1F9EC76313B105AA",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/007_S2A_MSIL2A_20170905T95032_6_19_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/019_S2B_MSIL2A_20170814T100029_68_33_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__dual__WC2_R019",
+    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "question_id": "WC2_R019",
+    "item_id": "Y3-E2CC402188FFD21B",
+    "source_correct_option": "B",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/008_S2A_MSIL2A_20170905T95032_18_5_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/020_S2A_MSIL2A_20180526T100031_36_78_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__dual__WC2_R020",
+    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "question_id": "WC2_R020",
+    "item_id": "Y3-2A8737F2849CC752",
+    "source_correct_option": "D",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/019_S2B_MSIL2A_20170814T100029_68_33_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/024_S2B_MSIL2A_20170709T094029_66_70_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__dual__WC2_R021",
+    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "question_id": "WC2_R021",
+    "item_id": "Y3-0302A0654D077F76",
+    "source_correct_option": "A",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/020_S2A_MSIL2A_20180526T100031_36_78_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/026_S2A_MSIL2A_20170905T095031_8_77_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__dual__WC2_R022",
+    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "question_id": "WC2_R022",
+    "item_id": "Y3-2ABE775D77A43208",
+    "source_correct_option": "B",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R2",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/026_S2A_MSIL2A_20170905T095031_8_77_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/029_S2B_MSIL2A_20170924T93020_89_6_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__dual__WC2_R023",
+    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "question_id": "WC2_R023",
+    "item_id": "Y3-E828C41A3D907231",
+    "source_correct_option": "C",
+    "exported_correct_option": "C",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "not_applicable"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/031_S2A_MSIL2A_20170803T094031_32_22_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/038_S2B_MSIL2A_20180525T094029_40_88_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__dual__WC2_R051",
+    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "question_id": "WC2_R051",
+    "item_id": "Y3-FD224C722579AFDA",
+    "source_correct_option": "D",
+    "exported_correct_option": "D",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/002_S2A_MSIL2A_20180527T093041_71_19_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/002_S2A_MSIL2A_20180527T093041_71_19_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__dual__WC2_R045",
+    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "question_id": "WC2_R045",
+    "item_id": "Y3-916965D0FE3FC85B",
+    "source_correct_option": "D",
+    "exported_correct_option": "A",
+    "exported_rotation_id": "R1",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/002_S2A_MSIL2A_20180527T093041_71_19_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/002_S2A_MSIL2A_20180527T093041_71_19_S2_RGB.png"
+    ]
+  },
+  {
+    "qa_id": "wetland__dual__WC2_R046",
+    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "question_id": "WC2_R046",
+    "item_id": "Y3-5AF03386CE6B3930",
+    "source_correct_option": "C",
+    "exported_correct_option": "B",
+    "exported_rotation_id": "R4",
+    "review": {
+      "structure": "passed",
+      "question_and_answer_wording": "reviewed",
+      "source_images": "visually_reviewed",
+      "temporal_chain": "reviewed"
+    },
+    "evidence_image_paths": [
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/007_S2A_MSIL2A_20170905T95032_6_19_S1_VV.png",
+      "images/bigearthnet_small_subset_split/Wetland_Coastal/s2/007_S2A_MSIL2A_20170905T95032_6_19_S2_RGB.png"
+    ]
+  }
+]

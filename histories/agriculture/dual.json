@@ -1,0 +1,1596 @@
+{
+  "character_profile": {
+    "name": "Carlos Mendez",
+    "persona_summary": "Senior agricultural mapping analyst at a regional land-cover monitoring center, with 12 years of experience analyzing agricultural field patterns and parcel arrangements from both Sentinel-1 SAR and Sentinel-2 RGB imagery. He maintains a reference archive of agricultural scene signatures to support regional crop mapping, field pattern analysis, and source-based land-cover review workflows.",
+    "traits": [
+      "systematic in documenting field layouts and parcel arrangements",
+      "prefers concise filing notes over detailed agricultural reports",
+      "naturally compares new samples against prior entries in the archive",
+      "cautious about crop type classification from a single modality",
+      "pays attention to what each modality reveals uniquely"
+    ],
+    "conversation_style": "Direct and practical. Frames questions around filing decisions and archive organization. Uses professional terminology naturally. Tends to note what makes each sample distinctive rather than listing every visible feature."
+  },
+  "multi_session_dialogues": [
+    {
+      "session_id": "AG_S1",
+      "date": "2024-01-10",
+      "dialogues": [
+        {
+          "round": "AG_S1:R1",
+          "user": "I'm filing Aster Block as a rural reference. Can the green tones tell us which crop is present? Both the VV view and the color view are attached.",
+          "assistant": "The green areas at Aster Block have different tones, but that does not identify a crop. Keep the crop name unset in the entry.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/000_S2B_MSIL2A_20170906T101020_89_67_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/000_S2B_MSIL2A_20170906T101020_89_67_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_000:S1_001",
+            "AG_000:S2_001"
+          ]
+        },
+        {
+          "round": "AG_S1:R2",
+          "user": "For Aster Block, I will keep both sensor names in the filing.",
+          "assistant": "At Aster Block, the color view and VV rendering should remain separate observations."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S2",
+      "date": "2024-01-12",
+      "dialogues": [
+        {
+          "round": "AG_S2:R1",
+          "user": "For Aster Sector, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR at Aster Sector shows Broad very bright curved bands along the left and upper portions.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/001_S2A_MSIL2A_20171201T112431_38_61_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_001:S1_001"
+          ]
+        },
+        {
+          "round": "AG_S2:R2",
+          "user": "For Aster Sector in AG_S2, I tentatively filed the whole view as a regular parcel mosaic. That was a fast sketch; neither sensor has been checked for that organization.",
+          "assistant": "Leave Aster Sector's regular-mosaic heading provisional. Strong tonal contrast alone cannot validate a repeated parcel arrangement."
+        },
+        {
+          "round": "AG_S2:R3",
+          "user": "For the Aster Sector review card, before RGB is attached to this record, my provisional color-view interpretation is \"Darker cover forms a connected background containing a small share of separate lighter openings\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Record only a tentative color hypothesis for Aster Sector. The attached RGB is required before the card can state an optical shape or arrangement."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S3",
+      "date": "2024-01-14",
+      "dialogues": [
+        {
+          "round": "AG_S3:R1",
+          "user": "For For Aster, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR at For Aster shows An isolated bright point near the middle of a gray speckled field.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/002_S2B_MSIL2A_20180525T94030_13_55_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_002:S1_001"
+          ]
+        },
+        {
+          "round": "AG_S3:R2",
+          "user": "In Aster Reach's AG_S3 first draft, I tentatively treated the optical contrast as if it would appear as a directly corresponding region in VV. That is an untested correspondence rather than an observed match.",
+          "assistant": "Keep Aster Reach's direct counterpart assumption in the candidate notes only. The radar display has to support it independently."
+        },
+        {
+          "round": "AG_S3:R3",
+          "user": "For the For Aster review card, before RGB is attached to this record, my provisional color-view interpretation is \"The palest open surface is dominated by one connected opening\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Keep the connected-opening sketch for Aster Reach as an untested proposal. The SAR note cannot confirm how the pale optical surfaces join up."
+        },
+        {
+          "round": "AG_S3:R4",
+          "user": "For the For Aster review card, before RGB is attached to this record, my provisional color-view interpretation is \"The palest open surfaces form several separated patches\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "For Aster Reach, the separated-patch reading is another candidate, not a verified replacement for the earlier sketch. Settle that distinction only after the RGB is available."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S4",
+      "date": "2024-01-16",
+      "dialogues": [
+        {
+          "round": "AG_S4:R1",
+          "user": "For Aster Segment, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR at Aster Segment shows Mottled gray texture with curved darker bands, especially toward the right.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/003_S2B_MSIL2A_20170923T100019_19_28_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_003:S1_001"
+          ]
+        },
+        {
+          "round": "AG_S4:R2",
+          "user": "In Aster Segment's AG_S4 draft, I assigned an overview heading before checking the whole frame. Can it stay tentative until both displays have been reviewed?",
+          "assistant": "The initial Aster Segment heading is unverified. Assess each complete display before deciding whether that heading is appropriate."
+        },
+        {
+          "round": "AG_S4:R3",
+          "user": "For the Aster Segment review card, before RGB is attached to this record, my provisional color-view interpretation is \"Darker cover forms a connected background containing a small share of separate lighter openings\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Aster Segment has enough radar evidence for a limited appearance note, but not for a color conclusion. Use the RGB attachment to examine its optical structure."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S5",
+      "date": "2024-01-18",
+      "dialogues": [
+        {
+          "round": "AG_S5:R1",
+          "user": "Before I file Aster Hollow, can those white areas be treated as evidence of recent land clearing? Both the VV view and the color view are attached.",
+          "assistant": "The white areas at Aster Hollow do not establish a clearing event. Mark interpretation of the underlying surface as limited where those areas occur.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/004_S2A_MSIL2A_20171208T093351_27_35_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/004_S2A_MSIL2A_20171208T093351_27_35_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_004:S1_001",
+            "AG_004:S2_001"
+          ]
+        },
+        {
+          "round": "AG_S5:R2",
+          "user": "For Aster Hollow, a radar view still does not identify every bright optical patch?",
+          "assistant": "It does not establish those identities at Aster Hollow; leave uncertain patches unclassified."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S6",
+      "date": "2024-01-20",
+      "dialogues": [
+        {
+          "round": "AG_S6:R1",
+          "user": "I want to keep Aster Ridge useful for mapping. Is the image enough to record the condition of the pale feature? Both the VV view and the color view are attached.",
+          "assistant": "The pale feature in Aster Ridge is visible, but its surface condition is not resolved. File its appearance without assigning maintenance or damage status.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/005_S2A_MSIL2A_20170701T093031_27_2_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/005_S2A_MSIL2A_20170701T093031_27_2_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_005:S1_001",
+            "AG_005:S2_001"
+          ]
+        },
+        {
+          "round": "AG_S6:R2",
+          "user": "In Aster Ridge's AG_S6 draft, I let the small dark feature blend into the surrounding parcel texture. I haven't checked whether it remains a separable image target in each display.",
+          "assistant": "Treat Aster Ridge's blended-feature sketch as provisional. The two displays need to support target separation independently."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S7",
+      "date": "2024-01-22",
+      "dialogues": [
+        {
+          "round": "AG_S7:R1",
+          "user": "I'm reluctant to discard Aster Point just because it's hard to read. What limitation should go in the entry? Both the VV view and the color view are attached.",
+          "assistant": "The subdued detail in Aster Point limits confident feature naming. Retain it with a visibility caution rather than interpreting missing detail as absence.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/006_S2B_MSIL2A_20171019T102019_90_71_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/006_S2B_MSIL2A_20171019T102019_90_71_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_006:S1_001",
+            "AG_006:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S8",
+      "date": "2024-01-24",
+      "dialogues": [
+        {
+          "round": "AG_S8:R1",
+          "user": "I'm returning to Aster Reach's untested correspondence from AG_S3 with the original pair reopened. Should that direct optical-to-dark mapping be replaced by separate descriptions of the visible evidence?",
+          "assistant": "Replace the assumed direct counterpart at Aster Reach with a sensor-qualified description. That revision is now accepted because the VV view does not establish the proposed counterpart. Preserve the actual optical observation without imposing the discarded radar shape."
+        },
+        {
+          "round": "AG_S8:R2",
+          "user": "For Aster Reach, I could still file the original direct counterpart as a simpler match. Shall that become the current note?",
+          "assistant": "No; Aster Reach's accepted revision stays current. The simpler match is a rejected proposal, not a later observation that overrides the review."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S9",
+      "date": "2024-01-26",
+      "dialogues": [
+        {
+          "round": "AG_S9:R1",
+          "user": "For Aster Span, should I call the small white marks buildings, or leave that undecided in the archive? Both the VV view and the color view are attached.",
+          "assistant": "The white marks in Aster Span do not have enough resolved detail for that identification. Record them as light patches and leave their origin open.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/007_S2B_MSIL2A_20180201T093219_38_78_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/007_S2B_MSIL2A_20180201T093219_38_78_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_007:S1_001",
+            "AG_007:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S10",
+      "date": "2024-01-28",
+      "dialogues": [
+        {
+          "round": "AG_S10:R1",
+          "user": "I'm filing Aster Vale with the green scenes. Can I infer a single crop across the visible parcels? Both the VV view and the color view are attached.",
+          "assistant": "The green tones in Aster Vale need not represent one crop. Keep the entry descriptive until crop-specific evidence is supplied.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/008_S2A_MSIL2A_20170701T093031_23_2_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/008_S2A_MSIL2A_20170701T093031_23_2_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_008:S1_001",
+            "AG_008:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S11",
+      "date": "2024-01-30",
+      "dialogues": [
+        {
+          "round": "AG_S11:R1",
+          "user": "For Aster Sector from S2, I'd like to keep radar brightness separate from a growth-stage claim.",
+          "assistant": "That separation is necessary at Aster Sector; brightness variation alone does not establish a crop stage."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S12",
+      "date": "2024-02-01",
+      "dialogues": [
+        {
+          "round": "AG_S12:R1",
+          "user": "For Aster Trace, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR at Aster Trace shows A prominent dark oval at upper right and another dark region along the lower edge.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/010_S2B_MSIL2A_20180515T112110_5_50_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_010:S1_001"
+          ]
+        },
+        {
+          "round": "AG_S12:R2",
+          "user": "In Aster Trace's AG_S12 draft, I provisionally grouped the green area with the neighboring land surface. That was a quick color-based filing, not a confirmed cover class. I need to check the radar appearance before settling it.",
+          "assistant": "Keep that grouping at Aster Trace tentative. A green optical tone does not establish that the area belongs to the same surface class as its neighbors."
+        },
+        {
+          "round": "AG_S12:R3",
+          "user": "For the Aster Trace review card, before RGB is attached to this record, my provisional color-view interpretation is \"The selected feature lies in the upper half of the display\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Aster Trace's proposed upper-half location still needs an optical check. Record it as a tentative locator rather than a finding from the SAR display."
+        },
+        {
+          "round": "AG_S12:R4",
+          "user": "For the Aster Trace review card, before RGB is attached to this record, my provisional color-view interpretation is \"The selected detail projects from the lower side of the compact body\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Leave the lower-side projection at Aster Trace unconfirmed; a radar-only sketch does not establish that optical attachment detail."
+        },
+        {
+          "round": "AG_S12:R5",
+          "user": "For the Aster Trace review card, before RGB is attached to this record, my provisional color-view interpretation is \"The selected boundary has a dark blue-gray fringe\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "The fringe color at Aster Trace must stay unresolved until the color view arrives. A grayscale radar rendering cannot verify that hue."
+        },
+        {
+          "round": "AG_S12:R6",
+          "user": "For the Aster Trace review card, before RGB is attached to this record, my provisional color-view interpretation is \"The selected feature lies in the lower half of the display\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Your lower-half locator for Aster Trace conflicts with the earlier upper-half proposal, and neither has been checked in RGB. Retain both as hypotheses for the later optical review."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S13",
+      "date": "2024-02-03",
+      "dialogues": [
+        {
+          "round": "AG_S13:R1",
+          "user": "I'm adding Aster Basin to the cover archive. Is a species-level label defensible for the darker area? Both the VV view and the color view are attached.",
+          "assistant": "The darker area in Aster Basin has visible texture but no species evidence. A broad cover entry is the appropriate level of commitment.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/011_S2A_MSIL2A_20171002T94032_86_79_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/011_S2A_MSIL2A_20171002T94032_86_79_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_011:S1_001",
+            "AG_011:S2_001"
+          ]
+        },
+        {
+          "round": "AG_S13:R2",
+          "user": "I will keep the Aster Basin entry free of a species claim, then.",
+          "assistant": "Leave that claim out of Aster Basin; no species observation was supplied."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S14",
+      "date": "2024-02-05",
+      "dialogues": [
+        {
+          "round": "AG_S14:R1",
+          "user": "I'm revisiting the visibility caution for Aster Point from S7. Can I keep the uncertain small features unclassified?",
+          "assistant": "Keep them unclassified at Aster Point; a second display does not guarantee reliable object identity."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S15",
+      "date": "2024-02-07",
+      "dialogues": [
+        {
+          "round": "AG_S15:R1",
+          "user": "At Aster Meadow, the dark separators look useful, but I'm unsure whether to name them hedges in the archive. Both the VV view and the color view are attached.",
+          "assistant": "The separators in Aster Meadow are darker than adjacent patches. Their material and vegetation type remain unresolved, so use a neutral boundary description.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/013_S2B_MSIL2A_20180220T114339_16_44_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/013_S2B_MSIL2A_20180220T114339_16_44_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_013:S1_001",
+            "AG_013:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S16",
+      "date": "2024-02-09",
+      "dialogues": [
+        {
+          "round": "AG_S16:R1",
+          "user": "For Aster Haven, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR at Aster Haven shows A narrow darker diagonal trace across gray texture without large circular dark units.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/014_S2A_MSIL2A_20170613T101032_72_60_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_014:S1_001"
+          ]
+        },
+        {
+          "round": "AG_S16:R2",
+          "user": "For Aster Haven's AG_S16 entry, my first tentative sketch grouped several tonal areas as repeated rounded units. I don't want that sketch treated as settled geometry before checking both source views.",
+          "assistant": "Leave the rounded-unit sketch for Aster Haven unverified. A coarse grouping of tones is not confirmation of repeated objects."
+        },
+        {
+          "round": "AG_S16:R3",
+          "user": "For the Aster Haven review card, before RGB is attached to this record, my provisional color-view interpretation is \"The selected junction joins two segments at an approximately right angle\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Treat the angle estimate for Aster Haven as a draft measurement, not an observed optical junction. The pending RGB must establish the meeting geometry."
+        },
+        {
+          "round": "AG_S16:R4",
+          "user": "For the Aster Haven review card, before RGB is attached to this record, my provisional color-view interpretation is \"The principal elongated feature falls from upper left toward lower right\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Aster Haven's diagonal orientation belongs in the provisional sketch for now. Keep it separate from the junction-angle claim when the color image is reviewed."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S17",
+      "date": "2024-02-11",
+      "dialogues": [
+        {
+          "round": "AG_S17:R1",
+          "user": "Before reusing Aster Segment from S4, I'll leave species unknown for this source.",
+          "assistant": "Species remains unknown at Aster Segment; the supplied views do not identify it."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S18",
+      "date": "2024-02-13",
+      "dialogues": [
+        {
+          "round": "AG_S18:R1",
+          "user": "For Aster Arc, I'd like to retain the source but avoid a field-state story based on the darker portions. Both the VV view and the color view are attached.",
+          "assistant": "The contrast at Aster Arc does not tell us whether cultivation changed. Keep this as a single observation, with the dark surfaces left neutrally described.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/016_S2B_MSIL2A_20180201T093219_59_5_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/016_S2B_MSIL2A_20180201T093219_59_5_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_016:S1_001",
+            "AG_016:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S19",
+      "date": "2024-02-15",
+      "dialogues": [
+        {
+          "round": "AG_S19:R1",
+          "user": "I'm checking the pale feature at Aster Ridge from S6. Does a radar response tell us its surface condition?",
+          "assistant": "It does not settle surface condition at Aster Ridge. Keep that part of the filing open."
+        },
+        {
+          "round": "AG_S19:R2",
+          "user": "I've returned to Aster Ridge's provisional grouping in AG_S6. Reopening the original pair makes a separate target locator more useful than the blended sketch; can that become current?",
+          "assistant": "Accept a separate-target locator for Aster Ridge and retire the blended draft. That identifies a visible feature, without asserting its material or an exact cross-sensor footprint."
+        },
+        {
+          "round": "AG_S19:R3",
+          "user": "For Aster Ridge, should I restore the original blending because I cannot assign the target a physical class?",
+          "assistant": "No. Aster Ridge's locator remains accepted; unresolved physical identity does not restore the rejected grouping."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S20",
+      "date": "2024-02-17",
+      "dialogues": [
+        {
+          "round": "AG_S20:R1",
+          "user": "For Aster Crossing, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR at Aster Crossing shows A broad very dark band running from lower left toward upper right.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/018_S2A_MSIL2A_20180506T100031_27_35_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_018:S1_001"
+          ]
+        },
+        {
+          "round": "AG_S20:R2",
+          "user": "For Aster Crossing in AG_S20, I have tentatively joined the broad feature to the adjacent parcel pattern. It is a first sketch only; I haven't checked whether its radar contrast supports treating it separately.",
+          "assistant": "Leave Aster Crossing's joined-parcel sketch unconfirmed. The VV appearance needs to be considered alongside the color view before that grouping becomes a working interpretation."
+        },
+        {
+          "round": "AG_S20:R3",
+          "user": "For the Aster Crossing review card, before RGB is attached to this record, my provisional color-view interpretation is \"The principal elongated feature falls from upper left toward lower right\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "At Aster Crossing, do not equate the SAR signal with a visible-color layout. Keep the radar note and defer the optical interpretation to the RGB attachment."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S21",
+      "date": "2024-02-19",
+      "dialogues": [
+        {
+          "round": "AG_S21:R1",
+          "user": "For Aster Marker, I can pick out small light marks but don't want to turn the entry into an unsupported object inventory. Both the VV view and the color view are attached.",
+          "assistant": "The lighter marks in Aster Marker provide an appearance cue, not a reliable object census. Save the source for later inspection without exact building counts.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/019_S2B_MSIL2A_20170914T93030_9_43_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/019_S2B_MSIL2A_20170914T93030_9_43_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_019:S1_001",
+            "AG_019:S2_001"
+          ]
+        },
+        {
+          "round": "AG_S21:R2",
+          "user": "For Aster Marker, I will save the small light features without a house count.",
+          "assistant": "Keep the count unspecified for Aster Marker; the points are not all separable objects."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S22",
+      "date": "2024-02-21",
+      "dialogues": [
+        {
+          "round": "AG_S22:R1",
+          "user": "For Aster Station, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR at Aster Station shows A concentrated bright group across the middle-lower portion of gray texture.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/020_S2B_MSIL2A_20171219T095409_65_43_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_020:S1_001"
+          ]
+        },
+        {
+          "round": "AG_S22:R2",
+          "user": "For Aster Station in AG_S22, I initially drafted the light features as separate countable rectangular units. That countable-unit reading is only provisional; I need to compare the radar grouping before trusting it.",
+          "assistant": "Do not treat Aster Station's first unit sketch as a confirmed object inventory. The small features may merge, and the radar response does not automatically resolve individual units."
+        },
+        {
+          "round": "AG_S22:R3",
+          "user": "For the Aster Station review card, before RGB is attached to this record, my provisional color-view interpretation is \"Several elongated dark regions are distributed between lighter bands across the frame\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Aster Station's proposed arrangement of dark regions remains a radar-derived guess about the color view. Do not promote it to the optical filing before inspecting RGB."
+        },
+        {
+          "round": "AG_S22:R4",
+          "user": "For the Aster Station review card, before RGB is attached to this record, my provisional color-view interpretation is \"Several elongated dark regions are distributed between lighter bands across the frame\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Repeating that proposal adds no new evidence for Aster Station. Keep its optical arrangement pending rather than treating the repeated note as confirmation."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S23",
+      "date": "2024-02-23",
+      "dialogues": [
+        {
+          "round": "AG_S23:R1",
+          "user": "For Aster Span from S9, I want to keep the small white marks out of any exact building tally.",
+          "assistant": "An exact tally would overstate the evidence at Aster Span; those marks are not consistently identifiable."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S24",
+      "date": "2024-02-25",
+      "dialogues": [
+        {
+          "round": "AG_S24:R1",
+          "user": "For For Aster, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR at For Aster shows A dark rounded patch below center with another dark region toward the left.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/022_S2B_MSIL2A_20170927T094019_72_86_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_022:S1_001"
+          ]
+        },
+        {
+          "round": "AG_S24:R2",
+          "user": "In Aster Terrace's AG_S24 draft, I left the darkest local area grouped with the surrounding textured cover. That is a tentative convenience, not a claim that their surfaces are identical.",
+          "assistant": "Keep Aster Terrace's grouping provisional. The darkest area should not inherit its neighbors' interpretation without checking its separate appearance."
+        },
+        {
+          "round": "AG_S24:R3",
+          "user": "For the For Aster review card, before RGB is attached to this record, my provisional color-view interpretation is \"The selected end is relatively broad and rounded\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "The rounded-end description for Aster Terrace is still a candidate outline. Its optical shape needs confirmation from the companion image."
+        },
+        {
+          "round": "AG_S24:R4",
+          "user": "For the For Aster review card, before RGB is attached to this record, my provisional color-view interpretation is \"The selected feature lies in the upper half of the display\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "For Aster Terrace, leave the proposed vertical location open alongside the tentative end shape. Neither optical detail is established by the current SAR entry."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S25",
+      "date": "2024-02-27",
+      "dialogues": [
+        {
+          "round": "AG_S25:R1",
+          "user": "I'm returning to Aster Vale's green-toned parcels from S10. Can we leave crop identity unsettled despite having two sensors?",
+          "assistant": "Yes. Neither view establishes a crop identity for Aster Vale."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S26",
+      "date": "2024-03-01",
+      "dialogues": [
+        {
+          "round": "AG_S26:R1",
+          "user": "When filing Aster Hollow from S5, the white areas should keep their interpretation caution, correct?",
+          "assistant": "Retain that caution for Aster Hollow; the underlying cover is not established everywhere."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S27",
+      "date": "2024-03-03",
+      "dialogues": [
+        {
+          "round": "AG_S27:R1",
+          "user": "I'm revisiting the tentative grouping from Aster Trace's AG_S12 entry. These are the same RGB and VV source views reopened together, not a newer pair. Should the target area be separated from the neighboring land in the working interpretation?",
+          "assistant": "Yes; replace Aster Trace's color-only grouping with a separate-surface interpretation qualified by both views. That descriptive separation is now accepted, while a specific physical class remains unconfirmed. The earlier grouping is superseded, not a previous land-cover state."
+        },
+        {
+          "round": "AG_S27:R2",
+          "user": "For Aster Trace, I'm tempted to merge the target back into the green land category to keep the index simple.",
+          "assistant": "Do not adopt that merge for Aster Trace. The accepted separation remains current; the later indexing suggestion has no new supporting evidence."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S28",
+      "date": "2024-03-05",
+      "dialogues": [
+        {
+          "round": "AG_S28:R1",
+          "user": "For Aster Landing, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR at Aster Landing shows A tight bright group toward the upper-left part of gray texture.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/025_S2B_MSIL2A_20180421T114349_18_62_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_025:S1_001"
+          ]
+        },
+        {
+          "round": "AG_S28:R2",
+          "user": "In Aster Landing's AG_S28 draft I grouped the wide tan unit with an adjacent strip. I want the individual parcel identity left unconfirmed until review.",
+          "assistant": "Leave Aster Landing's merged-unit proposal tentative. The optical boundaries need inspection before that grouping becomes an archive entry."
+        },
+        {
+          "round": "AG_S28:R3",
+          "user": "For the Aster Landing review card, before RGB is attached to this record, my provisional color-view interpretation is \"The selected feature lies in the upper half of the display\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "The evidence currently supports a sensor-specific SAR observation for Aster Landing, not a settled color reading. The RGB view should decide the optical component."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S29",
+      "date": "2024-03-07",
+      "dialogues": [
+        {
+          "round": "AG_S29:R1",
+          "user": "I've reopened Aster Haven's original pair to revisit the rounded-unit draft from AG_S16. Should a description of the visible linear arrangement replace that initial grouping?",
+          "assistant": "The rounded-unit grouping at Aster Haven is not supported well enough to retain. Accept the revised line-based description for this working review and retire the earlier sketch. Do not assign a function to the radar trace."
+        },
+        {
+          "round": "AG_S29:R2",
+          "user": "For Aster Haven, I want to withdraw that clearance before filing. The faint VV trace doesn't give me a dependable boundary match. Keep the replacement interpretation provisional, without reinstating the rounded-unit draft.",
+          "assistant": "Aster Haven's revised correspondence is provisional again; the preceding clearance is rescinded. The retired rounded-unit hypothesis remains inactive."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S30",
+      "date": "2024-03-09",
+      "dialogues": [
+        {
+          "round": "AG_S30:R1",
+          "user": "I'm logging Aster Vista for a mapping comparison. Should I attach traffic information to the pale lines? Both the VV view and the color view are attached.",
+          "assistant": "The pale lines at Aster Vista do not show traffic conditions. Record their visible presence while leaving use and activity unresolved.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/027_S2A_MSIL2A_20170617T113321_16_3_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/027_S2A_MSIL2A_20170617T113321_16_3_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_027:S1_001",
+            "AG_027:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S31",
+      "date": "2024-03-11",
+      "dialogues": [
+        {
+          "round": "AG_S31:R1",
+          "user": "I'm looking back at Aster Meadow's separators from S15. Should their material stay unresolved?",
+          "assistant": "Leave the material unresolved at Aster Meadow; neither brightness nor darkness is a material identification."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S32",
+      "date": "2024-03-13",
+      "dialogues": [
+        {
+          "round": "AG_S32:R1",
+          "user": "I'm retaining Aster Patch for its contrasting patches. Can one view establish whether any parcel was recently altered? Both the VV view and the color view are attached.",
+          "assistant": "The contrasting patches at Aster Patch do not establish a recent alteration. Treat the submission as a spatial observation without a change date.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/029_S2B_MSIL2A_20170924T93021_22_50_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/029_S2B_MSIL2A_20170924T93021_22_50_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_029:S1_001",
+            "AG_029:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S33",
+      "date": "2024-03-15",
+      "dialogues": [
+        {
+          "round": "AG_S33:R1",
+          "user": "I'm reopening Aster Crossing's original pair to revisit the joined sketch from AG_S20. No later acquisition is attached. Can I replace it with a separate continuous-feature interpretation based on the two displays?",
+          "assistant": "Replace the joined-parcel draft at Aster Crossing with a separate-feature reading, accepted for this descriptive review. The sensor contrast supports treating the feature distinctly, but it does not provide water depth or a flood date. Retire the earlier grouping."
+        },
+        {
+          "round": "AG_S33:R2",
+          "user": "For Aster Crossing, please withdraw clearance of that replacement outline. A broad contrast is visible, but I don't have registration information to endorse the shared boundary. Keep the interpretation provisional rather than restoring the parcel grouping.",
+          "assistant": "The replacement interpretation for Aster Crossing is now provisional; its preceding acceptance is withdrawn. The rejected parcel grouping does not regain authority, and no precise cross-sensor boundary has been certified."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S34",
+      "date": "2024-03-17",
+      "dialogues": [
+        {
+          "round": "AG_S34:R1",
+          "user": "I'm filing Aster Shelf's mixed tones without guessing a crop. Is that a sensible level for this source? Both the VV view and the color view are attached.",
+          "assistant": "The tonal variation at Aster Shelf supports a descriptive entry. Retain that distinction while leaving crop identity and management history undecided.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/031_S2B_MSIL2A_20180421T114349_83_23_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/031_S2B_MSIL2A_20180421T114349_83_23_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_031:S1_001",
+            "AG_031:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S35",
+      "date": "2024-03-19",
+      "dialogues": [
+        {
+          "round": "AG_S35:R1",
+          "user": "For Aster Line, would counting each pale point as a house make the archive too specific? Both the VV view and the color view are attached.",
+          "assistant": "Some pale points at Aster Line merge at this resolution. A house count would be unstable, so retain the source without a precise total.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/032_S2A_MSIL2A_20171221T112501_15_49_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/032_S2A_MSIL2A_20171221T112501_15_49_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_032:S1_001",
+            "AG_032:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S37",
+      "date": "2024-03-23",
+      "dialogues": [
+        {
+          "round": "AG_S37:R1",
+          "user": "I'm adding Aster Window's light and dark surfaces to the archive. Should the lighter part be called a terraced slope? Both the VV view and the color view are attached.",
+          "assistant": "The lighter surface at Aster Window does not establish terraces or slope angle. Use a neutral surface description in the filing.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/034_S2A_MSIL2A_20170701T093031_17_51_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/034_S2A_MSIL2A_20170701T093031_17_51_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_034:S1_001",
+            "AG_034:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S38",
+      "date": "2024-03-25",
+      "dialogues": [
+        {
+          "round": "AG_S38:R1",
+          "user": "For Aster Harbor, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR at Aster Harbor shows Dark oblique branching bands across speckled gray texture.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/035_S2B_MSIL2A_20180204T94160_78_16_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_035:S1_001"
+          ]
+        },
+        {
+          "round": "AG_S38:R2",
+          "user": "For Aster Harbor in AG_S38, I have a tentative sketch transferring the bright optical areas directly into a bright-response radar category. I haven't checked those polarities carefully, so it isn't accepted yet.",
+          "assistant": "Do not assume that optical brightness transfers to VV brightness at Aster Harbor. Keep that correspondence draft tentative until the two displays are reviewed on their own terms."
+        },
+        {
+          "round": "AG_S38:R3",
+          "user": "For the Aster Harbor review card, before RGB is attached to this record, my provisional color-view interpretation is \"Dark regions form separated elongated masses between broadly connected lighter surfaces\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "For filing purposes, Aster Harbor still has an unresolved optical interpretation. Preserve the SAR note, then check the RGB image for the geometry."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S40",
+      "date": "2024-03-29",
+      "dialogues": [
+        {
+          "round": "AG_S40:R1",
+          "user": "For Aster Cove, I want to preserve the mixed surfaces without making a yield claim. Does the image support anything quantitative about production? Both the VV view and the color view are attached.",
+          "assistant": "The mixture at Aster Cove is visible, but yield is not measured by this source. Keep production estimates out of this entry.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/037_S2B_MSIL2A_20180422T093029_3_85_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/037_S2B_MSIL2A_20180422T093029_3_85_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_037:S1_001",
+            "AG_037:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S41",
+      "date": "2024-03-31",
+      "dialogues": [
+        {
+          "round": "AG_S41:R1",
+          "user": "I'm filing Aster Run with its contrasting green and brown areas. Could the brown part just be assigned a moisture value? Both the VV view and the color view are attached.",
+          "assistant": "A moisture value for Aster Run would require calibrated evidence. Record the color contrast without giving it a numerical physical interpretation.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/038_S2B_MSIL2A_20170924T093019_31_71_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/038_S2B_MSIL2A_20170924T093019_31_71_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_038:S1_001",
+            "AG_038:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S42",
+      "date": "2024-04-02",
+      "dialogues": [
+        {
+          "round": "AG_S42:R1",
+          "user": "I'm reviewing Aster Plateau's light linear feature. Should I describe it as a road of known width? Both the VV view and the color view are attached.",
+          "assistant": "The light feature in Aster Plateau is visible, but no ground scale is supplied for a width measurement. Retain its appearance without a meter value.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/039_S2B_MSIL2A_20170808T094029_3_84_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/039_S2B_MSIL2A_20170808T094029_3_84_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_039:S1_001",
+            "AG_039:S2_001"
+          ]
+        },
+        {
+          "round": "AG_S42:R2",
+          "user": "The Aster Plateau record will use no width in meters without a scale.",
+          "assistant": "That avoids turning the Aster Plateau rendering into an unsupported ground measurement."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S43",
+      "date": "2024-04-04",
+      "dialogues": [
+        {
+          "round": "AG_S43:R1",
+          "user": "For Birch Block, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR at Birch Block shows Broad bright bands along the left side beside darker branching texture.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/040_S2B_MSIL2A_20171219T095409_73_14_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_040:S1_001"
+          ]
+        },
+        {
+          "round": "AG_S43:R2",
+          "user": "In Birch Block's AG_S43 draft, I was inclined to interpret the VV appearance as a broad built surface. That is only a first possibility; I have not reconciled it with the color view.",
+          "assistant": "Keep the built-surface possibility at Birch Block unconfirmed. The VV appearance is not sufficient by itself to establish that material or land use."
+        },
+        {
+          "round": "AG_S43:R3",
+          "user": "For the Birch Block review card, before RGB is attached to this record, my provisional color-view interpretation is \"Dark winding bands subdivide a predominantly mid-tone scene containing scattered lighter patches\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "That color interpretation for the Birch Block card is provisional. Its SAR entry can guide the question, but the optical geometry must be checked against the RGB attached to this record."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S44",
+      "date": "2024-04-06",
+      "dialogues": [
+        {
+          "round": "AG_S44:R1",
+          "user": "I'm adding Birch Sector despite the white patches. Would identifying every light patch as a building be unsafe? Both the VV view and the color view are attached.",
+          "assistant": "The light patches at Birch Sector are not all identifiable objects. Preserve them as appearance observations and avoid an unsupported building inventory.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/041_S2A_MSIL2A_20180413T95032_80_9_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/041_S2A_MSIL2A_20180413T95032_80_9_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_041:S1_001",
+            "AG_041:S2_001"
+          ]
+        },
+        {
+          "round": "AG_S44:R2",
+          "user": "I'm preparing the Mira overview sheet. Start with Aster Segment for RGB and Aster Sector for VV. Use each complete source frame, without transferring an interpretation from one sensor to the other.",
+          "assistant": "The Mira overview opens with Aster Segment in RGB and Aster Sector in VV. Read both complete frames before summarizing either."
+        },
+        {
+          "round": "AG_S44:R3",
+          "user": "I'm preparing the Rowan overview sheet. Start with Aster Segment for RGB and Aster Segment for VV. Use each complete source frame, without transferring an interpretation from one sensor to the other.",
+          "assistant": "For the Rowan overview, Aster Segment is the starting source in both entries. The pairing records sensor references, not separate observation dates."
+        },
+        {
+          "round": "AG_S44:R4",
+          "user": "I'm preparing the Linden overview sheet. Start with Birch Block for RGB and Aster Harbor for VV. Use each complete source frame, without transferring an interpretation from one sensor to the other.",
+          "assistant": "Aster Harbor supplies the initial radar view for the Linden overview, while Birch Block supplies color. I have kept those entries independent."
+        },
+        {
+          "round": "AG_S44:R5",
+          "user": "I'm preparing the Hazel overview sheet. Start with Birch Block for RGB and Birch Block for VV. Use each complete source frame, without transferring an interpretation from one sensor to the other.",
+          "assistant": "The first Hazel overview record points to Birch Block for both displays. Any later selection should state which sensor entry changes."
+        },
+        {
+          "round": "AG_S44:R6",
+          "user": "I'm preparing the Mira feature locator sheet. Start with Aster Ridge for RGB and Aster Trace for VV. At Aster Ridge select the small elongated dark target; at Aster Trace select the large enclosed green RGB body or the larger compact dark VV body.",
+          "assistant": "The Mira feature locator starts with the dark Aster Ridge target in RGB and the larger Aster Trace target in VV. Their positions remain image observations."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S46",
+      "date": "2024-04-10",
+      "dialogues": [
+        {
+          "round": "AG_S46:R1",
+          "user": "For Birch Segment, I can see small lighter marks. Is their resolution sufficient for an object-type filing? Both the VV view and the color view are attached.",
+          "assistant": "The small marks in Birch Segment remain weakly resolved. Keep their identities uncertain rather than assigning each one a specific object class.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/042_S2B_MSIL2A_20180502T093039_83_56_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/042_S2B_MSIL2A_20180502T093039_83_56_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_042:S1_001",
+            "AG_042:S2_001"
+          ]
+        },
+        {
+          "round": "AG_S46:R2",
+          "user": "I'm preparing the Rowan feature locator sheet. Start with Aster Landing for RGB and Aster Ridge for VV. In Aster Landing RGB use the wide tan parcel; at Aster Ridge use its small elongated dark target; at Aster Trace use its large enclosed RGB body or larger dark VV body.",
+          "assistant": "For the Rowan feature locator, Aster Landing contributes the optical parcel and Aster Ridge contributes the radar target. This is a pairing of examples, not a shared footprint."
+        },
+        {
+          "round": "AG_S46:R3",
+          "user": "For the Mira edge sketch at Aster Trace, I provisionally marked the pointed corner of the large RGB body and the pointed corner of the larger VV body as the connection details. Keep that interpretation tentative until I check their adjoining segments.",
+          "assistant": "Aster Trace's corner-based connection sketch is a draft. A projecting corner and a narrow continuation are different boundary features; the source pair must decide which was intended."
+        },
+        {
+          "round": "AG_S46:R4",
+          "user": "I'm starting the Rowan edge sketch with Aster Terrace RGB and Aster Trace VV. The optical locator is the image-top end of Terrace's isolated compact dark body; the radar locator is the image-bottom end of Trace's larger compact dark body. Leave these provisional until I check the markings.",
+          "assistant": "The Rowan edge sketch has separate endpoint records for Aster Terrace and Aster Trace. Keep those source-specific locators provisional; the two bodies belong to different places."
+        },
+        {
+          "round": "AG_S46:R5",
+          "user": "I'm preparing the Linden edge sketch sheet. Start with Aster Harbor for RGB and Aster Trace for VV. For Aster Harbor RGB inspect a white-to-dark margin near the middle; for Aster Trace RGB inspect the large green body rim. In VV use the isolated Aster Terrace body or larger Aster Trace body.",
+          "assistant": "On the Linden edge sketch, the starting color source is Aster Harbor and the radar source is Aster Trace. Boundary colors and tip geometry must come from those displays."
+        },
+        {
+          "round": "AG_S46:R6",
+          "user": "I'm preparing the Hazel edge sketch sheet. Start with Aster Haven for RGB and Aster Terrace for VV. For Aster Haven RGB inspect the pale junction beside the bright parcel; for Aster Trace RGB use a junction of pale lines near the middle. In VV inspect the isolated Aster Terrace body or larger Aster Trace body.",
+          "assistant": "Aster Haven RGB and Aster Terrace VV are the opening references for the Hazel edge sketch. Use the specified local features rather than a scene-wide summary."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S47",
+      "date": "2024-04-12",
+      "dialogues": [
+        {
+          "round": "AG_S47:R1",
+          "user": "I'm filing Birch Reach for later review of the built-looking area. Can I infer when it developed? Both the VV view and the color view are attached.",
+          "assistant": "The clustered features at Birch Reach have no development sequence here. Retain the current appearance without estimating construction dates.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/043_S2B_MSIL2A_20180225T105019_40_12_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/043_S2B_MSIL2A_20180225T105019_40_12_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_043:S1_001",
+            "AG_043:S2_001"
+          ]
+        },
+        {
+          "round": "AG_S47:R2",
+          "user": "I'm preparing the Linden feature locator sheet. Start with Aster Trace for RGB and Aster Terrace for VV. At Aster Terrace use the isolated compact dark body in the selected display; Aster Trace contributes its large enclosed RGB body or larger compact dark VV body.",
+          "assistant": "Aster Trace RGB and Aster Terrace VV are saved as the first Linden feature-locator references. Each target retains its own image coordinates."
+        },
+        {
+          "round": "AG_S47:R3",
+          "user": "I'm preparing the Mira layout sheet. Start with Aster Haven for RGB and Aster Haven for VV. Use the main elongated feature in each selected display: the pale linear arrangement at Aster Haven or the broad continuous feature at Aster Crossing.",
+          "assistant": "The Mira layout opens with Aster Haven in both sensor entries. Their principal features still need independent readings."
+        },
+        {
+          "round": "AG_S47:R4",
+          "user": "I'm preparing the Hazel feature locator sheet. Start with Aster Trace for RGB and Aster Trace for VV. The candidate targets are the isolated compact body at Aster Terrace and the large enclosed RGB body or larger compact VV body at Aster Trace.",
+          "assistant": "The Hazel feature locator begins with the specified Aster Trace body in each sensor. I will preserve these starting choices in the revision trail."
+        },
+        {
+          "round": "AG_S47:R5",
+          "user": "I'm preparing the Rowan layout sheet. Start with Aster Harbor for RGB and Aster Station for VV. For RGB compare the broad spatial distribution of dark cover; for VV locate the dominant compact bright group in its own display.",
+          "assistant": "The Rowan layout begins with Aster Harbor RGB and Aster Station VV. Keep their regional descriptions attached to the corresponding source."
+        },
+        {
+          "round": "AG_S47:R6",
+          "user": "I'm preparing the Linden layout sheet. Start with Birch Block for RGB and Birch Block for VV. Read the arrangement of the palest open surfaces in RGB and the location of the most conspicuous bright response in VV.",
+          "assistant": "I have opened the Linden layout with Birch Block in both entries. The optical surface arrangement and radar response location remain different observations."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S48",
+      "date": "2024-04-14",
+      "dialogues": [
+        {
+          "round": "AG_S48:R1",
+          "user": "I'm keeping Birch Hollow as a mixed-use reference, but I don't want to assert what the light cluster is used for. Both the VV view and the color view are attached.",
+          "assistant": "The light cluster at Birch Hollow can stay in a descriptive record. Specific industrial, residential, or agricultural use is not established by this view.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/044_S2A_MSIL2A_20180506T100031_55_54_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/044_S2A_MSIL2A_20180506T100031_55_54_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_044:S1_001",
+            "AG_044:S2_001"
+          ]
+        },
+        {
+          "round": "AG_S48:R2",
+          "user": "I'm preparing the Hazel layout sheet. Start with Aster Haven for RGB and Aster Haven for VV. Trace the main continuous feature at Aster Crossing or the pale linear arrangement at Aster Haven, according to the retained sensor reference.",
+          "assistant": "Both opening entries of the Hazel layout sheet are Aster Haven. The source assignments do not, by themselves, settle how the linear features are oriented."
+        },
+        {
+          "round": "AG_S48:R3",
+          "user": "I'm preparing the Willow layout sheet. Start with Aster Reach for RGB and Aster Reach for VV. Keep the optical opening pattern and the location of the conspicuous radar response as independent observations.",
+          "assistant": "Aster Reach is the recorded starting reference for both Willow layout entries. Neither sensor should inherit a spatial description from the other."
+        },
+        {
+          "round": "AG_S48:R4",
+          "user": "I'm preparing the Laurel layout sheet. Start with Aster Station for RGB and Aster Marker for VV. The optical entry concerns the arrangement of dark cover, and the radar entry concerns the main compact concentration of bright responses.",
+          "assistant": "For the Laurel layout, use Aster Station as the optical reference and Aster Marker as the radar reference at this checkpoint."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S49",
+      "date": "2024-04-16",
+      "dialogues": [
+        {
+          "round": "AG_S49:R1",
+          "user": "The light features at Birch Ridge are useful for orientation. Should the archive include their occupancy? Both the VV view and the color view are attached.",
+          "assistant": "Occupancy at Birch Ridge is not observable from these small light features. Keep their visible arrangement available without an activity label.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/045_S2B_MSIL2A_20170824T100019_31_17_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/045_S2B_MSIL2A_20170824T100019_31_17_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_045:S1_001",
+            "AG_045:S2_001"
+          ]
+        },
+        {
+          "round": "AG_S49:R2",
+          "user": "For Birch Ridge, radar brightness still does not show whether a building is occupied.",
+          "assistant": "Occupancy remains unknown at Birch Ridge; retain that limit in the handoff."
+        },
+        {
+          "round": "AG_S49:R3",
+          "user": "Returning to the Mira overview sheet from AG_S44, replace Aster Segment with Aster Sector for RGB. The VV assignment stays as first recorded. I want the revised selection used at handoff.",
+          "assistant": "The Mira overview now uses Aster Sector RGB. Aster Segment is obsolete for that entry; retrieve the unchanged VV assignment from the opening record."
+        },
+        {
+          "round": "AG_S49:R4",
+          "user": "Returning to the Rowan overview sheet from AG_S44, replace Aster Segment with Aster Harbor for VV. The RGB assignment stays as first recorded. I want the revised selection used at handoff.",
+          "assistant": "Aster Harbor replaces Aster Segment in the Rowan overview radar entry. Its optical reference was not part of this amendment."
+        },
+        {
+          "round": "AG_S49:R5",
+          "user": "Returning to the Linden overview sheet from AG_S44, replace Birch Block with Aster Harbor for RGB. The VV assignment stays as first recorded. I want the revised selection used at handoff.",
+          "assistant": "For the Linden overview, the current optical source is Aster Harbor instead of Birch Block. Carry the original radar choice forward."
+        },
+        {
+          "round": "AG_S49:R6",
+          "user": "Returning to the Hazel overview sheet from AG_S44, replace Birch Block with Aster Segment for VV. The RGB assignment stays as first recorded. I want the revised selection used at handoff.",
+          "assistant": "The Hazel overview radar reference is amended to Aster Segment. Birch Block no longer supplies VV to this sheet, while the initial RGB entry remains valid."
+        },
+        {
+          "round": "AG_S49:R7",
+          "user": "Returning to the Mira feature locator for Aster Ridge and Aster Trace, the proposed replacement has passed the final check. Please use it as the current entry for handoff.",
+          "assistant": "The Mira locator now uses Trace for the RGB target. Ridge remains visible in the history as the earlier locator, but it is no longer current."
+        },
+        {
+          "round": "AG_S49:R8",
+          "user": "For the Rowan feature locator sheet from AG_S46, change the VV reference from Aster Ridge to Aster Trace for this working version. Keep the other entry.",
+          "assistant": "For this working Rowan feature-locator version, Aster Trace takes the VV entry from Aster Ridge. The color parcel assignment has not moved."
+        },
+        {
+          "round": "AG_S49:R9",
+          "user": "Returning to the Rowan feature locator for Aster Landing and Aster Trace, the proposed replacement has passed the final check. Please use it as the current entry for handoff.",
+          "assistant": "After the review check, Trace remains the active VV target for the Rowan locator; the earlier Ridge assignment is retained only for audit history."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S50",
+      "date": "2024-04-18",
+      "dialogues": [
+        {
+          "round": "AG_S50:R1",
+          "user": "I see small dark marks at Birch Point. Before filing, can we tell whether every mark is vegetation? Both the VV view and the color view are attached.",
+          "assistant": "The dark marks at Birch Point are too small for consistent identification. Record the texture without naming every mark as a plant or object.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/046_S2A_MSIL2A_20170813T112121_52_85_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/046_S2A_MSIL2A_20170813T112121_52_85_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_046:S1_001",
+            "AG_046:S2_001"
+          ]
+        },
+        {
+          "round": "AG_S50:R2",
+          "user": "Revisiting Aster Trace's Mira edge sketch from AG_S46, the marked corners were the wrong features. Replace both locators with the narrow connected extensions of the same RGB body and larger VV body, keeping their directions to be read independently from the original views.",
+          "assistant": "Retire the corner locators for Aster Trace. The Mira edge sketch now follows each body's narrow connected extension; this corrects which boundary detail we are describing, without asserting motion or a new acquisition."
+        },
+        {
+          "round": "AG_S50:R3",
+          "user": "Revisiting the Rowan edge sketch from AG_S46, I found that the Aster Trace VV marker was attached to the wrong end of the larger body. Move that locator to its image-right end, retaining Aster Terrace RGB's image-top endpoint.",
+          "assistant": "Correct the Aster Trace radar locator on the Rowan edge sketch to the intended end. The Aster Terrace optical locator is unchanged; neither endpoint's contour should be inferred from the other place."
+        },
+        {
+          "round": "AG_S50:R4",
+          "user": "For the Linden edge sketch sheet from AG_S46, change the RGB reference from Aster Harbor to Aster Trace for this working version. Keep the other entry.",
+          "assistant": "The working Linden edge sketch now uses Aster Trace RGB instead of Aster Harbor. Its radar entry is carried over from the initial record."
+        },
+        {
+          "round": "AG_S50:R5",
+          "user": "Returning to the Linden edge sketch for Aster Harbor and Aster Trace, the proposed replacement has passed the final check. Please use it as the current entry for handoff.",
+          "assistant": "The Linden edge sketch keeps Trace as the reviewed RGB source after the final check; Harbor is the superseded optical reference."
+        },
+        {
+          "round": "AG_S50:R6",
+          "user": "For the Hazel edge sketch sheet from AG_S46, change the VV reference from Aster Terrace to Aster Trace for this working version. Keep the other entry.",
+          "assistant": "Aster Trace replaces Aster Terrace as the Hazel edge sketch radar source for this version. I will retain the earlier assignment in the revision trail."
+        },
+        {
+          "round": "AG_S50:R7",
+          "user": "Returning to the Hazel edge sketch for Aster Haven and Aster Trace, the proposed replacement has passed the final check. Please use it as the current entry for handoff.",
+          "assistant": "The Hazel edge sketch now files Trace as the approved radar source, with the earlier Terrace choice left in the revision trail."
+        },
+        {
+          "round": "AG_S50:R8",
+          "user": "For the Linden feature locator sheet from AG_S47, change the RGB reference from Aster Trace to Aster Terrace for this working version. Keep the other entry.",
+          "assistant": "The Linden feature locator temporarily changes its optical source to Aster Terrace. Aster Trace remains traceable as the previous RGB selection."
+        },
+        {
+          "round": "AG_S50:R9",
+          "user": "Returning to the Linden feature locator for Aster Trace and Aster Terrace, the proposed replacement has passed the final check. Please use it as the current entry for handoff.",
+          "assistant": "The Linden locator is finalized with Aster Terrace as its RGB source. Aster Trace is retained as the superseded original optical reference; the VV entry is unchanged."
+        },
+        {
+          "round": "AG_S50:R10",
+          "user": "Returning to the Mira layout sheet from AG_S47, replace Aster Haven with Aster Crossing for RGB. The VV assignment stays as first recorded. I want the revised selection used at handoff.",
+          "assistant": "Apply the Mira layout correction to RGB only: Aster Crossing takes over from Aster Haven. The radar entry keeps its earlier source."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_S51",
+      "date": "2024-04-20",
+      "dialogues": [
+        {
+          "round": "AG_S51:R1",
+          "user": "For Birch Span, I'm separating color observations from seasonal assumptions. Can we leave the crop stage open? Both the VV view and the color view are attached.",
+          "assistant": "The color differences at Birch Span do not fix a crop stage. Save the view with stage and crop identity both undecided.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/047_S2B_MSIL2A_20180421T100030_42_81_S1_VV.png",
+            "images/bigearthnet_small_subset_split/Agriculture/s2/047_S2B_MSIL2A_20180421T100030_42_81_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_047:S1_001",
+            "AG_047:S2_001"
+          ]
+        },
+        {
+          "round": "AG_S51:R2",
+          "user": "For the Hazel feature locator sheet from AG_S47, change the VV reference from Aster Trace to Aster Terrace for this working version. Keep the other entry.",
+          "assistant": "I have changed the Hazel feature locator VV entry to Aster Terrace. This version supersedes Aster Trace for radar while leaving optical evidence alone."
+        },
+        {
+          "round": "AG_S51:R3",
+          "user": "Returning to the Hazel feature locator for Aster Trace and Aster Terrace, the proposed replacement has passed the final check. Please use it as the current entry for handoff.",
+          "assistant": "The Hazel locator settles on Terrace for VV. Trace was the prior reference, and the newly accepted selection should be used for the current pairing."
+        },
+        {
+          "round": "AG_S51:R4",
+          "user": "Returning to the Rowan layout for Aster Harbor and Aster Station, the proposed replacement has passed the final check. Please use it as the current entry for handoff.",
+          "assistant": "For the Rowan layout, the Station optical source is now the accepted replacement for the Harbor source; keep the original radar entry alongside it."
+        },
+        {
+          "round": "AG_S51:R5",
+          "user": "Returning to the Linden layout for Birch Block and Aster Reach, the proposed replacement has passed the final check. Please use it as the current entry for handoff.",
+          "assistant": "The Linden layout has switched its optical reference to Reach after review, while the Birch Block record is retained only as the superseded starting point."
+        },
+        {
+          "round": "AG_S51:R6",
+          "user": "Returning to the Hazel layout sheet from AG_S48, replace Aster Haven with Aster Crossing for VV. The RGB assignment stays as first recorded. I want the revised selection used at handoff.",
+          "assistant": "The Hazel layout now points to Aster Crossing for radar. This supersedes Aster Haven in that entry without changing the original optical assignment."
+        },
+        {
+          "round": "AG_S51:R7",
+          "user": "Returning to the Willow layout for Aster Reach and Birch Block, the proposed replacement has passed the final check. Please use it as the current entry for handoff.",
+          "assistant": "The Willow layout adopts Birch Block for VV at handoff; the previous Reach radar selection is historical."
+        },
+        {
+          "round": "AG_S51:R8",
+          "user": "Returning to the Laurel layout for Aster Station and Aster Marker, the proposed replacement has passed the final check. Please use it as the current entry for handoff.",
+          "assistant": "The Laurel layout keeps Station as its approved optical reference and now accepts the proposed Station radar replacement over the earlier Marker entry."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_DM_REVIEW_03",
+      "date": "2024-04-20",
+      "dialogues": [
+        {
+          "round": "AG_DM_REVIEW_03:R1",
+          "user": "For For Aster, I am keeping the radar appearance on its own record while the delayed color companion is routed for a later review. Which limits should remain attached?",
+          "assistant": "The SAR at For Aster supports a sensor-specific appearance note. Do not infer the pending optical geometry or a physical class from that radar display.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/022_S2B_MSIL2A_20170927T094019_72_86_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_022:S1_001"
+          ]
+        },
+        {
+          "round": "AG_DM_REVIEW_03:R2",
+          "user": "For Aster Terrace, could I put the grouped-cover wording back so there is one fewer feature in the archive?",
+          "assistant": "Leave the accepted separation in place for Aster Terrace. Reducing the feature count is not evidence for reviving the superseded grouping."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_DM_REVIEW_04",
+      "date": "2024-04-20",
+      "dialogues": [
+        {
+          "round": "AG_DM_REVIEW_04:R1",
+          "user": "For Aster Harbor, I am keeping the radar appearance on its own record while the delayed color companion is routed for a later review. Which limits should remain attached?",
+          "assistant": "The SAR at Aster Harbor supports a sensor-specific appearance note. Do not infer the pending optical geometry or a physical class from that radar display.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/035_S2B_MSIL2A_20180204T94160_78_16_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_035:S1_001"
+          ]
+        },
+        {
+          "round": "AG_DM_REVIEW_04:R2",
+          "user": "I want the Aster Harbor replacement left pending after all. The two displays do not provide registration information sufficient to endorse a matched-feature sketch. Withdraw the clearance, but don't bring back the copied-brightness rule.",
+          "assistant": "Aster Harbor's replacement correspondence sketch is now provisional, and the earlier clearance no longer applies. Independent sensor observations remain usable; the old brightness-transfer rule stays rejected."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_DM_REVIEW_05",
+      "date": "2024-04-20",
+      "dialogues": [
+        {
+          "round": "AG_DM_REVIEW_05:R1",
+          "user": "For Birch Block, I am keeping the radar appearance on its own record while the delayed color companion is routed for a later review. Which limits should remain attached?",
+          "assistant": "The SAR at Birch Block supports a sensor-specific appearance note. Do not infer the pending optical geometry or a physical class from that radar display.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/040_S2B_MSIL2A_20171219T095409_73_14_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_040:S1_001"
+          ]
+        },
+        {
+          "round": "AG_DM_REVIEW_05:R2",
+          "user": "For Birch Block, the radar appearance still makes me want to restore the built-surface label as the final classification.",
+          "assistant": "That proposal is not accepted for Birch Block. The neutral revised account remains authoritative, with surface material unresolved."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_DM_REVIEW_08",
+      "date": "2024-04-20",
+      "dialogues": [
+        {
+          "round": "AG_DM_REVIEW_08:R1",
+          "user": "For Aster Station, I am keeping the radar appearance on its own record while the delayed color companion is routed for a later review. Which limits should remain attached?",
+          "assistant": "The SAR at Aster Station supports a sensor-specific appearance note. Do not infer the pending optical geometry or a physical class from that radar display.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/020_S2B_MSIL2A_20171219T095409_65_43_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_020:S1_001"
+          ]
+        },
+        {
+          "round": "AG_DM_REVIEW_08:R2",
+          "user": "For Aster Station, withdraw that sketch's clearance before the handoff. The merging responses prevent a reliable common outline, even at group level. Keep the replacement provisional; I'm not asking to restore the individual-unit inventory.",
+          "assistant": "Aster Station's replacement sketch is now provisional, superseding the earlier clearance. The abandoned inventory remains withdrawn, and the two appearances should not be treated as a certified shared footprint."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_GRID_DM_02",
+      "date": "2024-04-20",
+      "dialogues": [
+        {
+          "round": "AG_GRID_DM_02:R1",
+          "user": "I'm returning to Aster Landing's merged draft in AG_S28. Keep Aster Trace's separate VV target from AG_S12 as the other image reference in this review; I am not claiming these are the same location. Should a separate optical parcel locator replace the Landing draft?",
+          "assistant": "Use the distinct-parcel locator for Aster Landing instead of the merged draft. It is accepted at this checkpoint; Aster Trace remains a separate radar reference, without a shared footprint claim."
+        },
+        {
+          "round": "AG_GRID_DM_02:R2",
+          "user": "Before handoff, Aster Landing's locator should be provisional because its corners are not consistently traceable. Withdraw its clearance while keeping the original grouping retired.",
+          "assistant": "Aster Landing's revised locator is pending again, and its earlier clearance is rescinded. Do not revive the merged interpretation; the separate Aster Trace reference is unaffected."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_GRID_DM_03",
+      "date": "2024-04-20",
+      "dialogues": [
+        {
+          "round": "AG_GRID_DM_03:R1",
+          "user": "For Aster Sector, I am keeping the radar appearance on its own record while the delayed color companion is routed for a later review. Which limits should remain attached?",
+          "assistant": "The SAR at Aster Sector supports a sensor-specific appearance note. Do not infer the pending optical geometry or a physical class from that radar display.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/001_S2A_MSIL2A_20171201T112431_38_61_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_001:S1_001"
+          ]
+        },
+        {
+          "round": "AG_GRID_DM_03:R2",
+          "user": "For Aster Sector, could the initial heading be restored because it fits the archive folder better?",
+          "assistant": "The reviewed overview for Aster Sector stays current. Folder convenience does not validate the superseded scene interpretation."
+        }
+      ]
+    },
+    {
+      "session_id": "AG_GRID_DM_04",
+      "date": "2024-04-20",
+      "dialogues": [
+        {
+          "round": "AG_GRID_DM_04:R1",
+          "user": "For Aster Segment, I am keeping the radar appearance on its own record while the delayed color companion is routed for a later review. Which limits should remain attached?",
+          "assistant": "The SAR at Aster Segment supports a sensor-specific appearance note. Do not infer the pending optical geometry or a physical class from that radar display.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s1/003_S2B_MSIL2A_20170923T100019_19_28_S1_VV.png"
+          ],
+          "image_id": [
+            "AG_003:S1_001"
+          ]
+        },
+        {
+          "round": "AG_GRID_DM_04:R2",
+          "user": "I need Aster Segment's replacement heading left pending: agreement on the scene boundary between sensors isn't verified. Withdraw clearance without restoring the first heading.",
+          "assistant": "Aster Segment's replacement overview is provisional again. Earlier clearance is withdrawn, and the first heading remains retired."
+        }
+      ]
+    },
+    {
+      "session_id": "AGRICULTURE_Y3_RGB_ARRIVAL",
+      "date": "2024-04-21",
+      "dialogues": [
+        {
+          "round": "AGRICULTURE_Y3_RGB_ARRIVAL:R1",
+          "user": "I am now attaching the archived RGB for Aster Sector to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "The RGB image for this record is now available for direct review. Use it to update the earlier SAR-based optical prediction, while keeping the radar observation in its own evidence track.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s2/001_S2A_MSIL2A_20171201T112431_38_61_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_001:S2_001"
+          ]
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_ARRIVAL:R2",
+          "user": "I am now attaching the archived RGB for Aster Segment to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "I have added the RGB source to the this record card. Reassess the optical portion from that image and retain the prior SAR note as a separate observation.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s2/003_S2B_MSIL2A_20170923T100019_19_28_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_003:S2_001"
+          ]
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_ARRIVAL:R3",
+          "user": "I am now attaching the archived RGB for Aster Harbor to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "The new RGB attachment lets us inspect this record directly in optical terms. Revise the earlier prediction where needed without merging it into the radar record.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s2/035_S2B_MSIL2A_20180204T94160_78_16_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_035:S2_001"
+          ]
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_ARRIVAL:R4",
+          "user": "I am now attaching the archived RGB for Birch Block to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "RGB evidence has arrived for this record. Use this view for the color-and-geometry reading; preserve the earlier SAR entry only for its sensor-specific information.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s2/040_S2B_MSIL2A_20171219T095409_73_14_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_040:S2_001"
+          ]
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_ARRIVAL:R5",
+          "user": "I am now attaching the archived RGB for Aster Trace to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "For this record, the optical image is now present rather than inferred. Update the provisional visual reading from RGB and leave the SAR evidence independently labeled.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s2/010_S2B_MSIL2A_20180515T112110_5_50_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_010:S2_001"
+          ]
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_ARRIVAL:R6",
+          "user": "I am now attaching the archived RGB for Aster Landing to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "The this record review can now move beyond a SAR-based optical guess because its RGB image is attached. Keep both sensors' observations distinct in the final card.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s2/025_S2B_MSIL2A_20180421T114349_18_62_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_025:S2_001"
+          ]
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_ARRIVAL:R7",
+          "user": "I am now attaching the archived RGB for For Aster to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "Aster Terrace's RGB is now available on this card. Recheck the earlier end-shape and position hypotheses in that image, while retaining the SAR note as a separate sensor observation.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s2/022_S2B_MSIL2A_20170927T094019_72_86_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_022:S2_001"
+          ]
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_ARRIVAL:R8",
+          "user": "I am now attaching the archived RGB for Aster Haven to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "An RGB source is now linked to this record. Let that image govern the optical revision, with the earlier radar description retained separately.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s2/014_S2A_MSIL2A_20170613T101032_72_60_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_014:S2_001"
+          ]
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_ARRIVAL:R9",
+          "user": "I am now attaching the archived RGB for Aster Crossing to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "The added RGB scene gives this record a direct optical reference. Revisit the provisional reading, but do not recast the SAR appearance as color evidence.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s2/018_S2A_MSIL2A_20180506T100031_27_35_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_018:S2_001"
+          ]
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_ARRIVAL:R10",
+          "user": "I am now attaching the archived RGB for Aster Station to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "this record now has an attached RGB view. It can replace the provisional optical sketch, but it does not alter what the SAR image says about radar appearance.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s2/020_S2B_MSIL2A_20171219T095409_65_43_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_020:S2_001"
+          ]
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_ARRIVAL:R11",
+          "user": "I am now attaching the archived RGB for For Aster to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "The attached color view now supplies direct optical evidence for Aster Reach. Use it to resolve the competing connectivity sketches; the radar record should keep its own appearance description.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Agriculture/s2/002_S2B_MSIL2A_20180525T94030_13_55_S2_RGB.png"
+          ],
+          "image_id": [
+            "AG_002:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "AGRICULTURE_Y3_RGB_REVIEW",
+      "date": "2024-04-22",
+      "dialogues": [
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R1",
+          "user": "Returning to the Aster Sector record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R1, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S49:R3.",
+          "assistant": "Refile Aster Sector with the RGB image as the basis for its optical description. The earlier radar note is still relevant in its narrower, sensor-specific role."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R2",
+          "user": "Returning to the Aster Segment record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R2, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S49:R4.",
+          "assistant": "Update Aster Segment from its RGB image and retire the provisional optical sketch. The prior SAR observation remains useful, but only as a sensor-specific record."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R3",
+          "user": "Returning to the Aster Harbor record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R3, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S49:R5.",
+          "assistant": "The optical reading for Aster Harbor should now come from RGB rather than the earlier radar-based estimate. Keep the former radar note in place without combining the two interpretations."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R4",
+          "user": "Returning to the Birch Block record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R4, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S49:R6.",
+          "assistant": "Birch Block has a current image-based optical interpretation now. Replace the tentative SAR color sketch, while preserving the earlier radar or companion evidence as separate context."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R5",
+          "user": "Returning to the Aster Trace record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R5, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S49:R7.",
+          "assistant": "Use the RGB attachment to finalize the optical portion of Aster Trace. The older SAR-derived color inference is no longer current, although its radar observation should remain documented."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R6",
+          "user": "Returning to the Aster Trace record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R5, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S50:R2.",
+          "assistant": "The revision for Aster Trace is straightforward: RGB governs the optical reading, and the SAR note stays on the card only for radar appearance. Do not merge those roles."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R7",
+          "user": "Returning to the Aster Trace record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R5, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S50:R5.",
+          "assistant": "For Aster Trace, remove the provisional optical claim based on SAR. Enter the RGB-based interpretation instead and keep the other source tied to its own modality."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R8",
+          "user": "Returning to the Aster Trace record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R5, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S51:R3.",
+          "assistant": "The current optical account of Aster Trace is the one supported by its RGB image. Archive the prior SAR sketch as superseded, while retaining its independent radar evidence."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R9",
+          "user": "Returning to the Aster Landing record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R6, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S49:R9.",
+          "assistant": "Aster Landing's RGB view replaces the tentative color sketch in the active record. The SAR or companion-source entry should stay separate rather than be reinterpreted as optical proof."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R10",
+          "user": "Returning to the For Aster record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R7, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S50:R3.",
+          "assistant": "The provisional SAR-based optical reading for For Aster is now stale. Use RGB for the live interpretation and preserve the earlier source as an independent reference."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R11",
+          "user": "Returning to the For Aster record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R7, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S50:R9.",
+          "assistant": "For the updated For Aster card, let the RGB image settle the optical component. Retain the radar-side observation without treating it as a second color reading."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R12",
+          "user": "Returning to the Aster Haven record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R8, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S50:R7.",
+          "assistant": "Aster Haven should now be described optically from RGB. The old SAR sketch no longer governs that field, but its radar evidence remains part of the history."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R13",
+          "user": "Returning to the Aster Haven record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R8, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S51:R6.",
+          "assistant": "The new image resolves the optical entry for Aster Haven. Replace the tentative SAR interpretation, then keep the original sensor note distinct in the archive."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R14",
+          "user": "Returning to the Aster Crossing record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R9, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S50:R10.",
+          "assistant": "Apply the RGB-based reading to Aster Crossing's active optical record. The earlier SAR account remains valid only for the separate appearance it recorded."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R15",
+          "user": "Returning to the Aster Station record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R10, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S51:R4.",
+          "assistant": "At Aster Station, the RGB attachment supersedes the provisional color inference. Preserve the radar or companion-source observation, but do not let it overwrite the optical evidence."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R16",
+          "user": "Returning to the Aster Station record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R10, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S51:R8.",
+          "assistant": "The active description for Aster Station should use the RGB image. Keep the former SAR-based sketch as historical context and maintain the modalities as separate evidence streams."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R17",
+          "user": "Returning to the For Aster record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R11, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S51:R5.",
+          "assistant": "For Aster now has an image-supported optical conclusion. Replace the tentative radar-derived wording and retain the earlier source note under its own evidence type."
+        },
+        {
+          "round": "AGRICULTURE_Y3_RGB_REVIEW:R18",
+          "user": "Returning to the For Aster record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R11, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S51:R7.",
+          "assistant": "For For Aster, the attached RGB now controls the optical entry, so the earlier SAR-derived sketch is superseded. Retain the radar or companion-source note separately for the evidence it actually provides."
+        }
+      ]
+    }
+  ]
+}

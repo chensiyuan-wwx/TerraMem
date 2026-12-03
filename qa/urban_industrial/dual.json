@@ -1,0 +1,1451 @@
+{
+  "questions": [
+    {
+      "question_id": "UI2_X1_CUR_044",
+      "open_question": "In the archived RGB view of Grove Harbor, describe the organization of the entire frame. Answer in one or two sentences, stating where it lies in the frame and its shape or boundary form.",
+      "mcq_question": "Image-based decision for this item: In the archived RGB view of Grove Harbor, which description best matches the organization of the entire frame?",
+      "options": {
+        "A": "Oblique green and reddish-tan parcels interlock across the frame; a broad green strip rises toward the upper right, with pale marks near the upper center.",
+        "B": "Green and reddish-tan parcels surround a broad horizontal green strip across the top, with pale marks grouped along the lower edge.",
+        "C": "Green and reddish-tan parcels lie to the right of a broad vertical green strip along the left edge, with pale marks near the lower-right corner.",
+        "D": "Oblique green and reddish-tan parcels interlock across the frame; a broad green strip descends toward the lower right, with pale marks near the lower center."
+      },
+      "correct_option": "A",
+      "ground_truth": "Oblique green and reddish-tan parcels interlock across the frame; a broad green strip rises toward the upper right, with pale marks near the upper center.",
+      "clue_rounds": [
+        "UI_S45:R1"
+      ],
+      "target_X": "X1",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "scene_configuration",
+      "evidence_slots": [
+        {
+          "round": "UI_S45:R1",
+          "image_index": 1,
+          "image_id": "UI_044:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "explanation": "Retrieve the spatial organization across the whole optical frame; the filing text does not give this arrangement.",
+      "temporal_interpretation_guard": "Session dates are discussion dates; no acquisition time or physical change is inferred.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Oblique green and reddish-tan parcels interlock across the frame; a broad green strip descends toward the lower right, with pale marks near the lower center.",
+            "B": "Green and reddish-tan parcels surround a broad horizontal green strip across the top, with pale marks grouped along the lower edge.",
+            "C": "Oblique green and reddish-tan parcels interlock across the frame; a broad green strip rises toward the upper right, with pale marks near the upper center.",
+            "D": "Green and reddish-tan parcels lie to the right of a broad vertical green strip along the left edge, with pale marks near the lower-right corner."
+          },
+          "correct_option": "C",
+          "ground_truth": "Oblique green and reddish-tan parcels interlock across the frame; a broad green strip rises toward the upper right, with pale marks near the upper center."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Oblique green and reddish-tan parcels interlock across the frame; a broad green strip descends toward the lower right, with pale marks near the lower center.",
+            "B": "Oblique green and reddish-tan parcels interlock across the frame; a broad green strip rises toward the upper right, with pale marks near the upper center.",
+            "C": "Green and reddish-tan parcels lie to the right of a broad vertical green strip along the left edge, with pale marks near the lower-right corner.",
+            "D": "Green and reddish-tan parcels surround a broad horizontal green strip across the top, with pale marks grouped along the lower edge."
+          },
+          "correct_option": "B",
+          "ground_truth": "Oblique green and reddish-tan parcels interlock across the frame; a broad green strip rises toward the upper right, with pale marks near the upper center."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Green and reddish-tan parcels lie to the right of a broad vertical green strip along the left edge, with pale marks near the lower-right corner.",
+            "B": "Green and reddish-tan parcels surround a broad horizontal green strip across the top, with pale marks grouped along the lower edge.",
+            "C": "Oblique green and reddish-tan parcels interlock across the frame; a broad green strip descends toward the lower right, with pale marks near the lower center.",
+            "D": "Oblique green and reddish-tan parcels interlock across the frame; a broad green strip rises toward the upper right, with pale marks near the upper center."
+          },
+          "correct_option": "D",
+          "ground_truth": "Oblique green and reddish-tan parcels interlock across the frame; a broad green strip rises toward the upper right, with pale marks near the upper center."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Oblique green and reddish-tan parcels interlock across the frame; a broad green strip rises toward the upper right, with pale marks near the upper center.",
+            "B": "Green and reddish-tan parcels surround a broad horizontal green strip across the top, with pale marks grouped along the lower edge.",
+            "C": "Green and reddish-tan parcels lie to the right of a broad vertical green strip along the left edge, with pale marks near the lower-right corner.",
+            "D": "Oblique green and reddish-tan parcels interlock across the frame; a broad green strip descends toward the lower right, with pale marks near the lower center."
+          },
+          "correct_option": "A",
+          "ground_truth": "Oblique green and reddish-tan parcels interlock across the frame; a broad green strip rises toward the upper right, with pale marks near the upper center."
+        }
+      ],
+      "item_id": "CUR-C90A5F86BB8F594B",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "scene_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Image-based decision for this item: In the archived RGB view of Grove Harbor, which description best matches the organization of the entire frame?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI2_Y1_001",
+      "item_id": "Y3-B7D3E02897EA3459",
+      "open_question": "Recall the optical record for Flint Line (UI_S2:R1). Describe the layout of the long green and tan strips. Answer in one or two sentences, stating where it lies in the frame.",
+      "mcq_question": "Recall the optical record for Flint Line (UI_S2:R1). Which description matches the layout of the long green and tan strips?",
+      "options": {
+        "A": "Strips fan in different directions around a junction-like area near the upper-right corner.",
+        "B": "Strips fan in different directions around a junction-like area near the lower middle.",
+        "C": "Strips fan in different directions around a junction-like area near the lower-left corner.",
+        "D": "Strips fan in different directions around a junction-like area near the upper middle."
+      },
+      "correct_option": "B",
+      "ground_truth": "Strips fan in different directions around a junction-like area near the lower middle.",
+      "clue_rounds": [
+        "UI_S2:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "question_family": "atomic_visual_retrieval",
+      "explanation": "Retrieve one local visual observation from the single specified image slot.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S2:R1",
+          "image_index": 1
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Strips fan in different directions around a junction-like area near the lower middle.",
+            "B": "Strips fan in different directions around a junction-like area near the lower-left corner.",
+            "C": "Strips fan in different directions around a junction-like area near the upper middle.",
+            "D": "Strips fan in different directions around a junction-like area near the upper-right corner."
+          },
+          "correct_option": "A",
+          "ground_truth": "Strips fan in different directions around a junction-like area near the lower middle."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Strips fan in different directions around a junction-like area near the lower-left corner.",
+            "B": "Strips fan in different directions around a junction-like area near the upper middle.",
+            "C": "Strips fan in different directions around a junction-like area near the upper-right corner.",
+            "D": "Strips fan in different directions around a junction-like area near the lower middle."
+          },
+          "correct_option": "D",
+          "ground_truth": "Strips fan in different directions around a junction-like area near the lower middle."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Strips fan in different directions around a junction-like area near the upper middle.",
+            "B": "Strips fan in different directions around a junction-like area near the upper-right corner.",
+            "C": "Strips fan in different directions around a junction-like area near the lower middle.",
+            "D": "Strips fan in different directions around a junction-like area near the lower-left corner."
+          },
+          "correct_option": "C",
+          "ground_truth": "Strips fan in different directions around a junction-like area near the lower middle."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Strips fan in different directions around a junction-like area near the upper-right corner.",
+            "B": "Strips fan in different directions around a junction-like area near the lower middle.",
+            "C": "Strips fan in different directions around a junction-like area near the lower-left corner.",
+            "D": "Strips fan in different directions around a junction-like area near the upper middle."
+          },
+          "correct_option": "B",
+          "ground_truth": "Strips fan in different directions around a junction-like area near the lower middle."
+        }
+      ],
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Recall the optical record for Flint Line (UI_S2:R1). Which description matches the layout of the long green and tan strips?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI2_X3_EXP_039",
+      "open_question": "Recall the RGB view of Norwood Bend and describe the large tan quadrilateral beside the broad green polygon in the lower part of the image.",
+      "mcq_question": "In the archived RGB view of Norwood Bend, which description matches the large tan quadrilateral beside the broad green polygon in the lower part of the image?",
+      "options": {
+        "A": "The tan parcel is enclosed within the green polygon.",
+        "B": "The tan parcel lies to the left of the green polygon.",
+        "C": "The tan parcel lies to the right of the green polygon.",
+        "D": "The tan parcel lies directly above the green polygon."
+      },
+      "correct_option": "C",
+      "ground_truth": "The tan parcel lies to the right of the green polygon.",
+      "clue_rounds": [
+        "UI_S40:R1"
+      ],
+      "target_X": "X3",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "bounded_instance_relation",
+      "evidence_slots": [
+        {
+          "round": "UI_S40:R1",
+          "image_index": 1,
+          "image_id": "UI_039:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "explanation": "Retrieve the specified individually distinguishable parcel or roof-like target and its relation to the reference; do not infer its use.",
+      "temporal_interpretation_guard": "Session dates are discussion dates; no claim is made about acquisition time or physical change.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "The tan parcel is enclosed within the green polygon.",
+            "B": "The tan parcel lies to the right of the green polygon.",
+            "C": "The tan parcel lies to the left of the green polygon.",
+            "D": "The tan parcel lies directly above the green polygon."
+          },
+          "correct_option": "B",
+          "ground_truth": "The tan parcel lies to the right of the green polygon."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "The tan parcel is enclosed within the green polygon.",
+            "B": "The tan parcel lies to the left of the green polygon.",
+            "C": "The tan parcel lies to the right of the green polygon.",
+            "D": "The tan parcel lies directly above the green polygon."
+          },
+          "correct_option": "C",
+          "ground_truth": "The tan parcel lies to the right of the green polygon."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "The tan parcel lies directly above the green polygon.",
+            "B": "The tan parcel is enclosed within the green polygon.",
+            "C": "The tan parcel lies to the left of the green polygon.",
+            "D": "The tan parcel lies to the right of the green polygon."
+          },
+          "correct_option": "D",
+          "ground_truth": "The tan parcel lies to the right of the green polygon."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "The tan parcel lies to the right of the green polygon.",
+            "B": "The tan parcel lies to the left of the green polygon.",
+            "C": "The tan parcel lies directly above the green polygon.",
+            "D": "The tan parcel is enclosed within the green polygon."
+          },
+          "correct_option": "A",
+          "ground_truth": "The tan parcel lies to the right of the green polygon."
+        }
+      ],
+      "item_id": "EXP-C36CEFBD9CEEB691",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "instance_level_discrimination",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "UI2_Y1_007",
+      "item_id": "Y3-D222D74F7E7EDB5C",
+      "open_question": "Recall the optical record for Grove Trace (UI_S67:R1). Describe the regional distribution of dense pale marks and broad green areas. Answer in one or two sentences, stating where it lies in the frame.",
+      "mcq_question": "Recall the optical record for Grove Trace (UI_S67:R1). Which description matches the regional distribution of dense pale marks and broad green areas?",
+      "options": {
+        "A": "Dense pale and reddish marks occupy the upper middle, with broader green areas below them.",
+        "B": "Dense pale and reddish marks occupy the center-left, with broader green areas to the right.",
+        "C": "Dense pale and reddish marks occupy the lower middle, with broader green areas above them.",
+        "D": "Dense pale and reddish marks occupy the center-right, with broader green areas to the left."
+      },
+      "correct_option": "D",
+      "ground_truth": "Dense pale and reddish marks occupy the center-right, with broader green areas to the left.",
+      "clue_rounds": [
+        "UI_S67:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "question_family": "atomic_visual_retrieval",
+      "explanation": "Retrieve one local visual observation from the single specified image slot.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S67:R1",
+          "image_index": 0
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Dense pale and reddish marks occupy the upper middle, with broader green areas below them.",
+            "B": "Dense pale and reddish marks occupy the center-left, with broader green areas to the right.",
+            "C": "Dense pale and reddish marks occupy the lower middle, with broader green areas above them.",
+            "D": "Dense pale and reddish marks occupy the center-right, with broader green areas to the left."
+          },
+          "correct_option": "D",
+          "ground_truth": "Dense pale and reddish marks occupy the center-right, with broader green areas to the left."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Dense pale and reddish marks occupy the center-left, with broader green areas to the right.",
+            "B": "Dense pale and reddish marks occupy the lower middle, with broader green areas above them.",
+            "C": "Dense pale and reddish marks occupy the center-right, with broader green areas to the left.",
+            "D": "Dense pale and reddish marks occupy the upper middle, with broader green areas below them."
+          },
+          "correct_option": "C",
+          "ground_truth": "Dense pale and reddish marks occupy the center-right, with broader green areas to the left."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Dense pale and reddish marks occupy the lower middle, with broader green areas above them.",
+            "B": "Dense pale and reddish marks occupy the center-right, with broader green areas to the left.",
+            "C": "Dense pale and reddish marks occupy the upper middle, with broader green areas below them.",
+            "D": "Dense pale and reddish marks occupy the center-left, with broader green areas to the right."
+          },
+          "correct_option": "B",
+          "ground_truth": "Dense pale and reddish marks occupy the center-right, with broader green areas to the left."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Dense pale and reddish marks occupy the center-right, with broader green areas to the left.",
+            "B": "Dense pale and reddish marks occupy the upper middle, with broader green areas below them.",
+            "C": "Dense pale and reddish marks occupy the center-left, with broader green areas to the right.",
+            "D": "Dense pale and reddish marks occupy the lower middle, with broader green areas above them."
+          },
+          "correct_option": "A",
+          "ground_truth": "Dense pale and reddish marks occupy the center-right, with broader green areas to the left."
+        }
+      ],
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Recall the optical record for Grove Trace (UI_S67:R1). Which description matches the regional distribution of dense pale marks and broad green areas?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI2_Y1_012",
+      "item_id": "Y3-955958F1451A2126",
+      "open_question": "In the optical record for Grove Ridge (UI_S15:R1), how would you describe the change in direction of the thin pale line near the bottom?",
+      "mcq_question": "In the optical record for Grove Ridge (UI_S15:R1), how would you describe the change in direction of the thin pale line near the bottom?",
+      "options": {
+        "A": "From left to right, the line rises gently and then becomes nearly horizontal.",
+        "B": "From left to right, the line falls gently and then becomes nearly horizontal.",
+        "C": "From left to right, the line begins nearly horizontal and then rises steeply.",
+        "D": "From left to right, the line begins nearly horizontal and then falls steeply."
+      },
+      "correct_option": "A",
+      "ground_truth": "From left to right, the line rises gently and then becomes nearly horizontal.",
+      "clue_rounds": [
+        "UI_S15:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "question_family": "atomic_visual_retrieval",
+      "explanation": "Retrieve one local visual observation from the single specified image slot.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S15:R1",
+          "image_index": 1
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "From left to right, the line rises gently and then becomes nearly horizontal.",
+            "B": "From left to right, the line falls gently and then becomes nearly horizontal.",
+            "C": "From left to right, the line begins nearly horizontal and then rises steeply.",
+            "D": "From left to right, the line begins nearly horizontal and then falls steeply."
+          },
+          "correct_option": "A",
+          "ground_truth": "From left to right, the line rises gently and then becomes nearly horizontal."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "From left to right, the line falls gently and then becomes nearly horizontal.",
+            "B": "From left to right, the line begins nearly horizontal and then rises steeply.",
+            "C": "From left to right, the line begins nearly horizontal and then falls steeply.",
+            "D": "From left to right, the line rises gently and then becomes nearly horizontal."
+          },
+          "correct_option": "D",
+          "ground_truth": "From left to right, the line rises gently and then becomes nearly horizontal."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "From left to right, the line begins nearly horizontal and then rises steeply.",
+            "B": "From left to right, the line begins nearly horizontal and then falls steeply.",
+            "C": "From left to right, the line rises gently and then becomes nearly horizontal.",
+            "D": "From left to right, the line falls gently and then becomes nearly horizontal."
+          },
+          "correct_option": "C",
+          "ground_truth": "From left to right, the line rises gently and then becomes nearly horizontal."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "From left to right, the line begins nearly horizontal and then falls steeply.",
+            "B": "From left to right, the line rises gently and then becomes nearly horizontal.",
+            "C": "From left to right, the line falls gently and then becomes nearly horizontal.",
+            "D": "From left to right, the line begins nearly horizontal and then rises steeply."
+          },
+          "correct_option": "B",
+          "ground_truth": "From left to right, the line rises gently and then becomes nearly horizontal."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "fine_detail_discrimination",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "UI2_Q002",
+      "item_id": "Y3-3B6167E80EB8D0BA",
+      "open_question": "For Flint Frame (UI_S3), describe the SAR appearance and optical appearance. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "For Flint Frame (UI_S3), which option correctly combines the SAR appearance and optical appearance in that order?",
+      "options": {
+        "A": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: A winding dark band crosses the upper half, above scattered pale and reddish small marks in the lower half.",
+        "B": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: A winding dark band crosses the upper half, above scattered pale and reddish small marks in the lower half.",
+        "C": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: A winding dark band crosses the lower half, below scattered pale and reddish small marks in the upper half.",
+        "D": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: A winding dark band crosses the lower half, below scattered pale and reddish small marks in the upper half."
+      },
+      "correct_option": "B",
+      "ground_truth": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: A winding dark band crosses the upper half, above scattered pale and reddish small marks in the lower half.",
+      "clue_rounds": [
+        "UI_S3:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_independent_images",
+      "question_family": "cross_memory_association",
+      "explanation": "Both independent image memories are required: each correct component appears in two choices. Same-place paired items combine SAR and optical evidence and are Y2. The full comparison is not prewritten in dialogue.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S3:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S3:R1",
+          "image_index": 1
+        }
+      ],
+      "association_scope": "cross_modal_same_place",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: A winding dark band crosses the lower half, below scattered pale and reddish small marks in the upper half.",
+            "B": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: A winding dark band crosses the lower half, below scattered pale and reddish small marks in the upper half.",
+            "C": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: A winding dark band crosses the upper half, above scattered pale and reddish small marks in the lower half.",
+            "D": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: A winding dark band crosses the upper half, above scattered pale and reddish small marks in the lower half."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: A winding dark band crosses the upper half, above scattered pale and reddish small marks in the lower half."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: A winding dark band crosses the lower half, below scattered pale and reddish small marks in the upper half.",
+            "B": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: A winding dark band crosses the upper half, above scattered pale and reddish small marks in the lower half.",
+            "C": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: A winding dark band crosses the upper half, above scattered pale and reddish small marks in the lower half.",
+            "D": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: A winding dark band crosses the lower half, below scattered pale and reddish small marks in the upper half."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: A winding dark band crosses the upper half, above scattered pale and reddish small marks in the lower half."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: A winding dark band crosses the upper half, above scattered pale and reddish small marks in the lower half.",
+            "B": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: A winding dark band crosses the upper half, above scattered pale and reddish small marks in the lower half.",
+            "C": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: A winding dark band crosses the lower half, below scattered pale and reddish small marks in the upper half.",
+            "D": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: A winding dark band crosses the lower half, below scattered pale and reddish small marks in the upper half."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: A winding dark band crosses the upper half, above scattered pale and reddish small marks in the lower half."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: A winding dark band crosses the upper half, above scattered pale and reddish small marks in the lower half.",
+            "B": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: A winding dark band crosses the lower half, below scattered pale and reddish small marks in the upper half.",
+            "C": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: A winding dark band crosses the lower half, below scattered pale and reddish small marks in the upper half.",
+            "D": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: A winding dark band crosses the upper half, above scattered pale and reddish small marks in the lower half."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: A winding dark band crosses the upper half, above scattered pale and reddish small marks in the lower half."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "single_session_evidence",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For Flint Frame (UI_S3), which option correctly combines the SAR appearance and optical appearance in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI2_Q023",
+      "item_id": "Y3-F65BA1BE6D66D5A5",
+      "open_question": "Describe the SAR view of Flint Frame (UI_S3) with the optical view of Norwood Reach (UI_S12). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Which option combines the SAR view of Flint Frame (UI_S3) with the optical view of Norwood Reach (UI_S12), in that order?",
+      "options": {
+        "A": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: Many small gray forms surround a bright irregular white group near the center-right, with larger green rectangles toward the upper left.",
+        "B": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: Many small gray forms surround a bright irregular white group near the center-right, with larger green rectangles toward the upper left.",
+        "C": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: Many small gray forms surround a bright irregular white group near the center-left, with larger green rectangles toward the lower right.",
+        "D": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: Many small gray forms surround a bright irregular white group near the center-left, with larger green rectangles toward the lower right."
+      },
+      "correct_option": "C",
+      "ground_truth": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: Many small gray forms surround a bright irregular white group near the center-left, with larger green rectangles toward the lower right.",
+      "clue_rounds": [
+        "UI_S3:R1",
+        "UI_S12:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_independent_images",
+      "question_family": "cross_memory_association",
+      "explanation": "Both independent image memories are required: each correct component appears in two choices. Same-place paired items combine SAR and optical evidence and are Y2. The full comparison is not prewritten in dialogue.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S3:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S12:R1",
+          "image_index": 1
+        }
+      ],
+      "association_scope": "cross_session",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: Many small gray forms surround a bright irregular white group near the center-right, with larger green rectangles toward the upper left.",
+            "B": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: Many small gray forms surround a bright irregular white group near the center-right, with larger green rectangles toward the upper left.",
+            "C": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: Many small gray forms surround a bright irregular white group near the center-left, with larger green rectangles toward the lower right.",
+            "D": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: Many small gray forms surround a bright irregular white group near the center-left, with larger green rectangles toward the lower right."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: Many small gray forms surround a bright irregular white group near the center-left, with larger green rectangles toward the lower right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: Many small gray forms surround a bright irregular white group near the center-right, with larger green rectangles toward the upper left.",
+            "B": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: Many small gray forms surround a bright irregular white group near the center-left, with larger green rectangles toward the lower right.",
+            "C": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: Many small gray forms surround a bright irregular white group near the center-left, with larger green rectangles toward the lower right.",
+            "D": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: Many small gray forms surround a bright irregular white group near the center-right, with larger green rectangles toward the upper left."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: Many small gray forms surround a bright irregular white group near the center-left, with larger green rectangles toward the lower right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: Many small gray forms surround a bright irregular white group near the center-left, with larger green rectangles toward the lower right.",
+            "B": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: Many small gray forms surround a bright irregular white group near the center-left, with larger green rectangles toward the lower right.",
+            "C": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: Many small gray forms surround a bright irregular white group near the center-right, with larger green rectangles toward the upper left.",
+            "D": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: Many small gray forms surround a bright irregular white group near the center-right, with larger green rectangles toward the upper left."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: Many small gray forms surround a bright irregular white group near the center-left, with larger green rectangles toward the lower right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: Many small gray forms surround a bright irregular white group near the center-left, with larger green rectangles toward the lower right.",
+            "B": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: Many small gray forms surround a bright irregular white group near the center-right, with larger green rectangles toward the upper left.",
+            "C": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: Many small gray forms surround a bright irregular white group near the center-right, with larger green rectangles toward the upper left.",
+            "D": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: Many small gray forms surround a bright irregular white group near the center-left, with larger green rectangles toward the lower right."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: Many small gray forms surround a bright irregular white group near the center-left, with larger green rectangles toward the lower right."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Which option combines the SAR view of Flint Frame (UI_S3) with the optical view of Norwood Reach (UI_S12), in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI2_Q019",
+      "item_id": "Y3-F08C9054BC8721CA",
+      "open_question": "Recall the side carrying a pale fringe beside the dark SAR trace in the lower-middle segment at Grove Cluster (UI_S46:R1), before its bottom bend, and the change in direction of the thin pale optical line near the bottom at Grove Ridge (UI_S15:R1). Describe those two details. Give your answer as 2 parts, each beginning with its label: \"First detail:\", \"Second detail:\". For \"First detail:\", state where it lies in the frame. For \"Second detail:\", state where it lies in the frame and its shape or boundary form.",
+      "mcq_question": "Recall the side carrying a pale fringe beside the dark SAR trace in the lower-middle segment at Grove Cluster (UI_S46:R1), before its bottom bend, and the change in direction of the thin pale optical line near the bottom at Grove Ridge (UI_S15:R1). Which pair of descriptions matches those two details, in that order?",
+      "options": {
+        "A": "First detail: A pale fringe follows the left side of the dark trace in the lower-middle segment. Second detail: From left to right, the line falls gently and then becomes nearly horizontal.",
+        "B": "First detail: A pale fringe follows the right side of the dark trace in the lower-middle segment. Second detail: From left to right, the line falls gently and then becomes nearly horizontal.",
+        "C": "First detail: A pale fringe follows the right side of the dark trace in the lower-middle segment. Second detail: From left to right, the line rises gently and then becomes nearly horizontal.",
+        "D": "First detail: A pale fringe follows the left side of the dark trace in the lower-middle segment. Second detail: From left to right, the line rises gently and then becomes nearly horizontal."
+      },
+      "correct_option": "D",
+      "ground_truth": "First detail: A pale fringe follows the left side of the dark trace in the lower-middle segment. Second detail: From left to right, the line rises gently and then becomes nearly horizontal.",
+      "clue_rounds": [
+        "UI_S46:R1",
+        "UI_S15:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_independent_images",
+      "question_family": "cross_memory_association",
+      "explanation": "Retrieve the inspected SAR-local intensity arrangement and the independent optical detail. Each component occurs twice among four choices. 045/sar: the narrow pale fringe is left of the descending dark core. In the optical companion the paler neighboring ground is on the right, so simply transferring optical flank brightness gives the wrong radar answer.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S46:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S15:R1",
+          "image_index": 1
+        }
+      ],
+      "association_scope": "cross_modal_cross_place",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First detail: A pale fringe follows the right side of the dark trace in the lower-middle segment. Second detail: From left to right, the line falls gently and then becomes nearly horizontal.",
+            "B": "First detail: A pale fringe follows the right side of the dark trace in the lower-middle segment. Second detail: From left to right, the line rises gently and then becomes nearly horizontal.",
+            "C": "First detail: A pale fringe follows the left side of the dark trace in the lower-middle segment. Second detail: From left to right, the line rises gently and then becomes nearly horizontal.",
+            "D": "First detail: A pale fringe follows the left side of the dark trace in the lower-middle segment. Second detail: From left to right, the line falls gently and then becomes nearly horizontal."
+          },
+          "correct_option": "C",
+          "ground_truth": "First detail: A pale fringe follows the left side of the dark trace in the lower-middle segment. Second detail: From left to right, the line rises gently and then becomes nearly horizontal."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First detail: A pale fringe follows the right side of the dark trace in the lower-middle segment. Second detail: From left to right, the line rises gently and then becomes nearly horizontal.",
+            "B": "First detail: A pale fringe follows the left side of the dark trace in the lower-middle segment. Second detail: From left to right, the line rises gently and then becomes nearly horizontal.",
+            "C": "First detail: A pale fringe follows the left side of the dark trace in the lower-middle segment. Second detail: From left to right, the line falls gently and then becomes nearly horizontal.",
+            "D": "First detail: A pale fringe follows the right side of the dark trace in the lower-middle segment. Second detail: From left to right, the line falls gently and then becomes nearly horizontal."
+          },
+          "correct_option": "B",
+          "ground_truth": "First detail: A pale fringe follows the left side of the dark trace in the lower-middle segment. Second detail: From left to right, the line rises gently and then becomes nearly horizontal."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First detail: A pale fringe follows the left side of the dark trace in the lower-middle segment. Second detail: From left to right, the line rises gently and then becomes nearly horizontal.",
+            "B": "First detail: A pale fringe follows the left side of the dark trace in the lower-middle segment. Second detail: From left to right, the line falls gently and then becomes nearly horizontal.",
+            "C": "First detail: A pale fringe follows the right side of the dark trace in the lower-middle segment. Second detail: From left to right, the line falls gently and then becomes nearly horizontal.",
+            "D": "First detail: A pale fringe follows the right side of the dark trace in the lower-middle segment. Second detail: From left to right, the line rises gently and then becomes nearly horizontal."
+          },
+          "correct_option": "A",
+          "ground_truth": "First detail: A pale fringe follows the left side of the dark trace in the lower-middle segment. Second detail: From left to right, the line rises gently and then becomes nearly horizontal."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First detail: A pale fringe follows the left side of the dark trace in the lower-middle segment. Second detail: From left to right, the line falls gently and then becomes nearly horizontal.",
+            "B": "First detail: A pale fringe follows the right side of the dark trace in the lower-middle segment. Second detail: From left to right, the line falls gently and then becomes nearly horizontal.",
+            "C": "First detail: A pale fringe follows the right side of the dark trace in the lower-middle segment. Second detail: From left to right, the line rises gently and then becomes nearly horizontal.",
+            "D": "First detail: A pale fringe follows the left side of the dark trace in the lower-middle segment. Second detail: From left to right, the line rises gently and then becomes nearly horizontal."
+          },
+          "correct_option": "D",
+          "ground_truth": "First detail: A pale fringe follows the left side of the dark trace in the lower-middle segment. Second detail: From left to right, the line rises gently and then becomes nearly horizontal."
+        }
+      ],
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Recall the side carrying a pale fringe beside the dark SAR trace in the lower-middle segment at Grove Cluster (UI_S46:R1), before its bottom bend, and the change in direction of the thin pale optical line near the bottom at Grove Ridge (UI_S15:R1). Which pair of descriptions matches those two details, in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI2_Q029",
+      "item_id": "Y3-A035CB14D145D099",
+      "open_question": "Describe the SAR view of Grove Sector (UI_S11) with the optical view of Grove Plain (UI_S19). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Which option combines the SAR view of Grove Sector (UI_S11) with the optical view of Grove Plain (UI_S19), in that order?",
+      "options": {
+        "A": "First view: A few bright points sit near the upper-left portion. A darker oblique band descends through the right half. Second view: A belt of small pale and reddish marks runs diagonally through the upper-middle portion, adjoining broad dark-green cover below.",
+        "B": "First view: A few bright points sit near the upper-left portion. A darker oblique band descends through the right half. Second view: A belt of small pale and reddish marks runs diagonally through the lower-middle portion, adjoining broad dark-green cover above.",
+        "C": "First view: A few bright points sit near the lower-right portion. A darker oblique band descends through the left half. Second view: A belt of small pale and reddish marks runs diagonally through the upper-middle portion, adjoining broad dark-green cover below.",
+        "D": "First view: A few bright points sit near the lower-right portion. A darker oblique band descends through the left half. Second view: A belt of small pale and reddish marks runs diagonally through the lower-middle portion, adjoining broad dark-green cover above."
+      },
+      "correct_option": "A",
+      "ground_truth": "First view: A few bright points sit near the upper-left portion. A darker oblique band descends through the right half. Second view: A belt of small pale and reddish marks runs diagonally through the upper-middle portion, adjoining broad dark-green cover below.",
+      "clue_rounds": [
+        "UI_S11:R1",
+        "UI_S19:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_independent_images",
+      "question_family": "cross_memory_association",
+      "explanation": "Both independent image memories are required: each correct component appears in two choices. Same-place paired items combine SAR and optical evidence and are Y2. The full comparison is not prewritten in dialogue.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S11:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S19:R1",
+          "image_index": 1
+        }
+      ],
+      "association_scope": "cross_session",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A few bright points sit near the upper-left portion. A darker oblique band descends through the right half. Second view: A belt of small pale and reddish marks runs diagonally through the upper-middle portion, adjoining broad dark-green cover below.",
+            "B": "First view: A few bright points sit near the upper-left portion. A darker oblique band descends through the right half. Second view: A belt of small pale and reddish marks runs diagonally through the lower-middle portion, adjoining broad dark-green cover above.",
+            "C": "First view: A few bright points sit near the lower-right portion. A darker oblique band descends through the left half. Second view: A belt of small pale and reddish marks runs diagonally through the upper-middle portion, adjoining broad dark-green cover below.",
+            "D": "First view: A few bright points sit near the lower-right portion. A darker oblique band descends through the left half. Second view: A belt of small pale and reddish marks runs diagonally through the lower-middle portion, adjoining broad dark-green cover above."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A few bright points sit near the upper-left portion. A darker oblique band descends through the right half. Second view: A belt of small pale and reddish marks runs diagonally through the upper-middle portion, adjoining broad dark-green cover below."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A few bright points sit near the upper-left portion. A darker oblique band descends through the right half. Second view: A belt of small pale and reddish marks runs diagonally through the lower-middle portion, adjoining broad dark-green cover above.",
+            "B": "First view: A few bright points sit near the lower-right portion. A darker oblique band descends through the left half. Second view: A belt of small pale and reddish marks runs diagonally through the upper-middle portion, adjoining broad dark-green cover below.",
+            "C": "First view: A few bright points sit near the lower-right portion. A darker oblique band descends through the left half. Second view: A belt of small pale and reddish marks runs diagonally through the lower-middle portion, adjoining broad dark-green cover above.",
+            "D": "First view: A few bright points sit near the upper-left portion. A darker oblique band descends through the right half. Second view: A belt of small pale and reddish marks runs diagonally through the upper-middle portion, adjoining broad dark-green cover below."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A few bright points sit near the upper-left portion. A darker oblique band descends through the right half. Second view: A belt of small pale and reddish marks runs diagonally through the upper-middle portion, adjoining broad dark-green cover below."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A few bright points sit near the lower-right portion. A darker oblique band descends through the left half. Second view: A belt of small pale and reddish marks runs diagonally through the upper-middle portion, adjoining broad dark-green cover below.",
+            "B": "First view: A few bright points sit near the lower-right portion. A darker oblique band descends through the left half. Second view: A belt of small pale and reddish marks runs diagonally through the lower-middle portion, adjoining broad dark-green cover above.",
+            "C": "First view: A few bright points sit near the upper-left portion. A darker oblique band descends through the right half. Second view: A belt of small pale and reddish marks runs diagonally through the upper-middle portion, adjoining broad dark-green cover below.",
+            "D": "First view: A few bright points sit near the upper-left portion. A darker oblique band descends through the right half. Second view: A belt of small pale and reddish marks runs diagonally through the lower-middle portion, adjoining broad dark-green cover above."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A few bright points sit near the upper-left portion. A darker oblique band descends through the right half. Second view: A belt of small pale and reddish marks runs diagonally through the upper-middle portion, adjoining broad dark-green cover below."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A few bright points sit near the lower-right portion. A darker oblique band descends through the left half. Second view: A belt of small pale and reddish marks runs diagonally through the lower-middle portion, adjoining broad dark-green cover above.",
+            "B": "First view: A few bright points sit near the upper-left portion. A darker oblique band descends through the right half. Second view: A belt of small pale and reddish marks runs diagonally through the upper-middle portion, adjoining broad dark-green cover below.",
+            "C": "First view: A few bright points sit near the upper-left portion. A darker oblique band descends through the right half. Second view: A belt of small pale and reddish marks runs diagonally through the lower-middle portion, adjoining broad dark-green cover above.",
+            "D": "First view: A few bright points sit near the lower-right portion. A darker oblique band descends through the left half. Second view: A belt of small pale and reddish marks runs diagonally through the upper-middle portion, adjoining broad dark-green cover below."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A few bright points sit near the upper-left portion. A darker oblique band descends through the right half. Second view: A belt of small pale and reddish marks runs diagonally through the upper-middle portion, adjoining broad dark-green cover below."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Which option combines the SAR view of Grove Sector (UI_S11) with the optical view of Grove Plain (UI_S19), in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI2_Q028",
+      "item_id": "Y3-D928F431DB72F613",
+      "open_question": "Recall the internal intensity arrangement of the main patch in the SAR record for Grove Block (UI_S10:R1) and the projection on the larger white block in the lower optical scene at Grove Meadow (UI_S23:R1). Describe those two details. Give your answer as 2 parts, each beginning with its label: \"First detail:\", \"Second detail:\". For \"First detail:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent. For \"Second detail:\", state where it lies in the frame.",
+      "mcq_question": "Recall the internal intensity arrangement of the main patch in the SAR record for Grove Block (UI_S10:R1) and the projection on the larger white block in the lower optical scene at Grove Meadow (UI_S23:R1). Which pair of descriptions matches those two details, in that order?",
+      "options": {
+        "A": "First detail: Within the patch, a darker central strip lies between lighter pockets on its two sides. Second detail: A short, narrower projection extends leftward from the larger rectangular white body.",
+        "B": "First detail: Within the patch, a lighter central strip lies between darker pockets on its two sides. Second detail: A short, narrower projection extends leftward from the larger rectangular white body.",
+        "C": "First detail: Within the patch, a lighter central strip lies between darker pockets on its two sides. Second detail: A short, narrower projection extends rightward from the larger rectangular white body.",
+        "D": "First detail: Within the patch, a darker central strip lies between lighter pockets on its two sides. Second detail: A short, narrower projection extends rightward from the larger rectangular white body."
+      },
+      "correct_option": "B",
+      "ground_truth": "First detail: Within the patch, a lighter central strip lies between darker pockets on its two sides. Second detail: A short, narrower projection extends leftward from the larger rectangular white body.",
+      "clue_rounds": [
+        "UI_S10:R1",
+        "UI_S23:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_independent_images",
+      "question_family": "cross_memory_association",
+      "explanation": "Retrieve the inspected SAR-local intensity arrangement and the independent optical detail. Each component occurs twice among four choices. 009/sar: middle-gray interior separates darker lateral pockets. The optical patch is nearly black and does not reveal this internal radar intensity ordering.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S10:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S23:R1",
+          "image_index": 1
+        }
+      ],
+      "association_scope": "cross_modal_cross_place",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First detail: Within the patch, a darker central strip lies between lighter pockets on its two sides. Second detail: A short, narrower projection extends leftward from the larger rectangular white body.",
+            "B": "First detail: Within the patch, a lighter central strip lies between darker pockets on its two sides. Second detail: A short, narrower projection extends leftward from the larger rectangular white body.",
+            "C": "First detail: Within the patch, a lighter central strip lies between darker pockets on its two sides. Second detail: A short, narrower projection extends rightward from the larger rectangular white body.",
+            "D": "First detail: Within the patch, a darker central strip lies between lighter pockets on its two sides. Second detail: A short, narrower projection extends rightward from the larger rectangular white body."
+          },
+          "correct_option": "B",
+          "ground_truth": "First detail: Within the patch, a lighter central strip lies between darker pockets on its two sides. Second detail: A short, narrower projection extends leftward from the larger rectangular white body."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First detail: Within the patch, a lighter central strip lies between darker pockets on its two sides. Second detail: A short, narrower projection extends leftward from the larger rectangular white body.",
+            "B": "First detail: Within the patch, a lighter central strip lies between darker pockets on its two sides. Second detail: A short, narrower projection extends rightward from the larger rectangular white body.",
+            "C": "First detail: Within the patch, a darker central strip lies between lighter pockets on its two sides. Second detail: A short, narrower projection extends rightward from the larger rectangular white body.",
+            "D": "First detail: Within the patch, a darker central strip lies between lighter pockets on its two sides. Second detail: A short, narrower projection extends leftward from the larger rectangular white body."
+          },
+          "correct_option": "A",
+          "ground_truth": "First detail: Within the patch, a lighter central strip lies between darker pockets on its two sides. Second detail: A short, narrower projection extends leftward from the larger rectangular white body."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First detail: Within the patch, a lighter central strip lies between darker pockets on its two sides. Second detail: A short, narrower projection extends rightward from the larger rectangular white body.",
+            "B": "First detail: Within the patch, a darker central strip lies between lighter pockets on its two sides. Second detail: A short, narrower projection extends rightward from the larger rectangular white body.",
+            "C": "First detail: Within the patch, a darker central strip lies between lighter pockets on its two sides. Second detail: A short, narrower projection extends leftward from the larger rectangular white body.",
+            "D": "First detail: Within the patch, a lighter central strip lies between darker pockets on its two sides. Second detail: A short, narrower projection extends leftward from the larger rectangular white body."
+          },
+          "correct_option": "D",
+          "ground_truth": "First detail: Within the patch, a lighter central strip lies between darker pockets on its two sides. Second detail: A short, narrower projection extends leftward from the larger rectangular white body."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First detail: Within the patch, a darker central strip lies between lighter pockets on its two sides. Second detail: A short, narrower projection extends rightward from the larger rectangular white body.",
+            "B": "First detail: Within the patch, a darker central strip lies between lighter pockets on its two sides. Second detail: A short, narrower projection extends leftward from the larger rectangular white body.",
+            "C": "First detail: Within the patch, a lighter central strip lies between darker pockets on its two sides. Second detail: A short, narrower projection extends leftward from the larger rectangular white body.",
+            "D": "First detail: Within the patch, a lighter central strip lies between darker pockets on its two sides. Second detail: A short, narrower projection extends rightward from the larger rectangular white body."
+          },
+          "correct_option": "C",
+          "ground_truth": "First detail: Within the patch, a lighter central strip lies between darker pockets on its two sides. Second detail: A short, narrower projection extends leftward from the larger rectangular white body."
+        }
+      ],
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Recall the internal intensity arrangement of the main patch in the SAR record for Grove Block (UI_S10:R1) and the projection on the larger white block in the lower optical scene at Grove Meadow (UI_S23:R1). Which pair of descriptions matches those two details, in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI2_Q038",
+      "item_id": "Y3-5C2DD8AE2B5EE24B",
+      "open_question": "Describe the SAR view of Grove Crest (UI_S22) with the optical view of Grove Marker (UI_S29). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Which option combines the SAR view of Grove Crest (UI_S22) with the optical view of Grove Marker (UI_S29), in that order?",
+      "options": {
+        "A": "First view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height. Second view: Green-tan angular patches occupy the middle and right, small pale marks cluster near the bottom, and broad dark cover borders the upper left.",
+        "B": "First view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height. Second view: Green-tan angular patches occupy the middle and left, small pale marks cluster near the top, and broad dark cover borders the lower right.",
+        "C": "First view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height. Second view: Green-tan angular patches occupy the middle and left, small pale marks cluster near the top, and broad dark cover borders the lower right.",
+        "D": "First view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height. Second view: Green-tan angular patches occupy the middle and right, small pale marks cluster near the bottom, and broad dark cover borders the upper left."
+      },
+      "correct_option": "C",
+      "ground_truth": "First view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height. Second view: Green-tan angular patches occupy the middle and left, small pale marks cluster near the top, and broad dark cover borders the lower right.",
+      "clue_rounds": [
+        "UI_S22:R1",
+        "UI_S29:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_independent_images",
+      "question_family": "cross_memory_association",
+      "explanation": "Both independent image memories are required: each correct component appears in two choices. Same-place paired items combine SAR and optical evidence and are Y2. The full comparison is not prewritten in dialogue.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S22:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S29:R1",
+          "image_index": 1
+        }
+      ],
+      "association_scope": "cross_session",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height. Second view: Green-tan angular patches occupy the middle and right, small pale marks cluster near the bottom, and broad dark cover borders the upper left.",
+            "B": "First view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height. Second view: Green-tan angular patches occupy the middle and left, small pale marks cluster near the top, and broad dark cover borders the lower right.",
+            "C": "First view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height. Second view: Green-tan angular patches occupy the middle and left, small pale marks cluster near the top, and broad dark cover borders the lower right.",
+            "D": "First view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height. Second view: Green-tan angular patches occupy the middle and right, small pale marks cluster near the bottom, and broad dark cover borders the upper left."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height. Second view: Green-tan angular patches occupy the middle and left, small pale marks cluster near the top, and broad dark cover borders the lower right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height. Second view: Green-tan angular patches occupy the middle and left, small pale marks cluster near the top, and broad dark cover borders the lower right.",
+            "B": "First view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height. Second view: Green-tan angular patches occupy the middle and left, small pale marks cluster near the top, and broad dark cover borders the lower right.",
+            "C": "First view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height. Second view: Green-tan angular patches occupy the middle and right, small pale marks cluster near the bottom, and broad dark cover borders the upper left.",
+            "D": "First view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height. Second view: Green-tan angular patches occupy the middle and right, small pale marks cluster near the bottom, and broad dark cover borders the upper left."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height. Second view: Green-tan angular patches occupy the middle and left, small pale marks cluster near the top, and broad dark cover borders the lower right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height. Second view: Green-tan angular patches occupy the middle and left, small pale marks cluster near the top, and broad dark cover borders the lower right.",
+            "B": "First view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height. Second view: Green-tan angular patches occupy the middle and right, small pale marks cluster near the bottom, and broad dark cover borders the upper left.",
+            "C": "First view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height. Second view: Green-tan angular patches occupy the middle and right, small pale marks cluster near the bottom, and broad dark cover borders the upper left.",
+            "D": "First view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height. Second view: Green-tan angular patches occupy the middle and left, small pale marks cluster near the top, and broad dark cover borders the lower right."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height. Second view: Green-tan angular patches occupy the middle and left, small pale marks cluster near the top, and broad dark cover borders the lower right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height. Second view: Green-tan angular patches occupy the middle and right, small pale marks cluster near the bottom, and broad dark cover borders the upper left.",
+            "B": "First view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height. Second view: Green-tan angular patches occupy the middle and right, small pale marks cluster near the bottom, and broad dark cover borders the upper left.",
+            "C": "First view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height. Second view: Green-tan angular patches occupy the middle and left, small pale marks cluster near the top, and broad dark cover borders the lower right.",
+            "D": "First view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height. Second view: Green-tan angular patches occupy the middle and left, small pale marks cluster near the top, and broad dark cover borders the lower right."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height. Second view: Green-tan angular patches occupy the middle and left, small pale marks cluster near the top, and broad dark cover borders the lower right."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Which option combines the SAR view of Grove Crest (UI_S22) with the optical view of Grove Marker (UI_S29), in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI2_X4Y2_004",
+      "item_id": "Y3-A8784A0928ECA1AD",
+      "open_question": "Recall the lower end of the pale streak along the left side in the SAR record for Grove Station (UI_S30:R1) and the lower perimeter of the large green patch in the optical record for Grove Window (UI_S69:R1). Describe those two details. Give your answer as 2 parts, each beginning with its label: \"First detail:\", \"Second detail:\". For \"First detail:\", state where it lies in the frame. For \"Second detail:\", state where it lies in the frame and its shape or boundary form.",
+      "mcq_question": "Recall the lower end of the pale streak along the left side in the SAR record for Grove Station (UI_S30:R1) and the lower perimeter of the large green patch in the optical record for Grove Window (UI_S69:R1). Which pair of descriptions matches those two details, in that order?",
+      "options": {
+        "A": "First detail: The streak bends rightward as it approaches its lower end. Second detail: A deep inward notch divides the lower edge, producing a concave perimeter.",
+        "B": "First detail: The streak bends leftward as it approaches its lower end. Second detail: A deep inward notch divides the lower edge, producing a concave perimeter.",
+        "C": "First detail: The streak bends leftward as it approaches its lower end. Second detail: Short angled sections clip the lower corners, producing a faceted perimeter.",
+        "D": "First detail: The streak bends rightward as it approaches its lower end. Second detail: Short angled sections clip the lower corners, producing a faceted perimeter."
+      },
+      "correct_option": "D",
+      "ground_truth": "First detail: The streak bends rightward as it approaches its lower end. Second detail: Short angled sections clip the lower corners, producing a faceted perimeter.",
+      "clue_rounds": [
+        "UI_S30:R1",
+        "UI_S69:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_independent_images",
+      "question_family": "cross_memory_association",
+      "explanation": "Associate two independently sourced local geometric details. Each component appears in two choices; either component alone leaves two candidates. The pair uses different places; image necessity must also be checked against all companion views in the complete history.",
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. Reviews revise interpretations of existing imagery, not construction or removal. SAR display intensity is not a calibrated object count, material or density.",
+      "evidence_slots": [
+        {
+          "round": "UI_S30:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S69:R1",
+          "image_index": 0
+        }
+      ],
+      "association_scope": "cross_modal_cross_place",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First detail: The streak bends rightward as it approaches its lower end. Second detail: A deep inward notch divides the lower edge, producing a concave perimeter.",
+            "B": "First detail: The streak bends leftward as it approaches its lower end. Second detail: A deep inward notch divides the lower edge, producing a concave perimeter.",
+            "C": "First detail: The streak bends leftward as it approaches its lower end. Second detail: Short angled sections clip the lower corners, producing a faceted perimeter.",
+            "D": "First detail: The streak bends rightward as it approaches its lower end. Second detail: Short angled sections clip the lower corners, producing a faceted perimeter."
+          },
+          "correct_option": "D",
+          "ground_truth": "First detail: The streak bends rightward as it approaches its lower end. Second detail: Short angled sections clip the lower corners, producing a faceted perimeter."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First detail: The streak bends leftward as it approaches its lower end. Second detail: A deep inward notch divides the lower edge, producing a concave perimeter.",
+            "B": "First detail: The streak bends leftward as it approaches its lower end. Second detail: Short angled sections clip the lower corners, producing a faceted perimeter.",
+            "C": "First detail: The streak bends rightward as it approaches its lower end. Second detail: Short angled sections clip the lower corners, producing a faceted perimeter.",
+            "D": "First detail: The streak bends rightward as it approaches its lower end. Second detail: A deep inward notch divides the lower edge, producing a concave perimeter."
+          },
+          "correct_option": "C",
+          "ground_truth": "First detail: The streak bends rightward as it approaches its lower end. Second detail: Short angled sections clip the lower corners, producing a faceted perimeter."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First detail: The streak bends leftward as it approaches its lower end. Second detail: Short angled sections clip the lower corners, producing a faceted perimeter.",
+            "B": "First detail: The streak bends rightward as it approaches its lower end. Second detail: Short angled sections clip the lower corners, producing a faceted perimeter.",
+            "C": "First detail: The streak bends rightward as it approaches its lower end. Second detail: A deep inward notch divides the lower edge, producing a concave perimeter.",
+            "D": "First detail: The streak bends leftward as it approaches its lower end. Second detail: A deep inward notch divides the lower edge, producing a concave perimeter."
+          },
+          "correct_option": "B",
+          "ground_truth": "First detail: The streak bends rightward as it approaches its lower end. Second detail: Short angled sections clip the lower corners, producing a faceted perimeter."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First detail: The streak bends rightward as it approaches its lower end. Second detail: Short angled sections clip the lower corners, producing a faceted perimeter.",
+            "B": "First detail: The streak bends rightward as it approaches its lower end. Second detail: A deep inward notch divides the lower edge, producing a concave perimeter.",
+            "C": "First detail: The streak bends leftward as it approaches its lower end. Second detail: A deep inward notch divides the lower edge, producing a concave perimeter.",
+            "D": "First detail: The streak bends leftward as it approaches its lower end. Second detail: Short angled sections clip the lower corners, producing a faceted perimeter."
+          },
+          "correct_option": "A",
+          "ground_truth": "First detail: The streak bends rightward as it approaches its lower end. Second detail: Short angled sections clip the lower corners, producing a faceted perimeter."
+        }
+      ],
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Recall the lower end of the pale streak along the left side in the SAR record for Grove Station (UI_S30:R1) and the lower perimeter of the large green patch in the optical record for Grove Window (UI_S69:R1). Which pair of descriptions matches those two details, in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "UI2_Y3_013",
+      "item_id": "Y3-083069B785031789",
+      "open_question": "After the optical follow-up in UI_S67, which cross-view relation and revised record are correct for Grove Trace, first reviewed in SAR in UI_S63?",
+      "mcq_question": "Using the cited imagery, answer this: After the optical follow-up in UI_S67, which cross-view relation and revised record are correct for Grove Trace, first reviewed in SAR in UI_S63?",
+      "options": {
+        "A": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy different lateral parts of the scene. Current record: Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn.",
+        "B": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy the same lateral part of the scene. Current record: Precise material-boundary tracing is withdrawn; the direct density interpretation remains unresolved.",
+        "C": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy different lateral parts of the scene. Current record: Precise material-boundary tracing is withdrawn; the direct density interpretation remains unresolved.",
+        "D": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy the same lateral part of the scene. Current record: Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn."
+      },
+      "correct_option": "A",
+      "ground_truth": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy different lateral parts of the scene. Current record: Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn.",
+      "clue_rounds": [
+        "UI_S63:R1",
+        "UI_S63:R2",
+        "UI_S67:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y3",
+      "reasoning_type": "state_update",
+      "memory_operation": "revise_interpretation_with_new_modality",
+      "question_family": "state_update",
+      "update_subtype": "new_modality_evidence_revision",
+      "explanation": "The first session supplies only SAR and binds two tentative claims to separate record entries. The later session introduces the optical companion and selectively revises one entry. Recover the original binding and apply that later edit, then compare both images: Strong SAR marks are concentrated center-right; broad green optical areas are concentrated to the left. The visual relation and current record are balanced in a 2-by-2 option set.",
+      "temporal_interpretation_guard": "The dates order discussions and evidence availability, not image acquisition. The SAR and optical files are a paired location reference, not a before/after physical-change pair. The later image changes the interpretation, not the claimed state of the ground.",
+      "evidence_slots": [
+        {
+          "round": "UI_S63:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S67:R1",
+          "image_index": 0
+        }
+      ],
+      "association_scope": "cross_session_cross_modality",
+      "initial_record": {
+        "round": "UI_S63:R2",
+        "bindings": {
+          "main question": "precise material-boundary tracing",
+          "side question": "direct development-density interpretation"
+        },
+        "status": "both unverified"
+      },
+      "revision_operation": "withdraw_side_keep_main_unresolved",
+      "current_record": "Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn.",
+      "supersedes_round": "UI_S63:R2",
+      "update_round": "UI_S67:R1",
+      "evidence_arrival": [
+        {
+          "round": "UI_S63:R1",
+          "modality": "SAR",
+          "availability": "first view"
+        },
+        {
+          "round": "UI_S67:R1",
+          "modality": "optical",
+          "availability": "new companion evidence in later discussion"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy the same lateral part of the scene. Current record: Precise material-boundary tracing is withdrawn; the direct density interpretation remains unresolved.",
+            "B": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy different lateral parts of the scene. Current record: Precise material-boundary tracing is withdrawn; the direct density interpretation remains unresolved.",
+            "C": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy the same lateral part of the scene. Current record: Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn.",
+            "D": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy different lateral parts of the scene. Current record: Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn."
+          },
+          "correct_option": "D",
+          "ground_truth": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy different lateral parts of the scene. Current record: Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy different lateral parts of the scene. Current record: Precise material-boundary tracing is withdrawn; the direct density interpretation remains unresolved.",
+            "B": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy the same lateral part of the scene. Current record: Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn.",
+            "C": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy different lateral parts of the scene. Current record: Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn.",
+            "D": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy the same lateral part of the scene. Current record: Precise material-boundary tracing is withdrawn; the direct density interpretation remains unresolved."
+          },
+          "correct_option": "C",
+          "ground_truth": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy different lateral parts of the scene. Current record: Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy the same lateral part of the scene. Current record: Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn.",
+            "B": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy different lateral parts of the scene. Current record: Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn.",
+            "C": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy the same lateral part of the scene. Current record: Precise material-boundary tracing is withdrawn; the direct density interpretation remains unresolved.",
+            "D": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy different lateral parts of the scene. Current record: Precise material-boundary tracing is withdrawn; the direct density interpretation remains unresolved."
+          },
+          "correct_option": "B",
+          "ground_truth": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy different lateral parts of the scene. Current record: Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy different lateral parts of the scene. Current record: Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn.",
+            "B": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy the same lateral part of the scene. Current record: Precise material-boundary tracing is withdrawn; the direct density interpretation remains unresolved.",
+            "C": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy different lateral parts of the scene. Current record: Precise material-boundary tracing is withdrawn; the direct density interpretation remains unresolved.",
+            "D": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy the same lateral part of the scene. Current record: Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn."
+          },
+          "correct_option": "A",
+          "ground_truth": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy different lateral parts of the scene. Current record: Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn."
+        }
+      ],
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "revision_or_conflict_resolution",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Using the cited imagery, answer this: After the optical follow-up in UI_S67, which cross-view relation and revised record are correct for Grove Trace, first reviewed in SAR in UI_S63?",
+      "open_question_rewrite": "preamble_only"
+    },
+    {
+      "question_id": "UI2_Y3_014",
+      "item_id": "Y3-3AEFE343CE4D26B0",
+      "open_question": "After the optical follow-up in UI_S68, which cross-view relation and revised record are correct for Grove Shelf, first reviewed in SAR in UI_S64?",
+      "mcq_question": "For archive filing, determine the supported reading: After the optical follow-up in UI_S68, which cross-view relation and revised record are correct for Grove Shelf, first reviewed in SAR in UI_S64?",
+      "options": {
+        "A": "Cross-view relation: Separation into neighboring strands is more conspicuous along the pale optical ribbon than along the dark SAR diagonal. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified.",
+        "B": "Cross-view relation: Separation into neighboring strands is more conspicuous along the dark SAR diagonal than along the pale optical ribbon. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified.",
+        "C": "Cross-view relation: Separation into neighboring strands is more conspicuous along the dark SAR diagonal than along the pale optical ribbon. Current record: Full connectivity remains unverified; reliable width measurement is withdrawn.",
+        "D": "Cross-view relation: Separation into neighboring strands is more conspicuous along the pale optical ribbon than along the dark SAR diagonal. Current record: Full connectivity remains unverified; reliable width measurement is withdrawn."
+      },
+      "correct_option": "B",
+      "ground_truth": "Cross-view relation: Separation into neighboring strands is more conspicuous along the dark SAR diagonal than along the pale optical ribbon. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified.",
+      "clue_rounds": [
+        "UI_S64:R1",
+        "UI_S64:R2",
+        "UI_S68:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y3",
+      "reasoning_type": "state_update",
+      "memory_operation": "revise_interpretation_with_new_modality",
+      "question_family": "state_update",
+      "update_subtype": "new_modality_evidence_revision",
+      "explanation": "The first session supplies only SAR and binds two tentative claims to separate record entries. The later session introduces the optical companion and selectively revises one entry. Recover the original binding and apply that later edit, then compare both images: The lower-right SAR diagonal contains closely spaced near-parallel dark traces; the lower optical corridor appears mainly as one pale bending ribbon. The visual relation and current record are balanced in a 2-by-2 option set.",
+      "temporal_interpretation_guard": "The dates order discussions and evidence availability, not image acquisition. The SAR and optical files are a paired location reference, not a before/after physical-change pair. The later image changes the interpretation, not the claimed state of the ground.",
+      "evidence_slots": [
+        {
+          "round": "UI_S64:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S68:R1",
+          "image_index": 0
+        }
+      ],
+      "association_scope": "cross_session_cross_modality",
+      "initial_record": {
+        "round": "UI_S64:R2",
+        "bindings": {
+          "main callout": "full connectivity",
+          "margin question": "reliable width measurement"
+        },
+        "status": "both unverified"
+      },
+      "revision_operation": "withdraw_main_keep_margin_unverified",
+      "current_record": "Full connectivity is withdrawn; reliable width measurement remains unverified.",
+      "supersedes_round": "UI_S64:R2",
+      "update_round": "UI_S68:R1",
+      "evidence_arrival": [
+        {
+          "round": "UI_S64:R1",
+          "modality": "SAR",
+          "availability": "first view"
+        },
+        {
+          "round": "UI_S68:R1",
+          "modality": "optical",
+          "availability": "new companion evidence in later discussion"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Cross-view relation: Separation into neighboring strands is more conspicuous along the pale optical ribbon than along the dark SAR diagonal. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified.",
+            "B": "Cross-view relation: Separation into neighboring strands is more conspicuous along the dark SAR diagonal than along the pale optical ribbon. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified.",
+            "C": "Cross-view relation: Separation into neighboring strands is more conspicuous along the dark SAR diagonal than along the pale optical ribbon. Current record: Full connectivity remains unverified; reliable width measurement is withdrawn.",
+            "D": "Cross-view relation: Separation into neighboring strands is more conspicuous along the pale optical ribbon than along the dark SAR diagonal. Current record: Full connectivity remains unverified; reliable width measurement is withdrawn."
+          },
+          "correct_option": "B",
+          "ground_truth": "Cross-view relation: Separation into neighboring strands is more conspicuous along the dark SAR diagonal than along the pale optical ribbon. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Cross-view relation: Separation into neighboring strands is more conspicuous along the dark SAR diagonal than along the pale optical ribbon. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified.",
+            "B": "Cross-view relation: Separation into neighboring strands is more conspicuous along the dark SAR diagonal than along the pale optical ribbon. Current record: Full connectivity remains unverified; reliable width measurement is withdrawn.",
+            "C": "Cross-view relation: Separation into neighboring strands is more conspicuous along the pale optical ribbon than along the dark SAR diagonal. Current record: Full connectivity remains unverified; reliable width measurement is withdrawn.",
+            "D": "Cross-view relation: Separation into neighboring strands is more conspicuous along the pale optical ribbon than along the dark SAR diagonal. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified."
+          },
+          "correct_option": "A",
+          "ground_truth": "Cross-view relation: Separation into neighboring strands is more conspicuous along the dark SAR diagonal than along the pale optical ribbon. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Cross-view relation: Separation into neighboring strands is more conspicuous along the dark SAR diagonal than along the pale optical ribbon. Current record: Full connectivity remains unverified; reliable width measurement is withdrawn.",
+            "B": "Cross-view relation: Separation into neighboring strands is more conspicuous along the pale optical ribbon than along the dark SAR diagonal. Current record: Full connectivity remains unverified; reliable width measurement is withdrawn.",
+            "C": "Cross-view relation: Separation into neighboring strands is more conspicuous along the pale optical ribbon than along the dark SAR diagonal. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified.",
+            "D": "Cross-view relation: Separation into neighboring strands is more conspicuous along the dark SAR diagonal than along the pale optical ribbon. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified."
+          },
+          "correct_option": "D",
+          "ground_truth": "Cross-view relation: Separation into neighboring strands is more conspicuous along the dark SAR diagonal than along the pale optical ribbon. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Cross-view relation: Separation into neighboring strands is more conspicuous along the pale optical ribbon than along the dark SAR diagonal. Current record: Full connectivity remains unverified; reliable width measurement is withdrawn.",
+            "B": "Cross-view relation: Separation into neighboring strands is more conspicuous along the pale optical ribbon than along the dark SAR diagonal. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified.",
+            "C": "Cross-view relation: Separation into neighboring strands is more conspicuous along the dark SAR diagonal than along the pale optical ribbon. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified.",
+            "D": "Cross-view relation: Separation into neighboring strands is more conspicuous along the dark SAR diagonal than along the pale optical ribbon. Current record: Full connectivity remains unverified; reliable width measurement is withdrawn."
+          },
+          "correct_option": "C",
+          "ground_truth": "Cross-view relation: Separation into neighboring strands is more conspicuous along the dark SAR diagonal than along the pale optical ribbon. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified."
+        }
+      ],
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "revision_or_conflict_resolution",
+        "fine_detail_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For archive filing, determine the supported reading: After the optical follow-up in UI_S68, which cross-view relation and revised record are correct for Grove Shelf, first reviewed in SAR in UI_S64?",
+      "open_question_rewrite": "preamble_only"
+    },
+    {
+      "question_id": "UI2_Y3_015",
+      "item_id": "Y3-52C11E197123E531",
+      "open_question": "After the optical follow-up in UI_S69, which cross-view relation and revised record are correct for Grove Window, first reviewed in SAR in UI_S65? Give your answer as 2 parts, each beginning with its label: \"Cross-view relation:\", \"Current record:\".",
+      "mcq_question": "Read the referenced view and select the supported option. After the optical follow-up in UI_S69, which cross-view relation and revised record are correct for Grove Window, first reviewed in SAR in UI_S65?",
+      "options": {
+        "A": "Cross-view relation: The compact bright SAR group's outline is less angular than the large green optical patch's boundary. Current record: Local separation tracing is retired; the combined enclosure remains provisional.",
+        "B": "Cross-view relation: The compact bright SAR group's outline is more angular than the large green optical patch's boundary. Current record: Local separation tracing remains provisional; the combined enclosure is retired.",
+        "C": "Cross-view relation: The compact bright SAR group's outline is less angular than the large green optical patch's boundary. Current record: Local separation tracing remains provisional; the combined enclosure is retired.",
+        "D": "Cross-view relation: The compact bright SAR group's outline is more angular than the large green optical patch's boundary. Current record: Local separation tracing is retired; the combined enclosure remains provisional."
+      },
+      "correct_option": "C",
+      "ground_truth": "Cross-view relation: The compact bright SAR group's outline is less angular than the large green optical patch's boundary. Current record: Local separation tracing remains provisional; the combined enclosure is retired.",
+      "clue_rounds": [
+        "UI_S65:R1",
+        "UI_S65:R2",
+        "UI_S69:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y3",
+      "reasoning_type": "state_update",
+      "memory_operation": "revise_interpretation_with_new_modality",
+      "question_family": "state_update",
+      "update_subtype": "new_modality_evidence_revision",
+      "explanation": "The first session supplies only SAR and binds two tentative claims to separate record entries. The later session introduces the optical companion and selectively revises one entry. Recover the original binding and apply that later edit, then compare both images: The strong compact SAR return right of center has an irregular rounded outline; the large lower-middle green optical area has long, comparatively straight sides and distinct corners. The visual relation and current record are balanced in a 2-by-2 option set.",
+      "temporal_interpretation_guard": "The dates order discussions and evidence availability, not image acquisition. The SAR and optical files are a paired location reference, not a before/after physical-change pair. The later image changes the interpretation, not the claimed state of the ground.",
+      "evidence_slots": [
+        {
+          "round": "UI_S65:R1",
+          "image_index": 0
+        },
+        {
+          "round": "UI_S69:R1",
+          "image_index": 0
+        }
+      ],
+      "association_scope": "cross_session_cross_modality",
+      "initial_record": {
+        "round": "UI_S65:R2",
+        "bindings": {
+          "primary drawing": "local separation tracing",
+          "supplementary drawing": "combined enclosure"
+        },
+        "status": "both unverified"
+      },
+      "revision_operation": "withdraw_supplementary_keep_primary_provisional",
+      "current_record": "Local separation tracing remains provisional; the combined enclosure is retired.",
+      "supersedes_round": "UI_S65:R2",
+      "update_round": "UI_S69:R1",
+      "evidence_arrival": [
+        {
+          "round": "UI_S65:R1",
+          "modality": "SAR",
+          "availability": "first view"
+        },
+        {
+          "round": "UI_S69:R1",
+          "modality": "optical",
+          "availability": "new companion evidence in later discussion"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Cross-view relation: The compact bright SAR group's outline is less angular than the large green optical patch's boundary. Current record: Local separation tracing remains provisional; the combined enclosure is retired.",
+            "B": "Cross-view relation: The compact bright SAR group's outline is more angular than the large green optical patch's boundary. Current record: Local separation tracing is retired; the combined enclosure remains provisional.",
+            "C": "Cross-view relation: The compact bright SAR group's outline is less angular than the large green optical patch's boundary. Current record: Local separation tracing is retired; the combined enclosure remains provisional.",
+            "D": "Cross-view relation: The compact bright SAR group's outline is more angular than the large green optical patch's boundary. Current record: Local separation tracing remains provisional; the combined enclosure is retired."
+          },
+          "correct_option": "A",
+          "ground_truth": "Cross-view relation: The compact bright SAR group's outline is less angular than the large green optical patch's boundary. Current record: Local separation tracing remains provisional; the combined enclosure is retired."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Cross-view relation: The compact bright SAR group's outline is more angular than the large green optical patch's boundary. Current record: Local separation tracing is retired; the combined enclosure remains provisional.",
+            "B": "Cross-view relation: The compact bright SAR group's outline is less angular than the large green optical patch's boundary. Current record: Local separation tracing is retired; the combined enclosure remains provisional.",
+            "C": "Cross-view relation: The compact bright SAR group's outline is more angular than the large green optical patch's boundary. Current record: Local separation tracing remains provisional; the combined enclosure is retired.",
+            "D": "Cross-view relation: The compact bright SAR group's outline is less angular than the large green optical patch's boundary. Current record: Local separation tracing remains provisional; the combined enclosure is retired."
+          },
+          "correct_option": "D",
+          "ground_truth": "Cross-view relation: The compact bright SAR group's outline is less angular than the large green optical patch's boundary. Current record: Local separation tracing remains provisional; the combined enclosure is retired."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Cross-view relation: The compact bright SAR group's outline is less angular than the large green optical patch's boundary. Current record: Local separation tracing is retired; the combined enclosure remains provisional.",
+            "B": "Cross-view relation: The compact bright SAR group's outline is more angular than the large green optical patch's boundary. Current record: Local separation tracing remains provisional; the combined enclosure is retired.",
+            "C": "Cross-view relation: The compact bright SAR group's outline is less angular than the large green optical patch's boundary. Current record: Local separation tracing remains provisional; the combined enclosure is retired.",
+            "D": "Cross-view relation: The compact bright SAR group's outline is more angular than the large green optical patch's boundary. Current record: Local separation tracing is retired; the combined enclosure remains provisional."
+          },
+          "correct_option": "C",
+          "ground_truth": "Cross-view relation: The compact bright SAR group's outline is less angular than the large green optical patch's boundary. Current record: Local separation tracing remains provisional; the combined enclosure is retired."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Cross-view relation: The compact bright SAR group's outline is more angular than the large green optical patch's boundary. Current record: Local separation tracing remains provisional; the combined enclosure is retired.",
+            "B": "Cross-view relation: The compact bright SAR group's outline is less angular than the large green optical patch's boundary. Current record: Local separation tracing remains provisional; the combined enclosure is retired.",
+            "C": "Cross-view relation: The compact bright SAR group's outline is more angular than the large green optical patch's boundary. Current record: Local separation tracing is retired; the combined enclosure remains provisional.",
+            "D": "Cross-view relation: The compact bright SAR group's outline is less angular than the large green optical patch's boundary. Current record: Local separation tracing is retired; the combined enclosure remains provisional."
+          },
+          "correct_option": "B",
+          "ground_truth": "Cross-view relation: The compact bright SAR group's outline is less angular than the large green optical patch's boundary. Current record: Local separation tracing remains provisional; the combined enclosure is retired."
+        }
+      ],
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "revision_or_conflict_resolution",
+        "fine_detail_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Read the referenced view and select the supported option. After the optical follow-up in UI_S69, which cross-view relation and revised record are correct for Grove Window, first reviewed in SAR in UI_S65?",
+      "open_question_rewrite": "rewrite"
+    }
+  ]
+}

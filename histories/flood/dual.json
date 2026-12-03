@@ -1,0 +1,1297 @@
+{
+  "character_profile": {
+    "name": "Dr. Elena Vasquez",
+    "persona_summary": "Remote-sensing analyst at a regional disaster response center. She maintains place-specific reference records of surface patterns and visibility limits to support careful flood-impact review, revisiting uncertain interpretations before colleagues use them.",
+    "traits": [
+      "methodical in documenting flood extent patterns across both modalities",
+      "prefers concise filing notes over lengthy reports",
+      "naturally compares new samples against prior entries in the archive",
+      "cautious about overconfident flood extent conclusions from a single modality",
+      "pays attention to boundary characteristics and fine-grained differences between SAR and RGB"
+    ],
+    "conversation_style": "Practical and concise, with explicit filing decisions and tentative sketches that can be corrected. Reviews source displays without treating meeting dates as image acquisition dates."
+  },
+  "multi_session_dialogues": [
+    {
+      "session_id": "FM_S1",
+      "date": "2024-03-12",
+      "dialogues": [
+        {
+          "round": "FM_S1:R1",
+          "user": "I am filing Birch Meadow and hesitating over the interior target and the solid border. Should their roles in the archive be kept separate?",
+          "assistant": "Keep the interior target and the frame boundary separate at Birch Meadow. Record the displayed evidence without treating invalid border coverage as a measured surface extent; the optical view does not establish an event date.",
+          "input_image": [
+            "images/sen1flood/S1/Bolivia_23014_S1Hand.png",
+            "images/sen1flood/S2/Bolivia_23014_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Bolivia_23014:S1_001",
+            "FM_Bolivia_23014:S2_001"
+          ]
+        },
+        {
+          "round": "FM_S1:R2",
+          "user": "My first paired sketch of Birch Meadow connects the interior feature to the solid frame margin.",
+          "assistant": "Keep the proposed connection at Birch Meadow provisional until both displays are checked."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S2",
+      "date": "2024-03-14",
+      "dialogues": [
+        {
+          "round": "FM_S2:R1",
+          "user": "At Birch Crest, I am hesitating over a material label for the enclosed regions in the branching pattern. Is the paired display enough to justify it?",
+          "assistant": "Keep the enclosed and surrounding regions in the descriptive record for Birch Crest without assigning their material or exposure state. Optical obscuration limits a complete comparison, and no baseline establishes a change.",
+          "input_image": [
+            "images/sen1flood/S1/India_103447_S1Hand.png",
+            "images/sen1flood/S2/India_103447_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_India_103447:S1_001",
+            "FM_India_103447:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S3",
+      "date": "2024-03-15",
+      "dialogues": [
+        {
+          "round": "FM_S3:R1",
+          "user": "For Birch Rise, the curving shapes keep changing width. I am hesitant to turn the whole outline into one event polygon.",
+          "assistant": "The different widths at Birch Rise belong in the descriptive sketch. A continuous event polygon would need more than this display, and white obscuration prevents a complete optical check of the radar footprint.",
+          "input_image": [
+            "images/sen1flood/S1/Bolivia_432776_S1Hand.png",
+            "images/sen1flood/S2/Bolivia_432776_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Bolivia_432776:S1_001",
+            "FM_Bolivia_432776:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S4",
+      "date": "2024-03-18",
+      "dialogues": [
+        {
+          "round": "FM_S4:R1",
+          "user": "I nearly labelled the compact patch at Birch Basin as newly affected. Is that too strong for this submission?",
+          "assistant": "Keep the compact feature at Birch Basin in the descriptive record without dating its origin. Much of the optical display is obscured, so the pair does not supply a baseline establishing a new event.",
+          "input_image": [
+            "images/sen1flood/S1/Ghana_103272_S1Hand.png",
+            "images/sen1flood/S2/Ghana_103272_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Ghana_103272:S1_001",
+            "FM_Ghana_103272:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S5",
+      "date": "2024-03-19",
+      "dialogues": [
+        {
+          "round": "FM_S5:R1",
+          "user": "I want to keep the regional pattern at Birch Haven without turning its rendered differences into depth. How should I file it?",
+          "assistant": "File the spatial arrangement at Birch Haven as appearance evidence. Display normalization and scattering affect the image, so no water-level scale or common material assignment follows from the paired views.",
+          "input_image": [
+            "images/sen1flood/S1/Somalia_94102_S1Hand.png",
+            "images/sen1flood/S2/Somalia_94102_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Somalia_94102:S1_001",
+            "FM_Somalia_94102:S2_001"
+          ]
+        },
+        {
+          "round": "FM_S5:R2",
+          "user": "I tentatively merged all dark appearances at Birch Haven into one continuous surface in the paired sketch.",
+          "assistant": "Do not certify that merged surface at Birch Haven; the causes of darkness can differ between displays."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S6",
+      "date": "2024-03-20",
+      "dialogues": [
+        {
+          "round": "FM_S6:R1",
+          "user": "For Birch Anchor, I am deciding whether the interior irregular feature and the frame boundary belong in the same entry. What would avoid overstating the observation?",
+          "assistant": "Preserve the distinction between the interior feature and frame coverage at Birch Anchor. The optical interruptions limit an exact joint outline, and this submission does not establish a physical change.",
+          "input_image": [
+            "images/sen1flood/S1/Bolivia_60373_S1Hand.png",
+            "images/sen1flood/S2/Bolivia_60373_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Bolivia_60373:S1_002",
+            "FM_Bolivia_60373:S2_002"
+          ]
+        },
+        {
+          "round": "FM_S6:R2",
+          "user": "I drafted one exact perimeter for Birch Anchor and copied it between sensors without checking the obscured areas.",
+          "assistant": "Leave the copied perimeter at Birch Anchor unapproved until the paired evidence has been inspected."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S7",
+      "date": "2024-03-22",
+      "dialogues": [
+        {
+          "round": "FM_S7:R1",
+          "user": "I am sorting Birch View by its course geometry. I do not want a linear appearance to become a confirmed transport label.",
+          "assistant": "Use the observed geometry at Birch View as a filing cue. Keep engineering function and height unassigned; the two rendered views do not supply those measurements.",
+          "input_image": [
+            "images/sen1flood/S1/India_166709_S1Hand.png",
+            "images/sen1flood/S2/India_166709_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_India_166709:S1_001",
+            "FM_India_166709:S2_001"
+          ]
+        },
+        {
+          "round": "FM_S7:R2",
+          "user": "The provisional sketch for Birch View straightens the central course and labels it an elevated structure.",
+          "assistant": "Neither the straightening nor the elevation label at Birch View is cleared for filing yet."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S8",
+      "date": "2024-03-23",
+      "dialogues": [
+        {
+          "round": "FM_S8:R1",
+          "user": "I'm revisiting Birch Meadow from FM_S1. The paired displays distinguish the interior feature from the solid margin. Can the separate-feature sketch replace my connected version?",
+          "assistant": "Accept the separation revision for Birch Meadow. The connected draft is superseded; frame coverage is not part of the inferred surface extent."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S9",
+      "date": "2024-03-25",
+      "dialogues": [
+        {
+          "round": "FM_S9:R1",
+          "user": "The branching pattern at Birch Crossing is difficult to simplify. I'd rather preserve a useful outline than overstate the event extent.",
+          "assistant": "Some lighter texture remains between the dark branches at Birch Crossing. Keep those interruptions in the descriptive sketch; filling them all in would erase visible structure without evidence that they share the same surface state. The cream and green optical surfaces add contrast, but color alone does not identify their depth or composition.",
+          "input_image": [
+            "images/sen1flood/S1/Ghana_1033830_S1Hand.png",
+            "images/sen1flood/S2/Ghana_1033830_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Ghana_1033830:S1_001",
+            "FM_Ghana_1033830:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S10",
+      "date": "2024-03-26",
+      "dialogues": [
+        {
+          "round": "FM_S10:R1",
+          "user": "I can see irregular dark areas at Birch Marker, but the perimeter changes as I inspect the mottling. How should I draw the entry?",
+          "assistant": "Keep a coarse sketch of the visible shapes at Birch Marker. Treat the small edge fluctuations cautiously rather than reporting them as exact boundaries. Optical haze obscures a substantial part of the surface, so the pair cannot certify every fine boundary.",
+          "input_image": [
+            "images/sen1flood/S1/Sri-Lanka_233609_S1Hand.png",
+            "images/sen1flood/S2/Sri-Lanka_233609_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Sri-Lanka_233609:S1_002",
+            "FM_Sri-Lanka_233609:S2_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S11",
+      "date": "2024-03-28",
+      "dialogues": [
+        {
+          "round": "FM_S11:R1",
+          "user": "I'm unsure how to file Birch Station: the internal branching lines look very different from their surroundings.",
+          "assistant": "File the observed line-and-region organization at Birch Station without assigning depth or material. Treat each rendering as its own source when reading local appearance; this pair provides no calibrated common scale.",
+          "input_image": [
+            "images/sen1flood/S1/Mekong_1248200_S1Hand.png",
+            "images/sen1flood/S2/Mekong_1248200_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Mekong_1248200:S1_001",
+            "FM_Mekong_1248200:S2_001"
+          ]
+        },
+        {
+          "round": "FM_S11:R2",
+          "user": "My combined Birch Station sketch uses the same tone for the branching elements in both sensor views. That may be a transfer error.",
+          "assistant": "Hold the shared-tone sketch at Birch Station until each rendering has been checked on its own terms."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S12",
+      "date": "2024-03-29",
+      "dialogues": [
+        {
+          "round": "FM_S12:R1",
+          "user": "I'm checking the coverage of Cedar Grove before adding an extent note. The border and the interior line should not be lumped together, should they?",
+          "assistant": "Keep footprint coverage and interior geometry separate at Cedar Grove. The optical obscuration prevents an independent check of every radar segment, so retain a visibility limitation with the descriptive entry.",
+          "input_image": [
+            "images/sen1flood/S1/Nigeria_417184_S1Hand.png",
+            "images/sen1flood/S2/Nigeria_417184_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Nigeria_417184:S1_002",
+            "FM_Nigeria_417184:S2_002"
+          ]
+        },
+        {
+          "round": "FM_S12:R2",
+          "user": "I drew a fully confirmed optical perimeter at Cedar Grove by transferring the radar trace into the hazier display.",
+          "assistant": "The transferred optical perimeter at Cedar Grove must remain unapproved where the surface is obscured."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S13",
+      "date": "2024-04-01",
+      "dialogues": [
+        {
+          "round": "FM_S13:R1",
+          "user": "I am filing the looping pattern at Birch Terrace and hesitating over a material label. Can the paired views establish what occupies it?",
+          "assistant": "Keep the visible looping arrangement in the Birch Terrace entry without assigning a material. White patches interrupt parts of the optical display, and this pair provides no earlier observation establishing when the feature formed.",
+          "input_image": [
+            "images/sen1flood/S1/India_179238_S1Hand.png",
+            "images/sen1flood/S2/India_179238_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_India_179238:S1_002",
+            "FM_India_179238:S2_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S14",
+      "date": "2024-04-02",
+      "dialogues": [
+        {
+          "round": "FM_S14:R1",
+          "user": "The turn at Birch Parcel is memorable. I'm tempted to add a flow direction to the filing note as well.",
+          "assistant": "The bend at Birch Parcel is clear enough for a shape reference. Preserve that geometry, but leave flow direction out because the still image does not determine it. The colored view also preserves a strong bend, without showing the direction of movement.",
+          "input_image": [
+            "images/sen1flood/S1/India_570384_S1Hand.png",
+            "images/sen1flood/S2/India_570384_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_India_570384:S1_001",
+            "FM_India_570384:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S15",
+      "date": "2024-04-03",
+      "dialogues": [
+        {
+          "round": "FM_S15:R1",
+          "user": "I'm filing Birch Corridor with the curved examples. Can the narrow parallel bands be treated as a built barrier?",
+          "assistant": "Their curved alignment is visible at Birch Corridor, but their construction and function are not established. Retain a shape-based note and leave the barrier label unconfirmed. The colored view preserves a conspicuous curved motif, although haze limits a full perimeter comparison.",
+          "input_image": [
+            "images/sen1flood/S1/Ghana_308249_S1Hand.png",
+            "images/sen1flood/S2/Ghana_308249_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Ghana_308249:S1_001",
+            "FM_Ghana_308249:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S16",
+      "date": "2024-04-05",
+      "dialogues": [
+        {
+          "round": "FM_S16:R1",
+          "user": "The region and nearby angular divisions at Birch Cluster need separate archive notes. Can I do that without assigning a water-depth category?",
+          "assistant": "Record the regional arrangement and the adjoining divisions separately at Birch Cluster. The colored compartments provide a second view of the setting, but no calibration establishes water depth from either display.",
+          "input_image": [
+            "images/sen1flood/S1/Paraguay_212687_S1Hand.png",
+            "images/sen1flood/S2/Paraguay_212687_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Paraguay_212687:S1_002",
+            "FM_Paraguay_212687:S2_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S17",
+      "date": "2024-04-06",
+      "dialogues": [
+        {
+          "round": "FM_S17:R1",
+          "user": "For Birch Corner, the small patches are numerous enough that a single smooth polygon feels misleading.",
+          "assistant": "The fine mottling at Birch Corner is part of the evidence, not something to smooth away automatically. Retain a texture-based entry without assigning an individual class to every tiny mark. Optical cloud-like patches complicate any attempt to label all of the small dark appearances alike.",
+          "input_image": [
+            "images/sen1flood/S1/Somalia_256539_S1Hand.png",
+            "images/sen1flood/S2/Somalia_256539_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Somalia_256539:S1_002",
+            "FM_Somalia_256539:S2_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S18",
+      "date": "2024-04-08",
+      "dialogues": [
+        {
+          "round": "FM_S18:R1",
+          "user": "Returning to Birch Station in FM_S11, I should not copy a sensor sketch without checking its source. Please replace the copied sketch with separately inspected descriptions.",
+          "assistant": "Accept the independently inspected descriptions for Birch Station. Retire the copied entry, without making a claim about whether a particular feature has matching or different tone between sensors."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S19",
+      "date": "2024-04-09",
+      "dialogues": [
+        {
+          "round": "FM_S19:R1",
+          "user": "At Larch Bend, I can follow part of a dark course but lose it in the mottled area. How cautious should the filing be?",
+          "assistant": "Use only the traceable portion at Larch Bend for the outline. The weaker surrounding texture should remain unassigned instead of becoming an invented continuation. A vivid pale curve is visible in the colored rendering; its hue should not be treated as natural surface color without band information.",
+          "input_image": [
+            "images/sen1flood/S1/Ghana_359826_S1Hand.png",
+            "images/sen1flood/S2/Ghana_359826_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Ghana_359826:S1_001",
+            "FM_Ghana_359826:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S20",
+      "date": "2024-04-10",
+      "dialogues": [
+        {
+          "round": "FM_S20:R1",
+          "user": "For Birch Patch, I'd like to save the angular network as a reference. Does it prove that the lines are drainage channels?",
+          "assistant": "The network geometry at Birch Patch is worth keeping, but its function remains an interpretation. File the arrangement without assigning drainage connectivity to each segment. Some angular optical lines are visible through dark cover, while white interruptions limit a complete comparison.",
+          "input_image": [
+            "images/sen1flood/S1/Sri-Lanka_523539_S1Hand.png",
+            "images/sen1flood/S2/Sri-Lanka_523539_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Sri-Lanka_523539:S1_002",
+            "FM_Sri-Lanka_523539:S2_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S21",
+      "date": "2024-04-12",
+      "dialogues": [
+        {
+          "round": "FM_S21:R1",
+          "user": "I am filing the divided surfaces at Birch Arc. Would it be defensible to turn their rendered differences into shallow-flow classes?",
+          "assistant": "Retain a descriptive division sketch for Birch Arc. No supplied calibration or time series establishes the physical meaning of the displayed contrasts.",
+          "input_image": [
+            "images/sen1flood/S1/USA_181503_S1Hand.png",
+            "images/sen1flood/S2/USA_181503_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_USA_181503:S1_001",
+            "FM_USA_181503:S2_001"
+          ]
+        },
+        {
+          "round": "FM_S21:R2",
+          "user": "My initial Birch Arc map assigns depth classes to the compartments using the paired tones.",
+          "assistant": "The depth classes for Birch Arc remain a hypothesis; cross-sensor tones are not a shared depth scale."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S22",
+      "date": "2024-04-14",
+      "dialogues": [
+        {
+          "round": "FM_S22:R1",
+          "user": "The branching forms at Birch Mosaic seem useful for the archive, but I hesitate to call every apparent link a connection. How should I record them?",
+          "assistant": "Keep the visible arrangement at Birch Mosaic as a descriptive pattern. Neither display verifies hydraulic connectivity, so leave that interpretation open until supporting evidence is available.",
+          "input_image": [
+            "images/sen1flood/S1/Nigeria_529525_S1Hand.png",
+            "images/sen1flood/S2/Nigeria_529525_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Nigeria_529525:S1_002",
+            "FM_Nigeria_529525:S2_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S23",
+      "date": "2024-04-15",
+      "dialogues": [
+        {
+          "round": "FM_S23:R1",
+          "user": "Back to Birch Anchor from FM_S6: part of the optical appearance is obscured. I'd replace the copied perimeter with separate sketches, but I cannot clear a common exact outline.",
+          "assistant": "Reject the copied exact perimeter for Birch Anchor. The replacement boundary sketch remains provisional because the paired display does not resolve every edge; this review adds no acquisition."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S24",
+      "date": "2024-04-17",
+      "dialogues": [
+        {
+          "round": "FM_S24:R1",
+          "user": "I'm returning to Birch View from FM_S7. The paired views support a course sketch instead of my straightened structure. Can that descriptive replacement become current?",
+          "assistant": "Accept the course-based revision for Birch View. Retire the straightened structure sketch and its height label; the two displays do not measure elevation."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S25",
+      "date": "2024-04-18",
+      "dialogues": [
+        {
+          "round": "FM_S25:R1",
+          "user": "I'm filing Birch Window and wondering whether the broad textured area should be treated like the thin nearby traces.",
+          "assistant": "Keep those different forms distinguishable at Birch Window. The larger textured area and finer traces are useful spatial evidence, but their relationship is not enough to infer a shared physical process. The optical contrast between tan and green areas adds context without supplying a wetness scale.",
+          "input_image": [
+            "images/sen1flood/S1/Somalia_970508_S1Hand.png",
+            "images/sen1flood/S2/Somalia_970508_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Somalia_970508:S1_002",
+            "FM_Somalia_970508:S2_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S26",
+      "date": "2024-04-20",
+      "dialogues": [
+        {
+          "round": "FM_S26:R1",
+          "user": "For Birch Harbor, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR at Birch Harbor shows Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "input_image": [
+            "images/sen1flood/S1/Spain_2523247_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Spain_2523247:S1_002"
+          ]
+        },
+        {
+          "round": "FM_S26:R2",
+          "user": "For Birch Harbor, my draft interprets the radar feature group as structures standing above an affected surface.",
+          "assistant": "That height-and-impact interpretation at Birch Harbor is not established by the paired still images."
+        },
+        {
+          "round": "FM_S26:R3",
+          "user": "For the Birch Harbor review card, before RGB is attached to this record, my provisional color-view interpretation is \"In the upper-right quarter\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "For Birch Harbor, retain the SAR observation but withhold any firm color-layout claim. The RGB image is the appropriate evidence for that part of the record."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S27",
+      "date": "2024-04-22",
+      "dialogues": [
+        {
+          "round": "FM_S27:R1",
+          "user": "I'm filing Birch Landing by its broad bend, but the thinner shapes nearby also seem worth remembering.",
+          "assistant": "Keep both scales in the Birch Landing entry. The broad course is distinct, while the smaller marks supply local context without proving a new overflow path. The brown optical course and nearby narrow dark shapes preserve useful context at different scales.",
+          "input_image": [
+            "images/sen1flood/S1/Paraguay_1029191_S1Hand.png",
+            "images/sen1flood/S2/Paraguay_1029191_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Paraguay_1029191:S1_001",
+            "FM_Paraguay_1029191:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S28",
+      "date": "2024-04-23",
+      "dialogues": [
+        {
+          "round": "FM_S28:R1",
+          "user": "For Larch Cove, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR at Larch Cove shows Dark lobes follow the upper edge, while larger dark angular areas occur toward the lower-left.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "input_image": [
+            "images/sen1flood/S1/Sri-Lanka_551926_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Sri-Lanka_551926:S1_002"
+          ]
+        },
+        {
+          "round": "FM_S28:R2",
+          "user": "The first Larch Cove sketch merges all prominent regions into one compact rounded unit in both displays.",
+          "assistant": "Keep the single-unit outline for Larch Cove in draft form until the separate shapes are checked."
+        },
+        {
+          "round": "FM_S28:R3",
+          "user": "For the Larch Cove review card, before RGB is attached to this record, my provisional color-view interpretation is \"It meets the right edge toward the upper-right corner\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "The proposed edge contact at Larch Cove remains unverified in the color view. Keep it as a pending optical locator until RGB is attached."
+        },
+        {
+          "round": "FM_S28:R4",
+          "user": "For the Larch Cove review card, before RGB is attached to this record, my provisional color-view interpretation is \"It meets the right edge toward the upper-right corner\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Larch Cove's repeated corner estimate is still the same hypothesis, not a second observation. Its filing status should remain provisional."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S29",
+      "date": "2024-04-25",
+      "dialogues": [
+        {
+          "round": "FM_S29:R1",
+          "user": "I'm revisiting Birch Arc from FM_S21. There is no depth measurement here. I'd replace the classes with compartment outlines, though the weaker divisions are still not stable across the displays.",
+          "assistant": "Withdraw the depth-class map for Birch Arc. Its replacement outline remains provisional while those divisions are uncertain; neither rendering supplies a physical depth calibration."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S30",
+      "date": "2024-04-26",
+      "dialogues": [
+        {
+          "round": "FM_S30:R1",
+          "user": "For Birch Vista, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR at Birch Vista shows Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "input_image": [
+            "images/sen1flood/S1/USA_1010394_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_USA_1010394:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S30:R2",
+          "user": "My early Birch Vista note copied a dark-versus-light moisture ranking from one sensor into the other.",
+          "assistant": "Leave the copied moisture ranking at Birch Vista tentative; the paired displays use different appearance scales."
+        },
+        {
+          "round": "FM_S30:R3",
+          "user": "For the Birch Vista review card, before RGB is attached to this record, my provisional color-view interpretation is \"In the upper-left quarter\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Keep the color reading for Birch Vista tentative for now. The SAR entry can support a radar-specific note, but the attached RGB must establish the optical geometry."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S31",
+      "date": "2024-04-28",
+      "dialogues": [
+        {
+          "round": "FM_S31:R1",
+          "user": "For Birch Plateau, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR at Birch Plateau shows Dense bright texture fills the central and upper portions beside a smooth black region at lower-right.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "input_image": [
+            "images/sen1flood/S1/Spain_7604243_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_Spain_7604243:S1_002"
+          ]
+        },
+        {
+          "round": "FM_S31:R2",
+          "user": "For the Birch Plateau review card, before RGB is attached to this record, my provisional color-view interpretation is \"Above the frame midpoint and slightly right of center\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Record Birch Plateau's midpoint-based locator as tentative. The current radar entry does not establish the feature's position in the pending optical display."
+        },
+        {
+          "round": "FM_S31:R3",
+          "user": "For the Birch Plateau review card, before RGB is attached to this record, my provisional color-view interpretation is \"The dense pale pattern is concentrated more in the lower half\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Birch Plateau's suggested concentration pattern needs the RGB for confirmation. Keep that distribution claim out of the confirmed optical notes for now."
+        },
+        {
+          "round": "FM_S31:R4",
+          "user": "For the Birch Plateau review card, before RGB is attached to this record, my provisional color-view interpretation is \"It meets the right edge toward the upper-right corner\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "The upper-corner contact proposed for Birch Plateau is an optical hypothesis only. Defer that edge assignment until the color companion can be inspected."
+        },
+        {
+          "round": "FM_S31:R5",
+          "user": "For the Birch Plateau review card, before RGB is attached to this record, my provisional color-view interpretation is \"It meets the right edge toward the lower-right corner\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Birch Plateau now has competing corner-contact proposals. Preserve the disagreement for the RGB check instead of accepting the newer proposal merely because it came later."
+        },
+        {
+          "round": "FM_S31:R6",
+          "user": "For the Birch Plateau review card, before RGB is attached to this record, my provisional color-view interpretation is \"The dense pale pattern is concentrated more in the lower half\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "That restatement does not strengthen the concentration claim at Birch Plateau. It remains a SAR-based prediction awaiting optical evidence."
+        },
+        {
+          "round": "FM_S31:R7",
+          "user": "For the Birch Plateau review card, before RGB is attached to this record, my provisional color-view interpretation is \"The dense pale pattern is concentrated more in the upper half\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "The new distribution sketch for Birch Plateau disagrees with the earlier one. Keep both provisional; only the incoming RGB can settle their optical reading."
+        },
+        {
+          "round": "FM_S31:R8",
+          "user": "For the Birch Plateau review card, before RGB is attached to this record, my provisional color-view interpretation is \"It meets the right edge toward the upper-right corner\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "For Birch Plateau, retain this edge-contact note with the other unresolved locators. Repeating one candidate does not remove the need to inspect the color image."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S32",
+      "date": "2024-04-29",
+      "dialogues": [
+        {
+          "round": "FM_S32:R1",
+          "user": "I'm grouping Birch Shelf with the narrow winding traces. Does the texture beside it tell us which bank is higher?",
+          "assistant": "The adjacent texture at Birch Shelf varies, but a rendered intensity view is not a height profile. File the line shape and postpone any bank-height comparison. The narrow optical course supplies contextual geometry, not a bank-height measurement.",
+          "input_image": [
+            "images/sen1flood/S1/India_691027_S1Hand.png",
+            "images/sen1flood/S2/India_691027_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_India_691027:S1_002",
+            "FM_India_691027:S2_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S33",
+      "date": "2024-05-01",
+      "dialogues": [
+        {
+          "round": "FM_S33:R1",
+          "user": "I'm hesitating over a single-outline sketch for Birch Run; some of the curves look quite different in thickness.",
+          "assistant": "The curves at Birch Run do not all have the same visual weight. Keep their relative arrangement in the filing and avoid merging every faint trace into the strongest dark feature. Several optical curves are visible at different strengths, so a single heavy outline would still be an oversimplification.",
+          "input_image": [
+            "images/sen1flood/S1/India_70352_S1Hand.png",
+            "images/sen1flood/S2/India_70352_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_India_70352:S1_002",
+            "FM_India_70352:S2_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S34",
+      "date": "2024-05-02",
+      "dialogues": [
+        {
+          "round": "FM_S34:R1",
+          "user": "Back to Birch Haven from FM_S5: the optical obscuration makes that merger unsafe. I'd separate appearance regions, but their precise relationship is still unclear.",
+          "assistant": "Retire the continuous-surface draft for Birch Haven. Keep the replacement appearance sketch provisional until the obscured parts and cross-sensor correspondence can be resolved."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S35",
+      "date": "2024-05-03",
+      "dialogues": [
+        {
+          "round": "FM_S35:R1",
+          "user": "For Cedar Segment, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR at Cedar Segment shows Dense bright rectilinear and curved patterns surround a prominent horizontal and vertical intersection.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "input_image": [
+            "images/sen1flood/S1/USA_519181_S1Hand.png"
+          ],
+          "image_id": [
+            "FM_USA_519181:S1_001"
+          ]
+        },
+        {
+          "round": "FM_S35:R2",
+          "user": "For the Cedar Segment review card, before RGB is attached to this record, my provisional color-view interpretation is \"Above the main horizontal corridor and right of the near-vertical corridor\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Cedar Segment's proposed position relative to the two corridors needs an RGB check. File the relation as a tentative optical locator rather than an established spatial fact."
+        },
+        {
+          "round": "FM_S35:R3",
+          "user": "For the Cedar Segment review card, before RGB is attached to this record, my provisional color-view interpretation is \"The dense pale pattern is concentrated more in the lower half\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Leave Cedar Segment's concentration estimate pending. The radar appearance alone cannot confirm that distribution in the color view."
+        },
+        {
+          "round": "FM_S35:R4",
+          "user": "For the Cedar Segment review card, before RGB is attached to this record, my provisional color-view interpretation is \"The dense pale pattern is concentrated more in the lower half\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "Cedar Segment still has no additional optical evidence for that repeated estimate. Carry the earlier proposal forward as unverified until its RGB arrives."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S36",
+      "date": "2024-05-04",
+      "dialogues": [
+        {
+          "round": "FM_S36:R1",
+          "user": "At Cedar Basin, the elongated patch sits within a more angular background. Can I label it as an isolated water body?",
+          "assistant": "Keep the elongated patch and the surrounding block pattern as separate observations at Cedar Basin. Their appearance does not establish the material or whether any boundary marks a recent event; the colored display adds context rather than a dated baseline.",
+          "input_image": [
+            "images/sen1flood/S1/Paraguay_1076204_S1Hand.png",
+            "images/sen1flood/S2/Paraguay_1076204_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Paraguay_1076204:S1_002",
+            "FM_Paraguay_1076204:S2_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S37",
+      "date": "2024-05-05",
+      "dialogues": [
+        {
+          "round": "FM_S37:R1",
+          "user": "The very thin line at Cedar Hollow caught my eye. I'm reluctant to call it a road interruption from this display.",
+          "assistant": "That restraint is appropriate for Cedar Hollow; the line is visible, but its physical identity has not been verified. File its geometry and keep road connectivity out of the claim. Bright optical patches and their nearby dark companions make a ground-only interpretation unsafe.",
+          "input_image": [
+            "images/sen1flood/S1/Somalia_1068756_S1Hand.png",
+            "images/sen1flood/S2/Somalia_1068756_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Somalia_1068756:S1_001",
+            "FM_Somalia_1068756:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S38",
+      "date": "2024-05-06",
+      "dialogues": [
+        {
+          "round": "FM_S38:R1",
+          "user": "The broad diagonal region at Cedar Vale is easy to remember. Can I treat the contrasting sides as a before-and-after pair?",
+          "assistant": "They are different parts of one displayed scene at Cedar Vale, not two dated states. Archive their spatial relationship without adding a temporal transition. The colored display distinguishes adjoining dark-green and dark-blue surfaces without making them a time sequence.",
+          "input_image": [
+            "images/sen1flood/S1/Sri-Lanka_713926_S1Hand.png",
+            "images/sen1flood/S2/Sri-Lanka_713926_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Sri-Lanka_713926:S1_001",
+            "FM_Sri-Lanka_713926:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S39",
+      "date": "2024-05-07",
+      "dialogues": [
+        {
+          "round": "FM_S39:R1",
+          "user": "At Larch Point, the long line seems useful for orienting the filing sketch, but I don't want to invent its function.",
+          "assistant": "Use the visible line as a positional reference within Larch Point. Save the surrounding pattern too, while leaving the line's engineering role unconfirmed. Curved pale optical patterns occur alongside angular compartments, without settling the long line's function.",
+          "input_image": [
+            "images/sen1flood/S1/USA_1049586_S1Hand.png",
+            "images/sen1flood/S2/USA_1049586_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_USA_1049586:S1_001",
+            "FM_USA_1049586:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S40",
+      "date": "2024-05-08",
+      "dialogues": [
+        {
+          "round": "FM_S40:R1",
+          "user": "I am adding Cedar Sector as a source for my regional-pattern archive. Can we keep a descriptive entry without assigning an event extent?",
+          "assistant": "Retain the observed regional arrangement at Cedar Sector and leave its cause undecided. The optical view has obscuration, and neither display establishes a dated event extent or a calibrated physical boundary.",
+          "input_image": [
+            "images/sen1flood/S1/Ghana_49890_S1Hand.png",
+            "images/sen1flood/S2/Ghana_49890_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Ghana_49890:S1_001",
+            "FM_Ghana_49890:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S41",
+      "date": "2024-05-09",
+      "dialogues": [
+        {
+          "round": "FM_S41:R1",
+          "user": "I'm filing Harbor Cluster with the textured compartments. Is the pale dividing element enough to identify a transport corridor?",
+          "assistant": "The dividing element at Harbor Cluster is visible, but a transport label would require additional evidence. Keep it as a positional cue in the descriptive entry. The colored view contains pale dividers among green-magenta blocks, without supplying road-class evidence.",
+          "input_image": [
+            "images/sen1flood/S1/USA_994009_S1Hand.png",
+            "images/sen1flood/S2/USA_994009_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_USA_994009:S1_001",
+            "FM_USA_994009:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S42",
+      "date": "2024-05-10",
+      "dialogues": [
+        {
+          "round": "FM_S42:R1",
+          "user": "The alternating light and dark bands at Larch Reach are striking. I worry that a dark-pixel rule would over-file this sample.",
+          "assistant": "The directional texture at Larch Reach needs to be considered before using an intensity rule. Archive the banded appearance as a method-caution case; calibrated data and terrain context would be needed to assess its cause. The dark optical display is heavily obscured in part, limiting independent interpretation of the radar banding.",
+          "input_image": [
+            "images/sen1flood/S1/India_772630_S1Hand.png",
+            "images/sen1flood/S2/India_772630_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_India_772630:S1_001",
+            "FM_India_772630:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S43",
+      "date": "2024-05-11",
+      "dialogues": [
+        {
+          "round": "FM_S43:R1",
+          "user": "The ragged dark margin at Cedar Trace looks unlike the interior. Should I extend it across the less distinct part of the frame?",
+          "assistant": "No extension is warranted by the quieter texture at Cedar Trace. Preserve the visible margin separately from the interior and leave the intervening surface class open. The colored image adds an angular green compartment pattern beside irregular dark areas.",
+          "input_image": [
+            "images/sen1flood/S1/Mekong_1395593_S1Hand.png",
+            "images/sen1flood/S2/Mekong_1395593_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Mekong_1395593:S1_001",
+            "FM_Mekong_1395593:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S44",
+      "date": "2024-05-12",
+      "dialogues": [
+        {
+          "round": "FM_S44:R1",
+          "user": "For Birch Frame, I'd like a concise note that keeps the branching course without turning it into a flood extent claim.",
+          "assistant": "The broad course at Birch Frame can anchor the entry. Record its branches as observed geometry, with event extent left undecided until a suitable reference observation is available. The optical course is recognizable among darker cover, but white patches interrupt parts of the view.",
+          "input_image": [
+            "images/sen1flood/S1/India_698338_S1Hand.png",
+            "images/sen1flood/S2/India_698338_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_India_698338:S1_001",
+            "FM_India_698338:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S45",
+      "date": "2024-05-13",
+      "dialogues": [
+        {
+          "round": "FM_S45:R1",
+          "user": "I'm organizing Cedar Span by the dark angular patches. Would a count of damaged parcels be defensible?",
+          "assistant": "The angular dark features at Cedar Span can support a layout description, not a damage count. Keep the shapes in the archive without assigning a disaster state to them. The optical parcel pattern supplies context for the angular radar marks without identifying damage.",
+          "input_image": [
+            "images/sen1flood/S1/Spain_8199661_S1Hand.png",
+            "images/sen1flood/S2/Spain_8199661_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Spain_8199661:S1_001",
+            "FM_Spain_8199661:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S46",
+      "date": "2024-05-14",
+      "dialogues": [
+        {
+          "round": "FM_S46:R1",
+          "user": "I'm sorting the smaller dark shapes at Cedar Ridge. Is it safe to join them into one affected patch?",
+          "assistant": "The separated forms at Cedar Ridge should remain separate in the first sketch. A connecting polygon would add an interpretation that the mottled intervening texture does not establish. The optical display has a pale uneven rim around a dark area, but it does not establish that every small radar lobe shares one cause.",
+          "input_image": [
+            "images/sen1flood/S1/Paraguay_648632_S1Hand.png",
+            "images/sen1flood/S2/Paraguay_648632_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Paraguay_648632:S1_001",
+            "FM_Paraguay_648632:S2_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S47",
+      "date": "2024-05-15",
+      "dialogues": [
+        {
+          "round": "FM_S47:R1",
+          "user": "I'm revisiting Birch Harbor from FM_S26. The optical context helps describe the dense pattern, but it does not verify relative height or damage. I'd replace the impact draft with a descriptive group-and-context note.",
+          "assistant": "Accept the descriptive replacement for Birch Harbor. Withdraw the height-and-impact draft; the visible grouping and surrounding pattern can be retained without those physical claims."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S48",
+      "date": "2024-05-16",
+      "dialogues": [
+        {
+          "round": "FM_S48:R1",
+          "user": "Returning to Birch Vista from FM_S30, the useful common evidence is the spatial division, not a shared moisture scale. Can the layout note replace the copied ranking?",
+          "assistant": "Use the layout revision as the accepted entry for Birch Vista. The cross-sensor moisture ranking is withdrawn, and the rendering differences remain descriptive evidence only."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S49",
+      "date": "2024-05-17",
+      "dialogues": [
+        {
+          "round": "FM_S49:R1",
+          "user": "I'm reopening Cedar Grove from FM_S12. The optical display does not actually confirm the transferred trace. I'd replace it with a visibility-limited sketch, leaving the obscured edges pending.",
+          "assistant": "Reject the purportedly confirmed optical perimeter for Cedar Grove. The replacement remains provisional, because visibility limits prevent an independent full boundary check."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_S50",
+      "date": "2024-05-18",
+      "dialogues": [
+        {
+          "round": "FM_S50:R1",
+          "user": "Back to Larch Cove from FM_S28: the paired shapes do not fit one compact unit. Please replace that simplification with the distinct-form arrangement shown in the original pair.",
+          "assistant": "Accept the distinct-form revision for Larch Cove. The compact-unit draft is superseded; no new physical state follows from reopening the same image pair."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_INSTANCE_TWO_OPEN",
+      "date": "2024-06-16",
+      "dialogues": [
+        {
+          "round": "FM_INSTANCE_TWO_OPEN:R1",
+          "user": "For the Alder locator, start with the compact approximately square near-black patch in Birch Basin radar as the first target and the broad white rectangular unit with a short pale extension in Birch Vista optical as the second. I need separate instance locators for my archive.",
+          "assistant": "I have recorded the source-specific selectors for Birch Basin and Birch Vista; read their positions from the saved images."
+        },
+        {
+          "round": "FM_INSTANCE_TWO_OPEN:R2",
+          "user": "For the Juniper locator, start with the lowest distinct compact near-black patch, excluding tiny specks in Birch Basin radar as the first target and the large isolated white rectangular unit closest to the main central road junction in Cedar Segment optical as the second. I need separate instance locators for my archive.",
+          "assistant": "The Juniper locator begins with the specified Birch Basin target and the Cedar Segment reference. Neither entry assigns a material or damage class."
+        },
+        {
+          "round": "FM_INSTANCE_TWO_OPEN:R3",
+          "user": "For the Willow locator, start with the compact approximately square near-black patch in Birch Basin radar as the first target and the elongated near-black enclosed body beside the conspicuous group of large pale units in Birch Harbor optical as the second. I need separate instance locators for my archive.",
+          "assistant": "Use those individual features at Birch Basin and Birch Harbor for this draft; the surrounding scene is not the locator target."
+        },
+        {
+          "round": "FM_INSTANCE_TWO_OPEN:R4",
+          "user": "For the Hazel locator, start with the lowest distinct compact near-black patch, excluding tiny specks in Birch Basin radar as the first target and the small vivid-green enclosed unit embedded in the dense pale urban texture in Birch Plateau optical as the second. I need separate instance locators for my archive.",
+          "assistant": "The two entries for Birch Basin and Birch Plateau are recorded in that order. Keep each selector tied to its own image."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_INSTANCE_TWO_REVIEW",
+      "date": "2024-06-18",
+      "dialogues": [
+        {
+          "round": "FM_INSTANCE_TWO_REVIEW:R1",
+          "user": "Revisiting the Alder locator from FM_INSTANCE_TWO_OPEN, replace only the first selector with the lowest distinct compact near-black patch, excluding tiny specks in Birch Basin radar. The second target stays as filed in the opening record.",
+          "assistant": "The first Alder locator entry now points to that Birch Basin target. Retire the earlier selector and retrieve the unchanged second entry from the opening note."
+        },
+        {
+          "round": "FM_INSTANCE_TWO_REVIEW:R2",
+          "user": "Revisiting the Juniper locator from FM_INSTANCE_TWO_OPEN, replace only the first selector with the compact approximately square near-black patch in Birch Basin radar. The second target stays as filed in the opening record.",
+          "assistant": "Apply the substitution at Birch Basin for the current Juniper locator. The second source was not part of this amendment."
+        },
+        {
+          "round": "FM_INSTANCE_TWO_REVIEW:R3",
+          "user": "Revisiting the Willow locator from FM_INSTANCE_TWO_OPEN, replace only the first selector with the distinct triangular near-black patch in Birch Basin radar. The second target stays as filed in the opening record.",
+          "assistant": "The Willow locator handoff uses the newly selected Birch Basin feature first; the original first choice is superseded. This changes a reference, not an observed surface."
+        },
+        {
+          "round": "FM_INSTANCE_TWO_REVIEW:R4",
+          "user": "Revisiting the Hazel locator from FM_INSTANCE_TWO_OPEN, replace only the first selector with the small isolated tadpole-shaped near-black target, excluding the large mottled patch and frame margin in Birch Anchor radar. The second target stays as filed in the opening record.",
+          "assistant": "For Birch Anchor, the new first locator is accepted. Carry forward the other target recorded under Hazel locator without inferring a new acquisition."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_REFERENCE_OPEN",
+      "date": "2024-06-20",
+      "dialogues": [
+        {
+          "round": "FM_REFERENCE_OPEN:R1",
+          "user": "Open the Marlowe comparison card with Birch Meadow radar from FM_S1. Its optical candidates are Birch Plateau and Cedar Segment; record Cedar Segment from FM_S35 as active and Birch Plateau from FM_S31 as the alternate. I may revise the optical attachment after checking the filing.",
+          "assistant": "Marlowe is opened with the Birch Meadow radar anchor. I have kept the two optical roles distinct so a later change can be traced."
+        },
+        {
+          "round": "FM_REFERENCE_OPEN:R2",
+          "user": "Open the Tilden comparison card with Birch Station radar from FM_S11. Its optical candidates are Birch Plateau and Larch Cove; record Larch Cove from FM_S28 as active and Birch Plateau from FM_S31 as the alternate. I may revise the optical attachment after checking the filing.",
+          "assistant": "The Tilden entry records that initial assignment for Birch Station, including which optical source is held in reserve."
+        },
+        {
+          "round": "FM_REFERENCE_OPEN:R3",
+          "user": "Open the Rowan comparison card with Birch Anchor radar from FM_S6. Its optical candidates are Birch Plateau and Cedar Segment; record Birch Plateau from FM_S31 as active and Cedar Segment from FM_S35 as the alternate. I may revise the optical attachment after checking the filing.",
+          "assistant": "For Rowan, retain these source identifiers beside the Birch Anchor observation. This is a filing arrangement, not a comparison of acquisition dates."
+        },
+        {
+          "round": "FM_REFERENCE_OPEN:R4",
+          "user": "Open the Selwyn comparison card with Birch View radar from FM_S7. Its optical candidates are Birch Plateau and Larch Cove; record Birch Plateau from FM_S31 as active and Larch Cove from FM_S28 as the alternate. I may revise the optical attachment after checking the filing.",
+          "assistant": "Selwyn now links the saved Birch View display to the requested initial optical context; its alternative remains unused."
+        },
+        {
+          "round": "FM_REFERENCE_OPEN:R5",
+          "user": "Open the Corwin comparison card with Birch Arc radar from FM_S21. Its optical candidates are Birch Plateau and Cedar Segment; record Birch Plateau from FM_S31 as active and Cedar Segment from FM_S35 as the alternate. I may revise the optical attachment after checking the filing.",
+          "assistant": "I have entered the Birch Arc source under Corwin and preserved your optical role choices for the next review."
+        },
+        {
+          "round": "FM_REFERENCE_OPEN:R6",
+          "user": "Open the Lennox comparison card with Birch Haven radar from FM_S5. Its optical candidates are Birch Plateau and Larch Cove; record Larch Cove from FM_S28 as active and Birch Plateau from FM_S31 as the alternate. I may revise the optical attachment after checking the filing.",
+          "assistant": "That establishes the starting Lennox record. The Birch Haven radar observation carries no new physical interpretation from these attachments."
+        },
+        {
+          "round": "FM_REFERENCE_OPEN:R7",
+          "user": "Open the Hadley comparison card with Birch Harbor radar from FM_S26. Its optical candidates are Birch Plateau and Cedar Segment; record Cedar Segment from FM_S35 as active and Birch Plateau from FM_S31 as the alternate. I may revise the optical attachment after checking the filing.",
+          "assistant": "Hadley begins with the Birch Harbor radar entry and your selected optical reference. Keep the reserve attachment on the same card."
+        },
+        {
+          "round": "FM_REFERENCE_OPEN:R8",
+          "user": "Open the Bramwell comparison card with Birch Vista radar from FM_S30. Its optical candidates are Birch Plateau and Larch Cove; record Birch Plateau from FM_S31 as active and Larch Cove from FM_S28 as the alternate. I may revise the optical attachment after checking the filing.",
+          "assistant": "The Bramwell card is ready for later amendment; its Birch Vista anchor and the two optical roles are now recorded."
+        },
+        {
+          "round": "FM_REFERENCE_OPEN:R9",
+          "user": "Open the Elton comparison card with Cedar Grove radar from FM_S12. Its optical candidates are Birch Plateau and Cedar Segment; record Cedar Segment from FM_S35 as active and Birch Plateau from FM_S31 as the alternate. I may revise the optical attachment after checking the filing.",
+          "assistant": "Use this as the initial Elton filing for Cedar Grove, retaining the unused optical source as a separate alternative."
+        },
+        {
+          "round": "FM_REFERENCE_OPEN:R10",
+          "user": "Open the Waverly comparison card with Larch Cove radar from FM_S28. Its optical candidates are Birch Plateau and Larch Cove; record Larch Cove from FM_S28 as active and Birch Plateau from FM_S31 as the alternate. I may revise the optical attachment after checking the filing.",
+          "assistant": "Waverly has an explicit starting pair for Larch Cove. I will treat any later reassignment as a revision of this record."
+        }
+      ]
+    },
+    {
+      "session_id": "FM_REFERENCE_REVIEW",
+      "date": "2024-06-22",
+      "dialogues": [
+        {
+          "round": "FM_REFERENCE_REVIEW:R1",
+          "user": "Revisit the Marlowe comparison card from FM_REFERENCE_OPEN. Between its Birch Plateau and Cedar Segment optical candidates, switch to the alternate recorded at opening and retire the initially active attachment. Leave the radar source unchanged.",
+          "assistant": "Marlowe adopts its reserve attachment. The opening entry, not the order in which Birch Plateau and Cedar Segment are mentioned here, identifies the replacement."
+        },
+        {
+          "round": "FM_REFERENCE_REVIEW:R2",
+          "user": "Revisit the Tilden comparison card from FM_REFERENCE_OPEN. Between its Birch Plateau and Larch Cove optical candidates, switch to the alternate recorded at opening and retire the initially active attachment. Leave the radar source unchanged.",
+          "assistant": "The Tilden change is recorded: use the formerly unused member of the Birch Plateau and Larch Cove pair, carrying forward the opening radar anchor."
+        },
+        {
+          "round": "FM_REFERENCE_REVIEW:R3",
+          "user": "Revisit the Rowan comparison card from FM_REFERENCE_OPEN. Between its Birch Plateau and Cedar Segment optical candidates, switch to the alternate recorded at opening and retire the initially active attachment. Leave the radar source unchanged.",
+          "assistant": "Rowan is amended as requested. Consult its earlier role assignment for Birch Plateau and Cedar Segment to reconstruct the current pair."
+        },
+        {
+          "round": "FM_REFERENCE_REVIEW:R4",
+          "user": "Revisit the Selwyn comparison card from FM_REFERENCE_OPEN. Between its Birch Plateau and Larch Cove optical candidates, switch to the alternate recorded at opening and retire the initially active attachment. Leave the radar source unchanged.",
+          "assistant": "For Selwyn, the previous optical attachment is retired. Birch Plateau and Larch Cove remain the two candidates; their opening roles resolve this switch."
+        },
+        {
+          "round": "FM_REFERENCE_REVIEW:R5",
+          "user": "Revisit the Corwin comparison card from FM_REFERENCE_OPEN. Between its Birch Plateau and Cedar Segment optical candidates, switch to the alternate recorded at opening and retire the initially active attachment. Leave the radar source unchanged.",
+          "assistant": "Apply the alternate-selection instruction to Corwin. Neither Birch Plateau nor Cedar Segment is newly observed in this review."
+        },
+        {
+          "round": "FM_REFERENCE_REVIEW:R6",
+          "user": "Revisit the Lennox comparison card from FM_REFERENCE_OPEN. Between its Birch Plateau and Larch Cove optical candidates, switch to the alternate recorded at opening and retire the initially active attachment. Leave the radar source unchanged.",
+          "assistant": "Lennox now follows the revised attachment choice. Recover the initially reserved source from the Birch Plateau and Larch Cove entries in its opening record."
+        },
+        {
+          "round": "FM_REFERENCE_REVIEW:R7",
+          "user": "Revisit the Hadley comparison card from FM_REFERENCE_OPEN. Between its Birch Plateau and Cedar Segment optical candidates, switch to the alternate recorded at opening and retire the initially active attachment. Leave the radar source unchanged.",
+          "assistant": "Hadley changes optical roles while retaining its radar anchor. Keep both Birch Plateau and Cedar Segment in the audit trail so the initial assignment remains recoverable."
+        },
+        {
+          "round": "FM_REFERENCE_REVIEW:R8",
+          "user": "Revisit the Bramwell comparison card from FM_REFERENCE_OPEN. Between its Birch Plateau and Larch Cove optical candidates, switch to the alternate recorded at opening and retire the initially active attachment. Leave the radar source unchanged.",
+          "assistant": "The Bramwell amendment supersedes its initial optical selection. Determine the active member of Birch Plateau and Larch Cove from the earlier binding and this reversal."
+        },
+        {
+          "round": "FM_REFERENCE_REVIEW:R9",
+          "user": "Revisit the Elton comparison card from FM_REFERENCE_OPEN. Between its Birch Plateau and Cedar Segment optical candidates, switch to the alternate recorded at opening and retire the initially active attachment. Leave the radar source unchanged.",
+          "assistant": "Elton uses the other recorded optical candidate after this review; its opening distinguishes the roles of Birch Plateau and Cedar Segment."
+        },
+        {
+          "round": "FM_REFERENCE_REVIEW:R10",
+          "user": "Revisit the Waverly comparison card from FM_REFERENCE_OPEN. Between its Birch Plateau and Larch Cove optical candidates, switch to the alternate recorded at opening and retire the initially active attachment. Leave the radar source unchanged.",
+          "assistant": "Waverly switches to the source that was on reserve. Read its opening assignment for Birch Plateau and Larch Cove before assembling the final pair."
+        }
+      ]
+    },
+    {
+      "session_id": "FLOOD_Y3_RGB_ARRIVAL",
+      "date": "2024-06-23",
+      "dialogues": [
+        {
+          "round": "FLOOD_Y3_RGB_ARRIVAL:R1",
+          "user": "I am now attaching the archived RGB for Birch Vista to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "The RGB image for this record is now available for direct review. Use it to update the earlier SAR-based optical prediction, while keeping the radar observation in its own evidence track.",
+          "input_image": [
+            "images/sen1flood/S2/USA_1010394_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_USA_1010394:S2_001"
+          ]
+        },
+        {
+          "round": "FLOOD_Y3_RGB_ARRIVAL:R2",
+          "user": "I am now attaching the archived RGB for Cedar Segment to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "this record now has an attached RGB view. It can replace the provisional optical sketch, but it does not alter what the SAR image says about radar appearance.",
+          "input_image": [
+            "images/sen1flood/S2/USA_519181_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_USA_519181:S2_001"
+          ]
+        },
+        {
+          "round": "FLOOD_Y3_RGB_ARRIVAL:R3",
+          "user": "I am now attaching the archived RGB for Birch Harbor to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "I have added the RGB source to the this record card. Reassess the optical portion from that image and retain the prior SAR note as a separate observation.",
+          "input_image": [
+            "images/sen1flood/S2/Spain_2523247_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Spain_2523247:S2_002"
+          ]
+        },
+        {
+          "round": "FLOOD_Y3_RGB_ARRIVAL:R4",
+          "user": "I am now attaching the archived RGB for Birch Plateau to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "The new RGB attachment lets us inspect this record directly in optical terms. Revise the earlier prediction where needed without merging it into the radar record.",
+          "input_image": [
+            "images/sen1flood/S2/Spain_7604243_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Spain_7604243:S2_002"
+          ]
+        },
+        {
+          "round": "FLOOD_Y3_RGB_ARRIVAL:R5",
+          "user": "I am now attaching the archived RGB for Larch Cove to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "RGB evidence has arrived for this record. Use this view for the color-and-geometry reading; preserve the earlier SAR entry only for its sensor-specific information.",
+          "input_image": [
+            "images/sen1flood/S2/Sri-Lanka_551926_S2Hand.png"
+          ],
+          "image_id": [
+            "FM_Sri-Lanka_551926:S2_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "FLOOD_Y3_RGB_REVIEW",
+      "date": "2024-06-24",
+      "dialogues": [
+        {
+          "round": "FLOOD_Y3_RGB_REVIEW:R1",
+          "user": "Returning to the Birch Vista record after the RGB arrival in FLOOD_Y3_RGB_ARRIVAL:R1, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was FM_INSTANCE_TWO_REVIEW:R1.",
+          "assistant": "For Birch Vista, the SAR-derived color sketch is no longer current. The RGB now attached to this card governs its optical part; retain the earlier radar or companion-source note only for its own view."
+        },
+        {
+          "round": "FLOOD_Y3_RGB_REVIEW:R2",
+          "user": "Returning to the Cedar Segment record after the RGB arrival in FLOOD_Y3_RGB_ARRIVAL:R2, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was FM_INSTANCE_TWO_REVIEW:R2.",
+          "assistant": "The provisional SAR-based optical reading for Cedar Segment is now stale. Use RGB for the live interpretation and preserve the earlier source as an independent reference."
+        },
+        {
+          "round": "FLOOD_Y3_RGB_REVIEW:R3",
+          "user": "Returning to the Cedar Segment record after the RGB arrival in FLOOD_Y3_RGB_ARRIVAL:R2, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was FM_REFERENCE_REVIEW:R3.",
+          "assistant": "For the updated Cedar Segment card, let the RGB image settle the optical component. Retain the radar-side observation without treating it as a second color reading."
+        },
+        {
+          "round": "FLOOD_Y3_RGB_REVIEW:R4",
+          "user": "Returning to the Cedar Segment record after the RGB arrival in FLOOD_Y3_RGB_ARRIVAL:R2, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was FM_REFERENCE_REVIEW:R5.",
+          "assistant": "Cedar Segment should now be described optically from RGB. The old SAR sketch no longer governs that field, but its radar evidence remains part of the history."
+        },
+        {
+          "round": "FLOOD_Y3_RGB_REVIEW:R5",
+          "user": "Returning to the Birch Harbor record after the RGB arrival in FLOOD_Y3_RGB_ARRIVAL:R3, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was FM_INSTANCE_TWO_REVIEW:R3.",
+          "assistant": "For Birch Harbor, the SAR-derived color sketch is no longer current. The RGB now attached to this card governs its optical part; retain the earlier radar or companion-source note only for its own view."
+        },
+        {
+          "round": "FLOOD_Y3_RGB_REVIEW:R6",
+          "user": "Returning to the Birch Plateau record after the RGB arrival in FLOOD_Y3_RGB_ARRIVAL:R4, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was FM_INSTANCE_TWO_REVIEW:R4.",
+          "assistant": "The new image resolves the optical entry for Birch Plateau. Replace the tentative SAR interpretation, then keep the original sensor note distinct in the archive."
+        },
+        {
+          "round": "FLOOD_Y3_RGB_REVIEW:R7",
+          "user": "Returning to the Birch Plateau record after the RGB arrival in FLOOD_Y3_RGB_ARRIVAL:R4, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was FM_REFERENCE_REVIEW:R1.",
+          "assistant": "Apply the RGB-based reading to Birch Plateau's active optical record. The earlier SAR account remains valid only for the separate appearance it recorded."
+        },
+        {
+          "round": "FLOOD_Y3_RGB_REVIEW:R8",
+          "user": "Returning to the Birch Plateau record after the RGB arrival in FLOOD_Y3_RGB_ARRIVAL:R4, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was FM_REFERENCE_REVIEW:R2.",
+          "assistant": "At Birch Plateau, the RGB attachment supersedes the provisional color inference. Preserve the radar or companion-source observation, but do not let it overwrite the optical evidence."
+        },
+        {
+          "round": "FLOOD_Y3_RGB_REVIEW:R9",
+          "user": "Returning to the Birch Plateau record after the RGB arrival in FLOOD_Y3_RGB_ARRIVAL:R4, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was FM_REFERENCE_REVIEW:R6.",
+          "assistant": "The active description for Birch Plateau should use the RGB image. Keep the former SAR-based sketch as historical context and maintain the modalities as separate evidence streams."
+        },
+        {
+          "round": "FLOOD_Y3_RGB_REVIEW:R10",
+          "user": "Returning to the Birch Plateau record after the RGB arrival in FLOOD_Y3_RGB_ARRIVAL:R4, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was FM_REFERENCE_REVIEW:R7.",
+          "assistant": "The revision for Birch Plateau is straightforward: RGB governs the optical reading, and the SAR note stays on the card only for radar appearance. Do not merge those roles."
+        },
+        {
+          "round": "FLOOD_Y3_RGB_REVIEW:R11",
+          "user": "Returning to the Birch Plateau record after the RGB arrival in FLOOD_Y3_RGB_ARRIVAL:R4, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was FM_REFERENCE_REVIEW:R9.",
+          "assistant": "For Birch Plateau, remove the provisional optical claim based on SAR. Enter the RGB-based interpretation instead and keep the other source tied to its own modality."
+        },
+        {
+          "round": "FLOOD_Y3_RGB_REVIEW:R12",
+          "user": "Returning to the Birch Plateau record after the RGB arrival in FLOOD_Y3_RGB_ARRIVAL:R4, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was FM_REFERENCE_REVIEW:R10.",
+          "assistant": "The current optical account of Birch Plateau is the one supported by its RGB image. Archive the prior SAR sketch as superseded, while retaining its independent radar evidence."
+        },
+        {
+          "round": "FLOOD_Y3_RGB_REVIEW:R13",
+          "user": "Returning to the Larch Cove record after the RGB arrival in FLOOD_Y3_RGB_ARRIVAL:R5, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was FM_REFERENCE_REVIEW:R4.",
+          "assistant": "Larch Cove's RGB view replaces the tentative color sketch in the active record. The SAR or companion-source entry should stay separate rather than be reinterpreted as optical proof."
+        },
+        {
+          "round": "FLOOD_Y3_RGB_REVIEW:R14",
+          "user": "Returning to the Larch Cove record after the RGB arrival in FLOOD_Y3_RGB_ARRIVAL:R5, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was FM_REFERENCE_REVIEW:R8.",
+          "assistant": "Refile Larch Cove with the RGB image as the basis for its optical description. The earlier radar note is still relevant in its narrower, sensor-specific role."
+        }
+      ]
+    }
+  ]
+}
