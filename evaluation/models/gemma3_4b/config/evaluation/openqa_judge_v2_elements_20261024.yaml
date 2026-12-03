@@ -1,0 +1,8 @@
+model: qwen3.6-plus
+base_url: https://coding.dashscope.aliyuncs.com/v1
+api_key_env: OPENQA_JUDGE_API_KEY
+scoring_mode: five_level
+prompt_version: rs_openqa_five_level_v2_elements_20261024
+temperature: 0.0
+max_tokens: 2048
+prompt_file: prompt/openqa_judge_prompt_v2_elements_20261024.txt

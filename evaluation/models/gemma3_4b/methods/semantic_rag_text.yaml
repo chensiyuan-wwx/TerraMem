@@ -1,0 +1,7 @@
+name: semantic_rag_text
+type: semantic_rag_text
+top_k: 4
+caption_cache: cache/main9_captions_v1
+caption_max_new_tokens: 192
+text_embedding_model: sentence-transformers/all-MiniLM-L6-v2
+embedding_device: cpu

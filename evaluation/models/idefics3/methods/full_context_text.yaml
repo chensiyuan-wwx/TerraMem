@@ -1,0 +1,6 @@
+name: full_context_text
+type: full_context_text
+caption_cache: cache/main9_captions_v1
+caption_max_new_tokens: 192
+
+context_window_policy: recent_complete_turns_v1

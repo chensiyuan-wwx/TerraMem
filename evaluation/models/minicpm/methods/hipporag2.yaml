@@ -1,0 +1,15 @@
+name: hipporag2
+type: hipporag2
+top_k: 5
+save_dir: cache/hipporag2
+# HippoRAG uses its own LLM + embedding model to build/retrieve the graph.
+# MiniCPM is still the final answer backbone after retrieval.
+llm_model_name: gpt-4o-mini
+embedding_model_name: text-embedding-3-small
+llm_base_url: null
+embedding_provider: null
+embedding_base_url: null
+caption_visual_history: true
+caption_max_new_tokens: 192
+
+caption_cache: cache/main9_captions_v1

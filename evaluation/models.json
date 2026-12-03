@@ -1,0 +1,54 @@
+{
+  "minicpm": {
+    "source": "minicpm_mem_benchmark_ready",
+    "model_config": "model.yaml"
+  },
+  "qwen3vl": {
+    "source": "qwen3vl_mem_benchmark_ready",
+    "model_config": "model.yaml"
+  },
+  "internvl35": {
+    "source": "internvl35_mem_benchmark_ready",
+    "model_config": "model.yaml"
+  },
+  "ovis2": {
+    "source": "ovis2_mem_benchmark_ready",
+    "model_config": "model.yaml"
+  },
+  "llava_onevision": {
+    "source": "llava_onevision_mem_benchmark_ready",
+    "model_config": "model.yaml"
+  },
+  "idefics3": {
+    "source": "idefics3_mem_benchmark_ready",
+    "model_config": "model.yaml"
+  },
+  "gemma3_4b": {
+    "source": "gemma3_4b_mem_benchmark_ready",
+    "model_config": "model.yaml"
+  },
+  "gpt": {
+    "source": "geomem_api_codex_20261110",
+    "router": "codex_api",
+    "class": "CodexAPIRouter",
+    "model_config": "model.json"
+  },
+  "kimi": {
+    "source": "geomem_api_kimi_20261107",
+    "router": "kimi_api",
+    "class": "KimiAPIRouter",
+    "model_config": "model.json"
+  },
+  "minimax": {
+    "source": "geomem_api_minimax_20261107",
+    "router": "minimax_api",
+    "class": "MiniMaxAPIRouter",
+    "model_config": "model.json"
+  },
+  "qwen_api": {
+    "source": "geomem_api_qwen37_20261107",
+    "router": "qwen_api",
+    "class": "QwenAPIRouter",
+    "model_config": "model.json"
+  }
+}

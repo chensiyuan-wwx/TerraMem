@@ -1,0 +1,36 @@
+{
+  "name": "mem0",
+  "type": "mem0",
+  "top_k": 8,
+  "user_id": "visualmem",
+  "state_dir": "cache/mem0_minimax_m3",
+  "caption_cache": "cache/main9_captions_v1",
+  "caption_max_new_tokens": 192,
+  "mem0_config": {
+    "vector_store": {
+      "provider": "qdrant",
+      "config": {
+        "collection_name": "mem0_minimax_m3_minilm",
+        "embedding_model_dims": 384
+      }
+    },
+    "llm": {
+      "provider": "backbone_router",
+      "config": {
+        "model": "MiniMax/MiniMax-M3",
+        "max_tokens": 1536,
+        "temperature": 1.0
+      }
+    },
+    "embedder": {
+      "provider": "huggingface",
+      "config": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "embedding_dims": 384,
+        "model_kwargs": {
+          "device": "cpu"
+        }
+      }
+    }
+  }
+}

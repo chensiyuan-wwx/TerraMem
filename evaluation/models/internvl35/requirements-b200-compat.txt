@@ -1,0 +1,7 @@
+# Install AFTER a B200-capable PyTorch + matching torchvision environment.
+# Pins are taken from the authenticated server environment export.
+-r requirements-internvl35.txt
+-r requirements-memory-official.txt
+numpy==1.26.4
+qdrant-client==1.19.1
+tokenizers==0.22.2

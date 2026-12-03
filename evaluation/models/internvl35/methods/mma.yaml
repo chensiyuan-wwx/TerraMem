@@ -1,0 +1,12 @@
+name: mma
+type: mma
+top_k: 4
+max_images: 4
+visual_weight: 0.50
+confidence_weight: 0.15
+recency_weight: 0.10
+text_embedding_model: sentence-transformers/all-MiniLM-L6-v2
+visual_embedding_model: google/siglip2-base-patch16-224
+embedding_device: cpu
+visual_device: cpu
+cache_dir: cache/internvl35_8b/current/mma

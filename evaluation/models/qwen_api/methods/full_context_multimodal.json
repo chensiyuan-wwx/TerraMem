@@ -1,0 +1,7 @@
+{
+  "name": "full_context_multimodal",
+  "type": "full_context_multimodal",
+  "max_turns": 0,
+  "max_images": 0,
+  "api_context_policy": "full_history_fail_on_overflow"
+}

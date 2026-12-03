@@ -1,0 +1,21 @@
+name: geomem_no_index
+type: geomem
+# Module switches (each ablation config turns exactly one off).
+structured_records: true   # M1 structured visual record instead of free caption
+tile_images: true          # M1 quarter-crop descriptions at write time
+place_index: false         # M2 route by place name; false = hybrid retrieval over turns
+state_timeline: true       # M3 chronological discussion log with latest-state marker
+decompose: true            # M4 per-part routing for labelled multi-part questions
+verify_images: true        # M5 attach original images for tone/extent questions
+strip_round_ids: true      # never route on round identifiers in the question
+max_records_per_part: 3
+max_linked_records: 6
+max_log_entries_per_place: 8
+max_verify_images: 2
+fallback_top_k: 4
+alpha_dense: 0.6
+record_max_new_tokens: 320
+tile_max_new_tokens: 96
+text_embedding_model: sentence-transformers/all-MiniLM-L6-v2
+embedding_device: cpu
+cache_dir: cache/geomem_v1

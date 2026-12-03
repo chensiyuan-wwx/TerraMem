@@ -1,0 +1,26 @@
+{
+  "name": "minimax_m3_payg",
+  "router": "minimax_api",
+  "model": "MiniMax/MiniMax-M3",
+  "base_url": "",
+  "api_key_env": "MINIMAX_API_KEY",
+  "max_new_tokens": 128,
+  "temperature": 1.0,
+  "timeout_seconds": 180,
+  "max_retries": 3,
+  "length_retry_max_tokens": 4096,
+  "min_interval_seconds": 1,
+  "max_api_calls": 600,
+  "usage_notice": "Offline checks do not verify live MiniMax account access or context limits. Use a Beijing ordinary Bailian API key.",
+  "structured_output_mode": "prompt_json",
+  "caption_initial_token_floor": 768,
+  "answer_initial_token_floor": 2048,
+  "answer_output_contract": "direct_v1",
+  "mcq_max_new_tokens": 32,
+  "top_p": 0.95,
+  "thinking": {
+    "type": "disabled"
+  },
+  "reasoning_split": true,
+  "max_image_bytes": 10000000
+}

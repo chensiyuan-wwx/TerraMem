@@ -1,0 +1,20 @@
+{
+  "name": "qwen37plus_payg",
+  "router": "qwen_api",
+  "model": "qwen3.7-plus",
+  "base_url": "",
+  "api_key_env": "DASHSCOPE_API_KEY",
+  "max_new_tokens": 128,
+  "temperature": 0,
+  "enable_thinking": false,
+  "timeout_seconds": 180,
+  "max_retries": 3,
+  "length_retry_max_tokens": 4096,
+  "min_interval_seconds": 1,
+  "max_api_calls": 600,
+  "usage_notice": "Verify that this exact model is available to your account and region on the standard API. No live model-access check has been performed.",
+  "caption_initial_token_floor": 768,
+  "answer_initial_token_floor": 2048,
+  "answer_output_contract": "direct_v1",
+  "mcq_max_new_tokens": 32
+}

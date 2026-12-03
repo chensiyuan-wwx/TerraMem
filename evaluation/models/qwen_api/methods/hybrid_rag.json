@@ -1,0 +1,10 @@
+{
+  "name": "hybrid_rag",
+  "type": "hybrid_rag",
+  "top_k": 6,
+  "alpha_dense": 0.6,
+  "text_embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_device": "cpu",
+  "include_images": true,
+  "inject_order": "chronological"
+}

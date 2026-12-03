@@ -1,0 +1,4 @@
+# Install these only for the corresponding official adapters.
+mem0ai
+graphiti-core
+neo4j

@@ -1,0 +1,2 @@
+# Optional local Mem0 method; install after requirements-internvl35.txt.
+mem0ai==2.1.0

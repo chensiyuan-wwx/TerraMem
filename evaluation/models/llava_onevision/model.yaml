@@ -1,0 +1,21 @@
+{
+  "name": "llava_ov7b_main9_pooled14_fp16",
+  "router": "llava_onevision_local",
+  "model_path": "../Models/llava-onevision-qwen2-7b-ov-hf",
+  "model_revision": "0d50680527681998e456c7b78950205bedd8a068",
+  "torch_dtype": "float16",
+  "device_map": {
+    "": 0
+  },
+  "quantization": "none",
+  "vision_profile": "pooled14",
+  "max_context_tokens": 32768,
+  "max_new_tokens": 128,
+  "minimum_free_gpu_gib": 29,
+  "runtime_reserve_gib": 3,
+  "prefill_chunk_size": 1024,
+  "attention_query_chunk_size": 128,
+  "mlp_token_chunk_size": 256,
+  "reuse_prefix_kv": true,
+  "vision_cache_mib": 512
+}

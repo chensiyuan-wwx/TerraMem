@@ -1,0 +1,16 @@
+# Core MiniCPM + local retrieval methods
+transformers[torch]>=5.7.0
+torchvision
+av
+accelerate
+pyyaml
+tqdm
+Pillow
+safetensors
+numpy
+sentence-transformers
+
+# Optional official memory systems are intentionally kept out of this file.
+# Install only when running them:
+#   pip install mem0ai
+#   pip install graphiti-core neo4j

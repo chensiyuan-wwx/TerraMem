@@ -1,0 +1,25 @@
+{
+  "name": "gemma3_4b_main8_native896_bf16",
+  "router": "gemma3_local",
+  "model_type": "gemma3",
+  "model_path": "../Models/gemma-3-4b-it",
+  "model_repo": "google/gemma-3-4b-it",
+  "model_revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "torch_dtype": "bfloat16",
+  "device_map": {
+    "": 0
+  },
+  "quantization": "none",
+  "vision_profile": "native896",
+  "image_tokens": 256,
+  "image_size": 896,
+  "max_context_tokens": 32768,
+  "max_new_tokens": 128,
+  "vision_cache_mib": 1024,
+  "mlp_token_chunk_size": 1024,
+  "expected_text_config": {
+    "hidden_size": 2560,
+    "intermediate_size": 10240,
+    "num_hidden_layers": 34
+  }
+}

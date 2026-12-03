@@ -1,0 +1,4 @@
+mem0ai==2.1.0
+transformers==5.7.0
+pyarrow==21.0.0
+lm-format-enforcer==0.10.12
