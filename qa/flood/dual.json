@@ -1,0 +1,1375 @@
+{
+  "questions": [
+    {
+      "question_id": "FM2_Y1_001",
+      "item_id": "Y3-701CAFFCD982D1C0",
+      "open_question": "In the archived radar view of Birch Arc, which direction does the prominent pale divider near the center mainly follow?",
+      "mcq_question": "For archive filing, determine the supported reading: In the archived radar view of Birch Arc, which direction does the prominent pale divider near the center mainly follow?",
+      "options": {
+        "A": "Nearly vertical.",
+        "B": "Nearly horizontal.",
+        "C": "Diagonal from upper-left to lower-right.",
+        "D": "Diagonal from lower-left to upper-right."
+      },
+      "correct_option": "A",
+      "ground_truth": "Nearly vertical.",
+      "clue_rounds": [
+        "FM_S21:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "single_image_visual_central_divider_orientation",
+      "explanation": "Retrieve one visual property from the identified archived image. No comparison, update chain, or second sensor is required.",
+      "temporal_interpretation_guard": "Session dates are discussion dates. This is retrieval from an existing display, not a claim of new flooding or physical change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S21:R1",
+          "image_index": 0
+        }
+      ],
+      "evidence_scope": "single_image_atomic",
+      "history_modality": "dual-modal",
+      "required_evidence_modality": "SAR",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Nearly vertical.",
+            "B": "Nearly horizontal.",
+            "C": "Diagonal from upper-left to lower-right.",
+            "D": "Diagonal from lower-left to upper-right."
+          },
+          "correct_option": "A",
+          "ground_truth": "Nearly vertical."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Nearly horizontal.",
+            "B": "Nearly vertical.",
+            "C": "Diagonal from upper-left to lower-right.",
+            "D": "Diagonal from lower-left to upper-right."
+          },
+          "correct_option": "B",
+          "ground_truth": "Nearly vertical."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Nearly horizontal.",
+            "B": "Diagonal from upper-left to lower-right.",
+            "C": "Nearly vertical.",
+            "D": "Diagonal from lower-left to upper-right."
+          },
+          "correct_option": "C",
+          "ground_truth": "Nearly vertical."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Nearly horizontal.",
+            "B": "Diagonal from upper-left to lower-right.",
+            "C": "Diagonal from lower-left to upper-right.",
+            "D": "Nearly vertical."
+          },
+          "correct_option": "D",
+          "ground_truth": "Nearly vertical."
+        }
+      ],
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For archive filing, determine the supported reading: In the archived radar view of Birch Arc, which direction does the prominent pale divider near the center mainly follow?",
+      "open_question_rewrite": "preamble_only"
+    },
+    {
+      "question_id": "FM2_Y1_004",
+      "item_id": "Y3-5878005AA1536FD3",
+      "open_question": "Where is the large pale compartment containing a conspicuous dark curved intrusion in the saved optical view of Birch Arc?",
+      "mcq_question": "Where is the large pale compartment containing a conspicuous dark curved intrusion in the saved optical view of Birch Arc?",
+      "options": {
+        "A": "Lower-right quarter.",
+        "B": "Upper-right quarter.",
+        "C": "Upper-left quarter.",
+        "D": "Lower-left quarter."
+      },
+      "correct_option": "B",
+      "ground_truth": "Upper-right quarter.",
+      "clue_rounds": [
+        "FM_S21:R1"
+      ],
+      "target_X": "X3",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "single_image_visual_individual_pale_compartment_location",
+      "explanation": "Retrieve one visual property from the identified archived image. No comparison, update chain, or second sensor is required.",
+      "temporal_interpretation_guard": "Session dates are discussion dates. This is retrieval from an existing display, not a claim of new flooding or physical change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S21:R1",
+          "image_index": 1
+        }
+      ],
+      "evidence_scope": "single_image_atomic",
+      "history_modality": "dual-modal",
+      "required_evidence_modality": "Optical/RGB",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Upper-right quarter.",
+            "B": "Lower-right quarter.",
+            "C": "Upper-left quarter.",
+            "D": "Lower-left quarter."
+          },
+          "correct_option": "A",
+          "ground_truth": "Upper-right quarter."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Lower-right quarter.",
+            "B": "Upper-right quarter.",
+            "C": "Upper-left quarter.",
+            "D": "Lower-left quarter."
+          },
+          "correct_option": "B",
+          "ground_truth": "Upper-right quarter."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Lower-right quarter.",
+            "B": "Upper-left quarter.",
+            "C": "Upper-right quarter.",
+            "D": "Lower-left quarter."
+          },
+          "correct_option": "C",
+          "ground_truth": "Upper-right quarter."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Lower-right quarter.",
+            "B": "Upper-left quarter.",
+            "C": "Lower-left quarter.",
+            "D": "Upper-right quarter."
+          },
+          "correct_option": "D",
+          "ground_truth": "Upper-right quarter."
+        }
+      ],
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "instance_level_discrimination",
+        "single_session_evidence"
+      ]
+    },
+    {
+      "question_id": "FM2_Y1_011",
+      "item_id": "Y3-E92B3AF486647373",
+      "open_question": "In the large pale compartment in the upper-right of the saved optical image of Birch Arc, from which edge does the prominent curved dark intrusion enter?",
+      "mcq_question": "In the large pale compartment in the upper-right of the saved optical image of Birch Arc, from which edge does the prominent curved dark intrusion enter?",
+      "options": {
+        "A": "The left edge.",
+        "B": "The bottom edge.",
+        "C": "The right edge.",
+        "D": "The top edge."
+      },
+      "correct_option": "C",
+      "ground_truth": "The right edge.",
+      "clue_rounds": [
+        "FM_S21:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "single_image_visual_local_boundary_intrusion_attachment",
+      "explanation": "Retrieve one visual property from the identified archived image. No comparison, update chain, or second sensor is required.",
+      "temporal_interpretation_guard": "Session dates are discussion dates. This is retrieval from an existing display, not a claim of new flooding or physical change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S21:R1",
+          "image_index": 1
+        }
+      ],
+      "evidence_scope": "single_image_atomic",
+      "history_modality": "dual-modal",
+      "required_evidence_modality": "Optical/RGB",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "The right edge.",
+            "B": "The left edge.",
+            "C": "The bottom edge.",
+            "D": "The top edge."
+          },
+          "correct_option": "A",
+          "ground_truth": "The right edge."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "The left edge.",
+            "B": "The right edge.",
+            "C": "The bottom edge.",
+            "D": "The top edge."
+          },
+          "correct_option": "B",
+          "ground_truth": "The right edge."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "The left edge.",
+            "B": "The bottom edge.",
+            "C": "The right edge.",
+            "D": "The top edge."
+          },
+          "correct_option": "C",
+          "ground_truth": "The right edge."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "The left edge.",
+            "B": "The bottom edge.",
+            "C": "The top edge.",
+            "D": "The right edge."
+          },
+          "correct_option": "D",
+          "ground_truth": "The right edge."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "fine_detail_discrimination",
+        "single_session_evidence"
+      ]
+    },
+    {
+      "question_id": "FM2_Y1_008",
+      "item_id": "Y3-1749BCD3D7FCE698",
+      "open_question": "In the saved radar display of Birch Basin, where is the compact approximately square near-black patch?",
+      "mcq_question": "For archive filing, determine the supported reading: In the saved radar display of Birch Basin, where is the compact approximately square near-black patch?",
+      "options": {
+        "A": "Lower-left quarter.",
+        "B": "Lower-right quarter.",
+        "C": "Upper-right quarter.",
+        "D": "Upper-left quarter."
+      },
+      "correct_option": "D",
+      "ground_truth": "Upper-left quarter.",
+      "clue_rounds": [
+        "FM_S4:R1"
+      ],
+      "target_X": "X3",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "single_image_visual_individual_square_dark_patch_location",
+      "explanation": "Retrieve one visual property from the identified archived image. No comparison, update chain, or second sensor is required.",
+      "temporal_interpretation_guard": "Session dates are discussion dates. This is retrieval from an existing display, not a claim of new flooding or physical change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S4:R1",
+          "image_index": 0
+        }
+      ],
+      "evidence_scope": "single_image_atomic",
+      "history_modality": "dual-modal",
+      "required_evidence_modality": "SAR",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Upper-left quarter.",
+            "B": "Lower-left quarter.",
+            "C": "Lower-right quarter.",
+            "D": "Upper-right quarter."
+          },
+          "correct_option": "A",
+          "ground_truth": "Upper-left quarter."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Lower-left quarter.",
+            "B": "Upper-left quarter.",
+            "C": "Lower-right quarter.",
+            "D": "Upper-right quarter."
+          },
+          "correct_option": "B",
+          "ground_truth": "Upper-left quarter."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Lower-left quarter.",
+            "B": "Lower-right quarter.",
+            "C": "Upper-left quarter.",
+            "D": "Upper-right quarter."
+          },
+          "correct_option": "C",
+          "ground_truth": "Upper-left quarter."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Lower-left quarter.",
+            "B": "Lower-right quarter.",
+            "C": "Upper-right quarter.",
+            "D": "Upper-left quarter."
+          },
+          "correct_option": "D",
+          "ground_truth": "Upper-left quarter."
+        }
+      ],
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "instance_level_discrimination",
+        "single_session_evidence"
+      ],
+      "open_question_original": "For archive filing, determine the supported reading: In the saved radar display of Birch Basin, where is the compact approximately square near-black patch?",
+      "open_question_rewrite": "preamble_only"
+    },
+    {
+      "question_id": "FM2_Q009",
+      "item_id": "Y3-1404D5B2A369DBAC",
+      "open_question": "For Birch Rise (FM_S3) and Birch Cluster (FM_S16), describe spatial patterns in the radar view of the first place and the optical view of the second place, in the listed order. For the radar component: Inside the broad lower-left curving region, what interrupts its radar interior? Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
+      "mcq_question": "For Birch Rise (FM_S3) and Birch Cluster (FM_S16), which option preserves both spatial patterns in the radar view of the first place and the optical view of the second place, in the listed order? For the radar component: Inside the broad lower-left curving region, what interrupts its radar interior?",
+      "options": {
+        "A": "Radar: Several short pale streaks interrupt the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines.",
+        "B": "Radar: A single continuous pale stripe bisects the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines.",
+        "C": "Radar: Several short pale streaks interrupt the granular interior. Optical: A broad dark band lies below a cyan-pink patchwork crossed by thin straight lines.",
+        "D": "Radar: A single continuous pale stripe bisects the granular interior. Optical: A broad dark band lies below a cyan-pink patchwork crossed by thin straight lines."
+      },
+      "correct_option": "A",
+      "ground_truth": "Radar: Several short pale streaks interrupt the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines.",
+      "clue_rounds": [
+        "FM_S3:R1",
+        "FM_S16:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "sensor_specific_visual_association",
+      "explanation": "The radar alternatives keep the same source and target geometry and differ in displayed texture or internal contrast. The optical component is an independent memory. Each component occurs in two of the four combinations; captions and answers are not public history.",
+      "temporal_interpretation_guard": "These are reviews of existing source images. Session dates are discussion dates, not acquisition dates; no physical surface change or calibrated cross-sensor measurement is inferred.",
+      "evidence_slots": [
+        {
+          "round": "FM_S3:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S16:R1",
+          "image_index": 1
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Radar: Several short pale streaks interrupt the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines.",
+            "B": "Radar: A single continuous pale stripe bisects the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines.",
+            "C": "Radar: Several short pale streaks interrupt the granular interior. Optical: A broad dark band lies below a cyan-pink patchwork crossed by thin straight lines.",
+            "D": "Radar: A single continuous pale stripe bisects the granular interior. Optical: A broad dark band lies below a cyan-pink patchwork crossed by thin straight lines."
+          },
+          "correct_option": "A",
+          "ground_truth": "Radar: Several short pale streaks interrupt the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Radar: A single continuous pale stripe bisects the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines.",
+            "B": "Radar: Several short pale streaks interrupt the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines.",
+            "C": "Radar: Several short pale streaks interrupt the granular interior. Optical: A broad dark band lies below a cyan-pink patchwork crossed by thin straight lines.",
+            "D": "Radar: A single continuous pale stripe bisects the granular interior. Optical: A broad dark band lies below a cyan-pink patchwork crossed by thin straight lines."
+          },
+          "correct_option": "B",
+          "ground_truth": "Radar: Several short pale streaks interrupt the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Radar: A single continuous pale stripe bisects the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines.",
+            "B": "Radar: Several short pale streaks interrupt the granular interior. Optical: A broad dark band lies below a cyan-pink patchwork crossed by thin straight lines.",
+            "C": "Radar: Several short pale streaks interrupt the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines.",
+            "D": "Radar: A single continuous pale stripe bisects the granular interior. Optical: A broad dark band lies below a cyan-pink patchwork crossed by thin straight lines."
+          },
+          "correct_option": "C",
+          "ground_truth": "Radar: Several short pale streaks interrupt the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Radar: A single continuous pale stripe bisects the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines.",
+            "B": "Radar: Several short pale streaks interrupt the granular interior. Optical: A broad dark band lies below a cyan-pink patchwork crossed by thin straight lines.",
+            "C": "Radar: A single continuous pale stripe bisects the granular interior. Optical: A broad dark band lies below a cyan-pink patchwork crossed by thin straight lines.",
+            "D": "Radar: Several short pale streaks interrupt the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines."
+          },
+          "correct_option": "D",
+          "ground_truth": "Radar: Several short pale streaks interrupt the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines."
+        }
+      ],
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For Birch Rise (FM_S3) and Birch Cluster (FM_S16), which option preserves both spatial patterns in the radar view of the first place and the optical view of the second place, in the listed order? For the radar component: Inside the broad lower-left curving region, what interrupts its radar interior?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM2_Q032",
+      "item_id": "Y3-5E5A0C41B2359D2F",
+      "open_question": "Combine the visual records for Larch Cove (FM_S28) and Birch Run (FM_S33). Describe the radar view of the first place and the optical view of the second place. For the radar component: Compare the upper-left block of the large angular radar region with its lower-right extension. Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\". For \"Radar:\", state its tone or brightness relative to its surroundings. For \"Optical:\", state where it lies in the frame.",
+      "mcq_question": "Combine the visual records for Larch Cove (FM_S28) and Birch Run (FM_S33). Which option correctly describes the radar view of the first place and the optical view of the second place, in that order? For the radar component: Compare the upper-left block of the large angular radar region with its lower-right extension.",
+      "options": {
+        "A": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the right and bends upward near the middle of the green frame.",
+        "B": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the left and bends downward near the middle of the green frame.",
+        "C": "Radar: Within the angular region, the upper-left block is lighter than the lower-right extension. Optical: A broad brown hook enters from the left and bends downward near the middle of the green frame.",
+        "D": "Radar: Within the angular region, the upper-left block is lighter than the lower-right extension. Optical: A broad brown hook enters from the right and bends upward near the middle of the green frame."
+      },
+      "correct_option": "B",
+      "ground_truth": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the left and bends downward near the middle of the green frame.",
+      "clue_rounds": [
+        "FM_S28:R1",
+        "FM_S33:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "sensor_specific_visual_association",
+      "explanation": "The radar component tests the stated local tonal relationship or texture distribution in the source rendering. Both radar candidates allow texture; the presence of speckle alone cannot distinguish them. The independent optical component is unchanged, and all four binary combinations remain available.",
+      "temporal_interpretation_guard": "These are reviews of existing source images. Session dates are discussion dates, not acquisition dates; no physical surface change or calibrated cross-sensor measurement is inferred.",
+      "evidence_slots": [
+        {
+          "round": "FM_S28:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S33:R1",
+          "image_index": 1
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the left and bends downward near the middle of the green frame.",
+            "B": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the right and bends upward near the middle of the green frame.",
+            "C": "Radar: Within the angular region, the upper-left block is lighter than the lower-right extension. Optical: A broad brown hook enters from the left and bends downward near the middle of the green frame.",
+            "D": "Radar: Within the angular region, the upper-left block is lighter than the lower-right extension. Optical: A broad brown hook enters from the right and bends upward near the middle of the green frame."
+          },
+          "correct_option": "A",
+          "ground_truth": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the left and bends downward near the middle of the green frame."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the right and bends upward near the middle of the green frame.",
+            "B": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the left and bends downward near the middle of the green frame.",
+            "C": "Radar: Within the angular region, the upper-left block is lighter than the lower-right extension. Optical: A broad brown hook enters from the left and bends downward near the middle of the green frame.",
+            "D": "Radar: Within the angular region, the upper-left block is lighter than the lower-right extension. Optical: A broad brown hook enters from the right and bends upward near the middle of the green frame."
+          },
+          "correct_option": "B",
+          "ground_truth": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the left and bends downward near the middle of the green frame."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the right and bends upward near the middle of the green frame.",
+            "B": "Radar: Within the angular region, the upper-left block is lighter than the lower-right extension. Optical: A broad brown hook enters from the left and bends downward near the middle of the green frame.",
+            "C": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the left and bends downward near the middle of the green frame.",
+            "D": "Radar: Within the angular region, the upper-left block is lighter than the lower-right extension. Optical: A broad brown hook enters from the right and bends upward near the middle of the green frame."
+          },
+          "correct_option": "C",
+          "ground_truth": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the left and bends downward near the middle of the green frame."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the right and bends upward near the middle of the green frame.",
+            "B": "Radar: Within the angular region, the upper-left block is lighter than the lower-right extension. Optical: A broad brown hook enters from the left and bends downward near the middle of the green frame.",
+            "C": "Radar: Within the angular region, the upper-left block is lighter than the lower-right extension. Optical: A broad brown hook enters from the right and bends upward near the middle of the green frame.",
+            "D": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the left and bends downward near the middle of the green frame."
+          },
+          "correct_option": "D",
+          "ground_truth": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the left and bends downward near the middle of the green frame."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Combine the visual records for Larch Cove (FM_S28) and Birch Run (FM_S33). Which option correctly describes the radar view of the first place and the optical view of the second place, in that order? For the radar component: Compare the upper-left block of the large angular radar region with its lower-right extension.",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM2_Q037",
+      "item_id": "Y3-77D938E2AA4F9FFC",
+      "open_question": "Describe the radar view of the first place and the optical view of the second place for Birch Rise (FM_S3) and Birch Mosaic (FM_S22). For the radar component: In the broad lower curving region, how do the narrow internal streaks compare with their immediate radar surroundings? Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
+      "mcq_question": "Which paired description matches the radar view of the first place and the optical view of the second place for Birch Rise (FM_S3) and Birch Mosaic (FM_S22), in that order? For the radar component: In the broad lower curving region, how do the narrow internal streaks compare with their immediate radar surroundings?",
+      "options": {
+        "A": "Radar: The narrow internal streaks are darker than their immediate surroundings. Optical: Dark sinuous branching bands cross a pale cream background below a blue-purple upper edge.",
+        "B": "Radar: The narrow internal streaks are darker than their immediate surroundings. Optical: Pale sinuous branching bands cross a dark green background below a cream upper edge.",
+        "C": "Radar: The narrow internal streaks are lighter than their immediate surroundings. Optical: Dark sinuous branching bands cross a pale cream background below a blue-purple upper edge.",
+        "D": "Radar: The narrow internal streaks are lighter than their immediate surroundings. Optical: Pale sinuous branching bands cross a dark green background below a cream upper edge."
+      },
+      "correct_option": "C",
+      "ground_truth": "Radar: The narrow internal streaks are lighter than their immediate surroundings. Optical: Dark sinuous branching bands cross a pale cream background below a blue-purple upper edge.",
+      "clue_rounds": [
+        "FM_S3:R1",
+        "FM_S22:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "sensor_specific_visual_association",
+      "explanation": "The radar alternatives keep the same source and target geometry and differ in displayed texture or internal contrast. The optical component is an independent memory. Each component occurs in two of the four combinations; captions and answers are not public history.",
+      "temporal_interpretation_guard": "These are reviews of existing source images. Session dates are discussion dates, not acquisition dates; no physical surface change or calibrated cross-sensor measurement is inferred.",
+      "evidence_slots": [
+        {
+          "round": "FM_S3:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S22:R1",
+          "image_index": 1
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Radar: The narrow internal streaks are lighter than their immediate surroundings. Optical: Dark sinuous branching bands cross a pale cream background below a blue-purple upper edge.",
+            "B": "Radar: The narrow internal streaks are darker than their immediate surroundings. Optical: Dark sinuous branching bands cross a pale cream background below a blue-purple upper edge.",
+            "C": "Radar: The narrow internal streaks are darker than their immediate surroundings. Optical: Pale sinuous branching bands cross a dark green background below a cream upper edge.",
+            "D": "Radar: The narrow internal streaks are lighter than their immediate surroundings. Optical: Pale sinuous branching bands cross a dark green background below a cream upper edge."
+          },
+          "correct_option": "A",
+          "ground_truth": "Radar: The narrow internal streaks are lighter than their immediate surroundings. Optical: Dark sinuous branching bands cross a pale cream background below a blue-purple upper edge."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Radar: The narrow internal streaks are darker than their immediate surroundings. Optical: Dark sinuous branching bands cross a pale cream background below a blue-purple upper edge.",
+            "B": "Radar: The narrow internal streaks are lighter than their immediate surroundings. Optical: Dark sinuous branching bands cross a pale cream background below a blue-purple upper edge.",
+            "C": "Radar: The narrow internal streaks are darker than their immediate surroundings. Optical: Pale sinuous branching bands cross a dark green background below a cream upper edge.",
+            "D": "Radar: The narrow internal streaks are lighter than their immediate surroundings. Optical: Pale sinuous branching bands cross a dark green background below a cream upper edge."
+          },
+          "correct_option": "B",
+          "ground_truth": "Radar: The narrow internal streaks are lighter than their immediate surroundings. Optical: Dark sinuous branching bands cross a pale cream background below a blue-purple upper edge."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Radar: The narrow internal streaks are darker than their immediate surroundings. Optical: Dark sinuous branching bands cross a pale cream background below a blue-purple upper edge.",
+            "B": "Radar: The narrow internal streaks are darker than their immediate surroundings. Optical: Pale sinuous branching bands cross a dark green background below a cream upper edge.",
+            "C": "Radar: The narrow internal streaks are lighter than their immediate surroundings. Optical: Dark sinuous branching bands cross a pale cream background below a blue-purple upper edge.",
+            "D": "Radar: The narrow internal streaks are lighter than their immediate surroundings. Optical: Pale sinuous branching bands cross a dark green background below a cream upper edge."
+          },
+          "correct_option": "C",
+          "ground_truth": "Radar: The narrow internal streaks are lighter than their immediate surroundings. Optical: Dark sinuous branching bands cross a pale cream background below a blue-purple upper edge."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Radar: The narrow internal streaks are darker than their immediate surroundings. Optical: Dark sinuous branching bands cross a pale cream background below a blue-purple upper edge.",
+            "B": "Radar: The narrow internal streaks are darker than their immediate surroundings. Optical: Pale sinuous branching bands cross a dark green background below a cream upper edge.",
+            "C": "Radar: The narrow internal streaks are lighter than their immediate surroundings. Optical: Pale sinuous branching bands cross a dark green background below a cream upper edge.",
+            "D": "Radar: The narrow internal streaks are lighter than their immediate surroundings. Optical: Dark sinuous branching bands cross a pale cream background below a blue-purple upper edge."
+          },
+          "correct_option": "D",
+          "ground_truth": "Radar: The narrow internal streaks are lighter than their immediate surroundings. Optical: Dark sinuous branching bands cross a pale cream background below a blue-purple upper edge."
+        }
+      ],
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Which paired description matches the radar view of the first place and the optical view of the second place for Birch Rise (FM_S3) and Birch Mosaic (FM_S22), in that order? For the radar component: In the broad lower curving region, how do the narrow internal streaks compare with their immediate radar surroundings?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM2_Q010",
+      "item_id": "Y3-5626EF90610C6F32",
+      "open_question": "Locate the lowest distinct compact near-black patch, excluding tiny specks in Birch Basin radar, and the largest pale compartment containing a dark curved intrusion in Birch Arc optical. Describe the two target locations.",
+      "mcq_question": "Locate the lowest distinct compact near-black patch, excluding tiny specks in Birch Basin radar, and the largest pale compartment containing a dark curved intrusion in Birch Arc optical. Which ordered pair matches the archived displays?",
+      "options": {
+        "A": "First target: In the right half. Second target: In the lower-left quarter.",
+        "B": "First target: In the left half. Second target: In the lower-left quarter.",
+        "C": "First target: In the left half. Second target: In the upper-right quarter.",
+        "D": "First target: In the right half. Second target: In the upper-right quarter."
+      },
+      "correct_option": "D",
+      "ground_truth": "First target: In the right half. Second target: In the upper-right quarter.",
+      "clue_rounds": [
+        "FM_S4:R1",
+        "FM_S21:R1"
+      ],
+      "target_X": "X3",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_memory_instance_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_instance_localization",
+      "explanation": "Localize two individually identifiable image targets separately; no physical identity, damage, acquisition change, or calibrated measurement is inferred.",
+      "temporal_interpretation_guard": "These are reviews of existing source images. Session dates are discussion dates, not acquisition dates; no physical surface change or calibrated cross-sensor measurement is inferred.",
+      "evidence_slots": [
+        {
+          "round": "FM_S4:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S21:R1",
+          "image_index": 1
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First target: In the left half. Second target: In the lower-left quarter.",
+            "B": "First target: In the left half. Second target: In the upper-right quarter.",
+            "C": "First target: In the right half. Second target: In the upper-right quarter.",
+            "D": "First target: In the right half. Second target: In the lower-left quarter."
+          },
+          "correct_option": "C",
+          "ground_truth": "First target: In the right half. Second target: In the upper-right quarter."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First target: In the left half. Second target: In the upper-right quarter.",
+            "B": "First target: In the right half. Second target: In the upper-right quarter.",
+            "C": "First target: In the right half. Second target: In the lower-left quarter.",
+            "D": "First target: In the left half. Second target: In the lower-left quarter."
+          },
+          "correct_option": "B",
+          "ground_truth": "First target: In the right half. Second target: In the upper-right quarter."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First target: In the right half. Second target: In the upper-right quarter.",
+            "B": "First target: In the right half. Second target: In the lower-left quarter.",
+            "C": "First target: In the left half. Second target: In the lower-left quarter.",
+            "D": "First target: In the left half. Second target: In the upper-right quarter."
+          },
+          "correct_option": "A",
+          "ground_truth": "First target: In the right half. Second target: In the upper-right quarter."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First target: In the right half. Second target: In the lower-left quarter.",
+            "B": "First target: In the left half. Second target: In the lower-left quarter.",
+            "C": "First target: In the left half. Second target: In the upper-right quarter.",
+            "D": "First target: In the right half. Second target: In the upper-right quarter."
+          },
+          "correct_option": "D",
+          "ground_truth": "First target: In the right half. Second target: In the upper-right quarter."
+        }
+      ],
+      "update_subtype": "none",
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "instance_level_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "FM2_Q016",
+      "item_id": "Y3-CA26972BEB104B39",
+      "open_question": "Describe the radar view of the first place and the optical view of the second place for Cedar Sector (FM_S40) and Cedar Ridge (FM_S46). For the radar component: Compare the light-and-dark grain near the upper-left corner with that in the lower-right quarter of the radar display. Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\". For \"Radar:\", state where it lies in the frame and its relative size or extent. For \"Optical:\", state where it lies in the frame.",
+      "mcq_question": "Which paired description matches the radar view of the first place and the optical view of the second place for Cedar Sector (FM_S40) and Cedar Ridge (FM_S46), in that order? For the radar component: Compare the light-and-dark grain near the upper-left corner with that in the lower-right quarter of the radar display.",
+      "options": {
+        "A": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right.",
+        "B": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+        "C": "Radar: The lower-right grain appears coarser than the upper-left grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+        "D": "Radar: The lower-right grain appears coarser than the upper-left grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+      },
+      "correct_option": "A",
+      "ground_truth": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right.",
+      "clue_rounds": [
+        "FM_S40:R1",
+        "FM_S46:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "sensor_specific_visual_association",
+      "explanation": "The radar component tests the stated local tonal relationship or texture distribution in the source rendering. Both radar candidates allow texture; the presence of speckle alone cannot distinguish them. The independent optical component is unchanged, and all four binary combinations remain available.",
+      "temporal_interpretation_guard": "These are reviews of existing source images. Session dates are discussion dates, not acquisition dates; no physical surface change or calibrated cross-sensor measurement is inferred.",
+      "evidence_slots": [
+        {
+          "round": "FM_S40:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S46:R1",
+          "image_index": 1
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right.",
+            "B": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+            "C": "Radar: The lower-right grain appears coarser than the upper-left grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+            "D": "Radar: The lower-right grain appears coarser than the upper-left grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+          },
+          "correct_option": "A",
+          "ground_truth": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+            "B": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right.",
+            "C": "Radar: The lower-right grain appears coarser than the upper-left grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+            "D": "Radar: The lower-right grain appears coarser than the upper-left grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+          },
+          "correct_option": "B",
+          "ground_truth": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+            "B": "Radar: The lower-right grain appears coarser than the upper-left grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+            "C": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right.",
+            "D": "Radar: The lower-right grain appears coarser than the upper-left grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+          },
+          "correct_option": "C",
+          "ground_truth": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+            "B": "Radar: The lower-right grain appears coarser than the upper-left grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+            "C": "Radar: The lower-right grain appears coarser than the upper-left grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right.",
+            "D": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+          },
+          "correct_option": "D",
+          "ground_truth": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+        }
+      ],
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Which paired description matches the radar view of the first place and the optical view of the second place for Cedar Sector (FM_S40) and Cedar Ridge (FM_S46), in that order? For the radar component: Compare the light-and-dark grain near the upper-left corner with that in the lower-right quarter of the radar display.",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM2_Q017",
+      "item_id": "Y3-D923344DCB74F408",
+      "open_question": "Combine the visual records for Harbor Cluster (FM_S41) and Cedar Span (FM_S45). Describe the radar view of the first place and the optical view of the second place. For the radar component: Inspect the thin near-vertical divider in the left quarter of the radar image, rather than the broader central axis. How does its narrow core compare with the adjacent texture? Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
+      "mcq_question": "Combine the visual records for Harbor Cluster (FM_S41) and Cedar Span (FM_S45). Which option correctly describes the radar view of the first place and the optical view of the second place, in that order? For the radar component: Inspect the thin near-vertical divider in the left quarter of the radar image, rather than the broader central axis. How does its narrow core compare with the adjacent texture?",
+      "options": {
+        "A": "Radar: The narrow core is lighter than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left.",
+        "B": "Radar: The narrow core is darker than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left.",
+        "C": "Radar: The narrow core is darker than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at upper-right.",
+        "D": "Radar: The narrow core is lighter than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at upper-right."
+      },
+      "correct_option": "B",
+      "ground_truth": "Radar: The narrow core is darker than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left.",
+      "clue_rounds": [
+        "FM_S41:R1",
+        "FM_S45:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "sensor_specific_visual_association",
+      "explanation": "The alternatives refer to the same radar region and vary its observed internal rendering or relative intensity. The optical component retains its independent source. All four binary combinations are present; a source direction or frame edge alone cannot select the radar component.",
+      "temporal_interpretation_guard": "These are reviews of existing source images. Session dates are discussion dates, not acquisition dates; no physical surface change or calibrated cross-sensor measurement is inferred.",
+      "evidence_slots": [
+        {
+          "round": "FM_S41:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S45:R1",
+          "image_index": 1
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Radar: The narrow core is darker than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left.",
+            "B": "Radar: The narrow core is lighter than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left.",
+            "C": "Radar: The narrow core is darker than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at upper-right.",
+            "D": "Radar: The narrow core is lighter than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at upper-right."
+          },
+          "correct_option": "A",
+          "ground_truth": "Radar: The narrow core is darker than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Radar: The narrow core is lighter than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left.",
+            "B": "Radar: The narrow core is darker than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left.",
+            "C": "Radar: The narrow core is darker than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at upper-right.",
+            "D": "Radar: The narrow core is lighter than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at upper-right."
+          },
+          "correct_option": "B",
+          "ground_truth": "Radar: The narrow core is darker than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Radar: The narrow core is lighter than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left.",
+            "B": "Radar: The narrow core is darker than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at upper-right.",
+            "C": "Radar: The narrow core is darker than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left.",
+            "D": "Radar: The narrow core is lighter than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at upper-right."
+          },
+          "correct_option": "C",
+          "ground_truth": "Radar: The narrow core is darker than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Radar: The narrow core is lighter than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left.",
+            "B": "Radar: The narrow core is darker than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at upper-right.",
+            "C": "Radar: The narrow core is lighter than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at upper-right.",
+            "D": "Radar: The narrow core is darker than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left."
+          },
+          "correct_option": "D",
+          "ground_truth": "Radar: The narrow core is darker than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left."
+        }
+      ],
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Combine the visual records for Harbor Cluster (FM_S41) and Cedar Span (FM_S45). Which option correctly describes the radar view of the first place and the optical view of the second place, in that order? For the radar component: Inspect the thin near-vertical divider in the left quarter of the radar image, rather than the broader central axis. How does its narrow core compare with the adjacent texture?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM2_Q022",
+      "item_id": "Y3-1EA677627E41FCE0",
+      "open_question": "Describe the radar view of the first place and the optical view of the second place for Birch Rise (FM_S3) and Birch Landing (FM_S27). For the radar component: Compare the broad left-hand lobe interiors with the narrow curving traces farther right, excluding the black coverage border. Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\". For \"Radar:\", state its tone or brightness relative to its surroundings. For \"Optical:\", state where it lies in the frame.",
+      "mcq_question": "Which paired description matches the radar view of the first place and the optical view of the second place for Birch Rise (FM_S3) and Birch Landing (FM_S27), in that order? For the radar component: Compare the broad left-hand lobe interiors with the narrow curving traces farther right, excluding the black coverage border.",
+      "options": {
+        "A": "Radar: The broad lobe interiors have a darker gray tone than the narrow curving traces. Optical: A broad brown band crosses the upper half, with narrow dark finger-like patches below it.",
+        "B": "Radar: The broad lobe interiors have a darker gray tone than the narrow curving traces. Optical: A broad brown band crosses the lower half, with narrow dark finger-like patches above it.",
+        "C": "Radar: The broad lobe interiors have a lighter gray tone than the narrow curving traces. Optical: A broad brown band crosses the upper half, with narrow dark finger-like patches below it.",
+        "D": "Radar: The broad lobe interiors have a lighter gray tone than the narrow curving traces. Optical: A broad brown band crosses the lower half, with narrow dark finger-like patches above it."
+      },
+      "correct_option": "C",
+      "ground_truth": "Radar: The broad lobe interiors have a lighter gray tone than the narrow curving traces. Optical: A broad brown band crosses the upper half, with narrow dark finger-like patches below it.",
+      "clue_rounds": [
+        "FM_S3:R1",
+        "FM_S27:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "sensor_specific_visual_association",
+      "explanation": "The radar component tests the stated local tonal relationship or texture distribution in the source rendering. Both radar candidates allow texture; the presence of speckle alone cannot distinguish them. The independent optical component is unchanged, and all four binary combinations remain available.",
+      "temporal_interpretation_guard": "These are reviews of existing source images. Session dates are discussion dates, not acquisition dates; no physical surface change or calibrated cross-sensor measurement is inferred.",
+      "evidence_slots": [
+        {
+          "round": "FM_S3:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S27:R1",
+          "image_index": 1
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Radar: The broad lobe interiors have a lighter gray tone than the narrow curving traces. Optical: A broad brown band crosses the upper half, with narrow dark finger-like patches below it.",
+            "B": "Radar: The broad lobe interiors have a darker gray tone than the narrow curving traces. Optical: A broad brown band crosses the upper half, with narrow dark finger-like patches below it.",
+            "C": "Radar: The broad lobe interiors have a darker gray tone than the narrow curving traces. Optical: A broad brown band crosses the lower half, with narrow dark finger-like patches above it.",
+            "D": "Radar: The broad lobe interiors have a lighter gray tone than the narrow curving traces. Optical: A broad brown band crosses the lower half, with narrow dark finger-like patches above it."
+          },
+          "correct_option": "A",
+          "ground_truth": "Radar: The broad lobe interiors have a lighter gray tone than the narrow curving traces. Optical: A broad brown band crosses the upper half, with narrow dark finger-like patches below it."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Radar: The broad lobe interiors have a darker gray tone than the narrow curving traces. Optical: A broad brown band crosses the upper half, with narrow dark finger-like patches below it.",
+            "B": "Radar: The broad lobe interiors have a lighter gray tone than the narrow curving traces. Optical: A broad brown band crosses the upper half, with narrow dark finger-like patches below it.",
+            "C": "Radar: The broad lobe interiors have a darker gray tone than the narrow curving traces. Optical: A broad brown band crosses the lower half, with narrow dark finger-like patches above it.",
+            "D": "Radar: The broad lobe interiors have a lighter gray tone than the narrow curving traces. Optical: A broad brown band crosses the lower half, with narrow dark finger-like patches above it."
+          },
+          "correct_option": "B",
+          "ground_truth": "Radar: The broad lobe interiors have a lighter gray tone than the narrow curving traces. Optical: A broad brown band crosses the upper half, with narrow dark finger-like patches below it."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Radar: The broad lobe interiors have a darker gray tone than the narrow curving traces. Optical: A broad brown band crosses the upper half, with narrow dark finger-like patches below it.",
+            "B": "Radar: The broad lobe interiors have a darker gray tone than the narrow curving traces. Optical: A broad brown band crosses the lower half, with narrow dark finger-like patches above it.",
+            "C": "Radar: The broad lobe interiors have a lighter gray tone than the narrow curving traces. Optical: A broad brown band crosses the upper half, with narrow dark finger-like patches below it.",
+            "D": "Radar: The broad lobe interiors have a lighter gray tone than the narrow curving traces. Optical: A broad brown band crosses the lower half, with narrow dark finger-like patches above it."
+          },
+          "correct_option": "C",
+          "ground_truth": "Radar: The broad lobe interiors have a lighter gray tone than the narrow curving traces. Optical: A broad brown band crosses the upper half, with narrow dark finger-like patches below it."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Radar: The broad lobe interiors have a darker gray tone than the narrow curving traces. Optical: A broad brown band crosses the upper half, with narrow dark finger-like patches below it.",
+            "B": "Radar: The broad lobe interiors have a darker gray tone than the narrow curving traces. Optical: A broad brown band crosses the lower half, with narrow dark finger-like patches above it.",
+            "C": "Radar: The broad lobe interiors have a lighter gray tone than the narrow curving traces. Optical: A broad brown band crosses the lower half, with narrow dark finger-like patches above it.",
+            "D": "Radar: The broad lobe interiors have a lighter gray tone than the narrow curving traces. Optical: A broad brown band crosses the upper half, with narrow dark finger-like patches below it."
+          },
+          "correct_option": "D",
+          "ground_truth": "Radar: The broad lobe interiors have a lighter gray tone than the narrow curving traces. Optical: A broad brown band crosses the upper half, with narrow dark finger-like patches below it."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Which paired description matches the radar view of the first place and the optical view of the second place for Birch Rise (FM_S3) and Birch Landing (FM_S27), in that order? For the radar component: Compare the broad left-hand lobe interiors with the narrow curving traces farther right, excluding the black coverage border.",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM2_Q024",
+      "item_id": "Y3-1299860E34D586BF",
+      "open_question": "For Cedar Segment (FM_S35) and Cedar Ridge (FM_S46), describe spatial patterns in the radar view of the first place and the optical view of the second place, in the listed order. For the radar component: At the central cross-shaped junction in the radar view, how do the thin corridor cores contrast with the immediately adjoining bright patterns? Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
+      "mcq_question": "For Cedar Segment (FM_S35) and Cedar Ridge (FM_S46), which option preserves both spatial patterns in the radar view of the first place and the optical view of the second place, in the listed order? For the radar component: At the central cross-shaped junction in the radar view, how do the thin corridor cores contrast with the immediately adjoining bright patterns?",
+      "options": {
+        "A": "Radar: The corridor cores are brighter than the adjoining patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+        "B": "Radar: The corridor cores are darker than the adjoining bright patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+        "C": "Radar: The corridor cores are brighter than the adjoining patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right.",
+        "D": "Radar: The corridor cores are darker than the adjoining bright patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+      },
+      "correct_option": "D",
+      "ground_truth": "Radar: The corridor cores are darker than the adjoining bright patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right.",
+      "clue_rounds": [
+        "FM_S35:R1",
+        "FM_S46:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "sensor_specific_visual_association",
+      "explanation": "The radar alternatives share geometry and differ in observed local radar intensity. Border side and text mentioning an intersection do not distinguish the radar candidates. The independent optical component is retained.",
+      "temporal_interpretation_guard": "These are reviews of existing source images. Session dates are discussion dates, not acquisition dates; no physical surface change or calibrated cross-sensor measurement is inferred.",
+      "evidence_slots": [
+        {
+          "round": "FM_S35:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S46:R1",
+          "image_index": 1
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Radar: The corridor cores are darker than the adjoining bright patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right.",
+            "B": "Radar: The corridor cores are brighter than the adjoining patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+            "C": "Radar: The corridor cores are darker than the adjoining bright patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+            "D": "Radar: The corridor cores are brighter than the adjoining patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+          },
+          "correct_option": "A",
+          "ground_truth": "Radar: The corridor cores are darker than the adjoining bright patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Radar: The corridor cores are brighter than the adjoining patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+            "B": "Radar: The corridor cores are darker than the adjoining bright patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right.",
+            "C": "Radar: The corridor cores are darker than the adjoining bright patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+            "D": "Radar: The corridor cores are brighter than the adjoining patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+          },
+          "correct_option": "B",
+          "ground_truth": "Radar: The corridor cores are darker than the adjoining bright patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Radar: The corridor cores are brighter than the adjoining patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+            "B": "Radar: The corridor cores are darker than the adjoining bright patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+            "C": "Radar: The corridor cores are darker than the adjoining bright patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right.",
+            "D": "Radar: The corridor cores are brighter than the adjoining patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+          },
+          "correct_option": "C",
+          "ground_truth": "Radar: The corridor cores are darker than the adjoining bright patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Radar: The corridor cores are brighter than the adjoining patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+            "B": "Radar: The corridor cores are darker than the adjoining bright patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
+            "C": "Radar: The corridor cores are brighter than the adjoining patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right.",
+            "D": "Radar: The corridor cores are darker than the adjoining bright patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+          },
+          "correct_option": "D",
+          "ground_truth": "Radar: The corridor cores are darker than the adjoining bright patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right."
+        }
+      ],
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For Cedar Segment (FM_S35) and Cedar Ridge (FM_S46), which option preserves both spatial patterns in the radar view of the first place and the optical view of the second place, in the listed order? For the radar component: At the central cross-shaped junction in the radar view, how do the thin corridor cores contrast with the immediately adjoining bright patterns?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM2_Q027",
+      "item_id": "Y3-D0110DBE6F37D297",
+      "open_question": "For Birch Station (FM_S11) and Larch Bend (FM_S19), describe spatial patterns in the radar view of the first place and the optical view of the second place, in the listed order. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent. For \"Second view:\", state where it lies in the frame.",
+      "mcq_question": "For Birch Station (FM_S11) and Larch Bend (FM_S19), which option preserves both spatial patterns in the radar view of the first place and the optical view of the second place, in the listed order?",
+      "options": {
+        "A": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the lower-left edge of a green textured frame.",
+        "B": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the upper-right edge of a green textured frame.",
+        "C": "First view: Dark branching narrow lines divide a broad bright interior into irregular compartments. Second view: A bright curved band enters the lower-left edge of a green textured frame.",
+        "D": "First view: Dark branching narrow lines divide a broad bright interior into irregular compartments. Second view: A bright curved band enters the upper-right edge of a green textured frame."
+      },
+      "correct_option": "A",
+      "ground_truth": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the lower-left edge of a green textured frame.",
+      "clue_rounds": [
+        "FM_S11:R1",
+        "FM_S19:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_layout",
+      "explanation": "Two distinct source memories are required. Each true feature occurs in two options, so either slot alone leaves two candidates. The first slot uses S1; the second uses S2 from a different session.",
+      "temporal_interpretation_guard": "These are reviews of existing source images. Session dates are discussion dates, not acquisition dates; no physical surface change or calibrated cross-sensor measurement is inferred.",
+      "evidence_slots": [
+        {
+          "round": "FM_S11:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S19:R1",
+          "image_index": 1
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the lower-left edge of a green textured frame.",
+            "B": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the upper-right edge of a green textured frame.",
+            "C": "First view: Dark branching narrow lines divide a broad bright interior into irregular compartments. Second view: A bright curved band enters the lower-left edge of a green textured frame.",
+            "D": "First view: Dark branching narrow lines divide a broad bright interior into irregular compartments. Second view: A bright curved band enters the upper-right edge of a green textured frame."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the lower-left edge of a green textured frame."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the upper-right edge of a green textured frame.",
+            "B": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the lower-left edge of a green textured frame.",
+            "C": "First view: Dark branching narrow lines divide a broad bright interior into irregular compartments. Second view: A bright curved band enters the lower-left edge of a green textured frame.",
+            "D": "First view: Dark branching narrow lines divide a broad bright interior into irregular compartments. Second view: A bright curved band enters the upper-right edge of a green textured frame."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the lower-left edge of a green textured frame."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the upper-right edge of a green textured frame.",
+            "B": "First view: Dark branching narrow lines divide a broad bright interior into irregular compartments. Second view: A bright curved band enters the lower-left edge of a green textured frame.",
+            "C": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the lower-left edge of a green textured frame.",
+            "D": "First view: Dark branching narrow lines divide a broad bright interior into irregular compartments. Second view: A bright curved band enters the upper-right edge of a green textured frame."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the lower-left edge of a green textured frame."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the upper-right edge of a green textured frame.",
+            "B": "First view: Dark branching narrow lines divide a broad bright interior into irregular compartments. Second view: A bright curved band enters the lower-left edge of a green textured frame.",
+            "C": "First view: Dark branching narrow lines divide a broad bright interior into irregular compartments. Second view: A bright curved band enters the upper-right edge of a green textured frame.",
+            "D": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the lower-left edge of a green textured frame."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the lower-left edge of a green textured frame."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For Birch Station (FM_S11) and Larch Bend (FM_S19), which option preserves both spatial patterns in the radar view of the first place and the optical view of the second place, in the listed order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM2_Q034",
+      "item_id": "Y3-CC5C0F19B19707FF",
+      "open_question": "Describe the radar view of the first place and the optical view of the second place for Birch Basin (FM_S4) and Birch Arc (FM_S21). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state its shape or boundary form and its relative size or extent.",
+      "mcq_question": "Which paired description matches the radar view of the first place and the optical view of the second place for Birch Basin (FM_S4) and Birch Arc (FM_S21), in that order?",
+      "options": {
+        "A": "First view: A compact black patch lies near the lower-right, with smaller separated dark marks toward the upper and left portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers.",
+        "B": "First view: A compact black patch lies near the upper-left, with smaller separated dark marks toward the lower and right portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers.",
+        "C": "First view: A compact black patch lies near the upper-left, with smaller separated dark marks toward the lower and right portions. Second view: Green, cyan, pink and pale circular compartments form concentric rings without straight dividers.",
+        "D": "First view: A compact black patch lies near the lower-right, with smaller separated dark marks toward the upper and left portions. Second view: Green, cyan, pink and pale circular compartments form concentric rings without straight dividers."
+      },
+      "correct_option": "B",
+      "ground_truth": "First view: A compact black patch lies near the upper-left, with smaller separated dark marks toward the lower and right portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers.",
+      "clue_rounds": [
+        "FM_S4:R1",
+        "FM_S21:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_layout",
+      "explanation": "Two distinct source memories are required. Each true feature occurs in two options, so either slot alone leaves two candidates. The first slot uses S1; the second uses S2 from a different session.",
+      "temporal_interpretation_guard": "These are reviews of existing source images. Session dates are discussion dates, not acquisition dates; no physical surface change or calibrated cross-sensor measurement is inferred.",
+      "evidence_slots": [
+        {
+          "round": "FM_S4:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S21:R1",
+          "image_index": 1
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A compact black patch lies near the upper-left, with smaller separated dark marks toward the lower and right portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers.",
+            "B": "First view: A compact black patch lies near the lower-right, with smaller separated dark marks toward the upper and left portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers.",
+            "C": "First view: A compact black patch lies near the upper-left, with smaller separated dark marks toward the lower and right portions. Second view: Green, cyan, pink and pale circular compartments form concentric rings without straight dividers.",
+            "D": "First view: A compact black patch lies near the lower-right, with smaller separated dark marks toward the upper and left portions. Second view: Green, cyan, pink and pale circular compartments form concentric rings without straight dividers."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A compact black patch lies near the upper-left, with smaller separated dark marks toward the lower and right portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A compact black patch lies near the lower-right, with smaller separated dark marks toward the upper and left portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers.",
+            "B": "First view: A compact black patch lies near the upper-left, with smaller separated dark marks toward the lower and right portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers.",
+            "C": "First view: A compact black patch lies near the upper-left, with smaller separated dark marks toward the lower and right portions. Second view: Green, cyan, pink and pale circular compartments form concentric rings without straight dividers.",
+            "D": "First view: A compact black patch lies near the lower-right, with smaller separated dark marks toward the upper and left portions. Second view: Green, cyan, pink and pale circular compartments form concentric rings without straight dividers."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A compact black patch lies near the upper-left, with smaller separated dark marks toward the lower and right portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A compact black patch lies near the lower-right, with smaller separated dark marks toward the upper and left portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers.",
+            "B": "First view: A compact black patch lies near the upper-left, with smaller separated dark marks toward the lower and right portions. Second view: Green, cyan, pink and pale circular compartments form concentric rings without straight dividers.",
+            "C": "First view: A compact black patch lies near the upper-left, with smaller separated dark marks toward the lower and right portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers.",
+            "D": "First view: A compact black patch lies near the lower-right, with smaller separated dark marks toward the upper and left portions. Second view: Green, cyan, pink and pale circular compartments form concentric rings without straight dividers."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A compact black patch lies near the upper-left, with smaller separated dark marks toward the lower and right portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A compact black patch lies near the lower-right, with smaller separated dark marks toward the upper and left portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers.",
+            "B": "First view: A compact black patch lies near the upper-left, with smaller separated dark marks toward the lower and right portions. Second view: Green, cyan, pink and pale circular compartments form concentric rings without straight dividers.",
+            "C": "First view: A compact black patch lies near the lower-right, with smaller separated dark marks toward the upper and left portions. Second view: Green, cyan, pink and pale circular compartments form concentric rings without straight dividers.",
+            "D": "First view: A compact black patch lies near the upper-left, with smaller separated dark marks toward the lower and right portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A compact black patch lies near the upper-left, with smaller separated dark marks toward the lower and right portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Which paired description matches the radar view of the first place and the optical view of the second place for Birch Basin (FM_S4) and Birch Arc (FM_S21), in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM2_Q035",
+      "item_id": "Y3-D9FADCCD93B55097",
+      "open_question": "Combine the visual records for Birch Cluster (FM_S16) and Harbor Cluster (FM_S41). Describe the radar view of the first place and the optical view of the second place. For the radar component: Inside the broad upper radar band, how are the small pale returns distributed? Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
+      "mcq_question": "Combine the visual records for Birch Cluster (FM_S16) and Harbor Cluster (FM_S41). Which option correctly describes the radar view of the first place and the optical view of the second place, in that order? For the radar component: Inside the broad upper radar band, how are the small pale returns distributed?",
+      "options": {
+        "A": "Radar: Small pale returns are confined to the outer edge of the band. Optical: A near-vertical pale divider crosses green-magenta blocks; another pale diagonal enters from the lower-left.",
+        "B": "Radar: Small pale returns are confined to the outer edge of the band. Optical: A near-horizontal pale divider crosses green-magenta blocks; another pale diagonal enters from the upper-right.",
+        "C": "Radar: Small pale returns remain scattered through the interior of the band. Optical: A near-vertical pale divider crosses green-magenta blocks; another pale diagonal enters from the lower-left.",
+        "D": "Radar: Small pale returns remain scattered through the interior of the band. Optical: A near-horizontal pale divider crosses green-magenta blocks; another pale diagonal enters from the upper-right."
+      },
+      "correct_option": "C",
+      "ground_truth": "Radar: Small pale returns remain scattered through the interior of the band. Optical: A near-vertical pale divider crosses green-magenta blocks; another pale diagonal enters from the lower-left.",
+      "clue_rounds": [
+        "FM_S16:R1",
+        "FM_S41:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "sensor_specific_visual_association",
+      "explanation": "The alternatives refer to the same radar region and vary its observed internal rendering or relative intensity. The optical component retains its independent source. All four binary combinations are present; a source direction or frame edge alone cannot select the radar component.",
+      "temporal_interpretation_guard": "These are reviews of existing source images. Session dates are discussion dates, not acquisition dates; no physical surface change or calibrated cross-sensor measurement is inferred.",
+      "evidence_slots": [
+        {
+          "round": "FM_S16:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S41:R1",
+          "image_index": 1
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Radar: Small pale returns remain scattered through the interior of the band. Optical: A near-vertical pale divider crosses green-magenta blocks; another pale diagonal enters from the lower-left.",
+            "B": "Radar: Small pale returns are confined to the outer edge of the band. Optical: A near-vertical pale divider crosses green-magenta blocks; another pale diagonal enters from the lower-left.",
+            "C": "Radar: Small pale returns are confined to the outer edge of the band. Optical: A near-horizontal pale divider crosses green-magenta blocks; another pale diagonal enters from the upper-right.",
+            "D": "Radar: Small pale returns remain scattered through the interior of the band. Optical: A near-horizontal pale divider crosses green-magenta blocks; another pale diagonal enters from the upper-right."
+          },
+          "correct_option": "A",
+          "ground_truth": "Radar: Small pale returns remain scattered through the interior of the band. Optical: A near-vertical pale divider crosses green-magenta blocks; another pale diagonal enters from the lower-left."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Radar: Small pale returns are confined to the outer edge of the band. Optical: A near-vertical pale divider crosses green-magenta blocks; another pale diagonal enters from the lower-left.",
+            "B": "Radar: Small pale returns remain scattered through the interior of the band. Optical: A near-vertical pale divider crosses green-magenta blocks; another pale diagonal enters from the lower-left.",
+            "C": "Radar: Small pale returns are confined to the outer edge of the band. Optical: A near-horizontal pale divider crosses green-magenta blocks; another pale diagonal enters from the upper-right.",
+            "D": "Radar: Small pale returns remain scattered through the interior of the band. Optical: A near-horizontal pale divider crosses green-magenta blocks; another pale diagonal enters from the upper-right."
+          },
+          "correct_option": "B",
+          "ground_truth": "Radar: Small pale returns remain scattered through the interior of the band. Optical: A near-vertical pale divider crosses green-magenta blocks; another pale diagonal enters from the lower-left."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Radar: Small pale returns are confined to the outer edge of the band. Optical: A near-vertical pale divider crosses green-magenta blocks; another pale diagonal enters from the lower-left.",
+            "B": "Radar: Small pale returns are confined to the outer edge of the band. Optical: A near-horizontal pale divider crosses green-magenta blocks; another pale diagonal enters from the upper-right.",
+            "C": "Radar: Small pale returns remain scattered through the interior of the band. Optical: A near-vertical pale divider crosses green-magenta blocks; another pale diagonal enters from the lower-left.",
+            "D": "Radar: Small pale returns remain scattered through the interior of the band. Optical: A near-horizontal pale divider crosses green-magenta blocks; another pale diagonal enters from the upper-right."
+          },
+          "correct_option": "C",
+          "ground_truth": "Radar: Small pale returns remain scattered through the interior of the band. Optical: A near-vertical pale divider crosses green-magenta blocks; another pale diagonal enters from the lower-left."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Radar: Small pale returns are confined to the outer edge of the band. Optical: A near-vertical pale divider crosses green-magenta blocks; another pale diagonal enters from the lower-left.",
+            "B": "Radar: Small pale returns are confined to the outer edge of the band. Optical: A near-horizontal pale divider crosses green-magenta blocks; another pale diagonal enters from the upper-right.",
+            "C": "Radar: Small pale returns remain scattered through the interior of the band. Optical: A near-horizontal pale divider crosses green-magenta blocks; another pale diagonal enters from the upper-right.",
+            "D": "Radar: Small pale returns remain scattered through the interior of the band. Optical: A near-vertical pale divider crosses green-magenta blocks; another pale diagonal enters from the lower-left."
+          },
+          "correct_option": "D",
+          "ground_truth": "Radar: Small pale returns remain scattered through the interior of the band. Optical: A near-vertical pale divider crosses green-magenta blocks; another pale diagonal enters from the lower-left."
+        }
+      ],
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Combine the visual records for Birch Cluster (FM_S16) and Harbor Cluster (FM_S41). Which option correctly describes the radar view of the first place and the optical view of the second place, in that order? For the radar component: Inside the broad upper radar band, how are the small pale returns distributed?",
+      "open_question_rewrite": "rewrite"
+    }
+  ]
+}

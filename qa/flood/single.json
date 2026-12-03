@@ -1,0 +1,1379 @@
+{
+  "questions": [
+    {
+      "question_id": "FM1_Y1_001",
+      "item_id": "FM1-1419D0664F8A2A0C",
+      "open_question": "In the archived radar view of Birch Arc, which direction does the prominent pale divider near the center mainly follow?",
+      "mcq_question": "Using the cited imagery, answer this: In the archived radar view of Birch Arc, which direction does the prominent pale divider near the center mainly follow?",
+      "options": {
+        "A": "Nearly horizontal.",
+        "B": "Diagonal from lower-left to upper-right.",
+        "C": "Diagonal from upper-left to lower-right.",
+        "D": "Nearly vertical."
+      },
+      "correct_option": "D",
+      "ground_truth": "Nearly vertical.",
+      "clue_rounds": [
+        "FM_S4:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "single_image_visual_central_divider_orientation",
+      "explanation": "Retrieve one visual property from the identified archived image. No comparison, update chain, or second sensor is required.",
+      "temporal_interpretation_guard": "All source images are Sentinel-1 SAR. Session dates are discussion dates, not acquisition dates. Reference revisions do not establish physical surface change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S4:R1",
+          "image_index": 0
+        }
+      ],
+      "evidence_scope": "single_image_atomic",
+      "history_modality": "single-modal",
+      "required_evidence_modality": "SAR",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Nearly vertical.",
+            "B": "Nearly horizontal.",
+            "C": "Diagonal from lower-left to upper-right.",
+            "D": "Diagonal from upper-left to lower-right."
+          },
+          "correct_option": "A",
+          "ground_truth": "Nearly vertical."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Nearly horizontal.",
+            "B": "Nearly vertical.",
+            "C": "Diagonal from lower-left to upper-right.",
+            "D": "Diagonal from upper-left to lower-right."
+          },
+          "correct_option": "B",
+          "ground_truth": "Nearly vertical."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Nearly horizontal.",
+            "B": "Diagonal from lower-left to upper-right.",
+            "C": "Nearly vertical.",
+            "D": "Diagonal from upper-left to lower-right."
+          },
+          "correct_option": "C",
+          "ground_truth": "Nearly vertical."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Nearly horizontal.",
+            "B": "Diagonal from lower-left to upper-right.",
+            "C": "Diagonal from upper-left to lower-right.",
+            "D": "Nearly vertical."
+          },
+          "correct_option": "D",
+          "ground_truth": "Nearly vertical."
+        }
+      ],
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Using the cited imagery, answer this: In the archived radar view of Birch Arc, which direction does the prominent pale divider near the center mainly follow?",
+      "open_question_rewrite": "preamble_only"
+    },
+    {
+      "question_id": "FM1_Y1_004",
+      "item_id": "FM1-374DC663426A3E67",
+      "open_question": "In the archived SAR image of Birch Meadow, consider the small bent isolated near-black patch, excluding the frame-edge wedges. Where is the selected individual patch?",
+      "mcq_question": "In the archived SAR image of Birch Meadow, consider the small bent isolated near-black patch, excluding the frame-edge wedges. Where is the selected individual patch?",
+      "options": {
+        "A": "In the upper-left quarter.",
+        "B": "In the upper-right quarter.",
+        "C": "In the lower-left quarter.",
+        "D": "In the lower-right quarter."
+      },
+      "correct_option": "A",
+      "ground_truth": "In the upper-left quarter.",
+      "clue_rounds": [
+        "FM_S3:R1"
+      ],
+      "target_X": "X3",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "single_sar_i2",
+      "explanation": "Retrieve one visual property from the identified archived image. No comparison, update chain, or second sensor is required.",
+      "temporal_interpretation_guard": "All source images are Sentinel-1 SAR. Session dates are discussion dates, not acquisition dates. Reference revisions do not establish physical surface change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S3:R1",
+          "image_index": 0
+        }
+      ],
+      "evidence_scope": "single_image_atomic",
+      "history_modality": "single-modal",
+      "required_evidence_modality": "SAR",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "In the upper-left quarter.",
+            "B": "In the upper-right quarter.",
+            "C": "In the lower-left quarter.",
+            "D": "In the lower-right quarter."
+          },
+          "correct_option": "A",
+          "ground_truth": "In the upper-left quarter."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "In the upper-right quarter.",
+            "B": "In the upper-left quarter.",
+            "C": "In the lower-left quarter.",
+            "D": "In the lower-right quarter."
+          },
+          "correct_option": "B",
+          "ground_truth": "In the upper-left quarter."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "In the upper-right quarter.",
+            "B": "In the lower-left quarter.",
+            "C": "In the upper-left quarter.",
+            "D": "In the lower-right quarter."
+          },
+          "correct_option": "C",
+          "ground_truth": "In the upper-left quarter."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "In the upper-right quarter.",
+            "B": "In the lower-left quarter.",
+            "C": "In the lower-right quarter.",
+            "D": "In the upper-left quarter."
+          },
+          "correct_option": "D",
+          "ground_truth": "In the upper-left quarter."
+        }
+      ],
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "instance_level_discrimination",
+        "single_session_evidence"
+      ]
+    },
+    {
+      "question_id": "FM1_Y1_009",
+      "item_id": "FM1-3AD576354A5AE0BD",
+      "open_question": "In the archived SAR image of Cedar Basin, examine the local light feature near the lower end of the elongated near-black patch. Which boundary connection does that feature have?",
+      "mcq_question": "In the archived SAR image of Cedar Basin, examine the local light feature near the lower end of the elongated near-black patch. Which boundary connection does that feature have?",
+      "options": {
+        "A": "The local light feature is enclosed, with a continuous dark boundary below it.",
+        "B": "The local light feature opens through the lower boundary between dark tips.",
+        "C": "The local light feature connects outward only through the upper boundary.",
+        "D": "The local light feature connects outward through both upper and lower boundaries."
+      },
+      "correct_option": "B",
+      "ground_truth": "The local light feature opens through the lower boundary between dark tips.",
+      "clue_rounds": [
+        "FM_S49:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "single_sar_d1",
+      "explanation": "Retrieve one visual property from the identified archived image. No comparison, update chain, or second sensor is required.",
+      "temporal_interpretation_guard": "All source images are Sentinel-1 SAR. Session dates are discussion dates, not acquisition dates. Reference revisions do not establish physical surface change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S49:R1",
+          "image_index": 0
+        }
+      ],
+      "evidence_scope": "single_image_atomic",
+      "history_modality": "single-modal",
+      "required_evidence_modality": "SAR",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "The local light feature opens through the lower boundary between dark tips.",
+            "B": "The local light feature is enclosed, with a continuous dark boundary below it.",
+            "C": "The local light feature connects outward only through the upper boundary.",
+            "D": "The local light feature connects outward through both upper and lower boundaries."
+          },
+          "correct_option": "A",
+          "ground_truth": "The local light feature opens through the lower boundary between dark tips."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "The local light feature is enclosed, with a continuous dark boundary below it.",
+            "B": "The local light feature opens through the lower boundary between dark tips.",
+            "C": "The local light feature connects outward only through the upper boundary.",
+            "D": "The local light feature connects outward through both upper and lower boundaries."
+          },
+          "correct_option": "B",
+          "ground_truth": "The local light feature opens through the lower boundary between dark tips."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "The local light feature is enclosed, with a continuous dark boundary below it.",
+            "B": "The local light feature connects outward only through the upper boundary.",
+            "C": "The local light feature opens through the lower boundary between dark tips.",
+            "D": "The local light feature connects outward through both upper and lower boundaries."
+          },
+          "correct_option": "C",
+          "ground_truth": "The local light feature opens through the lower boundary between dark tips."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "The local light feature is enclosed, with a continuous dark boundary below it.",
+            "B": "The local light feature connects outward only through the upper boundary.",
+            "C": "The local light feature connects outward through both upper and lower boundaries.",
+            "D": "The local light feature opens through the lower boundary between dark tips."
+          },
+          "correct_option": "D",
+          "ground_truth": "The local light feature opens through the lower boundary between dark tips."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "fine_detail_discrimination",
+        "single_session_evidence"
+      ]
+    },
+    {
+      "question_id": "FM1_Y1_002",
+      "item_id": "FM1-F288F2F942BEB35C",
+      "open_question": "In the archived SAR image of Larch Point, consider the prominent straight divider near the frame center. What is the main orientation of the selected straight divider?",
+      "mcq_question": "In the archived SAR image of Larch Point, consider the prominent straight divider near the frame center. What is the main orientation of the selected straight divider?",
+      "options": {
+        "A": "Nearly vertical.",
+        "B": "Diagonal from upper-left to lower-right.",
+        "C": "Nearly horizontal.",
+        "D": "Diagonal from lower-left to upper-right."
+      },
+      "correct_option": "C",
+      "ground_truth": "Nearly horizontal.",
+      "clue_rounds": [
+        "FM_S43:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "single_sar_s2",
+      "explanation": "Retrieve one visual property from the identified archived image. No comparison, update chain, or second sensor is required.",
+      "temporal_interpretation_guard": "All source images are Sentinel-1 SAR. Session dates are discussion dates, not acquisition dates. Reference revisions do not establish physical surface change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S43:R1",
+          "image_index": 0
+        }
+      ],
+      "evidence_scope": "single_image_atomic",
+      "history_modality": "single-modal",
+      "required_evidence_modality": "SAR",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Nearly horizontal.",
+            "B": "Nearly vertical.",
+            "C": "Diagonal from upper-left to lower-right.",
+            "D": "Diagonal from lower-left to upper-right."
+          },
+          "correct_option": "A",
+          "ground_truth": "Nearly horizontal."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Nearly vertical.",
+            "B": "Nearly horizontal.",
+            "C": "Diagonal from upper-left to lower-right.",
+            "D": "Diagonal from lower-left to upper-right."
+          },
+          "correct_option": "B",
+          "ground_truth": "Nearly horizontal."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Nearly vertical.",
+            "B": "Diagonal from upper-left to lower-right.",
+            "C": "Nearly horizontal.",
+            "D": "Diagonal from lower-left to upper-right."
+          },
+          "correct_option": "C",
+          "ground_truth": "Nearly horizontal."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Nearly vertical.",
+            "B": "Diagonal from upper-left to lower-right.",
+            "C": "Diagonal from lower-left to upper-right.",
+            "D": "Nearly horizontal."
+          },
+          "correct_option": "D",
+          "ground_truth": "Nearly horizontal."
+        }
+      ],
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "FM1_Y1_005",
+      "item_id": "FM1-28A5779137B33B54",
+      "open_question": "In the archived SAR image of Birch Anchor, consider the large irregular enclosed dark patch, excluding the frame-edge wedge. Where is the selected individual patch?",
+      "mcq_question": "In the archived SAR image of Birch Anchor, consider the large irregular enclosed dark patch, excluding the frame-edge wedge. Where is the selected individual patch?",
+      "options": {
+        "A": "In the left half, close to the horizontal midline.",
+        "B": "Along the bottom edge, near the vertical centerline.",
+        "C": "Along the top edge, near the vertical centerline.",
+        "D": "In the right half, close to the horizontal midline."
+      },
+      "correct_option": "D",
+      "ground_truth": "In the right half, close to the horizontal midline.",
+      "clue_rounds": [
+        "FM_S20:R1"
+      ],
+      "target_X": "X3",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "single_sar_i3",
+      "explanation": "Retrieve one visual property from the identified archived image. No comparison, update chain, or second sensor is required.",
+      "temporal_interpretation_guard": "All source images are Sentinel-1 SAR. Session dates are discussion dates, not acquisition dates. Reference revisions do not establish physical surface change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S20:R1",
+          "image_index": 0
+        }
+      ],
+      "evidence_scope": "single_image_atomic",
+      "history_modality": "single-modal",
+      "required_evidence_modality": "SAR",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "In the right half, close to the horizontal midline.",
+            "B": "In the left half, close to the horizontal midline.",
+            "C": "Along the bottom edge, near the vertical centerline.",
+            "D": "Along the top edge, near the vertical centerline."
+          },
+          "correct_option": "A",
+          "ground_truth": "In the right half, close to the horizontal midline."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "In the left half, close to the horizontal midline.",
+            "B": "In the right half, close to the horizontal midline.",
+            "C": "Along the bottom edge, near the vertical centerline.",
+            "D": "Along the top edge, near the vertical centerline."
+          },
+          "correct_option": "B",
+          "ground_truth": "In the right half, close to the horizontal midline."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "In the left half, close to the horizontal midline.",
+            "B": "Along the bottom edge, near the vertical centerline.",
+            "C": "In the right half, close to the horizontal midline.",
+            "D": "Along the top edge, near the vertical centerline."
+          },
+          "correct_option": "C",
+          "ground_truth": "In the right half, close to the horizontal midline."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "In the left half, close to the horizontal midline.",
+            "B": "Along the bottom edge, near the vertical centerline.",
+            "C": "Along the top edge, near the vertical centerline.",
+            "D": "In the right half, close to the horizontal midline."
+          },
+          "correct_option": "D",
+          "ground_truth": "In the right half, close to the horizontal midline."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "instance_level_discrimination",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "FM1_Q001",
+      "item_id": "FM1-1DD35C3C805A0452",
+      "open_question": "Describe the archived views for Birch Crossing (FM_S9) and Cedar Vale (FM_S45). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state its texture.",
+      "mcq_question": "Using the cited imagery, answer this: Which paired description matches the archived views for Birch Crossing (FM_S9) and Cedar Vale (FM_S45), in that order?",
+      "options": {
+        "A": "First view: Broad dark branching areas and lighter enclosed streaks occupy the lower-left and middle of the gray frame. Second view: A broad pale textured diagonal strip separates dark regions at lower-left and upper-right.",
+        "B": "First view: Broad dark branching areas and lighter enclosed streaks occupy the lower-left and middle of the gray frame. Second view: A broad dark smooth diagonal strip separates pale textured regions at lower-left and upper-right.",
+        "C": "First view: Broad dark branching areas and lighter enclosed streaks occupy the upper-right and middle of the gray frame. Second view: A broad dark smooth diagonal strip separates pale textured regions at lower-left and upper-right.",
+        "D": "First view: Broad dark branching areas and lighter enclosed streaks occupy the upper-right and middle of the gray frame. Second view: A broad pale textured diagonal strip separates dark regions at lower-left and upper-right."
+      },
+      "correct_option": "A",
+      "ground_truth": "First view: Broad dark branching areas and lighter enclosed streaks occupy the lower-left and middle of the gray frame. Second view: A broad pale textured diagonal strip separates dark regions at lower-left and upper-right.",
+      "clue_rounds": [
+        "FM_S9:R1",
+        "FM_S45:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_layout",
+      "explanation": "Two distinct source memories are required. Each true feature occurs in two options, so either slot alone leaves two candidates. No comparison answer is inserted into a follow-up round.",
+      "temporal_interpretation_guard": "All source images are Sentinel-1 SAR. Session dates are discussion dates, not acquisition dates. Reference revisions do not establish physical surface change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S9:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S45:R1",
+          "image_index": 0
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: Broad dark branching areas and lighter enclosed streaks occupy the lower-left and middle of the gray frame. Second view: A broad pale textured diagonal strip separates dark regions at lower-left and upper-right.",
+            "B": "First view: Broad dark branching areas and lighter enclosed streaks occupy the lower-left and middle of the gray frame. Second view: A broad dark smooth diagonal strip separates pale textured regions at lower-left and upper-right.",
+            "C": "First view: Broad dark branching areas and lighter enclosed streaks occupy the upper-right and middle of the gray frame. Second view: A broad dark smooth diagonal strip separates pale textured regions at lower-left and upper-right.",
+            "D": "First view: Broad dark branching areas and lighter enclosed streaks occupy the upper-right and middle of the gray frame. Second view: A broad pale textured diagonal strip separates dark regions at lower-left and upper-right."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: Broad dark branching areas and lighter enclosed streaks occupy the lower-left and middle of the gray frame. Second view: A broad pale textured diagonal strip separates dark regions at lower-left and upper-right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: Broad dark branching areas and lighter enclosed streaks occupy the lower-left and middle of the gray frame. Second view: A broad dark smooth diagonal strip separates pale textured regions at lower-left and upper-right.",
+            "B": "First view: Broad dark branching areas and lighter enclosed streaks occupy the lower-left and middle of the gray frame. Second view: A broad pale textured diagonal strip separates dark regions at lower-left and upper-right.",
+            "C": "First view: Broad dark branching areas and lighter enclosed streaks occupy the upper-right and middle of the gray frame. Second view: A broad dark smooth diagonal strip separates pale textured regions at lower-left and upper-right.",
+            "D": "First view: Broad dark branching areas and lighter enclosed streaks occupy the upper-right and middle of the gray frame. Second view: A broad pale textured diagonal strip separates dark regions at lower-left and upper-right."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: Broad dark branching areas and lighter enclosed streaks occupy the lower-left and middle of the gray frame. Second view: A broad pale textured diagonal strip separates dark regions at lower-left and upper-right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: Broad dark branching areas and lighter enclosed streaks occupy the lower-left and middle of the gray frame. Second view: A broad dark smooth diagonal strip separates pale textured regions at lower-left and upper-right.",
+            "B": "First view: Broad dark branching areas and lighter enclosed streaks occupy the upper-right and middle of the gray frame. Second view: A broad dark smooth diagonal strip separates pale textured regions at lower-left and upper-right.",
+            "C": "First view: Broad dark branching areas and lighter enclosed streaks occupy the lower-left and middle of the gray frame. Second view: A broad pale textured diagonal strip separates dark regions at lower-left and upper-right.",
+            "D": "First view: Broad dark branching areas and lighter enclosed streaks occupy the upper-right and middle of the gray frame. Second view: A broad pale textured diagonal strip separates dark regions at lower-left and upper-right."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: Broad dark branching areas and lighter enclosed streaks occupy the lower-left and middle of the gray frame. Second view: A broad pale textured diagonal strip separates dark regions at lower-left and upper-right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: Broad dark branching areas and lighter enclosed streaks occupy the lower-left and middle of the gray frame. Second view: A broad dark smooth diagonal strip separates pale textured regions at lower-left and upper-right.",
+            "B": "First view: Broad dark branching areas and lighter enclosed streaks occupy the upper-right and middle of the gray frame. Second view: A broad dark smooth diagonal strip separates pale textured regions at lower-left and upper-right.",
+            "C": "First view: Broad dark branching areas and lighter enclosed streaks occupy the upper-right and middle of the gray frame. Second view: A broad pale textured diagonal strip separates dark regions at lower-left and upper-right.",
+            "D": "First view: Broad dark branching areas and lighter enclosed streaks occupy the lower-left and middle of the gray frame. Second view: A broad pale textured diagonal strip separates dark regions at lower-left and upper-right."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: Broad dark branching areas and lighter enclosed streaks occupy the lower-left and middle of the gray frame. Second view: A broad pale textured diagonal strip separates dark regions at lower-left and upper-right."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "history_modality": "single-modal",
+      "required_evidence_modality": "SAR",
+      "open_question_original": "Using the cited imagery, answer this: Which paired description matches the archived views for Birch Crossing (FM_S9) and Cedar Vale (FM_S45), in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM1_Q002",
+      "item_id": "FM1-C1E225B7789AF057",
+      "open_question": "Combine the visual records for Birch Harbor (FM_S29) and Birch Plateau (FM_S34). Describe the archived views. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Using the cited imagery, answer this: Combine the visual records for Birch Harbor (FM_S29) and Birch Plateau (FM_S34). Which option correctly describes the archived views, in that order?",
+      "options": {
+        "A": "First view: Compact bright returns cluster in the center and left below elongated bright ridged bands along the top. Second view: Dense bright texture fills the central and lower portions beside a smooth black region at upper-left.",
+        "B": "First view: Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Second view: Dense bright texture fills the central and upper portions beside a smooth black region at lower-right.",
+        "C": "First view: Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Second view: Dense bright texture fills the central and lower portions beside a smooth black region at upper-left.",
+        "D": "First view: Compact bright returns cluster in the center and left below elongated bright ridged bands along the top. Second view: Dense bright texture fills the central and upper portions beside a smooth black region at lower-right."
+      },
+      "correct_option": "B",
+      "ground_truth": "First view: Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Second view: Dense bright texture fills the central and upper portions beside a smooth black region at lower-right.",
+      "clue_rounds": [
+        "FM_S29:R1",
+        "FM_S34:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_layout",
+      "explanation": "Two distinct source memories are required. Each true feature occurs in two options, so either slot alone leaves two candidates. No comparison answer is inserted into a follow-up round.",
+      "temporal_interpretation_guard": "All source images are Sentinel-1 SAR. Session dates are discussion dates, not acquisition dates. Reference revisions do not establish physical surface change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S29:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S34:R1",
+          "image_index": 0
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Second view: Dense bright texture fills the central and upper portions beside a smooth black region at lower-right.",
+            "B": "First view: Compact bright returns cluster in the center and left below elongated bright ridged bands along the top. Second view: Dense bright texture fills the central and lower portions beside a smooth black region at upper-left.",
+            "C": "First view: Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Second view: Dense bright texture fills the central and lower portions beside a smooth black region at upper-left.",
+            "D": "First view: Compact bright returns cluster in the center and left below elongated bright ridged bands along the top. Second view: Dense bright texture fills the central and upper portions beside a smooth black region at lower-right."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Second view: Dense bright texture fills the central and upper portions beside a smooth black region at lower-right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: Compact bright returns cluster in the center and left below elongated bright ridged bands along the top. Second view: Dense bright texture fills the central and lower portions beside a smooth black region at upper-left.",
+            "B": "First view: Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Second view: Dense bright texture fills the central and upper portions beside a smooth black region at lower-right.",
+            "C": "First view: Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Second view: Dense bright texture fills the central and lower portions beside a smooth black region at upper-left.",
+            "D": "First view: Compact bright returns cluster in the center and left below elongated bright ridged bands along the top. Second view: Dense bright texture fills the central and upper portions beside a smooth black region at lower-right."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Second view: Dense bright texture fills the central and upper portions beside a smooth black region at lower-right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: Compact bright returns cluster in the center and left below elongated bright ridged bands along the top. Second view: Dense bright texture fills the central and lower portions beside a smooth black region at upper-left.",
+            "B": "First view: Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Second view: Dense bright texture fills the central and lower portions beside a smooth black region at upper-left.",
+            "C": "First view: Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Second view: Dense bright texture fills the central and upper portions beside a smooth black region at lower-right.",
+            "D": "First view: Compact bright returns cluster in the center and left below elongated bright ridged bands along the top. Second view: Dense bright texture fills the central and upper portions beside a smooth black region at lower-right."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Second view: Dense bright texture fills the central and upper portions beside a smooth black region at lower-right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: Compact bright returns cluster in the center and left below elongated bright ridged bands along the top. Second view: Dense bright texture fills the central and lower portions beside a smooth black region at upper-left.",
+            "B": "First view: Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Second view: Dense bright texture fills the central and lower portions beside a smooth black region at upper-left.",
+            "C": "First view: Compact bright returns cluster in the center and left below elongated bright ridged bands along the top. Second view: Dense bright texture fills the central and upper portions beside a smooth black region at lower-right.",
+            "D": "First view: Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Second view: Dense bright texture fills the central and upper portions beside a smooth black region at lower-right."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Second view: Dense bright texture fills the central and upper portions beside a smooth black region at lower-right."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "history_modality": "single-modal",
+      "required_evidence_modality": "SAR",
+      "open_question_original": "Using the cited imagery, answer this: Combine the visual records for Birch Harbor (FM_S29) and Birch Plateau (FM_S34). Which option correctly describes the archived views, in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM1_Q003",
+      "item_id": "FM1-6DA46328007EFC53",
+      "open_question": "For Birch Crest (FM_S2) and Birch Line (FM_S26), describe spatial patterns in the archived views, in the listed order. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "Using the cited imagery, answer this: For Birch Crest (FM_S2) and Birch Line (FM_S26), which option preserves both spatial patterns in the archived views, in the listed order?",
+      "options": {
+        "A": "First view: A broad branching dark feature runs down the right, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the left portion, beside more densely mottled texture on the right.",
+        "B": "First view: A broad branching dark feature runs down the left, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the right portion, beside more densely mottled texture on the left.",
+        "C": "First view: A broad branching dark feature runs down the left, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the left portion, beside more densely mottled texture on the right.",
+        "D": "First view: A broad branching dark feature runs down the right, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the right portion, beside more densely mottled texture on the left."
+      },
+      "correct_option": "C",
+      "ground_truth": "First view: A broad branching dark feature runs down the left, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the left portion, beside more densely mottled texture on the right.",
+      "clue_rounds": [
+        "FM_S2:R1",
+        "FM_S26:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_layout",
+      "explanation": "Two distinct source memories are required. Each true feature occurs in two options, so either slot alone leaves two candidates. No comparison answer is inserted into a follow-up round.",
+      "temporal_interpretation_guard": "All source images are Sentinel-1 SAR. Session dates are discussion dates, not acquisition dates. Reference revisions do not establish physical surface change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S2:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S26:R1",
+          "image_index": 0
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A broad branching dark feature runs down the left, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the left portion, beside more densely mottled texture on the right.",
+            "B": "First view: A broad branching dark feature runs down the right, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the left portion, beside more densely mottled texture on the right.",
+            "C": "First view: A broad branching dark feature runs down the left, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the right portion, beside more densely mottled texture on the left.",
+            "D": "First view: A broad branching dark feature runs down the right, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the right portion, beside more densely mottled texture on the left."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A broad branching dark feature runs down the left, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the left portion, beside more densely mottled texture on the right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A broad branching dark feature runs down the right, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the left portion, beside more densely mottled texture on the right.",
+            "B": "First view: A broad branching dark feature runs down the left, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the left portion, beside more densely mottled texture on the right.",
+            "C": "First view: A broad branching dark feature runs down the left, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the right portion, beside more densely mottled texture on the left.",
+            "D": "First view: A broad branching dark feature runs down the right, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the right portion, beside more densely mottled texture on the left."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A broad branching dark feature runs down the left, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the left portion, beside more densely mottled texture on the right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A broad branching dark feature runs down the right, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the left portion, beside more densely mottled texture on the right.",
+            "B": "First view: A broad branching dark feature runs down the left, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the right portion, beside more densely mottled texture on the left.",
+            "C": "First view: A broad branching dark feature runs down the left, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the left portion, beside more densely mottled texture on the right.",
+            "D": "First view: A broad branching dark feature runs down the right, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the right portion, beside more densely mottled texture on the left."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A broad branching dark feature runs down the left, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the left portion, beside more densely mottled texture on the right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A broad branching dark feature runs down the right, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the left portion, beside more densely mottled texture on the right.",
+            "B": "First view: A broad branching dark feature runs down the left, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the right portion, beside more densely mottled texture on the left.",
+            "C": "First view: A broad branching dark feature runs down the right, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the right portion, beside more densely mottled texture on the left.",
+            "D": "First view: A broad branching dark feature runs down the left, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the left portion, beside more densely mottled texture on the right."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A broad branching dark feature runs down the left, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the left portion, beside more densely mottled texture on the right."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "history_modality": "single-modal",
+      "required_evidence_modality": "SAR",
+      "open_question_original": "Using the cited imagery, answer this: For Birch Crest (FM_S2) and Birch Line (FM_S26), which option preserves both spatial patterns in the archived views, in the listed order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM1_Q004",
+      "item_id": "FM1-7093114531CC6478",
+      "open_question": "Describe the archived views for Birch Run (FM_S33) and Birch Vista (FM_S21). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "For archive filing, determine the supported reading: Which paired description matches the archived views for Birch Run (FM_S33) and Birch Vista (FM_S21), in that order?",
+      "options": {
+        "A": "First view: A thick black hook enters from the left and bends down near the middle, with a thinner looping line above it. Second view: Fine light and dark rectangular textures are crossed by pale concentric dividers and an oblique upper-left line.",
+        "B": "First view: A thick black hook enters from the right and bends up near the middle, with a thinner looping line below it. Second view: Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line.",
+        "C": "First view: A thick black hook enters from the right and bends up near the middle, with a thinner looping line below it. Second view: Fine light and dark rectangular textures are crossed by pale concentric dividers and an oblique upper-left line.",
+        "D": "First view: A thick black hook enters from the left and bends down near the middle, with a thinner looping line above it. Second view: Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line."
+      },
+      "correct_option": "D",
+      "ground_truth": "First view: A thick black hook enters from the left and bends down near the middle, with a thinner looping line above it. Second view: Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line.",
+      "clue_rounds": [
+        "FM_S33:R1",
+        "FM_S21:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_layout",
+      "explanation": "Two distinct source memories are required. Each true feature occurs in two options, so either slot alone leaves two candidates. No comparison answer is inserted into a follow-up round.",
+      "temporal_interpretation_guard": "All source images are Sentinel-1 SAR. Session dates are discussion dates, not acquisition dates. Reference revisions do not establish physical surface change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S33:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S21:R1",
+          "image_index": 0
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A thick black hook enters from the left and bends down near the middle, with a thinner looping line above it. Second view: Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line.",
+            "B": "First view: A thick black hook enters from the left and bends down near the middle, with a thinner looping line above it. Second view: Fine light and dark rectangular textures are crossed by pale concentric dividers and an oblique upper-left line.",
+            "C": "First view: A thick black hook enters from the right and bends up near the middle, with a thinner looping line below it. Second view: Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line.",
+            "D": "First view: A thick black hook enters from the right and bends up near the middle, with a thinner looping line below it. Second view: Fine light and dark rectangular textures are crossed by pale concentric dividers and an oblique upper-left line."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A thick black hook enters from the left and bends down near the middle, with a thinner looping line above it. Second view: Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A thick black hook enters from the left and bends down near the middle, with a thinner looping line above it. Second view: Fine light and dark rectangular textures are crossed by pale concentric dividers and an oblique upper-left line.",
+            "B": "First view: A thick black hook enters from the left and bends down near the middle, with a thinner looping line above it. Second view: Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line.",
+            "C": "First view: A thick black hook enters from the right and bends up near the middle, with a thinner looping line below it. Second view: Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line.",
+            "D": "First view: A thick black hook enters from the right and bends up near the middle, with a thinner looping line below it. Second view: Fine light and dark rectangular textures are crossed by pale concentric dividers and an oblique upper-left line."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A thick black hook enters from the left and bends down near the middle, with a thinner looping line above it. Second view: Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A thick black hook enters from the left and bends down near the middle, with a thinner looping line above it. Second view: Fine light and dark rectangular textures are crossed by pale concentric dividers and an oblique upper-left line.",
+            "B": "First view: A thick black hook enters from the right and bends up near the middle, with a thinner looping line below it. Second view: Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line.",
+            "C": "First view: A thick black hook enters from the left and bends down near the middle, with a thinner looping line above it. Second view: Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line.",
+            "D": "First view: A thick black hook enters from the right and bends up near the middle, with a thinner looping line below it. Second view: Fine light and dark rectangular textures are crossed by pale concentric dividers and an oblique upper-left line."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A thick black hook enters from the left and bends down near the middle, with a thinner looping line above it. Second view: Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A thick black hook enters from the left and bends down near the middle, with a thinner looping line above it. Second view: Fine light and dark rectangular textures are crossed by pale concentric dividers and an oblique upper-left line.",
+            "B": "First view: A thick black hook enters from the right and bends up near the middle, with a thinner looping line below it. Second view: Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line.",
+            "C": "First view: A thick black hook enters from the right and bends up near the middle, with a thinner looping line below it. Second view: Fine light and dark rectangular textures are crossed by pale concentric dividers and an oblique upper-left line.",
+            "D": "First view: A thick black hook enters from the left and bends down near the middle, with a thinner looping line above it. Second view: Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A thick black hook enters from the left and bends down near the middle, with a thinner looping line above it. Second view: Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "history_modality": "single-modal",
+      "required_evidence_modality": "SAR",
+      "open_question_original": "For archive filing, determine the supported reading: Which paired description matches the archived views for Birch Run (FM_S33) and Birch Vista (FM_S21), in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM1_Q007",
+      "item_id": "FM1-80C92E8489E9BC9D",
+      "open_question": "Describe the archived views for Birch View (FM_S7) and Birch Frame (FM_S27). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Read the referenced view and select the supported option. Which paired description matches the archived views for Birch View (FM_S7) and Birch Frame (FM_S27), in that order?",
+      "options": {
+        "A": "First view: A thin dark winding line bends from the upper-middle toward the lower-right, with a fork in the upper portion. Second view: A broad dark branching course trends from upper-left toward lower-right across gray texture.",
+        "B": "First view: A thin dark winding line bends from the lower-middle toward the upper-left, with a fork in the lower portion. Second view: A broad dark branching course trends from upper-left toward lower-right across gray texture.",
+        "C": "First view: A thin dark winding line bends from the lower-middle toward the upper-left, with a fork in the lower portion. Second view: A broad dark branching course trends from upper-right toward lower-left across gray texture.",
+        "D": "First view: A thin dark winding line bends from the upper-middle toward the lower-right, with a fork in the upper portion. Second view: A broad dark branching course trends from upper-right toward lower-left across gray texture."
+      },
+      "correct_option": "A",
+      "ground_truth": "First view: A thin dark winding line bends from the upper-middle toward the lower-right, with a fork in the upper portion. Second view: A broad dark branching course trends from upper-left toward lower-right across gray texture.",
+      "clue_rounds": [
+        "FM_S7:R1",
+        "FM_S27:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_layout",
+      "explanation": "Two distinct source memories are required. Each true feature occurs in two options, so either slot alone leaves two candidates. No comparison answer is inserted into a follow-up round.",
+      "temporal_interpretation_guard": "All source images are Sentinel-1 SAR. Session dates are discussion dates, not acquisition dates. Reference revisions do not establish physical surface change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S7:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S27:R1",
+          "image_index": 0
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A thin dark winding line bends from the upper-middle toward the lower-right, with a fork in the upper portion. Second view: A broad dark branching course trends from upper-left toward lower-right across gray texture.",
+            "B": "First view: A thin dark winding line bends from the lower-middle toward the upper-left, with a fork in the lower portion. Second view: A broad dark branching course trends from upper-left toward lower-right across gray texture.",
+            "C": "First view: A thin dark winding line bends from the lower-middle toward the upper-left, with a fork in the lower portion. Second view: A broad dark branching course trends from upper-right toward lower-left across gray texture.",
+            "D": "First view: A thin dark winding line bends from the upper-middle toward the lower-right, with a fork in the upper portion. Second view: A broad dark branching course trends from upper-right toward lower-left across gray texture."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A thin dark winding line bends from the upper-middle toward the lower-right, with a fork in the upper portion. Second view: A broad dark branching course trends from upper-left toward lower-right across gray texture."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A thin dark winding line bends from the lower-middle toward the upper-left, with a fork in the lower portion. Second view: A broad dark branching course trends from upper-left toward lower-right across gray texture.",
+            "B": "First view: A thin dark winding line bends from the upper-middle toward the lower-right, with a fork in the upper portion. Second view: A broad dark branching course trends from upper-left toward lower-right across gray texture.",
+            "C": "First view: A thin dark winding line bends from the lower-middle toward the upper-left, with a fork in the lower portion. Second view: A broad dark branching course trends from upper-right toward lower-left across gray texture.",
+            "D": "First view: A thin dark winding line bends from the upper-middle toward the lower-right, with a fork in the upper portion. Second view: A broad dark branching course trends from upper-right toward lower-left across gray texture."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A thin dark winding line bends from the upper-middle toward the lower-right, with a fork in the upper portion. Second view: A broad dark branching course trends from upper-left toward lower-right across gray texture."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A thin dark winding line bends from the lower-middle toward the upper-left, with a fork in the lower portion. Second view: A broad dark branching course trends from upper-left toward lower-right across gray texture.",
+            "B": "First view: A thin dark winding line bends from the lower-middle toward the upper-left, with a fork in the lower portion. Second view: A broad dark branching course trends from upper-right toward lower-left across gray texture.",
+            "C": "First view: A thin dark winding line bends from the upper-middle toward the lower-right, with a fork in the upper portion. Second view: A broad dark branching course trends from upper-left toward lower-right across gray texture.",
+            "D": "First view: A thin dark winding line bends from the upper-middle toward the lower-right, with a fork in the upper portion. Second view: A broad dark branching course trends from upper-right toward lower-left across gray texture."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A thin dark winding line bends from the upper-middle toward the lower-right, with a fork in the upper portion. Second view: A broad dark branching course trends from upper-left toward lower-right across gray texture."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A thin dark winding line bends from the lower-middle toward the upper-left, with a fork in the lower portion. Second view: A broad dark branching course trends from upper-left toward lower-right across gray texture.",
+            "B": "First view: A thin dark winding line bends from the lower-middle toward the upper-left, with a fork in the lower portion. Second view: A broad dark branching course trends from upper-right toward lower-left across gray texture.",
+            "C": "First view: A thin dark winding line bends from the upper-middle toward the lower-right, with a fork in the upper portion. Second view: A broad dark branching course trends from upper-right toward lower-left across gray texture.",
+            "D": "First view: A thin dark winding line bends from the upper-middle toward the lower-right, with a fork in the upper portion. Second view: A broad dark branching course trends from upper-left toward lower-right across gray texture."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A thin dark winding line bends from the upper-middle toward the lower-right, with a fork in the upper portion. Second view: A broad dark branching course trends from upper-left toward lower-right across gray texture."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "history_modality": "single-modal",
+      "required_evidence_modality": "SAR",
+      "open_question_original": "Read the referenced view and select the supported option. Which paired description matches the archived views for Birch View (FM_S7) and Birch Frame (FM_S27), in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM1_Q008",
+      "item_id": "FM1-CF3DD4E840DD9060",
+      "open_question": "Combine the visual records for Birch Arc (FM_S4) and Birch Field (FM_S14). Describe the archived views. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form. For \"Second view:\", state where it lies in the frame.",
+      "mcq_question": "For archive filing, determine the supported reading: Combine the visual records for Birch Arc (FM_S4) and Birch Field (FM_S14). Which option correctly describes the archived views, in that order?",
+      "options": {
+        "A": "First view: Gray compartments are divided by a bright near-horizontal central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the right and lower-right edges.",
+        "B": "First view: Gray compartments are divided by a bright near-vertical central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the right and lower-right edges.",
+        "C": "First view: Gray compartments are divided by a bright near-horizontal central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the left and upper-left edges.",
+        "D": "First view: Gray compartments are divided by a bright near-vertical central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the left and upper-left edges."
+      },
+      "correct_option": "B",
+      "ground_truth": "First view: Gray compartments are divided by a bright near-vertical central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the right and lower-right edges.",
+      "clue_rounds": [
+        "FM_S4:R1",
+        "FM_S14:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_layout",
+      "explanation": "Two distinct source memories are required. Each true feature occurs in two options, so either slot alone leaves two candidates. No comparison answer is inserted into a follow-up round.",
+      "temporal_interpretation_guard": "All source images are Sentinel-1 SAR. Session dates are discussion dates, not acquisition dates. Reference revisions do not establish physical surface change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S4:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S14:R1",
+          "image_index": 0
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: Gray compartments are divided by a bright near-vertical central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the right and lower-right edges.",
+            "B": "First view: Gray compartments are divided by a bright near-horizontal central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the right and lower-right edges.",
+            "C": "First view: Gray compartments are divided by a bright near-horizontal central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the left and upper-left edges.",
+            "D": "First view: Gray compartments are divided by a bright near-vertical central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the left and upper-left edges."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: Gray compartments are divided by a bright near-vertical central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the right and lower-right edges."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: Gray compartments are divided by a bright near-horizontal central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the right and lower-right edges.",
+            "B": "First view: Gray compartments are divided by a bright near-vertical central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the right and lower-right edges.",
+            "C": "First view: Gray compartments are divided by a bright near-horizontal central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the left and upper-left edges.",
+            "D": "First view: Gray compartments are divided by a bright near-vertical central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the left and upper-left edges."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: Gray compartments are divided by a bright near-vertical central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the right and lower-right edges."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: Gray compartments are divided by a bright near-horizontal central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the right and lower-right edges.",
+            "B": "First view: Gray compartments are divided by a bright near-horizontal central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the left and upper-left edges.",
+            "C": "First view: Gray compartments are divided by a bright near-vertical central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the right and lower-right edges.",
+            "D": "First view: Gray compartments are divided by a bright near-vertical central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the left and upper-left edges."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: Gray compartments are divided by a bright near-vertical central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the right and lower-right edges."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: Gray compartments are divided by a bright near-horizontal central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the right and lower-right edges.",
+            "B": "First view: Gray compartments are divided by a bright near-horizontal central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the left and upper-left edges.",
+            "C": "First view: Gray compartments are divided by a bright near-vertical central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the left and upper-left edges.",
+            "D": "First view: Gray compartments are divided by a bright near-vertical central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the right and lower-right edges."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: Gray compartments are divided by a bright near-vertical central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the right and lower-right edges."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "history_modality": "single-modal",
+      "required_evidence_modality": "SAR",
+      "open_question_original": "For archive filing, determine the supported reading: Combine the visual records for Birch Arc (FM_S4) and Birch Field (FM_S14). Which option correctly describes the archived views, in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM1_Q011",
+      "item_id": "FM1-3500231B0F798DF5",
+      "open_question": "Combine the visual records for Larch Reach (FM_S38) and Cedar Basin (FM_S49). Describe the archived views. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Read the referenced view and select the supported option. Combine the visual records for Larch Reach (FM_S38) and Cedar Basin (FM_S49). Which option correctly describes the archived views, in that order?",
+      "options": {
+        "A": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the left side. Second view: An elongated irregular black patch lies above the center amid gray block-like patterns.",
+        "B": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the left side. Second view: An elongated irregular black patch lies below the center amid gray block-like patterns.",
+        "C": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the right side. Second view: An elongated irregular black patch lies above the center amid gray block-like patterns.",
+        "D": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the right side. Second view: An elongated irregular black patch lies below the center amid gray block-like patterns."
+      },
+      "correct_option": "C",
+      "ground_truth": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the right side. Second view: An elongated irregular black patch lies above the center amid gray block-like patterns.",
+      "clue_rounds": [
+        "FM_S38:R1",
+        "FM_S49:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_layout",
+      "explanation": "Two distinct source memories are required. Each true feature occurs in two options, so either slot alone leaves two candidates. No comparison answer is inserted into a follow-up round.",
+      "temporal_interpretation_guard": "All source images are Sentinel-1 SAR. Session dates are discussion dates, not acquisition dates. Reference revisions do not establish physical surface change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S38:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S49:R1",
+          "image_index": 0
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the right side. Second view: An elongated irregular black patch lies above the center amid gray block-like patterns.",
+            "B": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the left side. Second view: An elongated irregular black patch lies above the center amid gray block-like patterns.",
+            "C": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the left side. Second view: An elongated irregular black patch lies below the center amid gray block-like patterns.",
+            "D": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the right side. Second view: An elongated irregular black patch lies below the center amid gray block-like patterns."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the right side. Second view: An elongated irregular black patch lies above the center amid gray block-like patterns."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the left side. Second view: An elongated irregular black patch lies above the center amid gray block-like patterns.",
+            "B": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the right side. Second view: An elongated irregular black patch lies above the center amid gray block-like patterns.",
+            "C": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the left side. Second view: An elongated irregular black patch lies below the center amid gray block-like patterns.",
+            "D": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the right side. Second view: An elongated irregular black patch lies below the center amid gray block-like patterns."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the right side. Second view: An elongated irregular black patch lies above the center amid gray block-like patterns."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the left side. Second view: An elongated irregular black patch lies above the center amid gray block-like patterns.",
+            "B": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the left side. Second view: An elongated irregular black patch lies below the center amid gray block-like patterns.",
+            "C": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the right side. Second view: An elongated irregular black patch lies above the center amid gray block-like patterns.",
+            "D": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the right side. Second view: An elongated irregular black patch lies below the center amid gray block-like patterns."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the right side. Second view: An elongated irregular black patch lies above the center amid gray block-like patterns."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the left side. Second view: An elongated irregular black patch lies above the center amid gray block-like patterns.",
+            "B": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the left side. Second view: An elongated irregular black patch lies below the center amid gray block-like patterns.",
+            "C": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the right side. Second view: An elongated irregular black patch lies below the center amid gray block-like patterns.",
+            "D": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the right side. Second view: An elongated irregular black patch lies above the center amid gray block-like patterns."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: Elongated bright bands alternate with dark ridged strips; a particularly broad bright swath follows the right side. Second view: An elongated irregular black patch lies above the center amid gray block-like patterns."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "history_modality": "single-modal",
+      "required_evidence_modality": "SAR",
+      "open_question_original": "Read the referenced view and select the supported option. Combine the visual records for Larch Reach (FM_S38) and Cedar Basin (FM_S49). Which option correctly describes the archived views, in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM1_Q013",
+      "item_id": "FM1-2CF937A54B08CD10",
+      "open_question": "Describe the archived views for Birch Haven (FM_S5) and Birch Window (FM_S28). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame and its tone or brightness relative to its surroundings. For \"Second view:\", state where it lies in the frame.",
+      "mcq_question": "The evidence review asks one thing: Which paired description matches the archived views for Birch Haven (FM_S5) and Birch Window (FM_S28), in that order?",
+      "options": {
+        "A": "First view: A broad light-gray interior is bordered by darker curved margins, especially along the left and bottom. Second view: Thin dark bends occur on the right, with a large textured darker oval toward the center-left.",
+        "B": "First view: A broad dark-gray interior is bordered by lighter curved margins, especially along the right and top. Second view: Thin dark bends occur on the right, with a large textured darker oval toward the center-left.",
+        "C": "First view: A broad dark-gray interior is bordered by lighter curved margins, especially along the right and top. Second view: Thin dark bends occur on the left, with a large textured darker oval toward the center-right.",
+        "D": "First view: A broad light-gray interior is bordered by darker curved margins, especially along the left and bottom. Second view: Thin dark bends occur on the left, with a large textured darker oval toward the center-right."
+      },
+      "correct_option": "D",
+      "ground_truth": "First view: A broad light-gray interior is bordered by darker curved margins, especially along the left and bottom. Second view: Thin dark bends occur on the left, with a large textured darker oval toward the center-right.",
+      "clue_rounds": [
+        "FM_S5:R1",
+        "FM_S28:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_layout",
+      "explanation": "Two distinct source memories are required. Each true feature occurs in two options, so either slot alone leaves two candidates. No comparison answer is inserted into a follow-up round.",
+      "temporal_interpretation_guard": "All source images are Sentinel-1 SAR. Session dates are discussion dates, not acquisition dates. Reference revisions do not establish physical surface change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S5:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S28:R1",
+          "image_index": 0
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A broad light-gray interior is bordered by darker curved margins, especially along the left and bottom. Second view: Thin dark bends occur on the left, with a large textured darker oval toward the center-right.",
+            "B": "First view: A broad light-gray interior is bordered by darker curved margins, especially along the left and bottom. Second view: Thin dark bends occur on the right, with a large textured darker oval toward the center-left.",
+            "C": "First view: A broad dark-gray interior is bordered by lighter curved margins, especially along the right and top. Second view: Thin dark bends occur on the right, with a large textured darker oval toward the center-left.",
+            "D": "First view: A broad dark-gray interior is bordered by lighter curved margins, especially along the right and top. Second view: Thin dark bends occur on the left, with a large textured darker oval toward the center-right."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A broad light-gray interior is bordered by darker curved margins, especially along the left and bottom. Second view: Thin dark bends occur on the left, with a large textured darker oval toward the center-right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A broad light-gray interior is bordered by darker curved margins, especially along the left and bottom. Second view: Thin dark bends occur on the right, with a large textured darker oval toward the center-left.",
+            "B": "First view: A broad light-gray interior is bordered by darker curved margins, especially along the left and bottom. Second view: Thin dark bends occur on the left, with a large textured darker oval toward the center-right.",
+            "C": "First view: A broad dark-gray interior is bordered by lighter curved margins, especially along the right and top. Second view: Thin dark bends occur on the right, with a large textured darker oval toward the center-left.",
+            "D": "First view: A broad dark-gray interior is bordered by lighter curved margins, especially along the right and top. Second view: Thin dark bends occur on the left, with a large textured darker oval toward the center-right."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A broad light-gray interior is bordered by darker curved margins, especially along the left and bottom. Second view: Thin dark bends occur on the left, with a large textured darker oval toward the center-right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A broad light-gray interior is bordered by darker curved margins, especially along the left and bottom. Second view: Thin dark bends occur on the right, with a large textured darker oval toward the center-left.",
+            "B": "First view: A broad dark-gray interior is bordered by lighter curved margins, especially along the right and top. Second view: Thin dark bends occur on the right, with a large textured darker oval toward the center-left.",
+            "C": "First view: A broad light-gray interior is bordered by darker curved margins, especially along the left and bottom. Second view: Thin dark bends occur on the left, with a large textured darker oval toward the center-right.",
+            "D": "First view: A broad dark-gray interior is bordered by lighter curved margins, especially along the right and top. Second view: Thin dark bends occur on the left, with a large textured darker oval toward the center-right."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A broad light-gray interior is bordered by darker curved margins, especially along the left and bottom. Second view: Thin dark bends occur on the left, with a large textured darker oval toward the center-right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A broad light-gray interior is bordered by darker curved margins, especially along the left and bottom. Second view: Thin dark bends occur on the right, with a large textured darker oval toward the center-left.",
+            "B": "First view: A broad dark-gray interior is bordered by lighter curved margins, especially along the right and top. Second view: Thin dark bends occur on the right, with a large textured darker oval toward the center-left.",
+            "C": "First view: A broad dark-gray interior is bordered by lighter curved margins, especially along the right and top. Second view: Thin dark bends occur on the left, with a large textured darker oval toward the center-right.",
+            "D": "First view: A broad light-gray interior is bordered by darker curved margins, especially along the left and bottom. Second view: Thin dark bends occur on the left, with a large textured darker oval toward the center-right."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A broad light-gray interior is bordered by darker curved margins, especially along the left and bottom. Second view: Thin dark bends occur on the left, with a large textured darker oval toward the center-right."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "history_modality": "single-modal",
+      "required_evidence_modality": "SAR",
+      "open_question_original": "The evidence review asks one thing: Which paired description matches the archived views for Birch Haven (FM_S5) and Birch Window (FM_S28), in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM1_Q014",
+      "item_id": "FM1-D65DCB5EC04B51B4",
+      "open_question": "Combine the visual records for Birch Landing (FM_S17) and Larch Point (FM_S43). Describe the archived views. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form.",
+      "mcq_question": "The evidence review asks one thing: Combine the visual records for Birch Landing (FM_S17) and Larch Point (FM_S43). Which option correctly describes the archived views, in that order?",
+      "options": {
+        "A": "First view: A thick black band sweeps across the upper half and curves along the left, with dark finger-like marks below. Second view: A straight dark horizontal line crosses near the middle of a faint rectangular grid.",
+        "B": "First view: A thick black band sweeps across the lower half and curves along the right, with dark finger-like marks above. Second view: A straight dark horizontal line crosses near the middle of a faint rectangular grid.",
+        "C": "First view: A thick black band sweeps across the lower half and curves along the right, with dark finger-like marks above. Second view: A straight dark vertical line crosses near the middle of a faint rectangular grid.",
+        "D": "First view: A thick black band sweeps across the upper half and curves along the left, with dark finger-like marks below. Second view: A straight dark vertical line crosses near the middle of a faint rectangular grid."
+      },
+      "correct_option": "A",
+      "ground_truth": "First view: A thick black band sweeps across the upper half and curves along the left, with dark finger-like marks below. Second view: A straight dark horizontal line crosses near the middle of a faint rectangular grid.",
+      "clue_rounds": [
+        "FM_S17:R1",
+        "FM_S43:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_layout",
+      "explanation": "Two distinct source memories are required. Each true feature occurs in two options, so either slot alone leaves two candidates. No comparison answer is inserted into a follow-up round.",
+      "temporal_interpretation_guard": "All source images are Sentinel-1 SAR. Session dates are discussion dates, not acquisition dates. Reference revisions do not establish physical surface change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S17:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S43:R1",
+          "image_index": 0
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A thick black band sweeps across the upper half and curves along the left, with dark finger-like marks below. Second view: A straight dark horizontal line crosses near the middle of a faint rectangular grid.",
+            "B": "First view: A thick black band sweeps across the lower half and curves along the right, with dark finger-like marks above. Second view: A straight dark horizontal line crosses near the middle of a faint rectangular grid.",
+            "C": "First view: A thick black band sweeps across the lower half and curves along the right, with dark finger-like marks above. Second view: A straight dark vertical line crosses near the middle of a faint rectangular grid.",
+            "D": "First view: A thick black band sweeps across the upper half and curves along the left, with dark finger-like marks below. Second view: A straight dark vertical line crosses near the middle of a faint rectangular grid."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A thick black band sweeps across the upper half and curves along the left, with dark finger-like marks below. Second view: A straight dark horizontal line crosses near the middle of a faint rectangular grid."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A thick black band sweeps across the lower half and curves along the right, with dark finger-like marks above. Second view: A straight dark horizontal line crosses near the middle of a faint rectangular grid.",
+            "B": "First view: A thick black band sweeps across the upper half and curves along the left, with dark finger-like marks below. Second view: A straight dark horizontal line crosses near the middle of a faint rectangular grid.",
+            "C": "First view: A thick black band sweeps across the lower half and curves along the right, with dark finger-like marks above. Second view: A straight dark vertical line crosses near the middle of a faint rectangular grid.",
+            "D": "First view: A thick black band sweeps across the upper half and curves along the left, with dark finger-like marks below. Second view: A straight dark vertical line crosses near the middle of a faint rectangular grid."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A thick black band sweeps across the upper half and curves along the left, with dark finger-like marks below. Second view: A straight dark horizontal line crosses near the middle of a faint rectangular grid."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A thick black band sweeps across the lower half and curves along the right, with dark finger-like marks above. Second view: A straight dark horizontal line crosses near the middle of a faint rectangular grid.",
+            "B": "First view: A thick black band sweeps across the lower half and curves along the right, with dark finger-like marks above. Second view: A straight dark vertical line crosses near the middle of a faint rectangular grid.",
+            "C": "First view: A thick black band sweeps across the upper half and curves along the left, with dark finger-like marks below. Second view: A straight dark horizontal line crosses near the middle of a faint rectangular grid.",
+            "D": "First view: A thick black band sweeps across the upper half and curves along the left, with dark finger-like marks below. Second view: A straight dark vertical line crosses near the middle of a faint rectangular grid."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A thick black band sweeps across the upper half and curves along the left, with dark finger-like marks below. Second view: A straight dark horizontal line crosses near the middle of a faint rectangular grid."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A thick black band sweeps across the lower half and curves along the right, with dark finger-like marks above. Second view: A straight dark horizontal line crosses near the middle of a faint rectangular grid.",
+            "B": "First view: A thick black band sweeps across the lower half and curves along the right, with dark finger-like marks above. Second view: A straight dark vertical line crosses near the middle of a faint rectangular grid.",
+            "C": "First view: A thick black band sweeps across the upper half and curves along the left, with dark finger-like marks below. Second view: A straight dark vertical line crosses near the middle of a faint rectangular grid.",
+            "D": "First view: A thick black band sweeps across the upper half and curves along the left, with dark finger-like marks below. Second view: A straight dark horizontal line crosses near the middle of a faint rectangular grid."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A thick black band sweeps across the upper half and curves along the left, with dark finger-like marks below. Second view: A straight dark horizontal line crosses near the middle of a faint rectangular grid."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "history_modality": "single-modal",
+      "required_evidence_modality": "SAR",
+      "open_question_original": "The evidence review asks one thing: Combine the visual records for Birch Landing (FM_S17) and Larch Point (FM_S43). Which option correctly describes the archived views, in that order?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FM1_Q016",
+      "item_id": "FM1-6E6ABB0D023DE502",
+      "open_question": "Describe the archived views for Cedar Block (FM_S35) and Cedar Crest (FM_S50). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state its relative size or extent. For \"Second view:\", state where it lies in the frame.",
+      "mcq_question": "When recording this sample, resolve the following: Which paired description matches the archived views for Cedar Block (FM_S35) and Cedar Crest (FM_S50), in that order?",
+      "options": {
+        "A": "First view: Fine gray texture surrounds one dominant smooth black crescent and contains no scattered dark marks. Second view: Mottled gray texture includes a darker elongated patch toward the lower-right, without a clean closed perimeter.",
+        "B": "First view: Fine gray texture contains scattered small dark marks and no dominant smooth black crescent. Second view: Mottled gray texture includes a darker elongated patch toward the lower-left, without a clean closed perimeter.",
+        "C": "First view: Fine gray texture surrounds one dominant smooth black crescent and contains no scattered dark marks. Second view: Mottled gray texture includes a darker elongated patch toward the lower-left, without a clean closed perimeter.",
+        "D": "First view: Fine gray texture contains scattered small dark marks and no dominant smooth black crescent. Second view: Mottled gray texture includes a darker elongated patch toward the lower-right, without a clean closed perimeter."
+      },
+      "correct_option": "B",
+      "ground_truth": "First view: Fine gray texture contains scattered small dark marks and no dominant smooth black crescent. Second view: Mottled gray texture includes a darker elongated patch toward the lower-left, without a clean closed perimeter.",
+      "clue_rounds": [
+        "FM_S35:R1",
+        "FM_S50:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_layout",
+      "explanation": "Two distinct source memories are required. Each true feature occurs in two options, so either slot alone leaves two candidates. No comparison answer is inserted into a follow-up round.",
+      "temporal_interpretation_guard": "All source images are Sentinel-1 SAR. Session dates are discussion dates, not acquisition dates. Reference revisions do not establish physical surface change.",
+      "evidence_slots": [
+        {
+          "round": "FM_S35:R1",
+          "image_index": 0
+        },
+        {
+          "round": "FM_S50:R1",
+          "image_index": 0
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: Fine gray texture contains scattered small dark marks and no dominant smooth black crescent. Second view: Mottled gray texture includes a darker elongated patch toward the lower-left, without a clean closed perimeter.",
+            "B": "First view: Fine gray texture surrounds one dominant smooth black crescent and contains no scattered dark marks. Second view: Mottled gray texture includes a darker elongated patch toward the lower-right, without a clean closed perimeter.",
+            "C": "First view: Fine gray texture surrounds one dominant smooth black crescent and contains no scattered dark marks. Second view: Mottled gray texture includes a darker elongated patch toward the lower-left, without a clean closed perimeter.",
+            "D": "First view: Fine gray texture contains scattered small dark marks and no dominant smooth black crescent. Second view: Mottled gray texture includes a darker elongated patch toward the lower-right, without a clean closed perimeter."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: Fine gray texture contains scattered small dark marks and no dominant smooth black crescent. Second view: Mottled gray texture includes a darker elongated patch toward the lower-left, without a clean closed perimeter."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: Fine gray texture surrounds one dominant smooth black crescent and contains no scattered dark marks. Second view: Mottled gray texture includes a darker elongated patch toward the lower-right, without a clean closed perimeter.",
+            "B": "First view: Fine gray texture contains scattered small dark marks and no dominant smooth black crescent. Second view: Mottled gray texture includes a darker elongated patch toward the lower-left, without a clean closed perimeter.",
+            "C": "First view: Fine gray texture surrounds one dominant smooth black crescent and contains no scattered dark marks. Second view: Mottled gray texture includes a darker elongated patch toward the lower-left, without a clean closed perimeter.",
+            "D": "First view: Fine gray texture contains scattered small dark marks and no dominant smooth black crescent. Second view: Mottled gray texture includes a darker elongated patch toward the lower-right, without a clean closed perimeter."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: Fine gray texture contains scattered small dark marks and no dominant smooth black crescent. Second view: Mottled gray texture includes a darker elongated patch toward the lower-left, without a clean closed perimeter."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: Fine gray texture surrounds one dominant smooth black crescent and contains no scattered dark marks. Second view: Mottled gray texture includes a darker elongated patch toward the lower-right, without a clean closed perimeter.",
+            "B": "First view: Fine gray texture surrounds one dominant smooth black crescent and contains no scattered dark marks. Second view: Mottled gray texture includes a darker elongated patch toward the lower-left, without a clean closed perimeter.",
+            "C": "First view: Fine gray texture contains scattered small dark marks and no dominant smooth black crescent. Second view: Mottled gray texture includes a darker elongated patch toward the lower-left, without a clean closed perimeter.",
+            "D": "First view: Fine gray texture contains scattered small dark marks and no dominant smooth black crescent. Second view: Mottled gray texture includes a darker elongated patch toward the lower-right, without a clean closed perimeter."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: Fine gray texture contains scattered small dark marks and no dominant smooth black crescent. Second view: Mottled gray texture includes a darker elongated patch toward the lower-left, without a clean closed perimeter."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: Fine gray texture surrounds one dominant smooth black crescent and contains no scattered dark marks. Second view: Mottled gray texture includes a darker elongated patch toward the lower-right, without a clean closed perimeter.",
+            "B": "First view: Fine gray texture surrounds one dominant smooth black crescent and contains no scattered dark marks. Second view: Mottled gray texture includes a darker elongated patch toward the lower-left, without a clean closed perimeter.",
+            "C": "First view: Fine gray texture contains scattered small dark marks and no dominant smooth black crescent. Second view: Mottled gray texture includes a darker elongated patch toward the lower-right, without a clean closed perimeter.",
+            "D": "First view: Fine gray texture contains scattered small dark marks and no dominant smooth black crescent. Second view: Mottled gray texture includes a darker elongated patch toward the lower-left, without a clean closed perimeter."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: Fine gray texture contains scattered small dark marks and no dominant smooth black crescent. Second view: Mottled gray texture includes a darker elongated patch toward the lower-left, without a clean closed perimeter."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "history_modality": "single-modal",
+      "required_evidence_modality": "SAR",
+      "open_question_original": "When recording this sample, resolve the following: Which paired description matches the archived views for Cedar Block (FM_S35) and Cedar Crest (FM_S50), in that order?",
+      "open_question_rewrite": "rewrite"
+    }
+  ]
+}

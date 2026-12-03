@@ -1,0 +1,1312 @@
+{
+  "questions": [
+    {
+      "question_id": "AG2_Q015",
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "mcq_question": "Where do the thin pale lines meet within the Aster Block RGB parcel layout?",
+      "open_question": "Where do the thin pale lines meet within the Aster Block RGB parcel layout?",
+      "options": {
+        "A": "Near the upper right.",
+        "B": "Near the lower middle.",
+        "C": "Near the upper left.",
+        "D": "Near the middle of the left edge."
+      },
+      "correct_option": "B",
+      "ground_truth": "Near the lower middle.",
+      "clue_rounds": [
+        "AG_S1:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S1:R1",
+          "image_index": 1,
+          "image_id": "AG_000:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "difficulty": "medium",
+      "question_family": "regional_layout",
+      "difficulty_factors": [
+        "image_required",
+        "single_image_single_memory"
+      ],
+      "explanation": "The specified image slot(s) support the selected visible attributes. Caption and private evidence annotations are excluded from public history.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Near the middle of the left edge.",
+            "B": "Near the upper left.",
+            "C": "Near the upper right.",
+            "D": "Near the lower middle."
+          },
+          "correct_option": "D",
+          "ground_truth": "Near the lower middle."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Near the lower middle.",
+            "B": "Near the middle of the left edge.",
+            "C": "Near the upper left.",
+            "D": "Near the upper right."
+          },
+          "correct_option": "A",
+          "ground_truth": "Near the lower middle."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Near the upper left.",
+            "B": "Near the middle of the left edge.",
+            "C": "Near the lower middle.",
+            "D": "Near the upper right."
+          },
+          "correct_option": "C",
+          "ground_truth": "Near the lower middle."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Near the upper right.",
+            "B": "Near the lower middle.",
+            "C": "Near the upper left.",
+            "D": "Near the middle of the left edge."
+          },
+          "correct_option": "B",
+          "ground_truth": "Near the lower middle."
+        }
+      ],
+      "item_id": "Y3-EDE641E44F294F93"
+    },
+    {
+      "question_id": "AG2_X1_CUR_034",
+      "open_question": "In the archived RGB view of Aster Window, describe the organization of the entire frame. Answer in one or two sentences, stating where it lies in the frame, its texture, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "Choose the interpretation justified by the image record: In the archived RGB view of Aster Window, which description best matches the organization of the entire frame?",
+      "options": {
+        "A": "An irregular pale ribbon follows the far-right edge, with broad dark-green cover through the middle and patchier olive compartments on the left.",
+        "B": "An irregular pale ribbon follows the lower edge, with broad dark-green cover above and patchier olive compartments confined to the lower left.",
+        "C": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right.",
+        "D": "An irregular pale ribbon crosses the upper third horizontally, with broad dark-green cover below and patchier olive compartments above."
+      },
+      "correct_option": "C",
+      "ground_truth": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right.",
+      "clue_rounds": [
+        "AG_S37:R1"
+      ],
+      "target_X": "X1",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "scene_configuration",
+      "evidence_slots": [
+        {
+          "round": "AG_S37:R1",
+          "image_index": 1,
+          "image_id": "AG_034:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "explanation": "Retrieve the spatial organization across the whole optical frame; the filing text does not give this arrangement.",
+      "temporal_interpretation_guard": "Session dates are discussion dates; no acquisition time or physical change is inferred.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "An irregular pale ribbon crosses the upper third horizontally, with broad dark-green cover below and patchier olive compartments above.",
+            "B": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right.",
+            "C": "An irregular pale ribbon follows the lower edge, with broad dark-green cover above and patchier olive compartments confined to the lower left.",
+            "D": "An irregular pale ribbon follows the far-right edge, with broad dark-green cover through the middle and patchier olive compartments on the left."
+          },
+          "correct_option": "B",
+          "ground_truth": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "An irregular pale ribbon follows the lower edge, with broad dark-green cover above and patchier olive compartments confined to the lower left.",
+            "B": "An irregular pale ribbon follows the far-right edge, with broad dark-green cover through the middle and patchier olive compartments on the left.",
+            "C": "An irregular pale ribbon crosses the upper third horizontally, with broad dark-green cover below and patchier olive compartments above.",
+            "D": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right."
+          },
+          "correct_option": "D",
+          "ground_truth": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right.",
+            "B": "An irregular pale ribbon follows the lower edge, with broad dark-green cover above and patchier olive compartments confined to the lower left.",
+            "C": "An irregular pale ribbon follows the far-right edge, with broad dark-green cover through the middle and patchier olive compartments on the left.",
+            "D": "An irregular pale ribbon crosses the upper third horizontally, with broad dark-green cover below and patchier olive compartments above."
+          },
+          "correct_option": "A",
+          "ground_truth": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "An irregular pale ribbon follows the far-right edge, with broad dark-green cover through the middle and patchier olive compartments on the left.",
+            "B": "An irregular pale ribbon follows the lower edge, with broad dark-green cover above and patchier olive compartments confined to the lower left.",
+            "C": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right.",
+            "D": "An irregular pale ribbon crosses the upper third horizontally, with broad dark-green cover below and patchier olive compartments above."
+          },
+          "correct_option": "C",
+          "ground_truth": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right."
+        }
+      ],
+      "item_id": "CUR-66DF6539A4FC274B",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "scene_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Choose the interpretation justified by the image record: In the archived RGB view of Aster Window, which description best matches the organization of the entire frame?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG2_Q022",
+      "target_X": "X3",
+      "target_Y": "Y1",
+      "mcq_question": "In Aster Trace VV, where is the larger compact near-black body?",
+      "open_question": "In Aster Trace VV, where is the larger compact near-black body?",
+      "options": {
+        "A": "In the upper-left portion.",
+        "B": "In the lower-left portion.",
+        "C": "In the lower-right portion.",
+        "D": "In the upper-right portion."
+      },
+      "correct_option": "D",
+      "ground_truth": "In the upper-right portion.",
+      "clue_rounds": [
+        "AG_S12:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S12:R1",
+          "image_index": 0,
+          "image_id": "AG_010:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "difficulty": "medium",
+      "question_family": "individual_instance_localization",
+      "difficulty_factors": [
+        "image_required",
+        "single_image_single_memory"
+      ],
+      "explanation": "The specified image slot(s) support the selected visible attributes. Caption and private evidence annotations are excluded from public history.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "In the upper-left portion.",
+            "B": "In the lower-left portion.",
+            "C": "In the lower-right portion.",
+            "D": "In the upper-right portion."
+          },
+          "correct_option": "D",
+          "ground_truth": "In the upper-right portion."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "In the lower-right portion.",
+            "B": "In the upper-left portion.",
+            "C": "In the upper-right portion.",
+            "D": "In the lower-left portion."
+          },
+          "correct_option": "C",
+          "ground_truth": "In the upper-right portion."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "In the upper-right portion.",
+            "B": "In the lower-left portion.",
+            "C": "In the upper-left portion.",
+            "D": "In the lower-right portion."
+          },
+          "correct_option": "A",
+          "ground_truth": "In the upper-right portion."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "In the lower-left portion.",
+            "B": "In the upper-right portion.",
+            "C": "In the upper-left portion.",
+            "D": "In the lower-right portion."
+          },
+          "correct_option": "B",
+          "ground_truth": "In the upper-right portion."
+        }
+      ],
+      "item_id": "Y3-2549B676BE4CBA11"
+    },
+    {
+      "question_id": "AG2_Q036",
+      "target_X": "X4",
+      "target_Y": "Y1",
+      "mcq_question": "What fine pattern crosses the pale-green parcel near the upper-left corner of Aster Block RGB?",
+      "open_question": "What fine pattern crosses the pale-green parcel near the upper-left corner of Aster Block RGB?",
+      "options": {
+        "A": "Fine parallel oblique bands.",
+        "B": "Fine intersecting bands forming an equal-square mesh.",
+        "C": "Fine concentric curved bands.",
+        "D": "Fine radial bands converging on one point."
+      },
+      "correct_option": "A",
+      "ground_truth": "Fine parallel oblique bands.",
+      "clue_rounds": [
+        "AG_S1:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S1:R1",
+          "image_index": 1,
+          "image_id": "AG_000:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "difficulty": "medium",
+      "question_family": "fine_boundary_detail",
+      "difficulty_factors": [
+        "image_required",
+        "single_image_single_memory"
+      ],
+      "explanation": "The specified image slot(s) support the selected visible attributes. Caption and private evidence annotations are excluded from public history.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Fine parallel oblique bands.",
+            "B": "Fine intersecting bands forming an equal-square mesh.",
+            "C": "Fine concentric curved bands.",
+            "D": "Fine radial bands converging on one point."
+          },
+          "correct_option": "A",
+          "ground_truth": "Fine parallel oblique bands."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Fine concentric curved bands.",
+            "B": "Fine intersecting bands forming an equal-square mesh.",
+            "C": "Fine radial bands converging on one point.",
+            "D": "Fine parallel oblique bands."
+          },
+          "correct_option": "D",
+          "ground_truth": "Fine parallel oblique bands."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Fine concentric curved bands.",
+            "B": "Fine radial bands converging on one point.",
+            "C": "Fine parallel oblique bands.",
+            "D": "Fine intersecting bands forming an equal-square mesh."
+          },
+          "correct_option": "C",
+          "ground_truth": "Fine parallel oblique bands."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Fine concentric curved bands.",
+            "B": "Fine parallel oblique bands.",
+            "C": "Fine intersecting bands forming an equal-square mesh.",
+            "D": "Fine radial bands converging on one point."
+          },
+          "correct_option": "B",
+          "ground_truth": "Fine parallel oblique bands."
+        }
+      ],
+      "item_id": "Y3-508AEA256EEAC873"
+    },
+    {
+      "question_id": "AG2_X1_EXP_031",
+      "open_question": "Recall the entire RGB frame of Aster Shelf. Describe its scene-wide organization. Answer in one or two sentences, stating its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "For this review entry, settle the following question: Recall the entire RGB frame of Aster Shelf. Which scene-wide organization best matches it?",
+      "options": {
+        "A": "Mostly green ground forms one continuous area around a single compact cluster, with few parcel divisions.",
+        "B": "Mostly green parcels of varied sizes form a mosaic with a few tan pieces and small localized pale clusters.",
+        "C": "Mostly green parcels form narrow parallel strips of similar width, with pale clusters repeated along the strips.",
+        "D": "Mostly tan parcels of varied sizes form a mosaic with a few green pieces and small localized pale clusters."
+      },
+      "correct_option": "B",
+      "ground_truth": "Mostly green parcels of varied sizes form a mosaic with a few tan pieces and small localized pale clusters.",
+      "clue_rounds": [
+        "AG_S34:R1"
+      ],
+      "target_X": "X1",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "scene_configuration",
+      "evidence_slots": [
+        {
+          "round": "AG_S34:R1",
+          "image_index": 1,
+          "image_id": "AG_031:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "explanation": "Retrieve the organization of the full scene, rather than a named domain or one local feature.",
+      "temporal_interpretation_guard": "Session dates are discussion dates; no claim is made about acquisition time or physical change.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Mostly green parcels form narrow parallel strips of similar width, with pale clusters repeated along the strips.",
+            "B": "Mostly green ground forms one continuous area around a single compact cluster, with few parcel divisions.",
+            "C": "Mostly tan parcels of varied sizes form a mosaic with a few green pieces and small localized pale clusters.",
+            "D": "Mostly green parcels of varied sizes form a mosaic with a few tan pieces and small localized pale clusters."
+          },
+          "correct_option": "D",
+          "ground_truth": "Mostly green parcels of varied sizes form a mosaic with a few tan pieces and small localized pale clusters."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Mostly green parcels form narrow parallel strips of similar width, with pale clusters repeated along the strips.",
+            "B": "Mostly green ground forms one continuous area around a single compact cluster, with few parcel divisions.",
+            "C": "Mostly green parcels of varied sizes form a mosaic with a few tan pieces and small localized pale clusters.",
+            "D": "Mostly tan parcels of varied sizes form a mosaic with a few green pieces and small localized pale clusters."
+          },
+          "correct_option": "C",
+          "ground_truth": "Mostly green parcels of varied sizes form a mosaic with a few tan pieces and small localized pale clusters."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Mostly green parcels of varied sizes form a mosaic with a few tan pieces and small localized pale clusters.",
+            "B": "Mostly green ground forms one continuous area around a single compact cluster, with few parcel divisions.",
+            "C": "Mostly green parcels form narrow parallel strips of similar width, with pale clusters repeated along the strips.",
+            "D": "Mostly tan parcels of varied sizes form a mosaic with a few green pieces and small localized pale clusters."
+          },
+          "correct_option": "A",
+          "ground_truth": "Mostly green parcels of varied sizes form a mosaic with a few tan pieces and small localized pale clusters."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Mostly green ground forms one continuous area around a single compact cluster, with few parcel divisions.",
+            "B": "Mostly green parcels of varied sizes form a mosaic with a few tan pieces and small localized pale clusters.",
+            "C": "Mostly green parcels form narrow parallel strips of similar width, with pale clusters repeated along the strips.",
+            "D": "Mostly tan parcels of varied sizes form a mosaic with a few green pieces and small localized pale clusters."
+          },
+          "correct_option": "B",
+          "ground_truth": "Mostly green parcels of varied sizes form a mosaic with a few tan pieces and small localized pale clusters."
+        }
+      ],
+      "item_id": "EXP-D5F418A6E04C0EEB",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "scene_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For this review entry, settle the following question: Recall the entire RGB frame of Aster Shelf. Which scene-wide organization best matches it?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG2_Q006",
+      "target_X": "X1",
+      "target_Y": "Y2",
+      "mcq_question": "For archive filing, determine the supported reading: For the complete RGB and VV records of Aster Vale, which pair best characterizes each scene as a whole?",
+      "open_question": "For the complete RGB and VV records of Aster Vale, describe each scene as a whole. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\". For \"RGB:\", state its shape or boundary form and its relative size or extent. For \"VV:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
+      "options": {
+        "A": "RGB: A green rural mosaic dominated by compact square parcels of nearly equal size. VV: A granular gray scene contains broad white ribbed bands and large smooth black expanses.",
+        "B": "RGB: A green rural mosaic dominated by compact square parcels of nearly equal size. VV: A granular gray scene contains subdued divisions and a few compact bright returns.",
+        "C": "RGB: A green rural mosaic dominated by elongated angular parcels of unequal lengths. VV: A granular gray scene contains subdued divisions and a few compact bright returns.",
+        "D": "RGB: A green rural mosaic dominated by elongated angular parcels of unequal lengths. VV: A granular gray scene contains broad white ribbed bands and large smooth black expanses."
+      },
+      "correct_option": "C",
+      "ground_truth": "RGB: A green rural mosaic dominated by elongated angular parcels of unequal lengths. VV: A granular gray scene contains subdued divisions and a few compact bright returns.",
+      "clue_rounds": [
+        "AG_S10:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S10:R1",
+          "image_index": 1,
+          "image_id": "AG_008:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "AG_S10:R1",
+          "image_index": 0,
+          "image_id": "AG_008:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "reasoning_type": "cross_memory_visual_association",
+      "memory_operation": "association",
+      "difficulty": "medium",
+      "question_family": "whole_scene_appearance",
+      "difficulty_factors": [
+        "source_image_required",
+        "matched_visual_alternatives",
+        "independent_evidence_components"
+      ],
+      "explanation": "Reviewed directly against the specified source image slots. The correct visual alternatives are: RGB: A green rural mosaic dominated by elongated angular parcels of unequal lengths. VV: A granular gray scene contains subdued divisions and a few compact bright returns.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "RGB: A green rural mosaic dominated by compact square parcels of nearly equal size. VV: A granular gray scene contains broad white ribbed bands and large smooth black expanses.",
+            "B": "RGB: A green rural mosaic dominated by compact square parcels of nearly equal size. VV: A granular gray scene contains subdued divisions and a few compact bright returns.",
+            "C": "RGB: A green rural mosaic dominated by elongated angular parcels of unequal lengths. VV: A granular gray scene contains subdued divisions and a few compact bright returns.",
+            "D": "RGB: A green rural mosaic dominated by elongated angular parcels of unequal lengths. VV: A granular gray scene contains broad white ribbed bands and large smooth black expanses."
+          },
+          "correct_option": "C",
+          "ground_truth": "RGB: A green rural mosaic dominated by elongated angular parcels of unequal lengths. VV: A granular gray scene contains subdued divisions and a few compact bright returns."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "RGB: A green rural mosaic dominated by compact square parcels of nearly equal size. VV: A granular gray scene contains broad white ribbed bands and large smooth black expanses.",
+            "B": "RGB: A green rural mosaic dominated by compact square parcels of nearly equal size. VV: A granular gray scene contains subdued divisions and a few compact bright returns.",
+            "C": "RGB: A green rural mosaic dominated by elongated angular parcels of unequal lengths. VV: A granular gray scene contains broad white ribbed bands and large smooth black expanses.",
+            "D": "RGB: A green rural mosaic dominated by elongated angular parcels of unequal lengths. VV: A granular gray scene contains subdued divisions and a few compact bright returns."
+          },
+          "correct_option": "D",
+          "ground_truth": "RGB: A green rural mosaic dominated by elongated angular parcels of unequal lengths. VV: A granular gray scene contains subdued divisions and a few compact bright returns."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "RGB: A green rural mosaic dominated by compact square parcels of nearly equal size. VV: A granular gray scene contains broad white ribbed bands and large smooth black expanses.",
+            "B": "RGB: A green rural mosaic dominated by elongated angular parcels of unequal lengths. VV: A granular gray scene contains subdued divisions and a few compact bright returns.",
+            "C": "RGB: A green rural mosaic dominated by compact square parcels of nearly equal size. VV: A granular gray scene contains subdued divisions and a few compact bright returns.",
+            "D": "RGB: A green rural mosaic dominated by elongated angular parcels of unequal lengths. VV: A granular gray scene contains broad white ribbed bands and large smooth black expanses."
+          },
+          "correct_option": "B",
+          "ground_truth": "RGB: A green rural mosaic dominated by elongated angular parcels of unequal lengths. VV: A granular gray scene contains subdued divisions and a few compact bright returns."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "RGB: A green rural mosaic dominated by elongated angular parcels of unequal lengths. VV: A granular gray scene contains subdued divisions and a few compact bright returns.",
+            "B": "RGB: A green rural mosaic dominated by compact square parcels of nearly equal size. VV: A granular gray scene contains broad white ribbed bands and large smooth black expanses.",
+            "C": "RGB: A green rural mosaic dominated by compact square parcels of nearly equal size. VV: A granular gray scene contains subdued divisions and a few compact bright returns.",
+            "D": "RGB: A green rural mosaic dominated by elongated angular parcels of unequal lengths. VV: A granular gray scene contains broad white ribbed bands and large smooth black expanses."
+          },
+          "correct_option": "A",
+          "ground_truth": "RGB: A green rural mosaic dominated by elongated angular parcels of unequal lengths. VV: A granular gray scene contains subdued divisions and a few compact bright returns."
+        }
+      ],
+      "item_id": "Y3-E9CE09BABB2DB906",
+      "open_question_original": "For archive filing, determine the supported reading: For the complete RGB and VV records of Aster Vale, which pair best characterizes each scene as a whole?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG2_Q005",
+      "target_X": "X1",
+      "target_Y": "Y2",
+      "mcq_question": "Using the cited imagery, answer this: For the complete RGB and VV records of Aster Ridge, which pair best characterizes each scene as a whole?",
+      "open_question": "For the complete RGB and VV records of Aster Ridge, describe each scene as a whole. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\". For \"RGB:\", state its shape or boundary form and its relative size or extent. For \"VV:\", state its relative size or extent.",
+      "options": {
+        "A": "RGB: Compact green parcel units give the scene a predominantly equal-square organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area.",
+        "B": "RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Broad near-black areas occupy most of the frame, with little gray polygonal texture.",
+        "C": "RGB: Compact green parcel units give the scene a predominantly equal-square organization. VV: Broad near-black areas occupy most of the frame, with little gray polygonal texture.",
+        "D": "RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area."
+      },
+      "correct_option": "D",
+      "ground_truth": "RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area.",
+      "clue_rounds": [
+        "AG_S6:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S6:R1",
+          "image_index": 1,
+          "image_id": "AG_005:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "AG_S6:R1",
+          "image_index": 0,
+          "image_id": "AG_005:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "reasoning_type": "cross_memory_visual_association",
+      "memory_operation": "association",
+      "difficulty": "medium",
+      "question_family": "whole_scene_appearance",
+      "difficulty_factors": [
+        "source_image_required",
+        "matched_visual_alternatives",
+        "independent_evidence_components"
+      ],
+      "explanation": "Reviewed directly against the specified source image slots. The correct visual alternatives are: RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "RGB: Compact green parcel units give the scene a predominantly equal-square organization. VV: Broad near-black areas occupy most of the frame, with little gray polygonal texture.",
+            "B": "RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Broad near-black areas occupy most of the frame, with little gray polygonal texture.",
+            "C": "RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area.",
+            "D": "RGB: Compact green parcel units give the scene a predominantly equal-square organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area."
+          },
+          "correct_option": "C",
+          "ground_truth": "RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Broad near-black areas occupy most of the frame, with little gray polygonal texture.",
+            "B": "RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area.",
+            "C": "RGB: Compact green parcel units give the scene a predominantly equal-square organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area.",
+            "D": "RGB: Compact green parcel units give the scene a predominantly equal-square organization. VV: Broad near-black areas occupy most of the frame, with little gray polygonal texture."
+          },
+          "correct_option": "B",
+          "ground_truth": "RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "RGB: Compact green parcel units give the scene a predominantly equal-square organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area.",
+            "B": "RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Broad near-black areas occupy most of the frame, with little gray polygonal texture.",
+            "C": "RGB: Compact green parcel units give the scene a predominantly equal-square organization. VV: Broad near-black areas occupy most of the frame, with little gray polygonal texture.",
+            "D": "RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area."
+          },
+          "correct_option": "D",
+          "ground_truth": "RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area.",
+            "B": "RGB: Compact green parcel units give the scene a predominantly equal-square organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area.",
+            "C": "RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Broad near-black areas occupy most of the frame, with little gray polygonal texture.",
+            "D": "RGB: Compact green parcel units give the scene a predominantly equal-square organization. VV: Broad near-black areas occupy most of the frame, with little gray polygonal texture."
+          },
+          "correct_option": "A",
+          "ground_truth": "RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area."
+        }
+      ],
+      "item_id": "Y3-812897EC677CAAFD",
+      "open_question_original": "Using the cited imagery, answer this: For the complete RGB and VV records of Aster Ridge, which pair best characterizes each scene as a whole?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG2_Q008",
+      "target_X": "X1",
+      "target_Y": "Y2",
+      "mcq_question": "The evidence review asks one thing: For the complete RGB and VV records of Aster Basin, which pair best characterizes each scene as a whole?",
+      "open_question": "For the complete RGB and VV records of Aster Basin, describe each scene as a whole. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\". For \"RGB:\", state its relative size or extent. For \"VV:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture and its shape or boundary form.",
+      "options": {
+        "A": "RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene.",
+        "B": "RGB: A dark textured scene divided into many similarly sized islands within open ground. VV: Broad dark smooth bands interrupt the otherwise gray granular scene.",
+        "C": "RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad dark smooth bands interrupt the otherwise gray granular scene.",
+        "D": "RGB: A dark textured scene divided into many similarly sized islands within open ground. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene."
+      },
+      "correct_option": "A",
+      "ground_truth": "RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene.",
+      "clue_rounds": [
+        "AG_S13:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S13:R1",
+          "image_index": 1,
+          "image_id": "AG_011:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "AG_S13:R1",
+          "image_index": 0,
+          "image_id": "AG_011:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "reasoning_type": "cross_memory_visual_association",
+      "memory_operation": "association",
+      "difficulty": "medium",
+      "question_family": "whole_scene_appearance",
+      "difficulty_factors": [
+        "source_image_required",
+        "matched_visual_alternatives",
+        "independent_evidence_components"
+      ],
+      "explanation": "Reviewed directly against the specified source image slots. The correct visual alternatives are: RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad dark smooth bands interrupt the otherwise gray granular scene.",
+            "B": "RGB: A dark textured scene divided into many similarly sized islands within open ground. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene.",
+            "C": "RGB: A dark textured scene divided into many similarly sized islands within open ground. VV: Broad dark smooth bands interrupt the otherwise gray granular scene.",
+            "D": "RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene."
+          },
+          "correct_option": "D",
+          "ground_truth": "RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "RGB: A dark textured scene divided into many similarly sized islands within open ground. VV: Broad dark smooth bands interrupt the otherwise gray granular scene.",
+            "B": "RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene.",
+            "C": "RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad dark smooth bands interrupt the otherwise gray granular scene.",
+            "D": "RGB: A dark textured scene divided into many similarly sized islands within open ground. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene."
+          },
+          "correct_option": "B",
+          "ground_truth": "RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene.",
+            "B": "RGB: A dark textured scene divided into many similarly sized islands within open ground. VV: Broad dark smooth bands interrupt the otherwise gray granular scene.",
+            "C": "RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad dark smooth bands interrupt the otherwise gray granular scene.",
+            "D": "RGB: A dark textured scene divided into many similarly sized islands within open ground. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene."
+          },
+          "correct_option": "A",
+          "ground_truth": "RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "RGB: A dark textured scene divided into many similarly sized islands within open ground. VV: Broad dark smooth bands interrupt the otherwise gray granular scene.",
+            "B": "RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad dark smooth bands interrupt the otherwise gray granular scene.",
+            "C": "RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene.",
+            "D": "RGB: A dark textured scene divided into many similarly sized islands within open ground. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene."
+          },
+          "correct_option": "C",
+          "ground_truth": "RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene."
+        }
+      ],
+      "item_id": "Y3-CDCF29477012AE5E",
+      "open_question_original": "The evidence review asks one thing: For the complete RGB and VV records of Aster Basin, which pair best characterizes each scene as a whole?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG2_Q009",
+      "target_X": "X1",
+      "target_Y": "Y2",
+      "mcq_question": "When recording this sample, resolve the following: For the complete RGB and VV records of Aster Meadow, which pair best characterizes each scene as a whole?",
+      "open_question": "For the complete RGB and VV records of Aster Meadow, describe each scene as a whole. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\". For \"RGB:\", state where it lies in the frame and its shape or boundary form. For \"VV:\", state its tone or brightness relative to its surroundings and its texture.",
+      "options": {
+        "A": "RGB: Green rounded parcels and fewer tan parcels form a mosaic with isolated dark centers. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions.",
+        "B": "RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions.",
+        "C": "RGB: Green rounded parcels and fewer tan parcels form a mosaic with isolated dark centers. VV: The scene is mostly near-black and smooth, with broad highly reflective islands.",
+        "D": "RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly near-black and smooth, with broad highly reflective islands."
+      },
+      "correct_option": "B",
+      "ground_truth": "RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions.",
+      "clue_rounds": [
+        "AG_S15:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S15:R1",
+          "image_index": 1,
+          "image_id": "AG_013:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "AG_S15:R1",
+          "image_index": 0,
+          "image_id": "AG_013:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "reasoning_type": "cross_memory_visual_association",
+      "memory_operation": "association",
+      "difficulty": "medium",
+      "question_family": "whole_scene_appearance",
+      "difficulty_factors": [
+        "source_image_required",
+        "matched_visual_alternatives",
+        "independent_evidence_components"
+      ],
+      "explanation": "Reviewed directly against the specified source image slots. The correct visual alternatives are: RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "RGB: Green rounded parcels and fewer tan parcels form a mosaic with isolated dark centers. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions.",
+            "B": "RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions.",
+            "C": "RGB: Green rounded parcels and fewer tan parcels form a mosaic with isolated dark centers. VV: The scene is mostly near-black and smooth, with broad highly reflective islands.",
+            "D": "RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly near-black and smooth, with broad highly reflective islands."
+          },
+          "correct_option": "B",
+          "ground_truth": "RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "RGB: Green rounded parcels and fewer tan parcels form a mosaic with isolated dark centers. VV: The scene is mostly near-black and smooth, with broad highly reflective islands.",
+            "B": "RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly near-black and smooth, with broad highly reflective islands.",
+            "C": "RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions.",
+            "D": "RGB: Green rounded parcels and fewer tan parcels form a mosaic with isolated dark centers. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions."
+          },
+          "correct_option": "C",
+          "ground_truth": "RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "RGB: Green rounded parcels and fewer tan parcels form a mosaic with isolated dark centers. VV: The scene is mostly near-black and smooth, with broad highly reflective islands.",
+            "B": "RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly near-black and smooth, with broad highly reflective islands.",
+            "C": "RGB: Green rounded parcels and fewer tan parcels form a mosaic with isolated dark centers. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions.",
+            "D": "RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions."
+          },
+          "correct_option": "D",
+          "ground_truth": "RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions.",
+            "B": "RGB: Green rounded parcels and fewer tan parcels form a mosaic with isolated dark centers. VV: The scene is mostly near-black and smooth, with broad highly reflective islands.",
+            "C": "RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly near-black and smooth, with broad highly reflective islands.",
+            "D": "RGB: Green rounded parcels and fewer tan parcels form a mosaic with isolated dark centers. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions."
+          },
+          "correct_option": "A",
+          "ground_truth": "RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions."
+        }
+      ],
+      "item_id": "Y3-C3890A5059901B14",
+      "open_question_original": "When recording this sample, resolve the following: For the complete RGB and VV records of Aster Meadow, which pair best characterizes each scene as a whole?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG2_Q010",
+      "target_X": "X1",
+      "target_Y": "Y2",
+      "mcq_question": "Choose the interpretation justified by the image record: For the complete RGB and VV records of Aster Arc, which pair best characterizes each scene as a whole?",
+      "open_question": "For the complete RGB and VV records of Aster Arc, describe each scene as a whole. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\". For \"RGB:\", state its shape or boundary form. For \"VV:\", state its tone or brightness relative to its surroundings, its texture and its shape or boundary form.",
+      "options": {
+        "A": "RGB: White patches and dark straight bands divide a mainly brown regular square landscape. VV: Strong smooth black disks stand out within gray textured surroundings.",
+        "B": "RGB: White patches and dark straight bands divide a mainly brown regular square landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings.",
+        "C": "RGB: White patches and dark curved bands break up a mainly brown irregular landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings.",
+        "D": "RGB: White patches and dark curved bands break up a mainly brown irregular landscape. VV: Strong smooth black disks stand out within gray textured surroundings."
+      },
+      "correct_option": "C",
+      "ground_truth": "RGB: White patches and dark curved bands break up a mainly brown irregular landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings.",
+      "clue_rounds": [
+        "AG_S18:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S18:R1",
+          "image_index": 1,
+          "image_id": "AG_016:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "AG_S18:R1",
+          "image_index": 0,
+          "image_id": "AG_016:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "reasoning_type": "cross_memory_visual_association",
+      "memory_operation": "association",
+      "difficulty": "medium",
+      "question_family": "whole_scene_appearance",
+      "difficulty_factors": [
+        "source_image_required",
+        "matched_visual_alternatives",
+        "independent_evidence_components"
+      ],
+      "explanation": "Reviewed directly against the specified source image slots. The correct visual alternatives are: RGB: White patches and dark curved bands break up a mainly brown irregular landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "RGB: White patches and dark curved bands break up a mainly brown irregular landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings.",
+            "B": "RGB: White patches and dark straight bands divide a mainly brown regular square landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings.",
+            "C": "RGB: White patches and dark curved bands break up a mainly brown irregular landscape. VV: Strong smooth black disks stand out within gray textured surroundings.",
+            "D": "RGB: White patches and dark straight bands divide a mainly brown regular square landscape. VV: Strong smooth black disks stand out within gray textured surroundings."
+          },
+          "correct_option": "A",
+          "ground_truth": "RGB: White patches and dark curved bands break up a mainly brown irregular landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "RGB: White patches and dark straight bands divide a mainly brown regular square landscape. VV: Strong smooth black disks stand out within gray textured surroundings.",
+            "B": "RGB: White patches and dark straight bands divide a mainly brown regular square landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings.",
+            "C": "RGB: White patches and dark curved bands break up a mainly brown irregular landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings.",
+            "D": "RGB: White patches and dark curved bands break up a mainly brown irregular landscape. VV: Strong smooth black disks stand out within gray textured surroundings."
+          },
+          "correct_option": "C",
+          "ground_truth": "RGB: White patches and dark curved bands break up a mainly brown irregular landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "RGB: White patches and dark straight bands divide a mainly brown regular square landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings.",
+            "B": "RGB: White patches and dark curved bands break up a mainly brown irregular landscape. VV: Strong smooth black disks stand out within gray textured surroundings.",
+            "C": "RGB: White patches and dark straight bands divide a mainly brown regular square landscape. VV: Strong smooth black disks stand out within gray textured surroundings.",
+            "D": "RGB: White patches and dark curved bands break up a mainly brown irregular landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings."
+          },
+          "correct_option": "D",
+          "ground_truth": "RGB: White patches and dark curved bands break up a mainly brown irregular landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "RGB: White patches and dark straight bands divide a mainly brown regular square landscape. VV: Strong smooth black disks stand out within gray textured surroundings.",
+            "B": "RGB: White patches and dark curved bands break up a mainly brown irregular landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings.",
+            "C": "RGB: White patches and dark straight bands divide a mainly brown regular square landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings.",
+            "D": "RGB: White patches and dark curved bands break up a mainly brown irregular landscape. VV: Strong smooth black disks stand out within gray textured surroundings."
+          },
+          "correct_option": "B",
+          "ground_truth": "RGB: White patches and dark curved bands break up a mainly brown irregular landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings."
+        }
+      ],
+      "item_id": "Y3-8C8916A66403F089",
+      "open_question_original": "Choose the interpretation justified by the image record: For the complete RGB and VV records of Aster Arc, which pair best characterizes each scene as a whole?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG2_Q019",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "mcq_question": "Using the cited imagery, answer this: Which spatial account matches the independently viewed RGB and VV layouts at Aster Marker?",
+      "open_question": "Describe the spatial description of the independently viewed RGB and VV layouts at Aster Marker. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\". For each part, state where it lies in the frame.",
+      "options": {
+        "A": "RGB: The denser pale settlement-like strip is on the left of the parcel mosaic. VV: Several strong bright responses group in the lower-left portion.",
+        "B": "RGB: The denser pale settlement-like strip is on the left of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion.",
+        "C": "RGB: The denser pale settlement-like strip is on the right of the parcel mosaic. VV: Several strong bright responses group in the lower-left portion.",
+        "D": "RGB: The denser pale settlement-like strip is on the right of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion."
+      },
+      "correct_option": "D",
+      "ground_truth": "RGB: The denser pale settlement-like strip is on the right of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion.",
+      "clue_rounds": [
+        "AG_S21:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S21:R1",
+          "image_index": 1,
+          "image_id": "AG_019:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "AG_S21:R1",
+          "image_index": 0,
+          "image_id": "AG_019:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "reasoning_type": "cross_memory_visual_association",
+      "memory_operation": "association",
+      "difficulty": "medium",
+      "question_family": "regional_layout",
+      "difficulty_factors": [
+        "source_image_required",
+        "matched_visual_alternatives",
+        "independent_evidence_components"
+      ],
+      "explanation": "Reviewed directly against the specified source image slots. The correct visual alternatives are: RGB: The denser pale settlement-like strip is on the right of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "RGB: The denser pale settlement-like strip is on the right of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion.",
+            "B": "RGB: The denser pale settlement-like strip is on the right of the parcel mosaic. VV: Several strong bright responses group in the lower-left portion.",
+            "C": "RGB: The denser pale settlement-like strip is on the left of the parcel mosaic. VV: Several strong bright responses group in the lower-left portion.",
+            "D": "RGB: The denser pale settlement-like strip is on the left of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion."
+          },
+          "correct_option": "A",
+          "ground_truth": "RGB: The denser pale settlement-like strip is on the right of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "RGB: The denser pale settlement-like strip is on the left of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion.",
+            "B": "RGB: The denser pale settlement-like strip is on the right of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion.",
+            "C": "RGB: The denser pale settlement-like strip is on the left of the parcel mosaic. VV: Several strong bright responses group in the lower-left portion.",
+            "D": "RGB: The denser pale settlement-like strip is on the right of the parcel mosaic. VV: Several strong bright responses group in the lower-left portion."
+          },
+          "correct_option": "B",
+          "ground_truth": "RGB: The denser pale settlement-like strip is on the right of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "RGB: The denser pale settlement-like strip is on the right of the parcel mosaic. VV: Several strong bright responses group in the lower-left portion.",
+            "B": "RGB: The denser pale settlement-like strip is on the left of the parcel mosaic. VV: Several strong bright responses group in the lower-left portion.",
+            "C": "RGB: The denser pale settlement-like strip is on the right of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion.",
+            "D": "RGB: The denser pale settlement-like strip is on the left of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion."
+          },
+          "correct_option": "C",
+          "ground_truth": "RGB: The denser pale settlement-like strip is on the right of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "RGB: The denser pale settlement-like strip is on the left of the parcel mosaic. VV: Several strong bright responses group in the lower-left portion.",
+            "B": "RGB: The denser pale settlement-like strip is on the left of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion.",
+            "C": "RGB: The denser pale settlement-like strip is on the right of the parcel mosaic. VV: Several strong bright responses group in the lower-left portion.",
+            "D": "RGB: The denser pale settlement-like strip is on the right of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion."
+          },
+          "correct_option": "D",
+          "ground_truth": "RGB: The denser pale settlement-like strip is on the right of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion."
+        }
+      ],
+      "item_id": "Y3-B7C19EA9702EDE27",
+      "open_question_original": "Using the cited imagery, answer this: Which spatial account matches the independently viewed RGB and VV layouts at Aster Marker?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG2_Q026",
+      "target_X": "X3",
+      "target_Y": "Y2",
+      "mcq_question": "Compare the two prominent compact returns in the lower-middle part of Aster Reach VV, one left of center and the other just right of center. Which has the brighter central core? Locate the broad tan parcel with a small greener inset near its upper edge in Aster Meadow RGB. Which pair matches the two records?",
+      "open_question": "Compare the two prominent compact returns in the lower-middle part of Aster Reach VV, one left of center and the other just right of center. Which has the brighter central core? Locate the broad tan parcel with a small greener inset near its upper edge in Aster Meadow RGB. Describe the two records. Describe both observations. Give your answer as 2 parts, each beginning with its label: \"Aster Reach VV:\", \"Aster Meadow RGB:\".",
+      "options": {
+        "A": "Aster Reach VV: The left candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view.",
+        "B": "Aster Reach VV: The right candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view.",
+        "C": "Aster Reach VV: The left candidate has the brighter central core. Aster Meadow RGB: In the upper-right half of the view.",
+        "D": "Aster Reach VV: The right candidate has the brighter central core. Aster Meadow RGB: In the upper-right half of the view."
+      },
+      "correct_option": "A",
+      "ground_truth": "Aster Reach VV: The left candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view.",
+      "clue_rounds": [
+        "AG_S3:R1",
+        "AG_S15:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S3:R1",
+          "image_index": 0,
+          "image_id": "AG_002:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "AG_S15:R1",
+          "image_index": 1,
+          "image_id": "AG_013:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "reasoning_type": "cross_memory_visual_association",
+      "memory_operation": "association",
+      "difficulty": "medium",
+      "question_family": "radar_response_instance_and_optical_instance",
+      "difficulty_factors": [
+        "source_image_required",
+        "matched_visual_alternatives",
+        "independent_evidence_components"
+      ],
+      "explanation": "Identify the specified compact VV response by its rendered near-white core, not by the position of a shared dark landform. Read the RGB target independently. Rendered brightness is not a calibrated backscatter measurement.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Aster Reach VV: The right candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view.",
+            "B": "Aster Reach VV: The right candidate has the brighter central core. Aster Meadow RGB: In the upper-right half of the view.",
+            "C": "Aster Reach VV: The left candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view.",
+            "D": "Aster Reach VV: The left candidate has the brighter central core. Aster Meadow RGB: In the upper-right half of the view."
+          },
+          "correct_option": "C",
+          "ground_truth": "Aster Reach VV: The left candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Aster Reach VV: The left candidate has the brighter central core. Aster Meadow RGB: In the upper-right half of the view.",
+            "B": "Aster Reach VV: The right candidate has the brighter central core. Aster Meadow RGB: In the upper-right half of the view.",
+            "C": "Aster Reach VV: The right candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view.",
+            "D": "Aster Reach VV: The left candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view."
+          },
+          "correct_option": "D",
+          "ground_truth": "Aster Reach VV: The left candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Aster Reach VV: The left candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view.",
+            "B": "Aster Reach VV: The right candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view.",
+            "C": "Aster Reach VV: The left candidate has the brighter central core. Aster Meadow RGB: In the upper-right half of the view.",
+            "D": "Aster Reach VV: The right candidate has the brighter central core. Aster Meadow RGB: In the upper-right half of the view."
+          },
+          "correct_option": "A",
+          "ground_truth": "Aster Reach VV: The left candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Aster Reach VV: The right candidate has the brighter central core. Aster Meadow RGB: In the upper-right half of the view.",
+            "B": "Aster Reach VV: The left candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view.",
+            "C": "Aster Reach VV: The left candidate has the brighter central core. Aster Meadow RGB: In the upper-right half of the view.",
+            "D": "Aster Reach VV: The right candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view."
+          },
+          "correct_option": "B",
+          "ground_truth": "Aster Reach VV: The left candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view."
+        }
+      ],
+      "item_id": "Y3-E646EB39ED3588FF",
+      "open_question_original": "Compare the two prominent compact returns in the lower-middle part of Aster Reach VV, one left of center and the other just right of center. Which has the brighter central core? Locate the broad tan parcel with a small greener inset near its upper edge in Aster Meadow RGB. Which pair matches the two records? Describe both observations.",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG2_Q004",
+      "target_X": "X1",
+      "target_Y": "Y1",
+      "mcq_question": "Which overall organization is visible across Aster Hollow VV?",
+      "open_question": "Describe the overall organization visible across Aster Hollow VV. Answer in one or two sentences, stating where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
+      "options": {
+        "A": "A compact smooth black center enclosed by a continuous bright rim.",
+        "B": "A granular gray field with subdued darker linear texture.",
+        "C": "Broad bright parallel bands alternating with broad black bands.",
+        "D": "A regular array of large smooth black disks in gray surroundings."
+      },
+      "correct_option": "B",
+      "ground_truth": "A granular gray field with subdued darker linear texture.",
+      "clue_rounds": [
+        "AG_S5:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S5:R1",
+          "image_index": 0,
+          "image_id": "AG_004:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "difficulty": "medium",
+      "question_family": "whole_scene_appearance",
+      "difficulty_factors": [
+        "image_required",
+        "single_image_single_memory"
+      ],
+      "explanation": "The specified image slot(s) support the selected visible attributes. Caption and private evidence annotations are excluded from public history.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "A compact smooth black center enclosed by a continuous bright rim.",
+            "B": "A granular gray field with subdued darker linear texture.",
+            "C": "Broad bright parallel bands alternating with broad black bands.",
+            "D": "A regular array of large smooth black disks in gray surroundings."
+          },
+          "correct_option": "B",
+          "ground_truth": "A granular gray field with subdued darker linear texture."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "A compact smooth black center enclosed by a continuous bright rim.",
+            "B": "Broad bright parallel bands alternating with broad black bands.",
+            "C": "A granular gray field with subdued darker linear texture.",
+            "D": "A regular array of large smooth black disks in gray surroundings."
+          },
+          "correct_option": "C",
+          "ground_truth": "A granular gray field with subdued darker linear texture."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "A granular gray field with subdued darker linear texture.",
+            "B": "A regular array of large smooth black disks in gray surroundings.",
+            "C": "Broad bright parallel bands alternating with broad black bands.",
+            "D": "A compact smooth black center enclosed by a continuous bright rim."
+          },
+          "correct_option": "A",
+          "ground_truth": "A granular gray field with subdued darker linear texture."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "A regular array of large smooth black disks in gray surroundings.",
+            "B": "Broad bright parallel bands alternating with broad black bands.",
+            "C": "A compact smooth black center enclosed by a continuous bright rim.",
+            "D": "A granular gray field with subdued darker linear texture."
+          },
+          "correct_option": "D",
+          "ground_truth": "A granular gray field with subdued darker linear texture."
+        }
+      ],
+      "item_id": "Y3-C14F24603DB4A998",
+      "open_question_original": "Describe which overall organization is visible across Aster Hollow VV?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "AG2_Q016",
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "mcq_question": "Where are the broad bright ribbed bands concentrated in Aster Sector VV?",
+      "open_question": "Where are the broad bright ribbed bands concentrated in Aster Sector VV?",
+      "options": {
+        "A": "Across the right and lower portions.",
+        "B": "Along a uniform rim around all four edges.",
+        "C": "Across the left and upper portions.",
+        "D": "Within a compact central disk."
+      },
+      "correct_option": "C",
+      "ground_truth": "Across the left and upper portions.",
+      "clue_rounds": [
+        "AG_S2:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S2:R1",
+          "image_index": 0,
+          "image_id": "AG_001:S1_001",
+          "modality": "SAR"
+        }
+      ],
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "difficulty": "medium",
+      "question_family": "regional_layout",
+      "difficulty_factors": [
+        "image_required",
+        "single_image_single_memory"
+      ],
+      "explanation": "The specified image slot(s) support the selected visible attributes. Caption and private evidence annotations are excluded from public history.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Within a compact central disk.",
+            "B": "Across the left and upper portions.",
+            "C": "Across the right and lower portions.",
+            "D": "Along a uniform rim around all four edges."
+          },
+          "correct_option": "B",
+          "ground_truth": "Across the left and upper portions."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Across the right and lower portions.",
+            "B": "Along a uniform rim around all four edges.",
+            "C": "Across the left and upper portions.",
+            "D": "Within a compact central disk."
+          },
+          "correct_option": "C",
+          "ground_truth": "Across the left and upper portions."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Within a compact central disk.",
+            "B": "Along a uniform rim around all four edges.",
+            "C": "Across the right and lower portions.",
+            "D": "Across the left and upper portions."
+          },
+          "correct_option": "D",
+          "ground_truth": "Across the left and upper portions."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Across the left and upper portions.",
+            "B": "Within a compact central disk.",
+            "C": "Across the right and lower portions.",
+            "D": "Along a uniform rim around all four edges."
+          },
+          "correct_option": "A",
+          "ground_truth": "Across the left and upper portions."
+        }
+      ],
+      "item_id": "Y3-EDE6606E2F5C0946"
+    },
+    {
+      "question_id": "AG2_Q023",
+      "target_X": "X3",
+      "target_Y": "Y1",
+      "mcq_question": "In Aster Marker RGB, where is the compact pair of brightest roof-like marks relative to the near-vertical pale corridor?",
+      "open_question": "In Aster Marker RGB, where is the compact pair of brightest roof-like marks relative to the near-vertical pale corridor?",
+      "options": {
+        "A": "To the right of the corridor.",
+        "B": "At the lowest visible endpoint of the corridor.",
+        "C": "Across the corridor with one mark on each side.",
+        "D": "To the left of the corridor."
+      },
+      "correct_option": "D",
+      "ground_truth": "To the left of the corridor.",
+      "clue_rounds": [
+        "AG_S21:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "AG_S21:R1",
+          "image_index": 1,
+          "image_id": "AG_019:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieval",
+      "difficulty": "medium",
+      "question_family": "individual_instance_localization",
+      "difficulty_factors": [
+        "image_required",
+        "single_image_single_memory"
+      ],
+      "explanation": "The specified image slot(s) support the selected visible attributes. Caption and private evidence annotations are excluded from public history.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "To the left of the corridor.",
+            "B": "At the lowest visible endpoint of the corridor.",
+            "C": "To the right of the corridor.",
+            "D": "Across the corridor with one mark on each side."
+          },
+          "correct_option": "A",
+          "ground_truth": "To the left of the corridor."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "At the lowest visible endpoint of the corridor.",
+            "B": "To the left of the corridor.",
+            "C": "To the right of the corridor.",
+            "D": "Across the corridor with one mark on each side."
+          },
+          "correct_option": "B",
+          "ground_truth": "To the left of the corridor."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Across the corridor with one mark on each side.",
+            "B": "At the lowest visible endpoint of the corridor.",
+            "C": "To the left of the corridor.",
+            "D": "To the right of the corridor."
+          },
+          "correct_option": "C",
+          "ground_truth": "To the left of the corridor."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "To the right of the corridor.",
+            "B": "At the lowest visible endpoint of the corridor.",
+            "C": "Across the corridor with one mark on each side.",
+            "D": "To the left of the corridor."
+          },
+          "correct_option": "D",
+          "ground_truth": "To the left of the corridor."
+        }
+      ],
+      "item_id": "Y3-C9011EECF7DB5D3E"
+    }
+  ]
+}

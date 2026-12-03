@@ -1,0 +1,142 @@
+[
+  {
+    "history_id": "agriculture__single",
+    "domain": "agriculture",
+    "modality": "single",
+    "history_path": "histories/agriculture/single.json",
+    "qa_path": "qa/agriculture/single.json",
+    "sessions": 101,
+    "turns": 153,
+    "qa": 15
+  },
+  {
+    "history_id": "flood__single",
+    "domain": "flood",
+    "modality": "single",
+    "history_path": "histories/flood/single.json",
+    "qa_path": "qa/flood/single.json",
+    "sessions": 58,
+    "turns": 115,
+    "qa": 15
+  },
+  {
+    "history_id": "forest__single",
+    "domain": "forest",
+    "modality": "single",
+    "history_path": "histories/forest/single.json",
+    "qa_path": "qa/forest/single.json",
+    "sessions": 59,
+    "turns": 71,
+    "qa": 15
+  },
+  {
+    "history_id": "grassland__single",
+    "domain": "grassland",
+    "modality": "single",
+    "history_path": "histories/grassland/single.json",
+    "qa_path": "qa/grassland/single.json",
+    "sessions": 61,
+    "turns": 88,
+    "qa": 15
+  },
+  {
+    "history_id": "shrub__single",
+    "domain": "shrub",
+    "modality": "single",
+    "history_path": "histories/shrub/single.json",
+    "qa_path": "qa/shrub/single.json",
+    "sessions": 58,
+    "turns": 70,
+    "qa": 15
+  },
+  {
+    "history_id": "urban_industrial__single",
+    "domain": "urban_industrial",
+    "modality": "single",
+    "history_path": "histories/urban_industrial/single.json",
+    "qa_path": "qa/urban_industrial/single.json",
+    "sessions": 62,
+    "turns": 73,
+    "qa": 15
+  },
+  {
+    "history_id": "wetland__single",
+    "domain": "wetland",
+    "modality": "single",
+    "history_path": "histories/wetland/single.json",
+    "qa_path": "qa/wetland/single.json",
+    "sessions": 52,
+    "turns": 64,
+    "qa": 15
+  },
+  {
+    "history_id": "agriculture__dual",
+    "domain": "agriculture",
+    "modality": "dual",
+    "history_path": "histories/agriculture/dual.json",
+    "qa_path": "qa/agriculture/dual.json",
+    "sessions": 57,
+    "turns": 174,
+    "qa": 15
+  },
+  {
+    "history_id": "flood__dual",
+    "domain": "flood",
+    "modality": "dual",
+    "history_path": "histories/flood/dual.json",
+    "qa_path": "qa/flood/dual.json",
+    "sessions": 56,
+    "turns": 121,
+    "qa": 15
+  },
+  {
+    "history_id": "forest__dual",
+    "domain": "forest",
+    "modality": "dual",
+    "history_path": "histories/forest/dual.json",
+    "qa_path": "qa/forest/dual.json",
+    "sessions": 65,
+    "turns": 164,
+    "qa": 15
+  },
+  {
+    "history_id": "grassland__dual",
+    "domain": "grassland",
+    "modality": "dual",
+    "history_path": "histories/grassland/dual.json",
+    "qa_path": "qa/grassland/dual.json",
+    "sessions": 60,
+    "turns": 92,
+    "qa": 15
+  },
+  {
+    "history_id": "shrub__dual",
+    "domain": "shrub",
+    "modality": "dual",
+    "history_path": "histories/shrub/dual.json",
+    "qa_path": "qa/shrub/dual.json",
+    "sessions": 52,
+    "turns": 66,
+    "qa": 15
+  },
+  {
+    "history_id": "urban_industrial__dual",
+    "domain": "urban_industrial",
+    "modality": "dual",
+    "history_path": "histories/urban_industrial/dual.json",
+    "qa_path": "qa/urban_industrial/dual.json",
+    "sessions": 62,
+    "turns": 108,
+    "qa": 15
+  },
+  {
+    "history_id": "wetland__dual",
+    "domain": "wetland",
+    "modality": "dual",
+    "history_path": "histories/wetland/dual.json",
+    "qa_path": "qa/wetland/dual.json",
+    "sessions": 50,
+    "turns": 59,
+    "qa": 15
+  }
+]

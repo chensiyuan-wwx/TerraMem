@@ -1,0 +1,136 @@
+{
+  "date": "2026-11-26",
+  "status": "passed",
+  "counts": {
+    "domains": 7,
+    "histories": 14,
+    "qa": 210,
+    "sessions": 853,
+    "turns": 1418,
+    "images": 633,
+    "image_caption_annotations": 997,
+    "selected_evidence_images": 207
+  },
+  "answer_distribution": {
+    "A": 53,
+    "B": 53,
+    "C": 52,
+    "D": 52
+  },
+  "target_X": {
+    "X1": 30,
+    "X2": 120,
+    "X3": 21,
+    "X4": 39
+  },
+  "target_Y": {
+    "Y1": 68,
+    "Y2": 112,
+    "Y3": 30
+  },
+  "checks": [
+    {
+      "history_id": "agriculture__single",
+      "qa": 15,
+      "complete_history_preserved": true,
+      "qa_wording_and_answers_preserved": true,
+      "all_references_resolve": true
+    },
+    {
+      "history_id": "flood__single",
+      "qa": 15,
+      "complete_history_preserved": true,
+      "qa_wording_and_answers_preserved": true,
+      "all_references_resolve": true
+    },
+    {
+      "history_id": "forest__single",
+      "qa": 15,
+      "complete_history_preserved": true,
+      "qa_wording_and_answers_preserved": true,
+      "all_references_resolve": true
+    },
+    {
+      "history_id": "grassland__single",
+      "qa": 15,
+      "complete_history_preserved": true,
+      "qa_wording_and_answers_preserved": true,
+      "all_references_resolve": true
+    },
+    {
+      "history_id": "shrub__single",
+      "qa": 15,
+      "complete_history_preserved": true,
+      "qa_wording_and_answers_preserved": true,
+      "all_references_resolve": true
+    },
+    {
+      "history_id": "urban_industrial__single",
+      "qa": 15,
+      "complete_history_preserved": true,
+      "qa_wording_and_answers_preserved": true,
+      "all_references_resolve": true
+    },
+    {
+      "history_id": "wetland__single",
+      "qa": 15,
+      "complete_history_preserved": true,
+      "qa_wording_and_answers_preserved": true,
+      "all_references_resolve": true
+    },
+    {
+      "history_id": "agriculture__dual",
+      "qa": 15,
+      "complete_history_preserved": true,
+      "qa_wording_and_answers_preserved": true,
+      "all_references_resolve": true
+    },
+    {
+      "history_id": "flood__dual",
+      "qa": 15,
+      "complete_history_preserved": true,
+      "qa_wording_and_answers_preserved": true,
+      "all_references_resolve": true
+    },
+    {
+      "history_id": "forest__dual",
+      "qa": 15,
+      "complete_history_preserved": true,
+      "qa_wording_and_answers_preserved": true,
+      "all_references_resolve": true
+    },
+    {
+      "history_id": "grassland__dual",
+      "qa": 15,
+      "complete_history_preserved": true,
+      "qa_wording_and_answers_preserved": true,
+      "all_references_resolve": true
+    },
+    {
+      "history_id": "shrub__dual",
+      "qa": 15,
+      "complete_history_preserved": true,
+      "qa_wording_and_answers_preserved": true,
+      "all_references_resolve": true
+    },
+    {
+      "history_id": "urban_industrial__dual",
+      "qa": 15,
+      "complete_history_preserved": true,
+      "qa_wording_and_answers_preserved": true,
+      "all_references_resolve": true
+    },
+    {
+      "history_id": "wetland__dual",
+      "qa": 15,
+      "complete_history_preserved": true,
+      "qa_wording_and_answers_preserved": true,
+      "all_references_resolve": true
+    }
+  ],
+  "failures": [],
+  "image_decode_and_sha256": "passed",
+  "source_files_unchanged": true,
+  "zero_luminance_images": 4,
+  "selected_zero_luminance_evidence": 0
+}

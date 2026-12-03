@@ -1,0 +1,887 @@
+{
+  "character_profile": {
+    "name": "Sofia Reyes",
+    "persona_summary": "An environmental remote-sensing analyst maintaining a reference archive of surface patterns, who returns to revise uncertain boundary sketches and interpretation notes. Works from SAR display images while keeping low return distinct from verified water or habitat identity.",
+    "traits": [
+      "cautious about inferred connections",
+      "keeps practical filing notes",
+      "checks tentative outlines against original sources",
+      "does not confuse interpretation updates with physical change"
+    ],
+    "conversation_style": "Concise image-specific working questions, with filing context and explicit returns to earlier sketches."
+  },
+  "multi_session_dialogues": [
+    {
+      "session_id": "WC_S1",
+      "date": "2024-02-01",
+      "dialogues": [
+        {
+          "round": "WC_S1:R1",
+          "user": "I'm filing Grove Cove, but the radar rendering is very dark. Should my archive note stop short of tracing a boundary?",
+          "assistant": "The dim speckled appearance at Grove Cove leaves little basis for a confident regional outline. Keep a visibility-limited reference rather than drawing an unsupported edge.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/000_S2A_MSIL2A_20180413T95032_43_49_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_000:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S2",
+      "date": "2024-02-03",
+      "dialogues": [
+        {
+          "round": "WC_S2:R1",
+          "user": "For Grove Run, the mottled return looks more useful than a simple surface label. What can I safely put in the archive?",
+          "assistant": "The gray texture at Grove Run has local brightness variation without an obvious single organizing boundary. File the texture and localized contrasts while leaving surface type open.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/001_S2B_MSIL2A_20171112T114339_18_4_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_001:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S3",
+      "date": "2024-02-05",
+      "dialogues": [
+        {
+          "round": "WC_S3:R1",
+          "user": "I'm filing Grove Plateau by the extended dark form; what interpretation should I avoid?",
+          "assistant": "At Grove Plateau, a shape sketch is supportable, but the darkness does not establish hydrological identity. Keep the region as an appearance reference and leave extent measurements uncalibrated.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/002_S2A_MSIL2A_20180527T093041_71_19_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_002:S1_001"
+          ]
+        },
+        {
+          "user": "For the Grove Plateau descriptive source note, record checked as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
+          "assistant": "The Grove Plateau note starts at checked. Its review position is separate from surface identity.",
+          "round": "WC_S3:R2"
+        },
+        {
+          "user": "For the Grove Plateau descriptive source note, record cleared as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
+          "assistant": "The Grove Plateau note starts at cleared. The fine sketch remains an image record.",
+          "round": "WC_S3:R3"
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S4",
+      "date": "2024-02-07",
+      "dialogues": [
+        {
+          "round": "WC_S4:R1",
+          "user": "The subtle lines at Harbor Block are hard to follow. I don't want to file them as a complete drainage network without checking.",
+          "assistant": "Only weak linear variation can be distinguished in the radar of Harbor Block. Retain a cautious texture-and-line entry without connecting uncertain segments into a network.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/003_S2A_MSIL2A_20180205T100211_77_43_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_003:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S5",
+      "date": "2024-02-09",
+      "dialogues": [
+        {
+          "round": "WC_S5:R1",
+          "user": "I am hesitating over Harbor Sector: does this dark rendering really support a sharp two-zone filing?",
+          "assistant": "The sparse dim returns at Harbor Sector do not establish a crisp division into two large regimes. File it as a low-visibility case and withhold a strong boundary claim.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/004_S2A_MSIL2A_20170813T112121_7_90_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_004:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S6",
+      "date": "2024-02-11",
+      "dialogues": [
+        {
+          "round": "WC_S6:R1",
+          "user": "For Harbor Reach, I want the archive to acknowledge the grain without inventing a dominant edge. Is that useful enough?",
+          "assistant": "The dark granular texture at Harbor Reach is a valid reference even without a clear regional boundary. Keep a low-contrast entry and leave extent measurements unset.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/005_S2B_MSIL2A_20180511T100029_25_63_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_005:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S7",
+      "date": "2024-02-13",
+      "dialogues": [
+        {
+          "round": "WC_S7:R1",
+          "user": "I'm adding Harbor Segment for the coarse-looking mottling. Can I record the texture without treating every black speck as a separate pool?",
+          "assistant": "The specks at Harbor Segment are part of an unresolved intensity pattern. Archive the coarse texture, with no count or physical identity assigned to individual dark marks.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/006_S2A_MSIL2A_20180529T115401_54_63_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_006:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S8",
+      "date": "2024-02-15",
+      "dialogues": [
+        {
+          "round": "WC_S8:R1",
+          "user": "For Harbor Hollow, the elongated dark marks seems memorable, but I hesitate to give it a physical label. What belongs in the archive?",
+          "assistant": "At Harbor Hollow, their visible forms can be retained without supplying missing links. File the source view rather than turning similar tones into a verified channel system.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/007_S2A_MSIL2A_20170905T95032_6_19_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_007:S1_002"
+          ]
+        },
+        {
+          "user": "For the Harbor Hollow descriptive source note, record released as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
+          "assistant": "The Harbor Hollow note starts at released. This is a source-description review rather than a water measurement.",
+          "round": "WC_S8:R2"
+        },
+        {
+          "user": "For the Harbor Hollow descriptive source note, record draft as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
+          "assistant": "The Harbor Hollow note starts at draft. This filing does not verify a route connection.",
+          "round": "WC_S8:R3"
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S9",
+      "date": "2024-02-17",
+      "dialogues": [
+        {
+          "round": "WC_S9:R1",
+          "user": "I want the Harbor Ridge entry to preserve the contrasting dark and gray areas without claiming more than the source shows.",
+          "assistant": "At Harbor Ridge, those contrasts provide a recognition cue without dating a tide stage. Keep the region-level entry descriptive; a physical explanation needs additional evidence.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/008_S2A_MSIL2A_20170905T95032_18_5_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_008:S1_001"
+          ]
+        },
+        {
+          "user": "For the Harbor Ridge descriptive source note, record released as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
+          "assistant": "The Harbor Ridge note starts at released. The detail note supplies no acquisition sequence.",
+          "round": "WC_S9:R2"
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S10",
+      "date": "2024-02-19",
+      "dialogues": [
+        {
+          "round": "WC_S10:R1",
+          "user": "The Harbor Point radar seems more evenly dark than my earlier draft suggested. What is the conservative filing basis?",
+          "assistant": "The scene at Harbor Point has weak broad variation within granular dark-gray texture. Keep that limited contrast on record without promoting it to a crisp polygon boundary.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/009_S2B_MSIL2A_20170906T101019_35_2_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_009:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S12",
+      "date": "2024-02-23",
+      "dialogues": [
+        {
+          "round": "WC_S12:R1",
+          "user": "While sorting Harbor Span, I keep returning to the faint linear variation. Can I save that as a descriptive reference?",
+          "assistant": "At Harbor Span, visible linework can be sketched separately from its function. Preserve the display as the reference and avoid assigning drainage or transport roles from these traces.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/010_S2B_MSIL2A_20180525T094029_83_38_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_010:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S13",
+      "date": "2024-02-25",
+      "dialogues": [
+        {
+          "round": "WC_S13:R1",
+          "user": "For Harbor Vale, I am reluctant to turn faint diagonal texture into a broad dividing line in my notes.",
+          "assistant": "The weak variation at Harbor Vale does not establish a strongly bounded division. File the dark texture as displayed, with fine segmentation left uncertain.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/011_S2A_MSIL2A_20180225T114351_89_45_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_011:S1_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S14",
+      "date": "2024-02-27",
+      "dialogues": [
+        {
+          "round": "WC_S14:R1",
+          "user": "Revisiting the Grove Plateau note from WC_S3, additional checks are complete. Move its review forward by 1 stage(s) in the stored order.",
+          "assistant": "For Grove Plateau, the ledger records 1 stage(s) forward. The regional scope is retained."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S15",
+      "date": "2024-03-01",
+      "dialogues": [
+        {
+          "round": "WC_S15:R1",
+          "user": "I am sorting Harbor Grove by its broad contrast rather than small marks. Is that a defensible archive scale?",
+          "assistant": "The larger tonal arrangement at Harbor Grove is more stable than an inventory of tiny specks. Keep a regional-contrast entry without assigning the two tones to ecological classes.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/013_S2A_MSIL2A_20180527T093041_15_38_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_013:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S16",
+      "date": "2024-03-03",
+      "dialogues": [
+        {
+          "round": "WC_S16:R1",
+          "user": "Revisiting the Harbor Hollow note from WC_S8, earlier sign-offs have been withdrawn. Move its review back by 2 stage(s) in the stored order.",
+          "assistant": "For Harbor Hollow, the ledger records 2 stage(s) back. Keep the channel-function caveat."
+        }
+      ]
+    },
+    {
+      "session_id": "SC_WETLAND_S05",
+      "date": "2024-03-05",
+      "dialogues": [
+        {
+          "round": "SC_WETLAND_S05:R1",
+          "user": "I'm uncertain how strongly to interpret the strong clustered returns at Iris Crossing; help me keep the filing defensible.",
+          "assistant": "At Iris Crossing, grouped brightness is defensible evidence; counting each peak as a structure is not. Archive the sensor display without treating it as a building inventory.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/020_S2A_MSIL2A_20180526T100031_36_78_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_020:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S17",
+      "date": "2024-03-05",
+      "dialogues": [
+        {
+          "round": "WC_S17:R1",
+          "user": "Revisiting the Grove Plateau note from WC_S3, earlier sign-offs have been withdrawn. Move its review back by 1 stage(s) in the stored order.",
+          "assistant": "For Grove Plateau, the ledger records 1 stage(s) back. The local source detail is unchanged."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S18",
+      "date": "2024-03-07",
+      "dialogues": [
+        {
+          "round": "WC_S18:R1",
+          "user": "The dim Harbor Trace rendering makes small tonal differences hard to trust. How should I file this without overstating detail?",
+          "assistant": "Only weak contrast is recoverable from the radar display of Harbor Trace. Keep it as a limited-detail example and defer fine boundary or patch-count claims.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/016_S2A_MSIL2A_20180529T115401_37_69_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_016:S1_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S19",
+      "date": "2024-03-09",
+      "dialogues": [
+        {
+          "round": "WC_S19:R1",
+          "user": "I want to file the darker local feature at Harbor Basin without assuming it is open water. Is the contrast itself enough?",
+          "assistant": "The local low-return form at Harbor Basin supplies a useful recognition cue. Record its relative appearance and avoid converting darkness alone into a water confirmation.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/017_S2A_MSIL2A_20171002T112111_4_65_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_017:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S20",
+      "date": "2024-03-11",
+      "dialogues": [
+        {
+          "round": "WC_S20:R1",
+          "user": "Revisiting the Harbor Hollow note from WC_S8, additional checks are complete. Move its review forward by 2 stage(s) in the stored order.",
+          "assistant": "For Harbor Hollow, the ledger records 2 stage(s) forward. No drainage interpretation is approved by this move."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S21",
+      "date": "2024-03-13",
+      "dialogues": [
+        {
+          "round": "WC_S21:R1",
+          "user": "For Harbor Crest, I see broad gray variation rather than a clean edge. The archive should not imply a measured habitat split.",
+          "assistant": "The regional contrasts at Harbor Crest are real display features, but their ecological interpretation is unresolved. File their arrangement with the transition left descriptive.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/018_S2B_MSIL2A_20180204T94161_6_58_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_018:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S22",
+      "date": "2024-03-15",
+      "dialogues": [
+        {
+          "round": "WC_S22:R1",
+          "user": "My archive note for Harbor Meadow focuses on the pale components on darker ground. Is that enough without an object classification?",
+          "assistant": "The Harbor Meadow components are useful appearance features, while their physical identities remain uncertain. Keep a grouping record and withhold a precise inventory of real-world objects.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/019_S2B_MSIL2A_20170814T100029_68_33_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_019:S1_001"
+          ]
+        },
+        {
+          "user": "For the Harbor Meadow descriptive source note, record draft as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
+          "assistant": "The Harbor Meadow note starts at draft. The grouping entry carries no verified object membership.",
+          "round": "WC_S22:R2"
+        },
+        {
+          "user": "For the Harbor Meadow descriptive source note, record checked as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
+          "assistant": "The Harbor Meadow note starts at checked. The pale components retain uncertain physical identity.",
+          "round": "WC_S22:R3"
+        }
+      ]
+    },
+    {
+      "session_id": "SC_WETLAND_S06",
+      "date": "2024-03-17",
+      "dialogues": [
+        {
+          "round": "SC_WETLAND_S06:R1",
+          "user": "I'm adding Iris Marker for the narrow dark edge feature. Should the archive keep its position without naming its origin?",
+          "assistant": "Its contrast with the lighter ground at Iris Marker provides a visible spatial cue. File the edge feature and avoid assigning an erosional or constructed origin.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/023_S2A_MSIL2A_20171101T094131_32_48_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_023:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S23",
+      "date": "2024-03-17",
+      "dialogues": [
+        {
+          "round": "WC_S23:R1",
+          "user": "I am revisiting my first impression of Harbor Arc before filing it. Do the gray variations justify overlapping outlined areas?",
+          "assistant": "The mottling at Harbor Arc is too weakly structured for a confident overlap diagram. Retain the continuous texture and leave distinct lobe boundaries unconfirmed.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/022_S2A_MSIL2A_20180413T95032_15_56_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_022:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S24",
+      "date": "2024-03-19",
+      "dialogues": [
+        {
+          "round": "WC_S24:R1",
+          "user": "For Harbor Haven, I'm hesitating over a multi-zone label because the darker texture is quite subdued.",
+          "assistant": "The display of Harbor Haven does not support sharply segmented large regions. File a weak-contrast texture reference rather than imposing a categorical partition.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/021_S2B_MSIL2A_20170814T100029_85_82_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_021:S1_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S26",
+      "date": "2024-03-23",
+      "dialogues": [
+        {
+          "round": "WC_S26:R1",
+          "user": "The compact bright mark at Harbor Rise stands out, but I hesitate to call it a structure. What should the archive say?",
+          "assistant": "The mark at Harbor Rise is a localized strong display return within less conspicuous texture. File it as a bright feature while withholding an object name and footprint.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/025_S2A_MSIL2A_20180318T093031_57_38_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_025:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S27",
+      "date": "2024-03-25",
+      "dialogues": [
+        {
+          "round": "WC_S27:R1",
+          "user": "I'm filing Harbor View by the weak gray organization; what interpretation should I avoid?",
+          "assistant": "At Harbor View, subtle variation is observable without justifying a categorical partition. Retain the source at its displayed scale rather than tracing surveyed parcel boundaries.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/024_S2B_MSIL2A_20170709T094029_66_70_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_024:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S29",
+      "date": "2024-03-29",
+      "dialogues": [
+        {
+          "round": "WC_S29:R1",
+          "user": "For Harbor Crossing, the contrast between the dark ground and pale margins seems memorable, but I hesitate to give it a physical label. What belongs in the archive?",
+          "assistant": "At Harbor Crossing, a descriptive outline is possible without an exact surface classification. Save the margin evidence and leave area estimates unset where pixel choices would dominate.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/026_S2A_MSIL2A_20170905T095031_8_77_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_026:S1_003"
+          ]
+        },
+        {
+          "user": "For the Harbor Crossing descriptive source note, record cleared as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
+          "assistant": "The Harbor Crossing note starts at cleared. A review stage does not calibrate its apparent margins.",
+          "round": "WC_S29:R2"
+        },
+        {
+          "user": "For the Harbor Crossing descriptive source note, record checked as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
+          "assistant": "The Harbor Crossing note starts at checked. The margin sketch is independent of exact area.",
+          "round": "WC_S29:R3"
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S30",
+      "date": "2024-03-31",
+      "dialogues": [
+        {
+          "round": "WC_S30:R1",
+          "user": "I want the Harbor Marker entry to preserve the subdued irregular variation without claiming more than the source shows.",
+          "assistant": "The Harbor Marker display offers weak spatial cues without confirming isolated objects. Keep an appearance note and avoid promoting an uncalibrated contrast to a material label.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/029_S2B_MSIL2A_20170924T93020_89_6_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_029:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S31",
+      "date": "2024-04-02",
+      "dialogues": [
+        {
+          "round": "WC_S31:R1",
+          "user": "Revisiting the Harbor Meadow note from WC_S22, additional checks are complete. Move its review forward by 1 stage(s) in the stored order.",
+          "assistant": "For Harbor Meadow, the ledger records 1 stage(s) forward. No new source file accompanied this check."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S32",
+      "date": "2024-04-04",
+      "dialogues": [
+        {
+          "round": "WC_S32:R1",
+          "user": "The weak bands at Harbor Station caught my eye while filing. Do they justify a traced shoreline?",
+          "assistant": "The display at Harbor Station offers texture variation rather than a clearly delineated land edge. Keep a banded-texture reference without constructing a shoreline through the grain.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/028_S2A_MSIL2A_20170613T101031_43_41_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_028:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S34",
+      "date": "2024-04-08",
+      "dialogues": [
+        {
+          "round": "WC_S34:R1",
+          "user": "For Harbor Terrace, should I keep a modest texture entry instead of a sharp transition that I cannot follow?",
+          "assistant": "Yes, the weakly varying gray display at Harbor Terrace supports a texture-based filing. Leave any precise regional split unapproved until it can be traced from stronger evidence.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/030_S2B_MSIL2A_20170906T101019_15_42_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_030:S1_002"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S35",
+      "date": "2024-04-10",
+      "dialogues": [
+        {
+          "round": "WC_S35:R1",
+          "user": "While sorting Harbor Field, I keep returning to the concentration of compact bright returns. Can I save that as a descriptive reference?",
+          "assistant": "At Harbor Field, their grouping is worth keeping, but intensity is not a calibrated density measure. File the return pattern separately from any ecological or population interpretation.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/031_S2A_MSIL2A_20170803T094031_32_22_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_031:S1_001"
+          ]
+        },
+        {
+          "user": "For the Harbor Field descriptive source note, record cleared as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
+          "assistant": "The Harbor Field note starts at cleared. The return pattern remains an uncalibrated observation.",
+          "round": "WC_S35:R2"
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S36",
+      "date": "2024-04-12",
+      "dialogues": [
+        {
+          "round": "WC_S36:R1",
+          "user": "For Harbor Parcel, I want to preserve the irregular tonal edge without making it look surveyed on the archive sketch.",
+          "assistant": "The broad contrast at Harbor Parcel can guide a descriptive outline. File the visible irregularity and leave exact boundary placement uncertain at finer scales.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/032_S2B_MSIL2A_20180525T094029_89_57_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_032:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S37",
+      "date": "2024-04-14",
+      "dialogues": [
+        {
+          "round": "WC_S37:R1",
+          "user": "The Harbor Corridor radar lacks the dark central feature I expected. What should remain in the entry?",
+          "assistant": "The displayed texture at Harbor Corridor is largely light gray with subtle elongated variations. Retain that source-based observation and avoid adding a central dark region from expectation.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/033_S2B_MSIL2A_20170709T094029_35_26_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_033:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S38",
+      "date": "2024-04-16",
+      "dialogues": [
+        {
+          "round": "WC_S38:R1",
+          "user": "Revisiting the Harbor Crossing note from WC_S29, additional checks are complete. Move its review forward by 1 stage(s) in the stored order.",
+          "assistant": "For Harbor Crossing, the ledger records 1 stage(s) forward. The apparent edge is still not a survey."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S39",
+      "date": "2024-04-18",
+      "dialogues": [
+        {
+          "round": "WC_S39:R1",
+          "user": "I'm adding Harbor Landing, but I cannot confidently follow a continuous dark shoreline in the radar. Is a texture-only note acceptable?",
+          "assistant": "The oblique tonal variation at Harbor Landing is usable even without a resolved shoreline. Keep a texture reference and leave a continuous boundary untraced.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/035_S2B_MSIL2A_20180511T100029_59_16_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_035:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S40",
+      "date": "2024-04-20",
+      "dialogues": [
+        {
+          "round": "WC_S40:R1",
+          "user": "For Harbor Corner, the small dark edge indentation seems more defensible than a broad central low-return area. I want to check my filing.",
+          "assistant": "The radar at Harbor Corner is mainly gray, with a local edge contrast worth keeping. Archive that limited feature instead of assuming a large central dark region.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/036_S2A_MSIL2A_20171101T094131_67_23_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_036:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S41",
+      "date": "2024-04-22",
+      "dialogues": [
+        {
+          "round": "WC_S41:R1",
+          "user": "Revisiting the Harbor Field note from WC_S35, earlier sign-offs have been withdrawn. Move its review back by 2 stage(s) in the stored order.",
+          "assistant": "For Harbor Field, the ledger records 2 stage(s) back. The return density remains uncalibrated."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S42",
+      "date": "2024-04-24",
+      "dialogues": [
+        {
+          "round": "WC_S42:R1",
+          "user": "My archive note for Harbor Anchor focuses on the broad tonal contrast. Is that enough without an object classification?",
+          "assistant": "The Harbor Anchor contrast supplies a regional reference without verifying a legal boundary. Preserve the image outline as descriptive evidence rather than exact survey geometry.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/038_S2B_MSIL2A_20180525T094029_40_88_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_038:S1_001"
+          ]
+        },
+        {
+          "user": "For the Harbor Anchor descriptive source note, record checked as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
+          "assistant": "The Harbor Anchor note starts at checked. Its outline is still descriptive, without legal status.",
+          "round": "WC_S42:R2"
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S43",
+      "date": "2024-04-26",
+      "dialogues": [
+        {
+          "round": "WC_S43:R1",
+          "user": "Revisiting the Harbor Anchor note from WC_S42, additional checks are complete. Move its review forward by 2 stage(s) in the stored order.",
+          "assistant": "For Harbor Anchor, the ledger records 2 stage(s) forward. The review supplies no boundary coordinates."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S44",
+      "date": "2024-04-28",
+      "dialogues": [
+        {
+          "round": "WC_S44:R1",
+          "user": "I'm filing Harbor Patch, but the radar display is nearly black. Are there really enough visible lines to record a connected network?",
+          "assistant": "The very dim marks at Harbor Patch do not establish reliable connecting geometry. Keep a visibility-limited reference without tracing a network from the scattered specks.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/040_S2A_MSIL2A_20180529T115401_34_43_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_040:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S45",
+      "date": "2024-04-30",
+      "dialogues": [
+        {
+          "round": "WC_S45:R1",
+          "user": "For Harbor Bend, I want the larger pale patch and the smaller streak treated as different observations in the archive.",
+          "assistant": "Their different extents at Harbor Bend are worth retaining. File the patch-and-streak arrangement without assuming they are the same physical feature type.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/041_S2B_MSIL2A_20170814T100029_61_15_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_041:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S46",
+      "date": "2024-05-02",
+      "dialogues": [
+        {
+          "round": "WC_S46:R1",
+          "user": "I'm uncertain how strongly to interpret the curved dark band at Harbor Shelf; help me keep the filing defensible.",
+          "assistant": "The Harbor Shelf shape belongs to this one source view; it does not establish rise or retreat. Archive the displayed region with acquisition history left unassigned.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/042_S2A_MSIL2A_20180413T95032_17_22_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_042:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S47",
+      "date": "2024-05-04",
+      "dialogues": [
+        {
+          "round": "WC_S47:R1",
+          "user": "I'm filing Harbor Line by the irregular dark-light margin; what interpretation should I avoid?",
+          "assistant": "The Harbor Line margin can guide an appearance sketch, with physical origin still open. Retain the source rendering rather than converting its contrast into a confirmed shoreline.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/043_S2A_MSIL2A_20171101T94132_14_50_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_043:S1_003"
+          ]
+        },
+        {
+          "user": "For the Harbor Line descriptive source note, record cleared as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
+          "assistant": "The Harbor Line note starts at cleared. No habitat classification follows from this review.",
+          "round": "WC_S47:R2"
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S48",
+      "date": "2024-05-06",
+      "dialogues": [
+        {
+          "round": "WC_S48:R1",
+          "user": "For Harbor Frame, I'm struggling to identify the dramatic margin mentioned in my draft. Should I instead file the faint divisions?",
+          "assistant": "The radar at Harbor Frame has weak internal organization rather than a dominant near-black boundary. Preserve those subtle divisions and avoid an exaggerated regional split.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/044_S2B_MSIL2A_20180521T100029_60_69_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_044:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S49",
+      "date": "2024-05-08",
+      "dialogues": [
+        {
+          "round": "WC_S49:R1",
+          "user": "I'm filing Harbor Window as a mostly even dark-gray view with one local contrast. I don't want to over-segment it.",
+          "assistant": "The local brightening at Harbor Window can be kept without partitioning the entire frame. Archive a mostly granular texture entry with that limited exception.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/045_S2A_MSIL2A_20180510T94032_0_17_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_045:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S50",
+      "date": "2024-05-10",
+      "dialogues": [
+        {
+          "round": "WC_S50:R1",
+          "user": "For Harbor Stone, I want to keep the weak banding without turning it into sharply different surface classes.",
+          "assistant": "The radar texture at Harbor Stone varies subtly across the view. Retain the banded appearance and leave categorical compartments out of the filing.",
+          "input_image": [
+            "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/046_S2B_MSIL2A_20170818T112109_66_82_S1_VV.png"
+          ],
+          "image_id": [
+            "WC_046:S1_001"
+          ]
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S51",
+      "date": "2024-05-12",
+      "dialogues": [
+        {
+          "round": "WC_S51:R1",
+          "user": "Revisiting the Harbor Ridge note from WC_S9, earlier sign-offs have been withdrawn. Move its review back by 1 stage(s) in the stored order.",
+          "assistant": "For Harbor Ridge, the ledger records 1 stage(s) back. This is an interpretation review, not ground evolution."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_S52",
+      "date": "2024-05-14",
+      "dialogues": [
+        {
+          "round": "WC_S52:R1",
+          "user": "Revisiting the Harbor Meadow note from WC_S22, earlier sign-offs have been withdrawn. Move its review back by 1 stage(s) in the stored order.",
+          "assistant": "For Harbor Meadow, the ledger records 1 stage(s) back. The groups have not gained object labels."
+        }
+      ]
+    },
+    {
+      "session_id": "WC_REVIEW_1",
+      "date": "2024-05-16",
+      "dialogues": [
+        {
+          "user": "Revisiting the Harbor Crossing note from WC_S29, additional checks are complete. Move its review forward by 1 stage(s) in the stored order.",
+          "assistant": "For Harbor Crossing, the ledger records 1 stage(s) forward. Fine placement still uses the supplied image.",
+          "round": "WC_REVIEW_1:R2"
+        }
+      ]
+    },
+    {
+      "session_id": "WC_REVIEW_2",
+      "date": "2024-05-18",
+      "dialogues": [
+        {
+          "user": "Revisiting the Harbor Line note from WC_S47, earlier sign-offs have been withdrawn. Move its review back by 1 stage(s) in the stored order.",
+          "assistant": "For Harbor Line, the ledger records 1 stage(s) back. Surface identity remains an open question.",
+          "round": "WC_REVIEW_2:R2"
+        }
+      ]
+    }
+  ]
+}

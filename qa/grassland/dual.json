@@ -1,0 +1,1690 @@
+{
+  "questions": [
+    {
+      "question_id": "GL2_X1_CUR_003",
+      "open_question": "In the archived RGB view of Dover Field, describe the organization of the entire frame. Answer in one or two sentences, stating where it lies in the frame, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "For this review entry, settle the following question: In the archived RGB view of Dover Field, which description best matches the organization of the entire frame?",
+      "options": {
+        "A": "Dark branching forms occupy much of the right half, smoother green ground extends toward the upper left, and pale patches reach the lower edge.",
+        "B": "Dark branching forms surround a smoother green center on all sides, while pale patches are confined to the upper-left corner.",
+        "C": "Dark branching forms occupy much of the left half, smoother green ground extends toward the upper right, and pale patches reach the lower edge.",
+        "D": "Dark branching forms occupy a band along the upper edge, smoother green ground fills the lower half, and pale patches sit near the top center."
+      },
+      "correct_option": "C",
+      "ground_truth": "Dark branching forms occupy much of the left half, smoother green ground extends toward the upper right, and pale patches reach the lower edge.",
+      "clue_rounds": [
+        "GL_S9:R2"
+      ],
+      "target_X": "X1",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "scene_configuration",
+      "evidence_slots": [
+        {
+          "round": "GL_S9:R2",
+          "image_index": 0,
+          "image_id": "GL_003:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "explanation": "Retrieve the spatial organization across the whole optical frame; the filing text does not give this arrangement.",
+      "temporal_interpretation_guard": "Session dates are discussion dates; no acquisition time or physical change is inferred.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Dark branching forms occupy much of the right half, smoother green ground extends toward the upper left, and pale patches reach the lower edge.",
+            "B": "Dark branching forms surround a smoother green center on all sides, while pale patches are confined to the upper-left corner.",
+            "C": "Dark branching forms occupy a band along the upper edge, smoother green ground fills the lower half, and pale patches sit near the top center.",
+            "D": "Dark branching forms occupy much of the left half, smoother green ground extends toward the upper right, and pale patches reach the lower edge."
+          },
+          "correct_option": "D",
+          "ground_truth": "Dark branching forms occupy much of the left half, smoother green ground extends toward the upper right, and pale patches reach the lower edge."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Dark branching forms occupy a band along the upper edge, smoother green ground fills the lower half, and pale patches sit near the top center.",
+            "B": "Dark branching forms occupy much of the left half, smoother green ground extends toward the upper right, and pale patches reach the lower edge.",
+            "C": "Dark branching forms surround a smoother green center on all sides, while pale patches are confined to the upper-left corner.",
+            "D": "Dark branching forms occupy much of the right half, smoother green ground extends toward the upper left, and pale patches reach the lower edge."
+          },
+          "correct_option": "B",
+          "ground_truth": "Dark branching forms occupy much of the left half, smoother green ground extends toward the upper right, and pale patches reach the lower edge."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Dark branching forms occupy much of the right half, smoother green ground extends toward the upper left, and pale patches reach the lower edge.",
+            "B": "Dark branching forms surround a smoother green center on all sides, while pale patches are confined to the upper-left corner.",
+            "C": "Dark branching forms occupy much of the left half, smoother green ground extends toward the upper right, and pale patches reach the lower edge.",
+            "D": "Dark branching forms occupy a band along the upper edge, smoother green ground fills the lower half, and pale patches sit near the top center."
+          },
+          "correct_option": "C",
+          "ground_truth": "Dark branching forms occupy much of the left half, smoother green ground extends toward the upper right, and pale patches reach the lower edge."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Dark branching forms occupy much of the left half, smoother green ground extends toward the upper right, and pale patches reach the lower edge.",
+            "B": "Dark branching forms occupy a band along the upper edge, smoother green ground fills the lower half, and pale patches sit near the top center.",
+            "C": "Dark branching forms surround a smoother green center on all sides, while pale patches are confined to the upper-left corner.",
+            "D": "Dark branching forms occupy much of the right half, smoother green ground extends toward the upper left, and pale patches reach the lower edge."
+          },
+          "correct_option": "A",
+          "ground_truth": "Dark branching forms occupy much of the left half, smoother green ground extends toward the upper right, and pale patches reach the lower edge."
+        }
+      ],
+      "item_id": "CUR-E04BC1EB04EBBFB3",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "scene_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For this review entry, settle the following question: In the archived RGB view of Dover Field, which description best matches the organization of the entire frame?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "GL2_X1_EXP_030",
+      "open_question": "Recall the entire RGB frame of Elm Grove. Describe its scene-wide organization. Answer in one or two sentences, stating where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "Select the answer that survives an image check: Recall the entire RGB frame of Elm Grove. Which scene-wide organization best matches it?",
+      "options": {
+        "A": "Dark-green and lighter-green areas form two compact blocks separated by one straight division.",
+        "B": "Numerous separate light-green clumps sit within a broader, dark-green background.",
+        "C": "Dark-green and lighter-green areas form long alternating strips across most of the frame.",
+        "D": "Numerous separate dark-green clumps sit within a broader, lighter-green background."
+      },
+      "correct_option": "D",
+      "ground_truth": "Numerous separate dark-green clumps sit within a broader, lighter-green background.",
+      "clue_rounds": [
+        "GL_S33:R1"
+      ],
+      "target_X": "X1",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "scene_configuration",
+      "evidence_slots": [
+        {
+          "round": "GL_S33:R1",
+          "image_index": 1,
+          "image_id": "GL_030:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "explanation": "Retrieve the organization of the full scene, rather than a named domain or one local feature.",
+      "temporal_interpretation_guard": "Session dates are discussion dates; no claim is made about acquisition time or physical change.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Dark-green and lighter-green areas form two compact blocks separated by one straight division.",
+            "B": "Numerous separate light-green clumps sit within a broader, dark-green background.",
+            "C": "Dark-green and lighter-green areas form long alternating strips across most of the frame.",
+            "D": "Numerous separate dark-green clumps sit within a broader, lighter-green background."
+          },
+          "correct_option": "D",
+          "ground_truth": "Numerous separate dark-green clumps sit within a broader, lighter-green background."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Numerous separate dark-green clumps sit within a broader, lighter-green background.",
+            "B": "Dark-green and lighter-green areas form long alternating strips across most of the frame.",
+            "C": "Dark-green and lighter-green areas form two compact blocks separated by one straight division.",
+            "D": "Numerous separate light-green clumps sit within a broader, dark-green background."
+          },
+          "correct_option": "A",
+          "ground_truth": "Numerous separate dark-green clumps sit within a broader, lighter-green background."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Dark-green and lighter-green areas form long alternating strips across most of the frame.",
+            "B": "Dark-green and lighter-green areas form two compact blocks separated by one straight division.",
+            "C": "Numerous separate dark-green clumps sit within a broader, lighter-green background.",
+            "D": "Numerous separate light-green clumps sit within a broader, dark-green background."
+          },
+          "correct_option": "C",
+          "ground_truth": "Numerous separate dark-green clumps sit within a broader, lighter-green background."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Dark-green and lighter-green areas form two compact blocks separated by one straight division.",
+            "B": "Numerous separate dark-green clumps sit within a broader, lighter-green background.",
+            "C": "Dark-green and lighter-green areas form long alternating strips across most of the frame.",
+            "D": "Numerous separate light-green clumps sit within a broader, dark-green background."
+          },
+          "correct_option": "B",
+          "ground_truth": "Numerous separate dark-green clumps sit within a broader, lighter-green background."
+        }
+      ],
+      "item_id": "EXP-5CE0F50E1FE8E216",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "scene_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Select the answer that survives an image check: Recall the entire RGB frame of Elm Grove. Which scene-wide organization best matches it?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "GL2_R021",
+      "open_question": "Describe Dover Landing VV followed by Elm Crest RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture and its relative size or extent. For \"Second view:\", state where it lies in the frame.",
+      "mcq_question": "Read the referenced view and select the supported option. Which pair matches Dover Landing VV followed by Elm Crest RGB?",
+      "options": {
+        "A": "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+        "B": "First view: Large bright blobs occupy the upper right, with narrower bright streaks at the lower left. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+        "C": "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.",
+        "D": "First view: Large bright blobs occupy the upper right, with narrower bright streaks at the lower left. Second view: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments."
+      },
+      "ground_truth": "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "clue_rounds": [
+        "GL_S7:R1",
+        "GL_S42:R2"
+      ],
+      "evidence_slots": [
+        {
+          "round": "GL_S7:R1",
+          "image_index": 0,
+          "image_id": "GL_006:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "GL_S42:R2",
+          "image_index": 0,
+          "image_id": "GL_033:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. These reviews correct interpretations of existing imagery, not physical surface changes. Rendered intensity is not calibrated density, height or material. Zero-luminance SAR assets must not support ground-feature claims.",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_evidence",
+      "explanation": "Retrieve the indicated source evidence; interpretation and material labels are not substitutes for the visible discriminator.",
+      "option_components": {
+        "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.": [
+          "Large bright blobs occupy the lower left, with narrower bright streaks at the upper right.",
+          "The irregular pale branching areas are concentrated along the upper edge beside angular green compartments."
+        ],
+        "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.": [
+          "Large bright blobs occupy the lower left, with narrower bright streaks at the upper right.",
+          "The irregular pale branching areas are concentrated along the lower edge beside angular green compartments."
+        ],
+        "First view: Large bright blobs occupy the upper right, with narrower bright streaks at the lower left. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.": [
+          "Large bright blobs occupy the upper right, with narrower bright streaks at the lower left.",
+          "The irregular pale branching areas are concentrated along the upper edge beside angular green compartments."
+        ],
+        "First view: Large bright blobs occupy the upper right, with narrower bright streaks at the lower left. Second view: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.": [
+          "Large bright blobs occupy the upper right, with narrower bright streaks at the lower left.",
+          "The irregular pale branching areas are concentrated along the lower edge beside angular green compartments."
+        ]
+      },
+      "correct_option": "A",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.",
+            "B": "First view: Large bright blobs occupy the upper right, with narrower bright streaks at the lower left. Second view: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.",
+            "C": "First view: Large bright blobs occupy the upper right, with narrower bright streaks at the lower left. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+            "D": "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+            "B": "First view: Large bright blobs occupy the upper right, with narrower bright streaks at the lower left. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+            "C": "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.",
+            "D": "First view: Large bright blobs occupy the upper right, with narrower bright streaks at the lower left. Second view: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: Large bright blobs occupy the upper right, with narrower bright streaks at the lower left. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+            "B": "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+            "C": "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.",
+            "D": "First view: Large bright blobs occupy the upper right, with narrower bright streaks at the lower left. Second view: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: Large bright blobs occupy the upper right, with narrower bright streaks at the lower left. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+            "B": "First view: Large bright blobs occupy the upper right, with narrower bright streaks at the lower left. Second view: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.",
+            "C": "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+            "D": "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments."
+        }
+      ],
+      "item_id": "Y3-7C734E3ABEB7546A",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Read the referenced view and select the supported option. Which pair matches Dover Landing VV followed by Elm Crest RGB?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "GL2_R022",
+      "open_question": "Describe Dover Corner VV followed by Elm Meadow RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form. For \"Second view:\", state where it lies in the frame.",
+      "mcq_question": "The evidence review asks one thing: Which pair matches Dover Corner VV followed by Elm Meadow RGB?",
+      "options": {
+        "A": "First view: An elongated bright band lies left of center with a dark upright groove immediately to its right. Second view: The small muted brown-green opening is below center within the otherwise broad green texture.",
+        "B": "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is below center within the otherwise broad green texture.",
+        "C": "First view: An elongated bright band lies left of center with a dark upright groove immediately to its right. Second view: The small muted brown-green opening is above center within the otherwise broad green texture.",
+        "D": "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is above center within the otherwise broad green texture."
+      },
+      "ground_truth": "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is below center within the otherwise broad green texture.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "clue_rounds": [
+        "GL_S9:R1",
+        "GL_S38:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "GL_S9:R1",
+          "image_index": 0,
+          "image_id": "GL_007:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "GL_S38:R1",
+          "image_index": 1,
+          "image_id": "GL_034:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. These reviews correct interpretations of existing imagery, not physical surface changes. Rendered intensity is not calibrated density, height or material. Zero-luminance SAR assets must not support ground-feature claims.",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_evidence",
+      "explanation": "Retrieve the indicated source evidence; interpretation and material labels are not substitutes for the visible discriminator.",
+      "option_components": {
+        "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is below center within the otherwise broad green texture.": [
+          "An elongated bright band lies right of center with a dark upright groove immediately to its left.",
+          "The small muted brown-green opening is below center within the otherwise broad green texture."
+        ],
+        "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is above center within the otherwise broad green texture.": [
+          "An elongated bright band lies right of center with a dark upright groove immediately to its left.",
+          "The small muted brown-green opening is above center within the otherwise broad green texture."
+        ],
+        "First view: An elongated bright band lies left of center with a dark upright groove immediately to its right. Second view: The small muted brown-green opening is below center within the otherwise broad green texture.": [
+          "An elongated bright band lies left of center with a dark upright groove immediately to its right.",
+          "The small muted brown-green opening is below center within the otherwise broad green texture."
+        ],
+        "First view: An elongated bright band lies left of center with a dark upright groove immediately to its right. Second view: The small muted brown-green opening is above center within the otherwise broad green texture.": [
+          "An elongated bright band lies left of center with a dark upright groove immediately to its right.",
+          "The small muted brown-green opening is above center within the otherwise broad green texture."
+        ]
+      },
+      "correct_option": "B",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is below center within the otherwise broad green texture.",
+            "B": "First view: An elongated bright band lies left of center with a dark upright groove immediately to its right. Second view: The small muted brown-green opening is below center within the otherwise broad green texture.",
+            "C": "First view: An elongated bright band lies left of center with a dark upright groove immediately to its right. Second view: The small muted brown-green opening is above center within the otherwise broad green texture.",
+            "D": "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is above center within the otherwise broad green texture."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is below center within the otherwise broad green texture."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is above center within the otherwise broad green texture.",
+            "B": "First view: An elongated bright band lies left of center with a dark upright groove immediately to its right. Second view: The small muted brown-green opening is below center within the otherwise broad green texture.",
+            "C": "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is below center within the otherwise broad green texture.",
+            "D": "First view: An elongated bright band lies left of center with a dark upright groove immediately to its right. Second view: The small muted brown-green opening is above center within the otherwise broad green texture."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is below center within the otherwise broad green texture."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: An elongated bright band lies left of center with a dark upright groove immediately to its right. Second view: The small muted brown-green opening is below center within the otherwise broad green texture.",
+            "B": "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is below center within the otherwise broad green texture.",
+            "C": "First view: An elongated bright band lies left of center with a dark upright groove immediately to its right. Second view: The small muted brown-green opening is above center within the otherwise broad green texture.",
+            "D": "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is above center within the otherwise broad green texture."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is below center within the otherwise broad green texture."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: An elongated bright band lies left of center with a dark upright groove immediately to its right. Second view: The small muted brown-green opening is below center within the otherwise broad green texture.",
+            "B": "First view: An elongated bright band lies left of center with a dark upright groove immediately to its right. Second view: The small muted brown-green opening is above center within the otherwise broad green texture.",
+            "C": "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is above center within the otherwise broad green texture.",
+            "D": "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is below center within the otherwise broad green texture."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is below center within the otherwise broad green texture."
+        }
+      ],
+      "item_id": "Y3-012175CD2BCF5A36",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "The evidence review asks one thing: Which pair matches Dover Corner VV followed by Elm Meadow RGB?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "GL2_R024",
+      "open_question": "Describe Dover Frame VV followed by Elm Crossing RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent. For \"Second view:\", state where it lies in the frame.",
+      "mcq_question": "Choose the interpretation justified by the image record: Which pair matches Dover Frame VV followed by Elm Crossing RGB?",
+      "options": {
+        "A": "First view: Broad bright regions occupy the upper left and lower right, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area.",
+        "B": "First view: Broad bright regions occupy the upper left and lower right, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the lower right, opposite the mottled pale-gray area.",
+        "C": "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area.",
+        "D": "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the lower right, opposite the mottled pale-gray area."
+      },
+      "ground_truth": "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "clue_rounds": [
+        "GL_S16:R1",
+        "GL_S43:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "GL_S16:R1",
+          "image_index": 0,
+          "image_id": "GL_014:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "GL_S43:R1",
+          "image_index": 1,
+          "image_id": "GL_039:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. These reviews correct interpretations of existing imagery, not physical surface changes. Rendered intensity is not calibrated density, height or material. Zero-luminance SAR assets must not support ground-feature claims.",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_evidence",
+      "explanation": "Retrieve the indicated source evidence; interpretation and material labels are not substitutes for the visible discriminator.",
+      "option_components": {
+        "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area.": [
+          "Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip.",
+          "Brown branching traces occupy the upper left, opposite the mottled pale-gray area."
+        ],
+        "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the lower right, opposite the mottled pale-gray area.": [
+          "Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip.",
+          "Brown branching traces occupy the lower right, opposite the mottled pale-gray area."
+        ],
+        "First view: Broad bright regions occupy the upper left and lower right, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area.": [
+          "Broad bright regions occupy the upper left and lower right, separated by a dark diagonal middle strip.",
+          "Brown branching traces occupy the upper left, opposite the mottled pale-gray area."
+        ],
+        "First view: Broad bright regions occupy the upper left and lower right, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the lower right, opposite the mottled pale-gray area.": [
+          "Broad bright regions occupy the upper left and lower right, separated by a dark diagonal middle strip.",
+          "Brown branching traces occupy the lower right, opposite the mottled pale-gray area."
+        ]
+      },
+      "correct_option": "C",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area.",
+            "B": "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the lower right, opposite the mottled pale-gray area.",
+            "C": "First view: Broad bright regions occupy the upper left and lower right, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the lower right, opposite the mottled pale-gray area.",
+            "D": "First view: Broad bright regions occupy the upper left and lower right, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: Broad bright regions occupy the upper left and lower right, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the lower right, opposite the mottled pale-gray area.",
+            "B": "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the lower right, opposite the mottled pale-gray area.",
+            "C": "First view: Broad bright regions occupy the upper left and lower right, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area.",
+            "D": "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: Broad bright regions occupy the upper left and lower right, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area.",
+            "B": "First view: Broad bright regions occupy the upper left and lower right, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the lower right, opposite the mottled pale-gray area.",
+            "C": "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area.",
+            "D": "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the lower right, opposite the mottled pale-gray area."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the lower right, opposite the mottled pale-gray area.",
+            "B": "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area.",
+            "C": "First view: Broad bright regions occupy the upper left and lower right, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the lower right, opposite the mottled pale-gray area.",
+            "D": "First view: Broad bright regions occupy the upper left and lower right, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: Broad bright regions occupy the upper right and lower left, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area."
+        }
+      ],
+      "item_id": "Y3-6CBA0769A079C233",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Choose the interpretation justified by the image record: Which pair matches Dover Frame VV followed by Elm Crossing RGB?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "GL2_R026",
+      "open_question": "Describe Dover Run VV followed by Elm Station RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent. For \"Second view:\", state where it lies in the frame.",
+      "mcq_question": "Start from the archived evidence and decide: Which pair matches Dover Run VV followed by Elm Station RGB?",
+      "options": {
+        "A": "First view: A broad near-white strip borders the right of a dark textured middle and left region. Second view: The most extensive white coverage is toward the lower and left sides, with elongated streaks dividing the brown and dark strips.",
+        "B": "First view: A broad near-white strip borders the right of a dark textured middle and left region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips.",
+        "C": "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the lower and left sides, with elongated streaks dividing the brown and dark strips.",
+        "D": "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips."
+      },
+      "ground_truth": "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "clue_rounds": [
+        "GL_S21:R1",
+        "GL_S46:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "GL_S21:R1",
+          "image_index": 0,
+          "image_id": "GL_019:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "GL_S46:R1",
+          "image_index": 1,
+          "image_id": "GL_041:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. These reviews correct interpretations of existing imagery, not physical surface changes. Rendered intensity is not calibrated density, height or material. Zero-luminance SAR assets must not support ground-feature claims.",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_evidence",
+      "explanation": "Retrieve the indicated source evidence; interpretation and material labels are not substitutes for the visible discriminator.",
+      "option_components": {
+        "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips.": [
+          "A broad near-white strip borders the left of a dark textured middle and right region.",
+          "The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips."
+        ],
+        "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the lower and left sides, with elongated streaks dividing the brown and dark strips.": [
+          "A broad near-white strip borders the left of a dark textured middle and right region.",
+          "The most extensive white coverage is toward the lower and left sides, with elongated streaks dividing the brown and dark strips."
+        ],
+        "First view: A broad near-white strip borders the right of a dark textured middle and left region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips.": [
+          "A broad near-white strip borders the right of a dark textured middle and left region.",
+          "The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips."
+        ],
+        "First view: A broad near-white strip borders the right of a dark textured middle and left region. Second view: The most extensive white coverage is toward the lower and left sides, with elongated streaks dividing the brown and dark strips.": [
+          "A broad near-white strip borders the right of a dark textured middle and left region.",
+          "The most extensive white coverage is toward the lower and left sides, with elongated streaks dividing the brown and dark strips."
+        ]
+      },
+      "correct_option": "D",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A broad near-white strip borders the right of a dark textured middle and left region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips.",
+            "B": "First view: A broad near-white strip borders the right of a dark textured middle and left region. Second view: The most extensive white coverage is toward the lower and left sides, with elongated streaks dividing the brown and dark strips.",
+            "C": "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips.",
+            "D": "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the lower and left sides, with elongated streaks dividing the brown and dark strips."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips.",
+            "B": "First view: A broad near-white strip borders the right of a dark textured middle and left region. Second view: The most extensive white coverage is toward the lower and left sides, with elongated streaks dividing the brown and dark strips.",
+            "C": "First view: A broad near-white strip borders the right of a dark textured middle and left region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips.",
+            "D": "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the lower and left sides, with elongated streaks dividing the brown and dark strips."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A broad near-white strip borders the right of a dark textured middle and left region. Second view: The most extensive white coverage is toward the lower and left sides, with elongated streaks dividing the brown and dark strips.",
+            "B": "First view: A broad near-white strip borders the right of a dark textured middle and left region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips.",
+            "C": "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the lower and left sides, with elongated streaks dividing the brown and dark strips.",
+            "D": "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A broad near-white strip borders the right of a dark textured middle and left region. Second view: The most extensive white coverage is toward the lower and left sides, with elongated streaks dividing the brown and dark strips.",
+            "B": "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips.",
+            "C": "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the lower and left sides, with elongated streaks dividing the brown and dark strips.",
+            "D": "First view: A broad near-white strip borders the right of a dark textured middle and left region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A broad near-white strip borders the left of a dark textured middle and right region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips."
+        }
+      ],
+      "item_id": "Y3-72DDC40616566E86",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Start from the archived evidence and decide: Which pair matches Dover Run VV followed by Elm Station RGB?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "GL2_R027",
+      "open_question": "Describe Dover Plateau VV followed by Elm Corridor RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "For this review entry, settle the following question: Which pair matches Dover Plateau VV followed by Elm Corridor RGB?",
+      "options": {
+        "A": "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters.",
+        "B": "First view: An irregular dark oblique band crosses the lower portion above a bright lower-right area. Second view: The tan-gray area with dark pockets occupies the lower right, opposite the pale small clusters.",
+        "C": "First view: An irregular dark oblique band crosses the lower portion above a bright lower-right area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters.",
+        "D": "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the lower right, opposite the pale small clusters."
+      },
+      "ground_truth": "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "clue_rounds": [
+        "GL_S22:R1",
+        "GL_S50:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "GL_S22:R1",
+          "image_index": 0,
+          "image_id": "GL_020:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "GL_S50:R1",
+          "image_index": 1,
+          "image_id": "GL_045:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. These reviews correct interpretations of existing imagery, not physical surface changes. Rendered intensity is not calibrated density, height or material. Zero-luminance SAR assets must not support ground-feature claims.",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_evidence",
+      "explanation": "Retrieve the indicated source evidence; interpretation and material labels are not substitutes for the visible discriminator.",
+      "option_components": {
+        "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters.": [
+          "An irregular dark oblique band crosses the upper portion below a bright upper-left area.",
+          "The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters."
+        ],
+        "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the lower right, opposite the pale small clusters.": [
+          "An irregular dark oblique band crosses the upper portion below a bright upper-left area.",
+          "The tan-gray area with dark pockets occupies the lower right, opposite the pale small clusters."
+        ],
+        "First view: An irregular dark oblique band crosses the lower portion above a bright lower-right area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters.": [
+          "An irregular dark oblique band crosses the lower portion above a bright lower-right area.",
+          "The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters."
+        ],
+        "First view: An irregular dark oblique band crosses the lower portion above a bright lower-right area. Second view: The tan-gray area with dark pockets occupies the lower right, opposite the pale small clusters.": [
+          "An irregular dark oblique band crosses the lower portion above a bright lower-right area.",
+          "The tan-gray area with dark pockets occupies the lower right, opposite the pale small clusters."
+        ]
+      },
+      "correct_option": "A",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: An irregular dark oblique band crosses the lower portion above a bright lower-right area. Second view: The tan-gray area with dark pockets occupies the lower right, opposite the pale small clusters.",
+            "B": "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the lower right, opposite the pale small clusters.",
+            "C": "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters.",
+            "D": "First view: An irregular dark oblique band crosses the lower portion above a bright lower-right area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters.",
+            "B": "First view: An irregular dark oblique band crosses the lower portion above a bright lower-right area. Second view: The tan-gray area with dark pockets occupies the lower right, opposite the pale small clusters.",
+            "C": "First view: An irregular dark oblique band crosses the lower portion above a bright lower-right area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters.",
+            "D": "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the lower right, opposite the pale small clusters."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: An irregular dark oblique band crosses the lower portion above a bright lower-right area. Second view: The tan-gray area with dark pockets occupies the lower right, opposite the pale small clusters.",
+            "B": "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the lower right, opposite the pale small clusters.",
+            "C": "First view: An irregular dark oblique band crosses the lower portion above a bright lower-right area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters.",
+            "D": "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: An irregular dark oblique band crosses the lower portion above a bright lower-right area. Second view: The tan-gray area with dark pockets occupies the lower right, opposite the pale small clusters.",
+            "B": "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters.",
+            "C": "First view: An irregular dark oblique band crosses the lower portion above a bright lower-right area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters.",
+            "D": "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the lower right, opposite the pale small clusters."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters."
+        }
+      ],
+      "item_id": "Y3-37C765E3F3C97829",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For this review entry, settle the following question: Which pair matches Dover Plateau VV followed by Elm Corridor RGB?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "GL2_R028",
+      "open_question": "Describe Elm Sector VV followed by Dover Terrace RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame and its tone or brightness relative to its surroundings. For \"Second view:\", state where it lies in the frame.",
+      "mcq_question": "What should the archive record here? Which pair matches Elm Sector VV followed by Dover Terrace RGB?",
+      "options": {
+        "A": "First view: Two elongated dark upright bands flank a brighter middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame.",
+        "B": "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame.",
+        "C": "First view: Two elongated dark upright bands flank a brighter middle strip. Second view: The pale curving lines are concentrated along the lower edge of the green frame.",
+        "D": "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the lower edge of the green frame."
+      },
+      "ground_truth": "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "clue_rounds": [
+        "GL_S24:R1",
+        "GL_S3:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "GL_S24:R1",
+          "image_index": 0,
+          "image_id": "GL_022:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "GL_S3:R1",
+          "image_index": 1,
+          "image_id": "GL_002:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. These reviews correct interpretations of existing imagery, not physical surface changes. Rendered intensity is not calibrated density, height or material. Zero-luminance SAR assets must not support ground-feature claims.",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_evidence",
+      "explanation": "Retrieve the indicated source evidence; interpretation and material labels are not substitutes for the visible discriminator.",
+      "option_components": {
+        "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame.": [
+          "Two elongated bright upright bands flank a darker middle strip.",
+          "The pale curving lines are concentrated along the upper edge of the green frame."
+        ],
+        "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the lower edge of the green frame.": [
+          "Two elongated bright upright bands flank a darker middle strip.",
+          "The pale curving lines are concentrated along the lower edge of the green frame."
+        ],
+        "First view: Two elongated dark upright bands flank a brighter middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame.": [
+          "Two elongated dark upright bands flank a brighter middle strip.",
+          "The pale curving lines are concentrated along the upper edge of the green frame."
+        ],
+        "First view: Two elongated dark upright bands flank a brighter middle strip. Second view: The pale curving lines are concentrated along the lower edge of the green frame.": [
+          "Two elongated dark upright bands flank a brighter middle strip.",
+          "The pale curving lines are concentrated along the lower edge of the green frame."
+        ]
+      },
+      "correct_option": "B",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: Two elongated dark upright bands flank a brighter middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame.",
+            "B": "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the lower edge of the green frame.",
+            "C": "First view: Two elongated dark upright bands flank a brighter middle strip. Second view: The pale curving lines are concentrated along the lower edge of the green frame.",
+            "D": "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: Two elongated dark upright bands flank a brighter middle strip. Second view: The pale curving lines are concentrated along the lower edge of the green frame.",
+            "B": "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the lower edge of the green frame.",
+            "C": "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame.",
+            "D": "First view: Two elongated dark upright bands flank a brighter middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: Two elongated dark upright bands flank a brighter middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame.",
+            "B": "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame.",
+            "C": "First view: Two elongated dark upright bands flank a brighter middle strip. Second view: The pale curving lines are concentrated along the lower edge of the green frame.",
+            "D": "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the lower edge of the green frame."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame.",
+            "B": "First view: Two elongated dark upright bands flank a brighter middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame.",
+            "C": "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the lower edge of the green frame.",
+            "D": "First view: Two elongated dark upright bands flank a brighter middle strip. Second view: The pale curving lines are concentrated along the lower edge of the green frame."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: Two elongated bright upright bands flank a darker middle strip. Second view: The pale curving lines are concentrated along the upper edge of the green frame."
+        }
+      ],
+      "item_id": "Y3-A713B74D15C87B7C",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "What should the archive record here? Which pair matches Elm Sector VV followed by Dover Terrace RGB?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "GL2_R029",
+      "open_question": "Describe Dover Station VV followed by Dover Parcel RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent. For \"Second view:\", state where it lies in the frame.",
+      "mcq_question": "Image-based decision for this item: Which pair matches Dover Station VV followed by Dover Parcel RGB?",
+      "options": {
+        "A": "First view: A dark vertical strip lies on the right beside broad near-white streaked texture to the left. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze.",
+        "B": "First view: A dark vertical strip lies on the right beside broad near-white streaked texture to the left. Second view: The conspicuous pale winding line is near the upper-right edge, beneath the diffuse haze.",
+        "C": "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze.",
+        "D": "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the upper-right edge, beneath the diffuse haze."
+      },
+      "ground_truth": "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "clue_rounds": [
+        "GL_S2:R1",
+        "GL_S5:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "GL_S2:R1",
+          "image_index": 0,
+          "image_id": "GL_001:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "GL_S5:R1",
+          "image_index": 1,
+          "image_id": "GL_004:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. These reviews correct interpretations of existing imagery, not physical surface changes. Rendered intensity is not calibrated density, height or material. Zero-luminance SAR assets must not support ground-feature claims.",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_evidence",
+      "explanation": "Retrieve the indicated source evidence; interpretation and material labels are not substitutes for the visible discriminator.",
+      "option_components": {
+        "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze.": [
+          "A dark vertical strip lies on the left beside broad near-white streaked texture to the right.",
+          "The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze."
+        ],
+        "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the upper-right edge, beneath the diffuse haze.": [
+          "A dark vertical strip lies on the left beside broad near-white streaked texture to the right.",
+          "The conspicuous pale winding line is near the upper-right edge, beneath the diffuse haze."
+        ],
+        "First view: A dark vertical strip lies on the right beside broad near-white streaked texture to the left. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze.": [
+          "A dark vertical strip lies on the right beside broad near-white streaked texture to the left.",
+          "The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze."
+        ],
+        "First view: A dark vertical strip lies on the right beside broad near-white streaked texture to the left. Second view: The conspicuous pale winding line is near the upper-right edge, beneath the diffuse haze.": [
+          "A dark vertical strip lies on the right beside broad near-white streaked texture to the left.",
+          "The conspicuous pale winding line is near the upper-right edge, beneath the diffuse haze."
+        ]
+      },
+      "correct_option": "C",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze.",
+            "B": "First view: A dark vertical strip lies on the right beside broad near-white streaked texture to the left. Second view: The conspicuous pale winding line is near the upper-right edge, beneath the diffuse haze.",
+            "C": "First view: A dark vertical strip lies on the right beside broad near-white streaked texture to the left. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze.",
+            "D": "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the upper-right edge, beneath the diffuse haze."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A dark vertical strip lies on the right beside broad near-white streaked texture to the left. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze.",
+            "B": "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze.",
+            "C": "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the upper-right edge, beneath the diffuse haze.",
+            "D": "First view: A dark vertical strip lies on the right beside broad near-white streaked texture to the left. Second view: The conspicuous pale winding line is near the upper-right edge, beneath the diffuse haze."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A dark vertical strip lies on the right beside broad near-white streaked texture to the left. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze.",
+            "B": "First view: A dark vertical strip lies on the right beside broad near-white streaked texture to the left. Second view: The conspicuous pale winding line is near the upper-right edge, beneath the diffuse haze.",
+            "C": "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze.",
+            "D": "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the upper-right edge, beneath the diffuse haze."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A dark vertical strip lies on the right beside broad near-white streaked texture to the left. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze.",
+            "B": "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the upper-right edge, beneath the diffuse haze.",
+            "C": "First view: A dark vertical strip lies on the right beside broad near-white streaked texture to the left. Second view: The conspicuous pale winding line is near the upper-right edge, beneath the diffuse haze.",
+            "D": "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A dark vertical strip lies on the left beside broad near-white streaked texture to the right. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze."
+        }
+      ],
+      "item_id": "Y3-82579409C0C93A26",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Image-based decision for this item: Which pair matches Dover Station VV followed by Dover Parcel RGB?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "GL2_R031",
+      "open_question": "Describe the requested archived visual evidence. Describe Dover Field VV followed by Linden Bend RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent. For \"Second view:\", state where it lies in the frame.",
+      "mcq_question": "Which pair matches Dover Field VV followed by Linden Bend RGB?",
+      "options": {
+        "A": "First view: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame.",
+        "B": "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the upper left of the brown frame.",
+        "C": "First view: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Second view: The local white patch and adjoining dark patch are at the upper left of the brown frame.",
+        "D": "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame."
+      },
+      "ground_truth": "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "clue_rounds": [
+        "GL_S4:R1",
+        "GL_S18:R2"
+      ],
+      "evidence_slots": [
+        {
+          "round": "GL_S4:R1",
+          "image_index": 0,
+          "image_id": "GL_003:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "GL_S18:R2",
+          "image_index": 0,
+          "image_id": "GL_011:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. These reviews correct interpretations of existing imagery, not physical surface changes. Rendered intensity is not calibrated density, height or material. Zero-luminance SAR assets must not support ground-feature claims.",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_evidence",
+      "explanation": "Retrieve the indicated source evidence; interpretation and material labels are not substitutes for the visible discriminator.",
+      "option_components": {
+        "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame.": [
+          "A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge.",
+          "The local white patch and adjoining dark patch are at the lower right of the brown frame."
+        ],
+        "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the upper left of the brown frame.": [
+          "A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge.",
+          "The local white patch and adjoining dark patch are at the upper left of the brown frame."
+        ],
+        "First view: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame.": [
+          "A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge.",
+          "The local white patch and adjoining dark patch are at the lower right of the brown frame."
+        ],
+        "First view: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Second view: The local white patch and adjoining dark patch are at the upper left of the brown frame.": [
+          "A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge.",
+          "The local white patch and adjoining dark patch are at the upper left of the brown frame."
+        ]
+      },
+      "correct_option": "D",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame.",
+            "B": "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the upper left of the brown frame.",
+            "C": "First view: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Second view: The local white patch and adjoining dark patch are at the upper left of the brown frame.",
+            "D": "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame.",
+            "B": "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the upper left of the brown frame.",
+            "C": "First view: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Second view: The local white patch and adjoining dark patch are at the upper left of the brown frame.",
+            "D": "First view: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Second view: The local white patch and adjoining dark patch are at the upper left of the brown frame.",
+            "B": "First view: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame.",
+            "C": "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame.",
+            "D": "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the upper left of the brown frame."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the upper left of the brown frame.",
+            "B": "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame.",
+            "C": "First view: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Second view: The local white patch and adjoining dark patch are at the upper left of the brown frame.",
+            "D": "First view: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame."
+        }
+      ],
+      "item_id": "Y3-C6828175866D9131",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Describe the requested archived visual evidence. Which pair matches Dover Field VV followed by Linden Bend RGB?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "GL2_R051",
+      "open_question": "After the RGB arrival in GL_S42:R2, describe the earlier SAR evidence at Elm Crest and the optical revision of its provisional sketch. Give your answer as 2 parts, each beginning with its label: \"Earlier SAR:\", \"Updated optical entry:\". For each part, state where it lies in the frame.",
+      "mcq_question": "For archive filing, determine the supported reading: After the RGB arrival in GL_S42:R2, which pair preserves the earlier SAR evidence at Elm Crest and correctly records the optical revision of its provisional sketch?",
+      "options": {
+        "A": "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+        "B": "Earlier SAR: Bright elongated marks occupy the lower part and rise through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+        "C": "Earlier SAR: Bright elongated marks occupy the lower part and rise through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.",
+        "D": "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments."
+      },
+      "ground_truth": "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+      "target_X": "X2",
+      "target_Y": "Y3",
+      "clue_rounds": [
+        "GL_S37:R1",
+        "GL_S42:R2"
+      ],
+      "evidence_slots": [
+        {
+          "round": "GL_S37:R1",
+          "image_index": 0,
+          "image_id": "GL_033:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "GL_S42:R2",
+          "image_index": 0,
+          "image_id": "GL_033:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. These reviews correct interpretations of existing imagery, not physical surface changes. Rendered intensity is not calibrated density, height or material. Zero-luminance SAR assets must not support ground-feature claims.",
+      "reasoning_type": "state_update",
+      "memory_operation": "resolve_updated_record",
+      "question_family": "visual_record_update",
+      "explanation": "SAR arrives first with an explicitly tentative optical prediction. A later session introduces the existing same-place RGB for the first time and revises that prediction. Retrieve the earlier radar appearance and the new optical geometry; both revised optical candidates share the correction status, so the verbal rejection alone does not choose the optical component. Arrival dates are discussion dates, not a surface-change sequence.",
+      "option_components": {
+        "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.": [
+          "Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips.",
+          "Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments."
+        ],
+        "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.": [
+          "Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips.",
+          "Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments."
+        ],
+        "Earlier SAR: Bright elongated marks occupy the lower part and rise through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.": [
+          "Bright elongated marks occupy the lower part and rise through the middle, separated by darker strips.",
+          "Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments."
+        ],
+        "Earlier SAR: Bright elongated marks occupy the lower part and rise through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.": [
+          "Bright elongated marks occupy the lower part and rise through the middle, separated by darker strips.",
+          "Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments."
+        ]
+      },
+      "supersedes_round": "GL_S37:R1",
+      "update_round": "GL_S42:R2",
+      "current_status": "optical_hypothesis_revised",
+      "update_subtype": "delayed_same_place_optical_evidence",
+      "correct_option": "A",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+            "B": "Earlier SAR: Bright elongated marks occupy the lower part and rise through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+            "C": "Earlier SAR: Bright elongated marks occupy the lower part and rise through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.",
+            "D": "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments."
+          },
+          "correct_option": "A",
+          "ground_truth": "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Earlier SAR: Bright elongated marks occupy the lower part and rise through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.",
+            "B": "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+            "C": "Earlier SAR: Bright elongated marks occupy the lower part and rise through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+            "D": "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments."
+          },
+          "correct_option": "B",
+          "ground_truth": "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Earlier SAR: Bright elongated marks occupy the lower part and rise through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+            "B": "Earlier SAR: Bright elongated marks occupy the lower part and rise through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.",
+            "C": "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.",
+            "D": "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments."
+          },
+          "correct_option": "D",
+          "ground_truth": "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.",
+            "B": "Earlier SAR: Bright elongated marks occupy the lower part and rise through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the lower edge beside angular green compartments.",
+            "C": "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
+            "D": "Earlier SAR: Bright elongated marks occupy the lower part and rise through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments."
+          },
+          "correct_option": "C",
+          "ground_truth": "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments."
+        }
+      ],
+      "item_id": "Y3-FBC29C5892EB4357",
+      "initial_interpretation": "A single connected pale optical corridor tentatively predicted.",
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "revision_or_conflict_resolution",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For archive filing, determine the supported reading: After the RGB arrival in GL_S42:R2, which pair preserves the earlier SAR evidence at Elm Crest and correctly records the optical revision of its provisional sketch?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "GL2_R060",
+      "open_question": "After the RGB arrival in GL_S47:R2, describe the earlier SAR evidence at Elm View and the optical revision of its provisional sketch. Give your answer as 2 parts, each beginning with its label: \"Earlier SAR:\", \"Updated optical entry:\". For \"Earlier SAR:\", state where it lies in the frame. For \"Updated optical entry:\", state where it lies in the frame and its texture.",
+      "mcq_question": "When recording this sample, resolve the following: After the RGB arrival in GL_S47:R2, which pair preserves the earlier SAR evidence at Elm View and correctly records the optical revision of its provisional sketch?",
+      "options": {
+        "A": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace cuts through the dark elongated patch and branches toward the lower right.",
+        "B": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left.",
+        "C": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration above center, with darker traces toward the right. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left.",
+        "D": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration above center, with darker traces toward the right. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace cuts through the dark elongated patch and branches toward the lower right."
+      },
+      "ground_truth": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left.",
+      "target_X": "X4",
+      "target_Y": "Y3",
+      "clue_rounds": [
+        "GL_S42:R1",
+        "GL_S47:R2"
+      ],
+      "evidence_slots": [
+        {
+          "round": "GL_S42:R1",
+          "image_index": 0,
+          "image_id": "GL_038:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "GL_S47:R2",
+          "image_index": 0,
+          "image_id": "GL_038:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. These reviews correct interpretations of existing imagery, not physical surface changes. Rendered intensity is not calibrated density, height or material. Zero-luminance SAR assets must not support ground-feature claims.",
+      "reasoning_type": "state_update",
+      "memory_operation": "resolve_updated_record",
+      "question_family": "visual_record_update",
+      "explanation": "SAR arrives first with an explicitly tentative optical prediction. A later session introduces the existing same-place RGB for the first time and revises that prediction. Retrieve the earlier radar appearance and the new optical geometry; both revised optical candidates share the correction status, so the verbal rejection alone does not choose the optical component. Arrival dates are discussion dates, not a surface-change sequence.",
+      "option_components": {
+        "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left.": [
+          "The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left.",
+          "Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left."
+        ],
+        "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace cuts through the dark elongated patch and branches toward the lower right.": [
+          "The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left.",
+          "Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace cuts through the dark elongated patch and branches toward the lower right."
+        ],
+        "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration above center, with darker traces toward the right. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left.": [
+          "The gray radar frame has a conspicuous elongated bright concentration above center, with darker traces toward the right.",
+          "Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left."
+        ],
+        "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration above center, with darker traces toward the right. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace cuts through the dark elongated patch and branches toward the lower right.": [
+          "The gray radar frame has a conspicuous elongated bright concentration above center, with darker traces toward the right.",
+          "Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace cuts through the dark elongated patch and branches toward the lower right."
+        ]
+      },
+      "supersedes_round": "GL_S42:R1",
+      "update_round": "GL_S47:R2",
+      "current_status": "optical_hypothesis_revised",
+      "update_subtype": "delayed_same_place_optical_evidence",
+      "correct_option": "B",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration above center, with darker traces toward the right. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace cuts through the dark elongated patch and branches toward the lower right.",
+            "B": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace cuts through the dark elongated patch and branches toward the lower right.",
+            "C": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration above center, with darker traces toward the right. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left.",
+            "D": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left."
+          },
+          "correct_option": "D",
+          "ground_truth": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration above center, with darker traces toward the right. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left.",
+            "B": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace cuts through the dark elongated patch and branches toward the lower right.",
+            "C": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left.",
+            "D": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration above center, with darker traces toward the right. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace cuts through the dark elongated patch and branches toward the lower right."
+          },
+          "correct_option": "C",
+          "ground_truth": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace cuts through the dark elongated patch and branches toward the lower right.",
+            "B": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left.",
+            "C": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration above center, with darker traces toward the right. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left.",
+            "D": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration above center, with darker traces toward the right. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace cuts through the dark elongated patch and branches toward the lower right."
+          },
+          "correct_option": "B",
+          "ground_truth": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left.",
+            "B": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace cuts through the dark elongated patch and branches toward the lower right.",
+            "C": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration above center, with darker traces toward the right. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace cuts through the dark elongated patch and branches toward the lower right.",
+            "D": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration above center, with darker traces toward the right. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left."
+          },
+          "correct_option": "A",
+          "ground_truth": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left."
+        }
+      ],
+      "item_id": "Y3-EB1B86547BFFDD59",
+      "initial_interpretation": "A straight optical connector provisionally sketched.",
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "revision_or_conflict_resolution",
+        "fine_detail_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "When recording this sample, resolve the following: After the RGB arrival in GL_S47:R2, which pair preserves the earlier SAR evidence at Elm View and correctly records the optical revision of its provisional sketch?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "GL2_R030",
+      "open_question": "Describe Dover Terrace VV followed by Dover Patch RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Use the named visual evidence to make the call: Which pair matches Dover Terrace VV followed by Dover Patch RGB?",
+      "options": {
+        "A": "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the lower left of the reddish-brown ground.",
+        "B": "First view: A broad bright strip on the right meets gray texture along a curved upright edge. Second view: The small green angular patch is near the lower left of the reddish-brown ground.",
+        "C": "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground.",
+        "D": "First view: A broad bright strip on the right meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground."
+      },
+      "ground_truth": "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "clue_rounds": [
+        "GL_S3:R1",
+        "GL_S12:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "GL_S3:R1",
+          "image_index": 0,
+          "image_id": "GL_002:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "GL_S12:R1",
+          "image_index": 1,
+          "image_id": "GL_010:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. These reviews correct interpretations of existing imagery, not physical surface changes. Rendered intensity is not calibrated density, height or material. Zero-luminance SAR assets must not support ground-feature claims.",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_evidence",
+      "explanation": "Retrieve the indicated source evidence; interpretation and material labels are not substitutes for the visible discriminator.",
+      "option_components": {
+        "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground.": [
+          "A broad bright strip on the left meets gray texture along a curved upright edge.",
+          "The small green angular patch is near the upper right of the reddish-brown ground."
+        ],
+        "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the lower left of the reddish-brown ground.": [
+          "A broad bright strip on the left meets gray texture along a curved upright edge.",
+          "The small green angular patch is near the lower left of the reddish-brown ground."
+        ],
+        "First view: A broad bright strip on the right meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground.": [
+          "A broad bright strip on the right meets gray texture along a curved upright edge.",
+          "The small green angular patch is near the upper right of the reddish-brown ground."
+        ],
+        "First view: A broad bright strip on the right meets gray texture along a curved upright edge. Second view: The small green angular patch is near the lower left of the reddish-brown ground.": [
+          "A broad bright strip on the right meets gray texture along a curved upright edge.",
+          "The small green angular patch is near the lower left of the reddish-brown ground."
+        ]
+      },
+      "correct_option": "C",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the lower left of the reddish-brown ground.",
+            "B": "First view: A broad bright strip on the right meets gray texture along a curved upright edge. Second view: The small green angular patch is near the lower left of the reddish-brown ground.",
+            "C": "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground.",
+            "D": "First view: A broad bright strip on the right meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A broad bright strip on the right meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground.",
+            "B": "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the lower left of the reddish-brown ground.",
+            "C": "First view: A broad bright strip on the right meets gray texture along a curved upright edge. Second view: The small green angular patch is near the lower left of the reddish-brown ground.",
+            "D": "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A broad bright strip on the right meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground.",
+            "B": "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground.",
+            "C": "First view: A broad bright strip on the right meets gray texture along a curved upright edge. Second view: The small green angular patch is near the lower left of the reddish-brown ground.",
+            "D": "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the lower left of the reddish-brown ground."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground.",
+            "B": "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the lower left of the reddish-brown ground.",
+            "C": "First view: A broad bright strip on the right meets gray texture along a curved upright edge. Second view: The small green angular patch is near the lower left of the reddish-brown ground.",
+            "D": "First view: A broad bright strip on the right meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the upper right of the reddish-brown ground."
+        }
+      ],
+      "item_id": "Y3-E9F4AB3603C62627",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Use the named visual evidence to make the call: Which pair matches Dover Terrace VV followed by Dover Patch RGB?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "GL2_R032",
+      "open_question": "Describe Dover Parcel VV followed by Dover Window RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Select the answer that survives an image check: Which pair matches Dover Parcel VV followed by Dover Window RGB?",
+      "options": {
+        "A": "First view: Broad near-white banding borders the left and top of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse.",
+        "B": "First view: Broad near-white banding borders the left and top of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the lower right beside the muted green-brown expanse.",
+        "C": "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the lower right beside the muted green-brown expanse.",
+        "D": "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse."
+      },
+      "ground_truth": "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse.",
+      "target_X": "X2",
+      "target_Y": "Y2",
+      "clue_rounds": [
+        "GL_S5:R1",
+        "GL_S17:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "GL_S5:R1",
+          "image_index": 0,
+          "image_id": "GL_004:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "GL_S17:R1",
+          "image_index": 1,
+          "image_id": "GL_015:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. These reviews correct interpretations of existing imagery, not physical surface changes. Rendered intensity is not calibrated density, height or material. Zero-luminance SAR assets must not support ground-feature claims.",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "paired_visual_evidence",
+      "explanation": "Retrieve the indicated source evidence; interpretation and material labels are not substitutes for the visible discriminator.",
+      "option_components": {
+        "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse.": [
+          "Broad near-white banding borders the right and bottom of a darker elongated interior.",
+          "The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse."
+        ],
+        "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the lower right beside the muted green-brown expanse.": [
+          "Broad near-white banding borders the right and bottom of a darker elongated interior.",
+          "The curved blue-green area with its pale rim occupies the lower right beside the muted green-brown expanse."
+        ],
+        "First view: Broad near-white banding borders the left and top of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse.": [
+          "Broad near-white banding borders the left and top of a darker elongated interior.",
+          "The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse."
+        ],
+        "First view: Broad near-white banding borders the left and top of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the lower right beside the muted green-brown expanse.": [
+          "Broad near-white banding borders the left and top of a darker elongated interior.",
+          "The curved blue-green area with its pale rim occupies the lower right beside the muted green-brown expanse."
+        ]
+      },
+      "correct_option": "D",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: Broad near-white banding borders the left and top of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the lower right beside the muted green-brown expanse.",
+            "B": "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse.",
+            "C": "First view: Broad near-white banding borders the left and top of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse.",
+            "D": "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the lower right beside the muted green-brown expanse."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: Broad near-white banding borders the left and top of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse.",
+            "B": "First view: Broad near-white banding borders the left and top of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the lower right beside the muted green-brown expanse.",
+            "C": "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the lower right beside the muted green-brown expanse.",
+            "D": "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the lower right beside the muted green-brown expanse.",
+            "B": "First view: Broad near-white banding borders the left and top of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the lower right beside the muted green-brown expanse.",
+            "C": "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse.",
+            "D": "First view: Broad near-white banding borders the left and top of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse.",
+            "B": "First view: Broad near-white banding borders the left and top of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse.",
+            "C": "First view: Broad near-white banding borders the left and top of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the lower right beside the muted green-brown expanse.",
+            "D": "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the lower right beside the muted green-brown expanse."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: Broad near-white banding borders the right and bottom of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse."
+        }
+      ],
+      "item_id": "Y3-690A98188759697D",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "layout_level_evidence",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Select the answer that survives an image check: Which pair matches Dover Parcel VV followed by Dover Window RGB?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "GL2_R055",
+      "open_question": "After the RGB arrival in GL_S9:R2, describe the earlier SAR evidence at Dover Field and the optical revision of its provisional sketch. Give your answer as 2 parts, each beginning with its label: \"Earlier SAR:\", \"Updated optical entry:\". For \"Earlier SAR:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent. For \"Updated optical entry:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "Read the referenced view and select the supported option. After the RGB arrival in GL_S9:R2, which pair preserves the earlier SAR evidence at Dover Field and correctly records the optical revision of its provisional sketch?",
+      "options": {
+        "A": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip.",
+        "B": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, falling toward the right beside a dark strip.",
+        "C": "Earlier SAR: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, falling toward the right beside a dark strip.",
+        "D": "Earlier SAR: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip."
+      },
+      "ground_truth": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip.",
+      "target_X": "X4",
+      "target_Y": "Y3",
+      "clue_rounds": [
+        "GL_S4:R1",
+        "GL_S9:R2"
+      ],
+      "evidence_slots": [
+        {
+          "round": "GL_S4:R1",
+          "image_index": 0,
+          "image_id": "GL_003:S1_001",
+          "modality": "SAR"
+        },
+        {
+          "round": "GL_S9:R2",
+          "image_index": 0,
+          "image_id": "GL_003:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "temporal_interpretation_guard": "Discussion dates are not acquisition dates. These reviews correct interpretations of existing imagery, not physical surface changes. Rendered intensity is not calibrated density, height or material. Zero-luminance SAR assets must not support ground-feature claims.",
+      "reasoning_type": "state_update",
+      "memory_operation": "resolve_updated_record",
+      "question_family": "visual_record_update",
+      "explanation": "SAR arrives first with an explicitly tentative optical prediction. A later session introduces the existing same-place RGB for the first time and revises that prediction. Retrieve the earlier radar appearance and the new optical geometry; both revised optical candidates share the correction status, so the verbal rejection alone does not choose the optical component. Arrival dates are discussion dates, not a surface-change sequence.",
+      "option_components": {
+        "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip.": [
+          "A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge.",
+          "Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip."
+        ],
+        "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, falling toward the right beside a dark strip.": [
+          "A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge.",
+          "Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, falling toward the right beside a dark strip."
+        ],
+        "Earlier SAR: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip.": [
+          "A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge.",
+          "Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip."
+        ],
+        "Earlier SAR: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, falling toward the right beside a dark strip.": [
+          "A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge.",
+          "Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, falling toward the right beside a dark strip."
+        ]
+      },
+      "supersedes_round": "GL_S4:R1",
+      "update_round": "GL_S9:R2",
+      "current_status": "optical_hypothesis_revised",
+      "update_subtype": "delayed_same_place_optical_evidence",
+      "correct_option": "A",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Earlier SAR: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, falling toward the right beside a dark strip.",
+            "B": "Earlier SAR: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip.",
+            "C": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip.",
+            "D": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, falling toward the right beside a dark strip."
+          },
+          "correct_option": "C",
+          "ground_truth": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Earlier SAR: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip.",
+            "B": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip.",
+            "C": "Earlier SAR: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, falling toward the right beside a dark strip.",
+            "D": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, falling toward the right beside a dark strip."
+          },
+          "correct_option": "B",
+          "ground_truth": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Earlier SAR: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, falling toward the right beside a dark strip.",
+            "B": "Earlier SAR: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip.",
+            "C": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, falling toward the right beside a dark strip.",
+            "D": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip."
+          },
+          "correct_option": "D",
+          "ground_truth": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip.",
+            "B": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, falling toward the right beside a dark strip.",
+            "C": "Earlier SAR: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, falling toward the right beside a dark strip.",
+            "D": "Earlier SAR: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip."
+          },
+          "correct_option": "A",
+          "ground_truth": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip."
+        }
+      ],
+      "item_id": "Y3-5DD8CE793AB47852",
+      "initial_interpretation": "A tile-spanning pale optical feature tentatively predicted.",
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "revision_or_conflict_resolution",
+        "fine_detail_discrimination",
+        "mixed_sensor_evidence",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Read the referenced view and select the supported option. After the RGB arrival in GL_S9:R2, which pair preserves the earlier SAR evidence at Dover Field and correctly records the optical revision of its provisional sketch?",
+      "open_question_rewrite": "rewrite"
+    }
+  ]
+}

@@ -1,0 +1,1554 @@
+{
+  "questions": [
+    {
+      "question_id": "FR1_X1_CUR_034",
+      "open_question": "In the archived RGB view of Dover Vale, describe the organization of the entire frame. Answer in one or two sentences, stating where it lies in the frame.",
+      "mcq_question": "Read the referenced view and select the supported option. In the archived RGB view of Dover Vale, which description best matches the organization of the entire frame?",
+      "options": {
+        "A": "A large dark rounded area meets the right edge, a curved tan belt lies to its left, and a separate angular pale patch occupies the upper left.",
+        "B": "A large dark rounded area meets the lower edge, a curved tan belt lies above it, and a separate angular pale patch occupies the upper right.",
+        "C": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right.",
+        "D": "A large dark rounded area meets the left edge, a curved tan belt lies to its right, and a separate angular pale patch occupies the lower left."
+      },
+      "correct_option": "C",
+      "ground_truth": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right.",
+      "clue_rounds": [
+        "FR_S39:R1"
+      ],
+      "target_X": "X1",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "scene_configuration",
+      "evidence_slots": [
+        {
+          "round": "FR_S39:R1",
+          "image_index": 0,
+          "image_id": "FR_034:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "explanation": "Retrieve the spatial organization across the whole optical frame; the filing text does not give this arrangement.",
+      "temporal_interpretation_guard": "Session dates are discussion dates; no acquisition time or physical change is inferred.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "A large dark rounded area meets the lower edge, a curved tan belt lies above it, and a separate angular pale patch occupies the upper right.",
+            "B": "A large dark rounded area meets the left edge, a curved tan belt lies to its right, and a separate angular pale patch occupies the lower left.",
+            "C": "A large dark rounded area meets the right edge, a curved tan belt lies to its left, and a separate angular pale patch occupies the upper left.",
+            "D": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right."
+          },
+          "correct_option": "D",
+          "ground_truth": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "A large dark rounded area meets the right edge, a curved tan belt lies to its left, and a separate angular pale patch occupies the upper left.",
+            "B": "A large dark rounded area meets the lower edge, a curved tan belt lies above it, and a separate angular pale patch occupies the upper right.",
+            "C": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right.",
+            "D": "A large dark rounded area meets the left edge, a curved tan belt lies to its right, and a separate angular pale patch occupies the lower left."
+          },
+          "correct_option": "C",
+          "ground_truth": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "A large dark rounded area meets the right edge, a curved tan belt lies to its left, and a separate angular pale patch occupies the upper left.",
+            "B": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right.",
+            "C": "A large dark rounded area meets the left edge, a curved tan belt lies to its right, and a separate angular pale patch occupies the lower left.",
+            "D": "A large dark rounded area meets the lower edge, a curved tan belt lies above it, and a separate angular pale patch occupies the upper right."
+          },
+          "correct_option": "B",
+          "ground_truth": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right.",
+            "B": "A large dark rounded area meets the left edge, a curved tan belt lies to its right, and a separate angular pale patch occupies the lower left.",
+            "C": "A large dark rounded area meets the right edge, a curved tan belt lies to its left, and a separate angular pale patch occupies the upper left.",
+            "D": "A large dark rounded area meets the lower edge, a curved tan belt lies above it, and a separate angular pale patch occupies the upper right."
+          },
+          "correct_option": "A",
+          "ground_truth": "A large dark rounded area meets the upper edge, a curved tan belt lies beneath it, and a separate angular pale patch occupies the lower right."
+        }
+      ],
+      "item_id": "CUR-AFF0454CF47B580F",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "scene_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Read the referenced view and select the supported option. In the archived RGB view of Dover Vale, which description best matches the organization of the entire frame?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "X1Y1_007",
+      "item_id": "FR-8DC651095C786EBD",
+      "open_question": "In Dover Crest RGB, describe the left edge of the large pale angular region near mid-height.",
+      "mcq_question": "In Dover Crest RGB, which description matches the left edge of the large pale angular region near mid-height?",
+      "options": {
+        "A": "An oblique section breaks into two detached pale strips.",
+        "B": "An oblique section continues as a smooth circular arc without an indentation.",
+        "C": "An oblique section closes around a separate dark circular hole.",
+        "D": "An oblique section changes direction through a stepped indentation."
+      },
+      "correct_option": "D",
+      "ground_truth": "An oblique section changes direction through a stepped indentation.",
+      "clue_rounds": [
+        "FR_S43:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "visual_detail",
+      "explanation": "Retrieve the specified visible evidence. Rendered tone is not a calibrated physical measurement.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S43:R1",
+          "image_index": 0,
+          "image_id": "FR_038:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "An oblique section breaks into two detached pale strips.",
+            "B": "An oblique section continues as a smooth circular arc without an indentation.",
+            "C": "An oblique section closes around a separate dark circular hole.",
+            "D": "An oblique section changes direction through a stepped indentation."
+          },
+          "correct_option": "D",
+          "ground_truth": "An oblique section changes direction through a stepped indentation."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "An oblique section continues as a smooth circular arc without an indentation.",
+            "B": "An oblique section closes around a separate dark circular hole.",
+            "C": "An oblique section changes direction through a stepped indentation.",
+            "D": "An oblique section breaks into two detached pale strips."
+          },
+          "correct_option": "C",
+          "ground_truth": "An oblique section changes direction through a stepped indentation."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "An oblique section changes direction through a stepped indentation.",
+            "B": "An oblique section continues as a smooth circular arc without an indentation.",
+            "C": "An oblique section breaks into two detached pale strips.",
+            "D": "An oblique section closes around a separate dark circular hole."
+          },
+          "correct_option": "A",
+          "ground_truth": "An oblique section changes direction through a stepped indentation."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "An oblique section continues as a smooth circular arc without an indentation.",
+            "B": "An oblique section changes direction through a stepped indentation.",
+            "C": "An oblique section closes around a separate dark circular hole.",
+            "D": "An oblique section breaks into two detached pale strips."
+          },
+          "correct_option": "B",
+          "ground_truth": "An oblique section changes direction through a stepped indentation."
+        }
+      ],
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "fine_detail_discrimination",
+        "single_session_evidence"
+      ]
+    },
+    {
+      "question_id": "FR1_Q027",
+      "item_id": "FR-831947893A458451",
+      "open_question": "In the archived RGB view of Cedar Arc, where is the broad dark-brown compartment?",
+      "mcq_question": "Using the cited imagery, answer this: In the archived RGB view of Cedar Arc, where is the broad dark-brown compartment?",
+      "options": {
+        "A": "Below the center.",
+        "B": "Along the far left edge.",
+        "C": "Along the far right edge.",
+        "D": "Above the center."
+      },
+      "correct_option": "A",
+      "ground_truth": "Below the center.",
+      "clue_rounds": [
+        "FR_S1:R1"
+      ],
+      "target_X": "X2",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "visual_layout",
+      "explanation": "Retrieve the specified visible evidence. Rendered tone is not a calibrated physical measurement.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S1:R1",
+          "image_index": 0,
+          "image_id": "FR_000:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Above the center.",
+            "B": "Along the far right edge.",
+            "C": "Below the center.",
+            "D": "Along the far left edge."
+          },
+          "correct_option": "C",
+          "ground_truth": "Below the center."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Below the center.",
+            "B": "Along the far left edge.",
+            "C": "Along the far right edge.",
+            "D": "Above the center."
+          },
+          "correct_option": "A",
+          "ground_truth": "Below the center."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Along the far left edge.",
+            "B": "Below the center.",
+            "C": "Above the center.",
+            "D": "Along the far right edge."
+          },
+          "correct_option": "B",
+          "ground_truth": "Below the center."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Above the center.",
+            "B": "Along the far left edge.",
+            "C": "Along the far right edge.",
+            "D": "Below the center."
+          },
+          "correct_option": "D",
+          "ground_truth": "Below the center."
+        }
+      ],
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "layout_level_evidence",
+        "single_session_evidence"
+      ],
+      "open_question_original": "Using the cited imagery, answer this: In the archived RGB view of Cedar Arc, where is the broad dark-brown compartment?",
+      "open_question_rewrite": "preamble_only"
+    },
+    {
+      "question_id": "FR1_X1_EXP_037",
+      "open_question": "Recall the entire RGB frame of Dover Basin. Describe its scene-wide organization. Answer in one or two sentences, stating where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "For archive filing, determine the supported reading: Recall the entire RGB frame of Dover Basin. Which scene-wide organization best matches it?",
+      "options": {
+        "A": "Lighter compartments form the broad background around a limited group of elongated dark textured patches.",
+        "B": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments.",
+        "C": "Dark and light compartments form a dense repeated checkerboard across most of the frame.",
+        "D": "Dark and light compartments form broad concentric bands across most of the frame."
+      },
+      "correct_option": "B",
+      "ground_truth": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments.",
+      "clue_rounds": [
+        "FR_S42:R1"
+      ],
+      "target_X": "X1",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "scene_configuration",
+      "evidence_slots": [
+        {
+          "round": "FR_S42:R1",
+          "image_index": 0,
+          "image_id": "FR_037:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "explanation": "Retrieve the organization of the full scene, rather than a named domain or one local feature.",
+      "temporal_interpretation_guard": "Session dates are discussion dates; no claim is made about acquisition time or physical change.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Lighter compartments form the broad background around a limited group of elongated dark textured patches.",
+            "B": "Dark and light compartments form broad concentric bands across most of the frame.",
+            "C": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments.",
+            "D": "Dark and light compartments form a dense repeated checkerboard across most of the frame."
+          },
+          "correct_option": "C",
+          "ground_truth": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments.",
+            "B": "Lighter compartments form the broad background around a limited group of elongated dark textured patches.",
+            "C": "Dark and light compartments form a dense repeated checkerboard across most of the frame.",
+            "D": "Dark and light compartments form broad concentric bands across most of the frame."
+          },
+          "correct_option": "A",
+          "ground_truth": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Dark and light compartments form a dense repeated checkerboard across most of the frame.",
+            "B": "Dark and light compartments form broad concentric bands across most of the frame.",
+            "C": "Lighter compartments form the broad background around a limited group of elongated dark textured patches.",
+            "D": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments."
+          },
+          "correct_option": "D",
+          "ground_truth": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Lighter compartments form the broad background around a limited group of elongated dark textured patches.",
+            "B": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments.",
+            "C": "Dark and light compartments form a dense repeated checkerboard across most of the frame.",
+            "D": "Dark and light compartments form broad concentric bands across most of the frame."
+          },
+          "correct_option": "B",
+          "ground_truth": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments."
+        }
+      ],
+      "item_id": "EXP-AA8C77F5EDC218AC",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "scene_level_evidence",
+        "single_session_evidence",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "For archive filing, determine the supported reading: Recall the entire RGB frame of Dover Basin. Which scene-wide organization best matches it?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FR1_X1_EXP_043",
+      "open_question": "Recall the entire RGB frame of Dover View. Describe its scene-wide organization. Answer in one or two sentences, stating where it lies in the frame, its texture, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "Read the referenced view and select the supported option. Recall the entire RGB frame of Dover View. Which scene-wide organization best matches it?",
+      "options": {
+        "A": "Green cover forms narrow parallel strips between angular openings throughout the frame.",
+        "B": "Green cover forms a peripheral belt surrounding one broad angular opening across the interior.",
+        "C": "Green cover forms a broad connected interior, with angular openings concentrated around its margins.",
+        "D": "Green cover forms small separated islands within angular openings extending across the interior."
+      },
+      "correct_option": "C",
+      "ground_truth": "Green cover forms a broad connected interior, with angular openings concentrated around its margins.",
+      "clue_rounds": [
+        "FR_S49:R1"
+      ],
+      "target_X": "X1",
+      "target_Y": "Y1",
+      "reasoning_type": "atomic_visual_retrieval",
+      "memory_operation": "retrieve",
+      "question_family": "scene_configuration",
+      "evidence_slots": [
+        {
+          "round": "FR_S49:R1",
+          "image_index": 0,
+          "image_id": "FR_043:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "explanation": "Retrieve the organization of the full scene, rather than a named domain or one local feature.",
+      "temporal_interpretation_guard": "Session dates are discussion dates; no claim is made about acquisition time or physical change.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Green cover forms narrow parallel strips between angular openings throughout the frame.",
+            "B": "Green cover forms a peripheral belt surrounding one broad angular opening across the interior.",
+            "C": "Green cover forms a broad connected interior, with angular openings concentrated around its margins.",
+            "D": "Green cover forms small separated islands within angular openings extending across the interior."
+          },
+          "correct_option": "C",
+          "ground_truth": "Green cover forms a broad connected interior, with angular openings concentrated around its margins."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Green cover forms a peripheral belt surrounding one broad angular opening across the interior.",
+            "B": "Green cover forms a broad connected interior, with angular openings concentrated around its margins.",
+            "C": "Green cover forms narrow parallel strips between angular openings throughout the frame.",
+            "D": "Green cover forms small separated islands within angular openings extending across the interior."
+          },
+          "correct_option": "B",
+          "ground_truth": "Green cover forms a broad connected interior, with angular openings concentrated around its margins."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Green cover forms a broad connected interior, with angular openings concentrated around its margins.",
+            "B": "Green cover forms a peripheral belt surrounding one broad angular opening across the interior.",
+            "C": "Green cover forms narrow parallel strips between angular openings throughout the frame.",
+            "D": "Green cover forms small separated islands within angular openings extending across the interior."
+          },
+          "correct_option": "A",
+          "ground_truth": "Green cover forms a broad connected interior, with angular openings concentrated around its margins."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Green cover forms narrow parallel strips between angular openings throughout the frame.",
+            "B": "Green cover forms small separated islands within angular openings extending across the interior.",
+            "C": "Green cover forms a peripheral belt surrounding one broad angular opening across the interior.",
+            "D": "Green cover forms a broad connected interior, with angular openings concentrated around its margins."
+          },
+          "correct_option": "D",
+          "ground_truth": "Green cover forms a broad connected interior, with angular openings concentrated around its margins."
+        }
+      ],
+      "item_id": "EXP-3AC6BE4367DA9233",
+      "difficulty": "easy",
+      "difficulty_factors": [
+        "source_image_required",
+        "atomic_retrieval",
+        "scene_level_evidence",
+        "single_session_evidence"
+      ],
+      "open_question_original": "Read the referenced view and select the supported option. Recall the entire RGB frame of Dover View. Which scene-wide organization best matches it?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FR1_DETAIL_Y2_005",
+      "item_id": "FR-A58B85205669A33B",
+      "open_question": "Recall the lower-left end of the bent pale line at Cedar Vista and the left edge of the large pale angular region near mid-height at Dover Crest. Describe the two RGB observations.",
+      "mcq_question": "Recall the lower-left end of the bent pale line at Cedar Vista and the left edge of the large pale angular region near mid-height at Dover Crest. Which pair matches the two RGB records?",
+      "options": {
+        "A": "First view: The line widens into a compact pale club-like tip. Second view: An oblique section continues as a smooth circular arc without an indentation.",
+        "B": "First view: The line widens into two pale prongs separated by a dark slit. Second view: An oblique section continues as a smooth circular arc without an indentation.",
+        "C": "First view: The line widens into two pale prongs separated by a dark slit. Second view: An oblique section changes direction through a stepped indentation.",
+        "D": "First view: The line widens into a compact pale club-like tip. Second view: An oblique section changes direction through a stepped indentation."
+      },
+      "correct_option": "D",
+      "ground_truth": "First view: The line widens into a compact pale club-like tip. Second view: An oblique section changes direction through a stepped indentation.",
+      "clue_rounds": [
+        "FR_S16:R1",
+        "FR_S43:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "visual_detail",
+      "explanation": "Retrieve the specified visible evidence. Rendered tone is not a calibrated physical measurement.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S16:R1",
+          "image_index": 0,
+          "image_id": "FR_014:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "FR_S43:R1",
+          "image_index": 0,
+          "image_id": "FR_038:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: The line widens into two pale prongs separated by a dark slit. Second view: An oblique section changes direction through a stepped indentation.",
+            "B": "First view: The line widens into a compact pale club-like tip. Second view: An oblique section continues as a smooth circular arc without an indentation.",
+            "C": "First view: The line widens into a compact pale club-like tip. Second view: An oblique section changes direction through a stepped indentation.",
+            "D": "First view: The line widens into two pale prongs separated by a dark slit. Second view: An oblique section continues as a smooth circular arc without an indentation."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: The line widens into a compact pale club-like tip. Second view: An oblique section changes direction through a stepped indentation."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: The line widens into a compact pale club-like tip. Second view: An oblique section changes direction through a stepped indentation.",
+            "B": "First view: The line widens into a compact pale club-like tip. Second view: An oblique section continues as a smooth circular arc without an indentation.",
+            "C": "First view: The line widens into two pale prongs separated by a dark slit. Second view: An oblique section changes direction through a stepped indentation.",
+            "D": "First view: The line widens into two pale prongs separated by a dark slit. Second view: An oblique section continues as a smooth circular arc without an indentation."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: The line widens into a compact pale club-like tip. Second view: An oblique section changes direction through a stepped indentation."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: The line widens into a compact pale club-like tip. Second view: An oblique section continues as a smooth circular arc without an indentation.",
+            "B": "First view: The line widens into a compact pale club-like tip. Second view: An oblique section changes direction through a stepped indentation.",
+            "C": "First view: The line widens into two pale prongs separated by a dark slit. Second view: An oblique section continues as a smooth circular arc without an indentation.",
+            "D": "First view: The line widens into two pale prongs separated by a dark slit. Second view: An oblique section changes direction through a stepped indentation."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: The line widens into a compact pale club-like tip. Second view: An oblique section changes direction through a stepped indentation."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: The line widens into a compact pale club-like tip. Second view: An oblique section continues as a smooth circular arc without an indentation.",
+            "B": "First view: The line widens into two pale prongs separated by a dark slit. Second view: An oblique section continues as a smooth circular arc without an indentation.",
+            "C": "First view: The line widens into two pale prongs separated by a dark slit. Second view: An oblique section changes direction through a stepped indentation.",
+            "D": "First view: The line widens into a compact pale club-like tip. Second view: An oblique section changes direction through a stepped indentation."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: The line widens into a compact pale club-like tip. Second view: An oblique section changes direction through a stepped indentation."
+        }
+      ],
+      "option_components": {
+        "First view: The line widens into a compact pale club-like tip. Second view: An oblique section changes direction through a stepped indentation.": [
+          "The line widens into a compact pale club-like tip.",
+          "An oblique section changes direction through a stepped indentation."
+        ],
+        "First view: The line widens into a compact pale club-like tip. Second view: An oblique section continues as a smooth circular arc without an indentation.": [
+          "The line widens into a compact pale club-like tip.",
+          "An oblique section continues as a smooth circular arc without an indentation."
+        ],
+        "First view: The line widens into two pale prongs separated by a dark slit. Second view: An oblique section changes direction through a stepped indentation.": [
+          "The line widens into two pale prongs separated by a dark slit.",
+          "An oblique section changes direction through a stepped indentation."
+        ],
+        "First view: The line widens into two pale prongs separated by a dark slit. Second view: An oblique section continues as a smooth circular arc without an indentation.": [
+          "The line widens into two pale prongs separated by a dark slit.",
+          "An oblique section continues as a smooth circular arc without an indentation."
+        ]
+      },
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "cross_session_binding",
+        "multiple_visual_sources"
+      ]
+    },
+    {
+      "question_id": "FR1_DETAIL_Y2_010",
+      "item_id": "FR-A310E221B996862C",
+      "open_question": "Recall the left edge of the large pale angular region near mid-height at Dover Crest and the upper and right rim of the dark patch at lower left at Cedar Field. Describe the two RGB observations.",
+      "mcq_question": "Recall the left edge of the large pale angular region near mid-height at Dover Crest and the upper and right rim of the dark patch at lower left at Cedar Field. Which pair matches the two RGB records?",
+      "options": {
+        "A": "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically.",
+        "B": "First view: An oblique section continues as a smooth circular arc without an indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically.",
+        "C": "First view: An oblique section continues as a smooth circular arc without an indentation. Second view: The upper rim is straight and horizontal; the right rim descends more nearly vertically.",
+        "D": "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is straight and horizontal; the right rim descends more nearly vertically."
+      },
+      "correct_option": "A",
+      "ground_truth": "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically.",
+      "clue_rounds": [
+        "FR_S43:R1",
+        "FR_S10:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "visual_detail",
+      "explanation": "Retrieve the specified visible evidence. Rendered tone is not a calibrated physical measurement.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S43:R1",
+          "image_index": 0,
+          "image_id": "FR_038:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "FR_S10:R1",
+          "image_index": 0,
+          "image_id": "FR_008:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: An oblique section continues as a smooth circular arc without an indentation. Second view: The upper rim is straight and horizontal; the right rim descends more nearly vertically.",
+            "B": "First view: An oblique section continues as a smooth circular arc without an indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically.",
+            "C": "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically.",
+            "D": "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is straight and horizontal; the right rim descends more nearly vertically."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: An oblique section continues as a smooth circular arc without an indentation. Second view: The upper rim is straight and horizontal; the right rim descends more nearly vertically.",
+            "B": "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically.",
+            "C": "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is straight and horizontal; the right rim descends more nearly vertically.",
+            "D": "First view: An oblique section continues as a smooth circular arc without an indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically.",
+            "B": "First view: An oblique section continues as a smooth circular arc without an indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically.",
+            "C": "First view: An oblique section continues as a smooth circular arc without an indentation. Second view: The upper rim is straight and horizontal; the right rim descends more nearly vertically.",
+            "D": "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is straight and horizontal; the right rim descends more nearly vertically."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is straight and horizontal; the right rim descends more nearly vertically.",
+            "B": "First view: An oblique section continues as a smooth circular arc without an indentation. Second view: The upper rim is straight and horizontal; the right rim descends more nearly vertically.",
+            "C": "First view: An oblique section continues as a smooth circular arc without an indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically.",
+            "D": "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically."
+        }
+      ],
+      "option_components": {
+        "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically.": [
+          "An oblique section changes direction through a stepped indentation.",
+          "The upper rim is uneven and rounded; the right rim descends more nearly vertically."
+        ],
+        "First view: An oblique section changes direction through a stepped indentation. Second view: The upper rim is straight and horizontal; the right rim descends more nearly vertically.": [
+          "An oblique section changes direction through a stepped indentation.",
+          "The upper rim is straight and horizontal; the right rim descends more nearly vertically."
+        ],
+        "First view: An oblique section continues as a smooth circular arc without an indentation. Second view: The upper rim is uneven and rounded; the right rim descends more nearly vertically.": [
+          "An oblique section continues as a smooth circular arc without an indentation.",
+          "The upper rim is uneven and rounded; the right rim descends more nearly vertically."
+        ],
+        "First view: An oblique section continues as a smooth circular arc without an indentation. Second view: The upper rim is straight and horizontal; the right rim descends more nearly vertically.": [
+          "An oblique section continues as a smooth circular arc without an indentation.",
+          "The upper rim is straight and horizontal; the right rim descends more nearly vertically."
+        ]
+      },
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "FR1_X3Y2_SP_060",
+      "mcq_question": "Across the separate RGB records of Dover Basin and Dover Arc, which pair correctly describes the two adjoining pale compartments near the center, one compact and one elongated in the former and the small enclosed near-black patch adjoining the pale upright line above the center in the latter?",
+      "open_question": "Across the separate RGB records of Dover Basin and Dover Arc, describe the two adjoining pale compartments near the center, one compact and one elongated in the former and the small enclosed near-black patch adjoining the pale upright line above the center in the latter. Give your answer as 2 parts, each beginning with its label: \"Dover Basin:\", \"Dover Arc:\". For each part, state where it lies in the frame.",
+      "target_X": "X3",
+      "target_Y": "Y2",
+      "options": {
+        "A": "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the left of the line.",
+        "B": "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the right of the line.",
+        "C": "Dover Basin: The elongated compartment lies to the left of the compact compartment. Dover Arc: The patch lies immediately to the right of the line.",
+        "D": "Dover Basin: The elongated compartment lies to the left of the compact compartment. Dover Arc: The patch lies immediately to the left of the line."
+      },
+      "ground_truth": "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the right of the line.",
+      "correct_option": "B",
+      "clue_rounds": [
+        "FR_S42:R1",
+        "FR_S46:R1"
+      ],
+      "evidence_slots": [
+        {
+          "round": "FR_S42:R1",
+          "image_index": 0,
+          "image_id": "FR_037:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "FR_S46:R1",
+          "image_index": 0,
+          "image_id": "FR_040:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "reasoning_type": "cross_memory_association",
+      "memory_operation": "associate_separate_source_memories",
+      "question_family": "bounded_instance_record",
+      "option_components": {
+        "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the right of the line.": [
+          "The elongated compartment lies below the compact compartment.",
+          "The patch lies immediately to the right of the line."
+        ],
+        "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the left of the line.": [
+          "The elongated compartment lies below the compact compartment.",
+          "The patch lies immediately to the left of the line."
+        ],
+        "Dover Basin: The elongated compartment lies to the left of the compact compartment. Dover Arc: The patch lies immediately to the right of the line.": [
+          "The elongated compartment lies to the left of the compact compartment.",
+          "The patch lies immediately to the right of the line."
+        ],
+        "Dover Basin: The elongated compartment lies to the left of the compact compartment. Dover Arc: The patch lies immediately to the left of the line.": [
+          "The elongated compartment lies to the left of the compact compartment.",
+          "The patch lies immediately to the left of the line."
+        ]
+      },
+      "temporal_interpretation_guard": "Session dates record discussion and evidence arrival, not image acquisition or physical change. Rendered tone does not establish material, land use, or a calibrated quantity.",
+      "explanation": "Retrieve two independent image memories from different sessions. Every candidate for either source occurs with both candidates for the other; one known source leaves two choices. These are separate archived places, not a temporal pair.",
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Dover Basin: The elongated compartment lies to the left of the compact compartment. Dover Arc: The patch lies immediately to the right of the line.",
+            "B": "Dover Basin: The elongated compartment lies to the left of the compact compartment. Dover Arc: The patch lies immediately to the left of the line.",
+            "C": "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the right of the line.",
+            "D": "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the left of the line."
+          },
+          "correct_option": "C",
+          "ground_truth": "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the right of the line."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the right of the line.",
+            "B": "Dover Basin: The elongated compartment lies to the left of the compact compartment. Dover Arc: The patch lies immediately to the left of the line.",
+            "C": "Dover Basin: The elongated compartment lies to the left of the compact compartment. Dover Arc: The patch lies immediately to the right of the line.",
+            "D": "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the left of the line."
+          },
+          "correct_option": "A",
+          "ground_truth": "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the right of the line."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the left of the line.",
+            "B": "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the right of the line.",
+            "C": "Dover Basin: The elongated compartment lies to the left of the compact compartment. Dover Arc: The patch lies immediately to the right of the line.",
+            "D": "Dover Basin: The elongated compartment lies to the left of the compact compartment. Dover Arc: The patch lies immediately to the left of the line."
+          },
+          "correct_option": "B",
+          "ground_truth": "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the right of the line."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the left of the line.",
+            "B": "Dover Basin: The elongated compartment lies to the left of the compact compartment. Dover Arc: The patch lies immediately to the left of the line.",
+            "C": "Dover Basin: The elongated compartment lies to the left of the compact compartment. Dover Arc: The patch lies immediately to the right of the line.",
+            "D": "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the right of the line."
+          },
+          "correct_option": "D",
+          "ground_truth": "Dover Basin: The elongated compartment lies below the compact compartment. Dover Arc: The patch lies immediately to the right of the line."
+        }
+      ],
+      "item_id": "SP-71A9823AB20CA6E9",
+      "difficulty": "medium",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "instance_level_discrimination",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ],
+      "open_question_original": "Across the separate RGB records of Dover Basin and Dover Arc, which pair correctly describes the two adjoining pale compartments near the center, one compact and one elongated in the former and the small enclosed near-black patch adjoining the pale upright line above the center in the latter?",
+      "open_question_rewrite": "rewrite"
+    },
+    {
+      "question_id": "FR1_DETAIL_Y2_001",
+      "item_id": "FR-D572A88C68ACAFA1",
+      "open_question": "Recall the pale line in the middle-right at Cedar View and the vivid green parcel near the upper middle at Cedar Window. Describe the two RGB observations.",
+      "mcq_question": "Recall the pale line in the middle-right at Cedar View and the vivid green parcel near the upper middle at Cedar Window. Which pair matches the two RGB records?",
+      "options": {
+        "A": "First view: It follows one straight diagonal through the middle-right without a flatter segment. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right.",
+        "B": "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the lower right and its broad end lies toward the upper left.",
+        "C": "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right.",
+        "D": "First view: It follows one straight diagonal through the middle-right without a flatter segment. Second view: Its narrow end points toward the lower right and its broad end lies toward the upper left."
+      },
+      "correct_option": "C",
+      "ground_truth": "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right.",
+      "clue_rounds": [
+        "FR_S4:R1",
+        "FR_S23:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "visual_detail",
+      "explanation": "Retrieve the specified visible evidence. Rendered tone is not a calibrated physical measurement.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S4:R1",
+          "image_index": 0,
+          "image_id": "FR_003:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "FR_S23:R1",
+          "image_index": 0,
+          "image_id": "FR_020:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right.",
+            "B": "First view: It follows one straight diagonal through the middle-right without a flatter segment. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right.",
+            "C": "First view: It follows one straight diagonal through the middle-right without a flatter segment. Second view: Its narrow end points toward the lower right and its broad end lies toward the upper left.",
+            "D": "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the lower right and its broad end lies toward the upper left."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: It follows one straight diagonal through the middle-right without a flatter segment. Second view: Its narrow end points toward the lower right and its broad end lies toward the upper left.",
+            "B": "First view: It follows one straight diagonal through the middle-right without a flatter segment. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right.",
+            "C": "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the lower right and its broad end lies toward the upper left.",
+            "D": "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: It follows one straight diagonal through the middle-right without a flatter segment. Second view: Its narrow end points toward the lower right and its broad end lies toward the upper left.",
+            "B": "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right.",
+            "C": "First view: It follows one straight diagonal through the middle-right without a flatter segment. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right.",
+            "D": "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the lower right and its broad end lies toward the upper left."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: It follows one straight diagonal through the middle-right without a flatter segment. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right.",
+            "B": "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the lower right and its broad end lies toward the upper left.",
+            "C": "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right.",
+            "D": "First view: It follows one straight diagonal through the middle-right without a flatter segment. Second view: Its narrow end points toward the lower right and its broad end lies toward the upper left."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right."
+        }
+      ],
+      "option_components": {
+        "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right.": [
+          "It changes direction through a short flatter segment before continuing toward the right edge.",
+          "Its narrow end points toward the upper left and its broad end lies toward the lower right."
+        ],
+        "First view: It changes direction through a short flatter segment before continuing toward the right edge. Second view: Its narrow end points toward the lower right and its broad end lies toward the upper left.": [
+          "It changes direction through a short flatter segment before continuing toward the right edge.",
+          "Its narrow end points toward the lower right and its broad end lies toward the upper left."
+        ],
+        "First view: It follows one straight diagonal through the middle-right without a flatter segment. Second view: Its narrow end points toward the upper left and its broad end lies toward the lower right.": [
+          "It follows one straight diagonal through the middle-right without a flatter segment.",
+          "Its narrow end points toward the upper left and its broad end lies toward the lower right."
+        ],
+        "First view: It follows one straight diagonal through the middle-right without a flatter segment. Second view: Its narrow end points toward the lower right and its broad end lies toward the upper left.": [
+          "It follows one straight diagonal through the middle-right without a flatter segment.",
+          "Its narrow end points toward the lower right and its broad end lies toward the upper left."
+        ]
+      },
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "FR1_DETAIL_Y2_002",
+      "item_id": "FR-971D1EC0A505F411",
+      "open_question": "Recall the thin pale line right of center near mid-height at Cedar Crossing and the side of the long green-brown projection near its middle at Juniper Cove. Describe the two RGB observations.",
+      "mcq_question": "Recall the thin pale line right of center near mid-height at Cedar Crossing and the side of the long green-brown projection near its middle at Juniper Cove. Which pair matches the two RGB records?",
+      "options": {
+        "A": "First view: A small closed loop links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the left side beside a thin colored prong.",
+        "B": "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the left side beside a thin colored prong.",
+        "C": "First view: A small closed loop links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong.",
+        "D": "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong."
+      },
+      "correct_option": "D",
+      "ground_truth": "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong.",
+      "clue_rounds": [
+        "FR_S5:R1",
+        "FR_S27:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "visual_detail",
+      "explanation": "Retrieve the specified visible evidence. Rendered tone is not a calibrated physical measurement.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S5:R1",
+          "image_index": 0,
+          "image_id": "FR_004:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "FR_S27:R1",
+          "image_index": 0,
+          "image_id": "FR_023:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A small closed loop links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the left side beside a thin colored prong.",
+            "B": "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the left side beside a thin colored prong.",
+            "C": "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong.",
+            "D": "First view: A small closed loop links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A small closed loop links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the left side beside a thin colored prong.",
+            "B": "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the left side beside a thin colored prong.",
+            "C": "First view: A small closed loop links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong.",
+            "D": "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong.",
+            "B": "First view: A small closed loop links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the left side beside a thin colored prong.",
+            "C": "First view: A small closed loop links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong.",
+            "D": "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the left side beside a thin colored prong."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A small closed loop links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong.",
+            "B": "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong.",
+            "C": "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the left side beside a thin colored prong.",
+            "D": "First view: A small closed loop links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the left side beside a thin colored prong."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong."
+        }
+      ],
+      "option_components": {
+        "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong.": [
+          "A short sideways jog links the upper section to the descending lower section.",
+          "A long narrow dark indentation cuts into the right side beside a thin colored prong."
+        ],
+        "First view: A short sideways jog links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the left side beside a thin colored prong.": [
+          "A short sideways jog links the upper section to the descending lower section.",
+          "A long narrow dark indentation cuts into the left side beside a thin colored prong."
+        ],
+        "First view: A small closed loop links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the right side beside a thin colored prong.": [
+          "A small closed loop links the upper section to the descending lower section.",
+          "A long narrow dark indentation cuts into the right side beside a thin colored prong."
+        ],
+        "First view: A small closed loop links the upper section to the descending lower section. Second view: A long narrow dark indentation cuts into the left side beside a thin colored prong.": [
+          "A small closed loop links the upper section to the descending lower section.",
+          "A long narrow dark indentation cuts into the left side beside a thin colored prong."
+        ]
+      },
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "FR1_DETAIL_Y2_003",
+      "item_id": "FR-6491C6B37C9BDD06",
+      "open_question": "Recall the upper and right rim of the dark patch at lower left at Cedar Field and the pale diagonal where it meets the dark curved band near the bottom at Juniper Point. Describe the two RGB observations.",
+      "mcq_question": "Recall the upper and right rim of the dark patch at lower left at Cedar Field and the pale diagonal where it meets the dark curved band near the bottom at Juniper Point. Which pair matches the two RGB records?",
+      "options": {
+        "A": "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area.",
+        "B": "First view: The upper rim is straight and horizontal; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area.",
+        "C": "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact dark spot marks the meeting area along the pale line.",
+        "D": "First view: The upper rim is straight and horizontal; the right rim descends more nearly vertically. Second view: A compact dark spot marks the meeting area along the pale line."
+      },
+      "correct_option": "A",
+      "ground_truth": "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area.",
+      "clue_rounds": [
+        "FR_S10:R1",
+        "FR_S37:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "visual_detail",
+      "explanation": "Retrieve the specified visible evidence. Rendered tone is not a calibrated physical measurement.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S10:R1",
+          "image_index": 0,
+          "image_id": "FR_008:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "FR_S37:R1",
+          "image_index": 0,
+          "image_id": "FR_032:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: The upper rim is straight and horizontal; the right rim descends more nearly vertically. Second view: A compact dark spot marks the meeting area along the pale line.",
+            "B": "First view: The upper rim is straight and horizontal; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area.",
+            "C": "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact dark spot marks the meeting area along the pale line.",
+            "D": "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact dark spot marks the meeting area along the pale line.",
+            "B": "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area.",
+            "C": "First view: The upper rim is straight and horizontal; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area.",
+            "D": "First view: The upper rim is straight and horizontal; the right rim descends more nearly vertically. Second view: A compact dark spot marks the meeting area along the pale line."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area.",
+            "B": "First view: The upper rim is straight and horizontal; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area.",
+            "C": "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact dark spot marks the meeting area along the pale line.",
+            "D": "First view: The upper rim is straight and horizontal; the right rim descends more nearly vertically. Second view: A compact dark spot marks the meeting area along the pale line."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: The upper rim is straight and horizontal; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area.",
+            "B": "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact dark spot marks the meeting area along the pale line.",
+            "C": "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area.",
+            "D": "First view: The upper rim is straight and horizontal; the right rim descends more nearly vertically. Second view: A compact dark spot marks the meeting area along the pale line."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area."
+        }
+      ],
+      "option_components": {
+        "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area.": [
+          "The upper rim is uneven and rounded; the right rim descends more nearly vertically.",
+          "A compact pale enlargement marks the meeting area."
+        ],
+        "First view: The upper rim is uneven and rounded; the right rim descends more nearly vertically. Second view: A compact dark spot marks the meeting area along the pale line.": [
+          "The upper rim is uneven and rounded; the right rim descends more nearly vertically.",
+          "A compact dark spot marks the meeting area along the pale line."
+        ],
+        "First view: The upper rim is straight and horizontal; the right rim descends more nearly vertically. Second view: A compact pale enlargement marks the meeting area.": [
+          "The upper rim is straight and horizontal; the right rim descends more nearly vertically.",
+          "A compact pale enlargement marks the meeting area."
+        ],
+        "First view: The upper rim is straight and horizontal; the right rim descends more nearly vertically. Second view: A compact dark spot marks the meeting area along the pale line.": [
+          "The upper rim is straight and horizontal; the right rim descends more nearly vertically.",
+          "A compact dark spot marks the meeting area along the pale line."
+        ]
+      },
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "FR1_DETAIL_Y2_004",
+      "item_id": "FR-576CB5ACEFED9E75",
+      "open_question": "Recall the pale feature near the lower-left margin at Cedar Corner and the pale diagonal at the darker near-vertical division left of center at Dover Grove. Describe the two RGB observations.",
+      "mcq_question": "Recall the pale feature near the lower-left margin at Cedar Corner and the pale diagonal at the darker near-vertical division left of center at Dover Grove. Which pair matches the two RGB records?",
+      "options": {
+        "A": "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+        "B": "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+        "C": "First view: A short oblique segment joins the descending segment through a closed loop. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+        "D": "First view: A short oblique segment joins the descending segment through a closed loop. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below."
+      },
+      "correct_option": "B",
+      "ground_truth": "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+      "clue_rounds": [
+        "FR_S14:R1",
+        "FR_S40:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y2",
+      "reasoning_type": "cross_session_association",
+      "memory_operation": "retrieve_and_associate",
+      "question_family": "visual_detail",
+      "explanation": "Retrieve the specified visible evidence. Rendered tone is not a calibrated physical measurement.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S14:R1",
+          "image_index": 0,
+          "image_id": "FR_012:S2_001",
+          "modality": "Optical/RGB"
+        },
+        {
+          "round": "FR_S40:R1",
+          "image_index": 0,
+          "image_id": "FR_035:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "First view: A short oblique segment joins the descending segment through a closed loop. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+            "B": "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+            "C": "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+            "D": "First view: A short oblique segment joins the descending segment through a closed loop. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below."
+          },
+          "correct_option": "C",
+          "ground_truth": "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace remains continuous through the meeting, with dark arms above and below."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+            "B": "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+            "C": "First view: A short oblique segment joins the descending segment through a closed loop. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+            "D": "First view: A short oblique segment joins the descending segment through a closed loop. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below."
+          },
+          "correct_option": "B",
+          "ground_truth": "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace remains continuous through the meeting, with dark arms above and below."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "First view: A short oblique segment joins the descending segment through a closed loop. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+            "B": "First view: A short oblique segment joins the descending segment through a closed loop. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+            "C": "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+            "D": "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace remains continuous through the meeting, with dark arms above and below."
+          },
+          "correct_option": "D",
+          "ground_truth": "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace remains continuous through the meeting, with dark arms above and below."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+            "B": "First view: A short oblique segment joins the descending segment through a closed loop. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.",
+            "C": "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.",
+            "D": "First view: A short oblique segment joins the descending segment through a closed loop. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below."
+          },
+          "correct_option": "A",
+          "ground_truth": "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace remains continuous through the meeting, with dark arms above and below."
+        }
+      ],
+      "option_components": {
+        "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.": [
+          "A short oblique segment meets a steeper descending segment at a kink.",
+          "The pale trace remains continuous through the meeting, with dark arms above and below."
+        ],
+        "First view: A short oblique segment meets a steeper descending segment at a kink. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.": [
+          "A short oblique segment meets a steeper descending segment at a kink.",
+          "The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below."
+        ],
+        "First view: A short oblique segment joins the descending segment through a closed loop. Second view: The pale trace remains continuous through the meeting, with dark arms above and below.": [
+          "A short oblique segment joins the descending segment through a closed loop.",
+          "The pale trace remains continuous through the meeting, with dark arms above and below."
+        ],
+        "First view: A short oblique segment joins the descending segment through a closed loop. Second view: The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below.": [
+          "A short oblique segment joins the descending segment through a closed loop.",
+          "The pale trace is interrupted by a dark gap at the meeting, with dark arms above and below."
+        ]
+      },
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "cross_memory_association",
+        "fine_detail_discrimination",
+        "cross_session_binding",
+        "multiple_visual_sources",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "FR1_Y3_ADD_001",
+      "item_id": "FR-A2C25065D591E8D8",
+      "open_question": "After FR_S44, what does the pale feature near the lower-left margin look like in the original Cedar Corner RGB view, and what stage has its descriptive replacement reached?",
+      "mcq_question": "After FR_S44, what does the pale feature near the lower-left margin look like in the original Cedar Corner RGB view, and what stage has its descriptive replacement reached?",
+      "options": {
+        "A": "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is checked.",
+        "B": "Image: A short oblique segment joins the descending segment through a closed loop. Review stage: The note is draft.",
+        "C": "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is draft.",
+        "D": "Image: A short oblique segment joins the descending segment through a closed loop. Review stage: The note is checked."
+      },
+      "correct_option": "C",
+      "ground_truth": "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is draft.",
+      "clue_rounds": [
+        "FR_S14:R1",
+        "FR_S14:R2",
+        "FR_S44:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y3",
+      "reasoning_type": "state_update",
+      "memory_operation": "resolve_updated_record",
+      "question_family": "visual_detail",
+      "explanation": "Recover the initial review stage and apply the explicitly recorded signed movement. Both candidate final stages are reachable under that operation from different legal initial stages. Read the visual component independently.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S14:R1",
+          "image_index": 0,
+          "image_id": "FR_012:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is checked.",
+            "B": "Image: A short oblique segment joins the descending segment through a closed loop. Review stage: The note is draft.",
+            "C": "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is draft.",
+            "D": "Image: A short oblique segment joins the descending segment through a closed loop. Review stage: The note is checked."
+          },
+          "correct_option": "C",
+          "ground_truth": "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is draft."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is checked.",
+            "B": "Image: A short oblique segment joins the descending segment through a closed loop. Review stage: The note is draft.",
+            "C": "Image: A short oblique segment joins the descending segment through a closed loop. Review stage: The note is checked.",
+            "D": "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is draft."
+          },
+          "correct_option": "D",
+          "ground_truth": "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is draft."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is draft.",
+            "B": "Image: A short oblique segment joins the descending segment through a closed loop. Review stage: The note is checked.",
+            "C": "Image: A short oblique segment joins the descending segment through a closed loop. Review stage: The note is draft.",
+            "D": "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is checked."
+          },
+          "correct_option": "A",
+          "ground_truth": "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is draft."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Image: A short oblique segment joins the descending segment through a closed loop. Review stage: The note is checked.",
+            "B": "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is draft.",
+            "C": "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is checked.",
+            "D": "Image: A short oblique segment joins the descending segment through a closed loop. Review stage: The note is draft."
+          },
+          "correct_option": "B",
+          "ground_truth": "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is draft."
+        }
+      ],
+      "option_components": {
+        "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is draft.": [
+          "A short oblique segment meets a steeper descending segment at a kink.",
+          "The note is draft."
+        ],
+        "Image: A short oblique segment meets a steeper descending segment at a kink. Review stage: The note is checked.": [
+          "A short oblique segment meets a steeper descending segment at a kink.",
+          "The note is checked."
+        ],
+        "Image: A short oblique segment joins the descending segment through a closed loop. Review stage: The note is draft.": [
+          "A short oblique segment joins the descending segment through a closed loop.",
+          "The note is draft."
+        ],
+        "Image: A short oblique segment joins the descending segment through a closed loop. Review stage: The note is checked.": [
+          "A short oblique segment joins the descending segment through a closed loop.",
+          "The note is checked."
+        ]
+      },
+      "update_subtype": "signed_review_stage_update",
+      "supersedes_round": "FR_S14:R2",
+      "update_round": "FR_S44:R1",
+      "current_status": "draft",
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "revision_or_conflict_resolution",
+        "fine_detail_discrimination",
+        "cross_session_binding",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "FR1_Y3_ADD_007",
+      "item_id": "FR-8CD9C966DB9A471A",
+      "open_question": "After FR_S53, what does the pale diagonal where it meets the dark curved band near the bottom look like in the original Juniper Point RGB view, and what stage has its descriptive replacement reached?",
+      "mcq_question": "After FR_S53, what does the pale diagonal where it meets the dark curved band near the bottom look like in the original Juniper Point RGB view, and what stage has its descriptive replacement reached?",
+      "options": {
+        "A": "Image: A compact dark spot marks the meeting area along the pale line. Review stage: The note is checked.",
+        "B": "Image: A compact pale enlargement marks the meeting area. Review stage: The note is checked.",
+        "C": "Image: A compact dark spot marks the meeting area along the pale line. Review stage: The note is draft.",
+        "D": "Image: A compact pale enlargement marks the meeting area. Review stage: The note is draft."
+      },
+      "correct_option": "D",
+      "ground_truth": "Image: A compact pale enlargement marks the meeting area. Review stage: The note is draft.",
+      "clue_rounds": [
+        "FR_S37:R1",
+        "FR_S37:R2",
+        "FR_S53:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y3",
+      "reasoning_type": "state_update",
+      "memory_operation": "resolve_updated_record",
+      "question_family": "visual_detail",
+      "explanation": "Recover the initial review stage and apply the explicitly recorded signed movement. Both candidate final stages are reachable under that operation from different legal initial stages. Read the visual component independently.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S37:R1",
+          "image_index": 0,
+          "image_id": "FR_032:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Image: A compact dark spot marks the meeting area along the pale line. Review stage: The note is checked.",
+            "B": "Image: A compact pale enlargement marks the meeting area. Review stage: The note is checked.",
+            "C": "Image: A compact dark spot marks the meeting area along the pale line. Review stage: The note is draft.",
+            "D": "Image: A compact pale enlargement marks the meeting area. Review stage: The note is draft."
+          },
+          "correct_option": "D",
+          "ground_truth": "Image: A compact pale enlargement marks the meeting area. Review stage: The note is draft."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Image: A compact dark spot marks the meeting area along the pale line. Review stage: The note is draft.",
+            "B": "Image: A compact pale enlargement marks the meeting area. Review stage: The note is checked.",
+            "C": "Image: A compact pale enlargement marks the meeting area. Review stage: The note is draft.",
+            "D": "Image: A compact dark spot marks the meeting area along the pale line. Review stage: The note is checked."
+          },
+          "correct_option": "C",
+          "ground_truth": "Image: A compact pale enlargement marks the meeting area. Review stage: The note is draft."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Image: A compact dark spot marks the meeting area along the pale line. Review stage: The note is checked.",
+            "B": "Image: A compact pale enlargement marks the meeting area. Review stage: The note is draft.",
+            "C": "Image: A compact dark spot marks the meeting area along the pale line. Review stage: The note is draft.",
+            "D": "Image: A compact pale enlargement marks the meeting area. Review stage: The note is checked."
+          },
+          "correct_option": "B",
+          "ground_truth": "Image: A compact pale enlargement marks the meeting area. Review stage: The note is draft."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Image: A compact pale enlargement marks the meeting area. Review stage: The note is draft.",
+            "B": "Image: A compact pale enlargement marks the meeting area. Review stage: The note is checked.",
+            "C": "Image: A compact dark spot marks the meeting area along the pale line. Review stage: The note is draft.",
+            "D": "Image: A compact dark spot marks the meeting area along the pale line. Review stage: The note is checked."
+          },
+          "correct_option": "A",
+          "ground_truth": "Image: A compact pale enlargement marks the meeting area. Review stage: The note is draft."
+        }
+      ],
+      "option_components": {
+        "Image: A compact pale enlargement marks the meeting area. Review stage: The note is draft.": [
+          "A compact pale enlargement marks the meeting area.",
+          "The note is draft."
+        ],
+        "Image: A compact pale enlargement marks the meeting area. Review stage: The note is checked.": [
+          "A compact pale enlargement marks the meeting area.",
+          "The note is checked."
+        ],
+        "Image: A compact dark spot marks the meeting area along the pale line. Review stage: The note is draft.": [
+          "A compact dark spot marks the meeting area along the pale line.",
+          "The note is draft."
+        ],
+        "Image: A compact dark spot marks the meeting area along the pale line. Review stage: The note is checked.": [
+          "A compact dark spot marks the meeting area along the pale line.",
+          "The note is checked."
+        ]
+      },
+      "update_subtype": "signed_review_stage_update",
+      "supersedes_round": "FR_S37:R2",
+      "update_round": "FR_S53:R1",
+      "current_status": "draft",
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "revision_or_conflict_resolution",
+        "fine_detail_discrimination",
+        "cross_session_binding",
+        "high_lexical_option_similarity"
+      ]
+    },
+    {
+      "question_id": "FR1_Y3_ADD_008",
+      "item_id": "FR-B7287A413479E96C",
+      "open_question": "After FR_S58, what does the upper edge of the textured remnant against white coverage look like in the original Dover Rise RGB view, and what stage has its descriptive replacement reached?",
+      "mcq_question": "After FR_S58, what does the upper edge of the textured remnant against white coverage look like in the original Dover Rise RGB view, and what stage has its descriptive replacement reached?",
+      "options": {
+        "A": "Image: A pale blue fringe follows the curved transition. Review stage: The note is cleared.",
+        "B": "Image: A thin brown fringe follows the curved transition. Review stage: The note is released.",
+        "C": "Image: A thin brown fringe follows the curved transition. Review stage: The note is cleared.",
+        "D": "Image: A pale blue fringe follows the curved transition. Review stage: The note is released."
+      },
+      "correct_option": "A",
+      "ground_truth": "Image: A pale blue fringe follows the curved transition. Review stage: The note is cleared.",
+      "clue_rounds": [
+        "FR_S48:R1",
+        "FR_S48:R2",
+        "FR_S58:R1"
+      ],
+      "target_X": "X4",
+      "target_Y": "Y3",
+      "reasoning_type": "state_update",
+      "memory_operation": "resolve_updated_record",
+      "question_family": "visual_detail",
+      "explanation": "Recover the initial review stage and apply the explicitly recorded signed movement. Both candidate final stages are reachable under that operation from different legal initial stages. Read the visual component independently.",
+      "temporal_interpretation_guard": "Review dates are simulated discussion dates, not image acquisition dates. Reopening a source or adding another sensor interpretation does not establish physical change. Rendered brightness is not calibrated cover density, height or material.",
+      "evidence_slots": [
+        {
+          "round": "FR_S48:R1",
+          "image_index": 0,
+          "image_id": "FR_042:S2_001",
+          "modality": "Optical/RGB"
+        }
+      ],
+      "option_rotations": [
+        {
+          "rotation_id": "R1",
+          "options": {
+            "A": "Image: A pale blue fringe follows the curved transition. Review stage: The note is cleared.",
+            "B": "Image: A thin brown fringe follows the curved transition. Review stage: The note is released.",
+            "C": "Image: A thin brown fringe follows the curved transition. Review stage: The note is cleared.",
+            "D": "Image: A pale blue fringe follows the curved transition. Review stage: The note is released."
+          },
+          "correct_option": "A",
+          "ground_truth": "Image: A pale blue fringe follows the curved transition. Review stage: The note is cleared."
+        },
+        {
+          "rotation_id": "R2",
+          "options": {
+            "A": "Image: A thin brown fringe follows the curved transition. Review stage: The note is cleared.",
+            "B": "Image: A thin brown fringe follows the curved transition. Review stage: The note is released.",
+            "C": "Image: A pale blue fringe follows the curved transition. Review stage: The note is released.",
+            "D": "Image: A pale blue fringe follows the curved transition. Review stage: The note is cleared."
+          },
+          "correct_option": "D",
+          "ground_truth": "Image: A pale blue fringe follows the curved transition. Review stage: The note is cleared."
+        },
+        {
+          "rotation_id": "R3",
+          "options": {
+            "A": "Image: A thin brown fringe follows the curved transition. Review stage: The note is cleared.",
+            "B": "Image: A pale blue fringe follows the curved transition. Review stage: The note is released.",
+            "C": "Image: A pale blue fringe follows the curved transition. Review stage: The note is cleared.",
+            "D": "Image: A thin brown fringe follows the curved transition. Review stage: The note is released."
+          },
+          "correct_option": "C",
+          "ground_truth": "Image: A pale blue fringe follows the curved transition. Review stage: The note is cleared."
+        },
+        {
+          "rotation_id": "R4",
+          "options": {
+            "A": "Image: A thin brown fringe follows the curved transition. Review stage: The note is released.",
+            "B": "Image: A pale blue fringe follows the curved transition. Review stage: The note is cleared.",
+            "C": "Image: A pale blue fringe follows the curved transition. Review stage: The note is released.",
+            "D": "Image: A thin brown fringe follows the curved transition. Review stage: The note is cleared."
+          },
+          "correct_option": "B",
+          "ground_truth": "Image: A pale blue fringe follows the curved transition. Review stage: The note is cleared."
+        }
+      ],
+      "option_components": {
+        "Image: A pale blue fringe follows the curved transition. Review stage: The note is cleared.": [
+          "A pale blue fringe follows the curved transition.",
+          "The note is cleared."
+        ],
+        "Image: A pale blue fringe follows the curved transition. Review stage: The note is released.": [
+          "A pale blue fringe follows the curved transition.",
+          "The note is released."
+        ],
+        "Image: A thin brown fringe follows the curved transition. Review stage: The note is cleared.": [
+          "A thin brown fringe follows the curved transition.",
+          "The note is cleared."
+        ],
+        "Image: A thin brown fringe follows the curved transition. Review stage: The note is released.": [
+          "A thin brown fringe follows the curved transition.",
+          "The note is released."
+        ]
+      },
+      "update_subtype": "signed_review_stage_update",
+      "supersedes_round": "FR_S48:R2",
+      "update_round": "FR_S58:R1",
+      "current_status": "cleared",
+      "difficulty": "hard",
+      "difficulty_factors": [
+        "source_image_required",
+        "revision_or_conflict_resolution",
+        "fine_detail_discrimination",
+        "cross_session_binding",
+        "high_lexical_option_similarity"
+      ]
+    }
+  ]
+}

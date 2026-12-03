@@ -1,0 +1,282 @@
+[
+  {
+    "source_set": "one/agriculture",
+    "question_ids": [
+      "AG1_X1_CUR_002",
+      "AG_Q12",
+      "AG_Q16",
+      "AG_Q38",
+      "AG1_X1_CUR_034",
+      "AG_Q19",
+      "AG_Q20",
+      "AG_Q21",
+      "AG_Q23",
+      "AG_Q24",
+      "AG_Q26",
+      "AG_Q28",
+      "AG_Q1",
+      "AG_Q10",
+      "X1Y3_001"
+    ]
+  },
+  {
+    "source_set": "one/flood",
+    "question_ids": [
+      "FM1_Y1_001",
+      "FM1_Y1_004",
+      "FM1_Y1_009",
+      "FM1_Y1_002",
+      "FM1_Y1_005",
+      "FM1_Q001",
+      "FM1_Q002",
+      "FM1_Q003",
+      "FM1_Q004",
+      "FM1_Q007",
+      "FM1_Q008",
+      "FM1_Q011",
+      "FM1_Q013",
+      "FM1_Q014",
+      "FM1_Q016"
+    ]
+  },
+  {
+    "source_set": "one/forest",
+    "question_ids": [
+      "FR1_X1_CUR_034",
+      "X1Y1_007",
+      "FR1_Q027",
+      "FR1_X1_EXP_037",
+      "FR1_X1_EXP_043",
+      "FR1_DETAIL_Y2_005",
+      "FR1_DETAIL_Y2_010",
+      "FR1_X3Y2_SP_060",
+      "FR1_DETAIL_Y2_001",
+      "FR1_DETAIL_Y2_002",
+      "FR1_DETAIL_Y2_003",
+      "FR1_DETAIL_Y2_004",
+      "FR1_Y3_ADD_001",
+      "FR1_Y3_ADD_007",
+      "FR1_Y3_ADD_008"
+    ]
+  },
+  {
+    "source_set": "one/grassland",
+    "question_ids": [
+      "GL1_X1_CUR_003",
+      "GL1_X1_EXP_021",
+      "GL1_X1_EXP_030",
+      "GL1_R017",
+      "GL1_R019",
+      "GL1_R021",
+      "GL1_R022",
+      "GL1_R024",
+      "GL1_R026",
+      "GL1_R027",
+      "GL1_R060",
+      "GL1_R049",
+      "GL1_R050",
+      "GL1_R028",
+      "GL1_R029"
+    ]
+  },
+  {
+    "source_set": "one/shrub",
+    "question_ids": [
+      "SH1_X1_CUR_020",
+      "SH1_X1_EXP_030",
+      "SH1_X3_EXP_028",
+      "SH1_X3_EXP_030",
+      "SH1_R017",
+      "SH1_R033",
+      "SH1_R019",
+      "SH1_R020",
+      "SH1_R021",
+      "SH1_R022",
+      "SH1_R023",
+      "SH1_R049",
+      "SH1_R050",
+      "SH1_R051",
+      "SH1_R026"
+    ]
+  },
+  {
+    "source_set": "one/urban_industrial",
+    "question_ids": [
+      "UI1_Q001",
+      "UI1_Q006",
+      "UI1_Q002",
+      "UI1_Q003",
+      "UI1_Q005",
+      "UI1_Q008",
+      "UI1_Q010",
+      "UI1_Q012",
+      "UI1_Q015",
+      "UI1_Q016",
+      "UI1_Q019",
+      "UI1_Q022",
+      "Q0043",
+      "Q0046",
+      "UI1_Q047"
+    ]
+  },
+  {
+    "source_set": "one/wetland",
+    "question_ids": [
+      "WC1_R001",
+      "WC1_R002",
+      "WC1_R003",
+      "WC1_R004",
+      "WC1_R005",
+      "WC1_R017",
+      "WC1_R018",
+      "WC1_R019",
+      "WC1_R020",
+      "WC1_R021",
+      "WC1_R022",
+      "WC1_R023",
+      "WC1_R006",
+      "WC1_R007",
+      "WC1_R008"
+    ]
+  },
+  {
+    "source_set": "two/agriculture",
+    "question_ids": [
+      "AG2_Q015",
+      "AG2_X1_CUR_034",
+      "AG2_Q022",
+      "AG2_Q036",
+      "AG2_X1_EXP_031",
+      "AG2_Q006",
+      "AG2_Q005",
+      "AG2_Q008",
+      "AG2_Q009",
+      "AG2_Q010",
+      "AG2_Q019",
+      "AG2_Q026",
+      "AG2_Q004",
+      "AG2_Q016",
+      "AG2_Q023"
+    ]
+  },
+  {
+    "source_set": "two/flood",
+    "question_ids": [
+      "FM2_Y1_001",
+      "FM2_Y1_004",
+      "FM2_Y1_011",
+      "FM2_Y1_008",
+      "FM2_Q009",
+      "FM2_Q032",
+      "FM2_Q037",
+      "FM2_Q010",
+      "FM2_Q016",
+      "FM2_Q017",
+      "FM2_Q022",
+      "FM2_Q024",
+      "FM2_Q027",
+      "FM2_Q034",
+      "FM2_Q035"
+    ]
+  },
+  {
+    "source_set": "two/forest",
+    "question_ids": [
+      "FR2_X1_CUR_034",
+      "FR2_DETAIL_Y1_RGB_035",
+      "FR2_LAYOUT_Y1_000",
+      "FR2_X1_EXP_037",
+      "FR2_X1_EXP_043",
+      "FR2_X3Y2_SP_091",
+      "FR2_DETAIL_Y2_001",
+      "FR2_X3Y2_SP_093",
+      "FR2_DETAIL_Y2_004",
+      "FR2_DETAIL_Y2_009",
+      "FR2_Q001",
+      "FR2_Q003",
+      "FR2_X1Y3_SP_027",
+      "FR2_X1Y3_SP_029",
+      "FR2_X1Y3_SP_031"
+    ]
+  },
+  {
+    "source_set": "two/grassland",
+    "question_ids": [
+      "GL2_X1_CUR_003",
+      "GL2_X1_EXP_030",
+      "GL2_R021",
+      "GL2_R022",
+      "GL2_R024",
+      "GL2_R026",
+      "GL2_R027",
+      "GL2_R028",
+      "GL2_R029",
+      "GL2_R031",
+      "GL2_R051",
+      "GL2_R060",
+      "GL2_R030",
+      "GL2_R032",
+      "GL2_R055"
+    ]
+  },
+  {
+    "source_set": "two/shrub",
+    "question_ids": [
+      "SH2_X1_CUR_020",
+      "SH2_X1_EXP_030",
+      "SH2_X3_EXP_028",
+      "SH2_X3_EXP_030",
+      "SH2_R017",
+      "SH2_R033",
+      "SH2_R019",
+      "SH2_R020",
+      "SH2_R021",
+      "SH2_R022",
+      "SH2_R024",
+      "SH2_R049",
+      "SH2_R050",
+      "SH2_R051",
+      "SH2_R025"
+    ]
+  },
+  {
+    "source_set": "two/urban",
+    "question_ids": [
+      "UI2_X1_CUR_044",
+      "UI2_Y1_001",
+      "UI2_X3_EXP_039",
+      "UI2_Y1_007",
+      "UI2_Y1_012",
+      "UI2_Q002",
+      "UI2_Q023",
+      "UI2_Q019",
+      "UI2_Q029",
+      "UI2_Q028",
+      "UI2_Q038",
+      "UI2_X4Y2_004",
+      "UI2_Y3_013",
+      "UI2_Y3_014",
+      "UI2_Y3_015"
+    ]
+  },
+  {
+    "source_set": "two/wetland",
+    "question_ids": [
+      "WC2_R001",
+      "WC2_R002",
+      "WC2_R003",
+      "WC2_R004",
+      "WC2_R005",
+      "WC2_R017",
+      "WC2_R018",
+      "WC2_R019",
+      "WC2_R020",
+      "WC2_R021",
+      "WC2_R022",
+      "WC2_R023",
+      "WC2_R051",
+      "WC2_R045",
+      "WC2_R046"
+    ]
+  }
+]
