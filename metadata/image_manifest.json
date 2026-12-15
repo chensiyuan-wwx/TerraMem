@@ -3205,85 +3205,85 @@
   },
   {
     "path": "images/derived/dialogues-one/agriculture/crops/AG_006_upper_left_crop.png",
-    "source_relative": "outputs/dialogues-one/agriculture/crops/AG_006_upper_left_crop.png",
+    "source_relative": "dialogues-one/agriculture/crops/AG_006_upper_left_crop.png",
     "sha256": "7ca5a29bf5c0af4f7257154566b7ec07b619abca9c6c598ffe232d30836e8064",
     "bytes": 11940
   },
   {
     "path": "images/derived/dialogues-one/agriculture/crops/AG_009_upper_edge_crop.png",
-    "source_relative": "outputs/dialogues-one/agriculture/crops/AG_009_upper_edge_crop.png",
+    "source_relative": "dialogues-one/agriculture/crops/AG_009_upper_edge_crop.png",
     "sha256": "1cefcd7a60c7e443ff4c2353be63169f8c488074e009908fda3ac1f734dc8d41",
     "bytes": 14094
   },
   {
     "path": "images/derived/dialogues-one/agriculture/crops/AG_012_center_crop.png",
-    "source_relative": "outputs/dialogues-one/agriculture/crops/AG_012_center_crop.png",
+    "source_relative": "dialogues-one/agriculture/crops/AG_012_center_crop.png",
     "sha256": "7ec95718094bcd7f3be85ca760ac27c2ed2f466d5dced065ac718af0f96d9f20",
     "bytes": 13620
   },
   {
     "path": "images/derived/dialogues-one/agriculture/crops/AG_017_lower_center_crop.png",
-    "source_relative": "outputs/dialogues-one/agriculture/crops/AG_017_lower_center_crop.png",
+    "source_relative": "dialogues-one/agriculture/crops/AG_017_lower_center_crop.png",
     "sha256": "365a31342b56f96696c41cf5d086bfd2d9775689d30e7bb65803d0747edc42a3",
     "bytes": 13090
   },
   {
     "path": "images/derived/dialogues-one/agriculture/crops/AG_019_right_center_crop.png",
-    "source_relative": "outputs/dialogues-one/agriculture/crops/AG_019_right_center_crop.png",
+    "source_relative": "dialogues-one/agriculture/crops/AG_019_right_center_crop.png",
     "sha256": "65457ffb91e2b167e95ba2272c3519929a10330ed846ad8214ccdf463798aecd",
     "bytes": 15223
   },
   {
     "path": "images/derived/dialogues-one/agriculture/crops/AG_021_center_crop.png",
-    "source_relative": "outputs/dialogues-one/agriculture/crops/AG_021_center_crop.png",
+    "source_relative": "dialogues-one/agriculture/crops/AG_021_center_crop.png",
     "sha256": "f304e53a2aa9bad55675484aa164309cd00d06a7d7a437d183f78a431afe28bd",
     "bytes": 12354
   },
   {
     "path": "images/derived/dialogues-one/agriculture/crops/AG_022_lower_center_crop.png",
-    "source_relative": "outputs/dialogues-one/agriculture/crops/AG_022_lower_center_crop.png",
+    "source_relative": "dialogues-one/agriculture/crops/AG_022_lower_center_crop.png",
     "sha256": "93913293d4663efef809855ae5bbcda012243587fb6dbfcfea590d5c39c584c6",
     "bytes": 14581
   },
   {
     "path": "images/derived/dialogues-one/agriculture/crops/AG_023_lower_center_crop.png",
-    "source_relative": "outputs/dialogues-one/agriculture/crops/AG_023_lower_center_crop.png",
+    "source_relative": "dialogues-one/agriculture/crops/AG_023_lower_center_crop.png",
     "sha256": "f9c4a1d10e8c1204621aca855b8b92787d8fe4e2f462e67ed42322916b824718",
     "bytes": 16263
   },
   {
     "path": "images/derived/dialogues-one/agriculture/crops/AG_031_Aster_Shelf_lower_right_crop.png",
-    "source_relative": "outputs/dialogues-one/agriculture/crops/AG_031_Aster_Shelf_lower_right_crop.png",
+    "source_relative": "dialogues-one/agriculture/crops/AG_031_Aster_Shelf_lower_right_crop.png",
     "sha256": "2daf8539f4eb4409efde3fedd192253ebe2d201feaf370b673236dfdf97f284b",
     "bytes": 10767
   },
   {
     "path": "images/derived/dialogues-one/agriculture/crops/AG_033_center_crop.png",
-    "source_relative": "outputs/dialogues-one/agriculture/crops/AG_033_center_crop.png",
+    "source_relative": "dialogues-one/agriculture/crops/AG_033_center_crop.png",
     "sha256": "0dde052a9588a31a34cf87cb08e03cd593024e1c2f74076041ee69d48cc43c14",
     "bytes": 14077
   },
   {
     "path": "images/derived/dialogues-one/agriculture/crops/AG_034_center_crop.png",
-    "source_relative": "outputs/dialogues-one/agriculture/crops/AG_034_center_crop.png",
+    "source_relative": "dialogues-one/agriculture/crops/AG_034_center_crop.png",
     "sha256": "3bc1a9259373dc6945dbf34533b523fa7686e04538940c47af5819ffe7be7b0e",
     "bytes": 15654
   },
   {
     "path": "images/derived/dialogues-one/agriculture/crops/AG_037_Aster_Cove_center_crop.png",
-    "source_relative": "outputs/dialogues-one/agriculture/crops/AG_037_Aster_Cove_center_crop.png",
+    "source_relative": "dialogues-one/agriculture/crops/AG_037_Aster_Cove_center_crop.png",
     "sha256": "77b8a4e397c3f74cadd1e3417cfcbe7cd9f3a7ff31015d5a27f35a16d4fbf74e",
     "bytes": 11017
   },
   {
     "path": "images/derived/dialogues-one/agriculture/crops/AG_046_center_right_crop.png",
-    "source_relative": "outputs/dialogues-one/agriculture/crops/AG_046_center_right_crop.png",
+    "source_relative": "dialogues-one/agriculture/crops/AG_046_center_right_crop.png",
     "sha256": "d210db46eb35f997582ebef62e18f2aeb16bd5a624633535dcdfd88bbd68d452",
     "bytes": 16598
   },
   {
     "path": "images/derived/dialogues-one/agriculture/crops/AG_048_Birch_Vale_lower_left_crop.png",
-    "source_relative": "outputs/dialogues-one/agriculture/crops/AG_048_Birch_Vale_lower_left_crop.png",
+    "source_relative": "dialogues-one/agriculture/crops/AG_048_Birch_Vale_lower_left_crop.png",
     "sha256": "f3a6e14082dffe12cbf97d4eae1183be2f4526089dc57f3b54993fa133bc1074",
     "bytes": 13200
   },

@@ -1,114 +1,114 @@
 [
   {
-    "path": "outputs/dialogues-one/agriculture/agriculture.json",
+    "path": "dialogues-one/agriculture/agriculture.json",
     "sha256": "a9a6aa8228c06d1c35f647aed827f27cc62586ed84f3a734b4e6e5191e10f21b"
   },
   {
-    "path": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "path": "questions-one/agriculture/agriculture_questions.json",
     "sha256": "1c887ac53e4ea726b1dcecae60f26bbeaa63cae3a8ca8924cc62789d517772b3"
   },
   {
-    "path": "outputs/dialogues-one/flood/flood.json",
+    "path": "dialogues-one/flood/flood.json",
     "sha256": "a2ea97765508d280e47b006c7acbe69bc56dd1fc3b9f6902a255e281533a59b2"
   },
   {
-    "path": "outputs/questions-one/flood/flood_questions.json",
+    "path": "questions-one/flood/flood_questions.json",
     "sha256": "e1f284bab1d552a38d82f1ae3fece1b162f6df474ce3ba7380f5a0d0f70beb86"
   },
   {
-    "path": "outputs/dialogues-one/forest/forest.json",
+    "path": "dialogues-one/forest/forest.json",
     "sha256": "d0238e7cf687c7c7ac60429ed4ffbd9629bd2faf61f192ee0efb260e4568be23"
   },
   {
-    "path": "outputs/questions-one/forest/forest_questions.json",
+    "path": "questions-one/forest/forest_questions.json",
     "sha256": "bfb17646b65e5a152a16062d7c9641d66472f486445a9d29d867d737cf10d79a"
   },
   {
-    "path": "outputs/dialogues-one/grassland/grassland.json",
+    "path": "dialogues-one/grassland/grassland.json",
     "sha256": "8b11aa50e7f053b0b49976f183b76817a6bc3d13ba79120e208d41b357313d22"
   },
   {
-    "path": "outputs/questions-one/grassland/grassland_questions.json",
+    "path": "questions-one/grassland/grassland_questions.json",
     "sha256": "9861261d845cb6149f1304f7237e89cb0a2f39060a649f713a8f8fd653e59ed0"
   },
   {
-    "path": "outputs/dialogues-one/shrub/shrub.json",
+    "path": "dialogues-one/shrub/shrub.json",
     "sha256": "b1d5a975f12013c62637d383a14dc929cee4fdde19d45fa7b73199f35a9f91d3"
   },
   {
-    "path": "outputs/questions-one/shrub/shrub_questions.json",
+    "path": "questions-one/shrub/shrub_questions.json",
     "sha256": "53cda53ca44722594d3411ad7c37493a84bed7e77d35d50f0f7a44e0df83721d"
   },
   {
-    "path": "outputs/dialogues-one/urban_industrial/urban_industrial.json",
+    "path": "dialogues-one/urban_industrial/urban_industrial.json",
     "sha256": "0a535a0c59f327166678b06624a1fbde805b6200f32e1a7e197ee6a71471e005"
   },
   {
-    "path": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "path": "questions-one/urban_industrial/urban_industrial_questions.json",
     "sha256": "2b16b6a2f229af376c76cdcd9fecff3ad02bbf49749c3cf6897947d4eaa44788"
   },
   {
-    "path": "outputs/dialogues-one/wetland/wetland.json",
+    "path": "dialogues-one/wetland/wetland.json",
     "sha256": "c914fb7c929d68081fe1d04c7d3a03b3adbf33c20c49b7c6e3af2c68605332c1"
   },
   {
-    "path": "outputs/questions-one/wetland/wetland_questions.json",
+    "path": "questions-one/wetland/wetland_questions.json",
     "sha256": "fa30379920d70f51f1e9c99b67aaf5913615482934be204e63080cd67eb0ee2f"
   },
   {
-    "path": "outputs/dialogues-two/agriculture/agriculture.json",
+    "path": "dialogues-two/agriculture/agriculture.json",
     "sha256": "c62b774606b5bc4680b485f7b491155674fb2b0c020b9d4f136c93dc2046a235"
   },
   {
-    "path": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "path": "questions-two/agriculture/agriculture_questions.json",
     "sha256": "a732c16818ce11bfafd3d3b081a1271a9c9db0ad7fae9a8d7af4a92a3c0dc5a4"
   },
   {
-    "path": "outputs/dialogues-two/flood/flood.json",
+    "path": "dialogues-two/flood/flood.json",
     "sha256": "74f110385e6f8dbcae7cedeffc31e5b9ff80144502b03324e8644c7c6a7e386b"
   },
   {
-    "path": "outputs/questions-two/flood/flood_questions.json",
+    "path": "questions-two/flood/flood_questions.json",
     "sha256": "767ffbf9329bfbfb166ed866b116f2c14b50a5b3e163482c6926158ee38096f4"
   },
   {
-    "path": "outputs/dialogues-two/forest/forest.json",
+    "path": "dialogues-two/forest/forest.json",
     "sha256": "45f4290c0f18d2157db6bc3154314d4a248aa00f307fd6e6541077aee2b32534"
   },
   {
-    "path": "outputs/questions-two/forest/forest_questions.json",
+    "path": "questions-two/forest/forest_questions.json",
     "sha256": "da71afa7a011f741dc44a59d6fc7ee9ca27eccebe7e4d4cb5850b0a8a1f168b2"
   },
   {
-    "path": "outputs/dialogues-two/grassland/grassland.json",
+    "path": "dialogues-two/grassland/grassland.json",
     "sha256": "644026a685925ce0406a161726245e18b3d55e736c1b2416d1d3158e1dd3b00a"
   },
   {
-    "path": "outputs/questions-two/grassland/grassland_questions.json",
+    "path": "questions-two/grassland/grassland_questions.json",
     "sha256": "412c894938e6d5a28d9589dbfc09cf3527d091ac8e32a7e3d7116356c8fe670b"
   },
   {
-    "path": "outputs/dialogues-two/shrub/shrub.json",
+    "path": "dialogues-two/shrub/shrub.json",
     "sha256": "4c74c9fcff696ec77f93407fd92355fdfa0cde5a4d98df0f976489505d6bae4a"
   },
   {
-    "path": "outputs/questions-two/shrub/shrub_questions.json",
+    "path": "questions-two/shrub/shrub_questions.json",
     "sha256": "87e2f205d7a9fe63cbcca2a18e2511b99dd033428bbf66631251e5d662dd7ba4"
   },
   {
-    "path": "outputs/dialogues-two/urban/urban.json",
+    "path": "dialogues-two/urban/urban.json",
     "sha256": "b61c2d40f4f98eab8b31468dc0b4b9c330148b1fa465adc685659e6faad2fd4c"
   },
   {
-    "path": "outputs/questions-two/urban/urban_questions.json",
+    "path": "questions-two/urban/urban_questions.json",
     "sha256": "01a0ac19006810b34f1d89efb7f9496702661cbfe270a243cc3b99d83e8bae38"
   },
   {
-    "path": "outputs/dialogues-two/wetland/wetland.json",
+    "path": "dialogues-two/wetland/wetland.json",
     "sha256": "a23402d1c052d70773114a69c9b1ce7f0efd4ec0a60c2a80840d4ef4f71cbc74"
   },
   {
-    "path": "outputs/questions-two/wetland/wetland_questions.json",
+    "path": "questions-two/wetland/wetland_questions.json",
     "sha256": "bce852766159afa572b893180a8c1756ccebdc9d377cb44cf5bd9b3865043dca"
   }
 ]

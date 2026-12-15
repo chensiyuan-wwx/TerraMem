@@ -43,8 +43,6 @@ logs under shared place identifiers.
 
 ## Dataset
 
-The dataset is also hosted on Hugging Face: [TerraMem dataset](https://huggingface.co/datasets/RS-MemBench/RS-MemBench).
-
 ### This release
 
 This repository contains a **public release of 210 questions** over all **14 complete histories** and the images they
@@ -171,7 +169,7 @@ Useful options:
 
 | Option | Purpose |
 |---|---|
-| `--embedding-model PATH` | Local copy of `all-MiniLM-L6-v2` (default: downloaded from Hugging Face) |
+| `--embedding-model PATH` | Local copy of `all-MiniLM-L6-v2` (default: downloaded on first use) |
 | `--embedding-device cuda` | Run the sentence encoder on GPU (default: CPU) |
 | `--domain agriculture --modality single` | Run one theme and sensor setting; the complete history is still used |
 | `--cache-dir DIR` | Share visual records across compatible runs (MCQ and OpenQA can reuse them) |
@@ -284,7 +282,3 @@ follow the licenses of these source datasets.
   note    = {Under review}
 }
 ```
-
-## Anonymous review
-
-This repository is anonymized for peer review. Author information will be added after the review process.
