@@ -1,7 +1,7 @@
 [
   {
     "qa_id": "agriculture__single__AG1_X1_CUR_002",
-    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-one/agriculture/agriculture_questions.json",
     "question_id": "AG1_X1_CUR_002",
     "item_id": "CUR-9744A1863C714685",
     "source_correct_option": "B",
@@ -19,7 +19,7 @@
   },
   {
     "qa_id": "agriculture__single__AG_Q12",
-    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-one/agriculture/agriculture_questions.json",
     "question_id": "AG_Q12",
     "item_id": "AGR-9EC7E36059210A7C",
     "source_correct_option": "C",
@@ -37,7 +37,7 @@
   },
   {
     "qa_id": "agriculture__single__AG_Q16",
-    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-one/agriculture/agriculture_questions.json",
     "question_id": "AG_Q16",
     "item_id": "AGR-CE72AAA36C853CAA",
     "source_correct_option": "A",
@@ -55,7 +55,7 @@
   },
   {
     "qa_id": "agriculture__single__AG_Q38",
-    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-one/agriculture/agriculture_questions.json",
     "question_id": "AG_Q38",
     "item_id": "AGR-399E4E0CFC538125",
     "source_correct_option": "D",
@@ -73,7 +73,7 @@
   },
   {
     "qa_id": "agriculture__single__AG1_X1_CUR_034",
-    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-one/agriculture/agriculture_questions.json",
     "question_id": "AG1_X1_CUR_034",
     "item_id": "CUR-20B2C4F76097F65A",
     "source_correct_option": "B",
@@ -91,7 +91,7 @@
   },
   {
     "qa_id": "agriculture__single__AG_Q19",
-    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-one/agriculture/agriculture_questions.json",
     "question_id": "AG_Q19",
     "item_id": "AGR-B708660334CFF825",
     "source_correct_option": "B",
@@ -110,7 +110,7 @@
   },
   {
     "qa_id": "agriculture__single__AG_Q20",
-    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-one/agriculture/agriculture_questions.json",
     "question_id": "AG_Q20",
     "item_id": "AGR-327116915F80737C",
     "source_correct_option": "B",
@@ -129,7 +129,7 @@
   },
   {
     "qa_id": "agriculture__single__AG_Q21",
-    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-one/agriculture/agriculture_questions.json",
     "question_id": "AG_Q21",
     "item_id": "AGR-2D3BE072DB4A9205",
     "source_correct_option": "A",
@@ -148,7 +148,7 @@
   },
   {
     "qa_id": "agriculture__single__AG_Q23",
-    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-one/agriculture/agriculture_questions.json",
     "question_id": "AG_Q23",
     "item_id": "AGR-A8A9F84CDD990E2E",
     "source_correct_option": "D",
@@ -167,7 +167,7 @@
   },
   {
     "qa_id": "agriculture__single__AG_Q24",
-    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-one/agriculture/agriculture_questions.json",
     "question_id": "AG_Q24",
     "item_id": "AGR-474BF55EC2DBF6F9",
     "source_correct_option": "A",
@@ -186,7 +186,7 @@
   },
   {
     "qa_id": "agriculture__single__AG_Q26",
-    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-one/agriculture/agriculture_questions.json",
     "question_id": "AG_Q26",
     "item_id": "AGR-2A0EEE49BCFB183E",
     "source_correct_option": "C",
@@ -205,7 +205,7 @@
   },
   {
     "qa_id": "agriculture__single__AG_Q28",
-    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-one/agriculture/agriculture_questions.json",
     "question_id": "AG_Q28",
     "item_id": "AGR-2A7BF92CFDFF7DBE",
     "source_correct_option": "B",
@@ -224,7 +224,7 @@
   },
   {
     "qa_id": "agriculture__single__AG_Q1",
-    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-one/agriculture/agriculture_questions.json",
     "question_id": "AG_Q1",
     "item_id": "AGR-4F6AB6573A3B2A21",
     "source_correct_option": "B",
@@ -242,7 +242,7 @@
   },
   {
     "qa_id": "agriculture__single__AG_Q10",
-    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-one/agriculture/agriculture_questions.json",
     "question_id": "AG_Q10",
     "item_id": "AGR-7F34DFBBED800A63",
     "source_correct_option": "B",
@@ -260,7 +260,7 @@
   },
   {
     "qa_id": "agriculture__single__X1Y3_001",
-    "source_question_file": "outputs/questions-one/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-one/agriculture/agriculture_questions.json",
     "question_id": "X1Y3_001",
     "item_id": "AGR-E3DAC488023A6B7E",
     "source_correct_option": "D",
@@ -279,7 +279,7 @@
   },
   {
     "qa_id": "flood__single__FM1_Y1_001",
-    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "source_question_file": "questions-one/flood/flood_questions.json",
     "question_id": "FM1_Y1_001",
     "item_id": "FM1-1419D0664F8A2A0C",
     "source_correct_option": "A",
@@ -297,7 +297,7 @@
   },
   {
     "qa_id": "flood__single__FM1_Y1_004",
-    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "source_question_file": "questions-one/flood/flood_questions.json",
     "question_id": "FM1_Y1_004",
     "item_id": "FM1-374DC663426A3E67",
     "source_correct_option": "D",
@@ -315,7 +315,7 @@
   },
   {
     "qa_id": "flood__single__FM1_Y1_009",
-    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "source_question_file": "questions-one/flood/flood_questions.json",
     "question_id": "FM1_Y1_009",
     "item_id": "FM1-3AD576354A5AE0BD",
     "source_correct_option": "A",
@@ -333,7 +333,7 @@
   },
   {
     "qa_id": "flood__single__FM1_Y1_002",
-    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "source_question_file": "questions-one/flood/flood_questions.json",
     "question_id": "FM1_Y1_002",
     "item_id": "FM1-F288F2F942BEB35C",
     "source_correct_option": "B",
@@ -351,7 +351,7 @@
   },
   {
     "qa_id": "flood__single__FM1_Y1_005",
-    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "source_question_file": "questions-one/flood/flood_questions.json",
     "question_id": "FM1_Y1_005",
     "item_id": "FM1-28A5779137B33B54",
     "source_correct_option": "D",
@@ -369,7 +369,7 @@
   },
   {
     "qa_id": "flood__single__FM1_Q001",
-    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "source_question_file": "questions-one/flood/flood_questions.json",
     "question_id": "FM1_Q001",
     "item_id": "FM1-1DD35C3C805A0452",
     "source_correct_option": "B",
@@ -388,7 +388,7 @@
   },
   {
     "qa_id": "flood__single__FM1_Q002",
-    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "source_question_file": "questions-one/flood/flood_questions.json",
     "question_id": "FM1_Q002",
     "item_id": "FM1-C1E225B7789AF057",
     "source_correct_option": "D",
@@ -407,7 +407,7 @@
   },
   {
     "qa_id": "flood__single__FM1_Q003",
-    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "source_question_file": "questions-one/flood/flood_questions.json",
     "question_id": "FM1_Q003",
     "item_id": "FM1-6DA46328007EFC53",
     "source_correct_option": "A",
@@ -426,7 +426,7 @@
   },
   {
     "qa_id": "flood__single__FM1_Q004",
-    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "source_question_file": "questions-one/flood/flood_questions.json",
     "question_id": "FM1_Q004",
     "item_id": "FM1-7093114531CC6478",
     "source_correct_option": "C",
@@ -445,7 +445,7 @@
   },
   {
     "qa_id": "flood__single__FM1_Q007",
-    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "source_question_file": "questions-one/flood/flood_questions.json",
     "question_id": "FM1_Q007",
     "item_id": "FM1-80C92E8489E9BC9D",
     "source_correct_option": "B",
@@ -464,7 +464,7 @@
   },
   {
     "qa_id": "flood__single__FM1_Q008",
-    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "source_question_file": "questions-one/flood/flood_questions.json",
     "question_id": "FM1_Q008",
     "item_id": "FM1-CF3DD4E840DD9060",
     "source_correct_option": "C",
@@ -483,7 +483,7 @@
   },
   {
     "qa_id": "flood__single__FM1_Q011",
-    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "source_question_file": "questions-one/flood/flood_questions.json",
     "question_id": "FM1_Q011",
     "item_id": "FM1-3500231B0F798DF5",
     "source_correct_option": "B",
@@ -502,7 +502,7 @@
   },
   {
     "qa_id": "flood__single__FM1_Q013",
-    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "source_question_file": "questions-one/flood/flood_questions.json",
     "question_id": "FM1_Q013",
     "item_id": "FM1-2CF937A54B08CD10",
     "source_correct_option": "B",
@@ -521,7 +521,7 @@
   },
   {
     "qa_id": "flood__single__FM1_Q014",
-    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "source_question_file": "questions-one/flood/flood_questions.json",
     "question_id": "FM1_Q014",
     "item_id": "FM1-D65DCB5EC04B51B4",
     "source_correct_option": "A",
@@ -540,7 +540,7 @@
   },
   {
     "qa_id": "flood__single__FM1_Q016",
-    "source_question_file": "outputs/questions-one/flood/flood_questions.json",
+    "source_question_file": "questions-one/flood/flood_questions.json",
     "question_id": "FM1_Q016",
     "item_id": "FM1-6E6ABB0D023DE502",
     "source_correct_option": "B",
@@ -559,7 +559,7 @@
   },
   {
     "qa_id": "forest__single__FR1_X1_CUR_034",
-    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "source_question_file": "questions-one/forest/forest_questions.json",
     "question_id": "FR1_X1_CUR_034",
     "item_id": "CUR-AFF0454CF47B580F",
     "source_correct_option": "D",
@@ -577,7 +577,7 @@
   },
   {
     "qa_id": "forest__single__X1Y1_007",
-    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "source_question_file": "questions-one/forest/forest_questions.json",
     "question_id": "X1Y1_007",
     "item_id": "FR-8DC651095C786EBD",
     "source_correct_option": "A",
@@ -595,7 +595,7 @@
   },
   {
     "qa_id": "forest__single__FR1_Q027",
-    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "source_question_file": "questions-one/forest/forest_questions.json",
     "question_id": "FR1_Q027",
     "item_id": "FR-831947893A458451",
     "source_correct_option": "C",
@@ -613,7 +613,7 @@
   },
   {
     "qa_id": "forest__single__FR1_X1_EXP_037",
-    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "source_question_file": "questions-one/forest/forest_questions.json",
     "question_id": "FR1_X1_EXP_037",
     "item_id": "EXP-AA8C77F5EDC218AC",
     "source_correct_option": "C",
@@ -631,7 +631,7 @@
   },
   {
     "qa_id": "forest__single__FR1_X1_EXP_043",
-    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "source_question_file": "questions-one/forest/forest_questions.json",
     "question_id": "FR1_X1_EXP_043",
     "item_id": "EXP-3AC6BE4367DA9233",
     "source_correct_option": "B",
@@ -649,7 +649,7 @@
   },
   {
     "qa_id": "forest__single__FR1_DETAIL_Y2_005",
-    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "source_question_file": "questions-one/forest/forest_questions.json",
     "question_id": "FR1_DETAIL_Y2_005",
     "item_id": "FR-A58B85205669A33B",
     "source_correct_option": "D",
@@ -668,7 +668,7 @@
   },
   {
     "qa_id": "forest__single__FR1_DETAIL_Y2_010",
-    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "source_question_file": "questions-one/forest/forest_questions.json",
     "question_id": "FR1_DETAIL_Y2_010",
     "item_id": "FR-A310E221B996862C",
     "source_correct_option": "D",
@@ -687,7 +687,7 @@
   },
   {
     "qa_id": "forest__single__FR1_X3Y2_SP_060",
-    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "source_question_file": "questions-one/forest/forest_questions.json",
     "question_id": "FR1_X3Y2_SP_060",
     "item_id": "SP-71A9823AB20CA6E9",
     "source_correct_option": "C",
@@ -706,7 +706,7 @@
   },
   {
     "qa_id": "forest__single__FR1_DETAIL_Y2_001",
-    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "source_question_file": "questions-one/forest/forest_questions.json",
     "question_id": "FR1_DETAIL_Y2_001",
     "item_id": "FR-D572A88C68ACAFA1",
     "source_correct_option": "A",
@@ -725,7 +725,7 @@
   },
   {
     "qa_id": "forest__single__FR1_DETAIL_Y2_002",
-    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "source_question_file": "questions-one/forest/forest_questions.json",
     "question_id": "FR1_DETAIL_Y2_002",
     "item_id": "FR-971D1EC0A505F411",
     "source_correct_option": "A",
@@ -744,7 +744,7 @@
   },
   {
     "qa_id": "forest__single__FR1_DETAIL_Y2_003",
-    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "source_question_file": "questions-one/forest/forest_questions.json",
     "question_id": "FR1_DETAIL_Y2_003",
     "item_id": "FR-6491C6B37C9BDD06",
     "source_correct_option": "B",
@@ -763,7 +763,7 @@
   },
   {
     "qa_id": "forest__single__FR1_DETAIL_Y2_004",
-    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "source_question_file": "questions-one/forest/forest_questions.json",
     "question_id": "FR1_DETAIL_Y2_004",
     "item_id": "FR-576CB5ACEFED9E75",
     "source_correct_option": "B",
@@ -782,7 +782,7 @@
   },
   {
     "qa_id": "forest__single__FR1_Y3_ADD_001",
-    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "source_question_file": "questions-one/forest/forest_questions.json",
     "question_id": "FR1_Y3_ADD_001",
     "item_id": "FR-A2C25065D591E8D8",
     "source_correct_option": "B",
@@ -800,7 +800,7 @@
   },
   {
     "qa_id": "forest__single__FR1_Y3_ADD_007",
-    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "source_question_file": "questions-one/forest/forest_questions.json",
     "question_id": "FR1_Y3_ADD_007",
     "item_id": "FR-8CD9C966DB9A471A",
     "source_correct_option": "D",
@@ -818,7 +818,7 @@
   },
   {
     "qa_id": "forest__single__FR1_Y3_ADD_008",
-    "source_question_file": "outputs/questions-one/forest/forest_questions.json",
+    "source_question_file": "questions-one/forest/forest_questions.json",
     "question_id": "FR1_Y3_ADD_008",
     "item_id": "FR-B7287A413479E96C",
     "source_correct_option": "B",
@@ -836,7 +836,7 @@
   },
   {
     "qa_id": "grassland__single__GL1_X1_CUR_003",
-    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "source_question_file": "questions-one/grassland/grassland_questions.json",
     "question_id": "GL1_X1_CUR_003",
     "item_id": "CUR-F04CA4268D089C2B",
     "source_correct_option": "C",
@@ -854,7 +854,7 @@
   },
   {
     "qa_id": "grassland__single__GL1_X1_EXP_021",
-    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "source_question_file": "questions-one/grassland/grassland_questions.json",
     "question_id": "GL1_X1_EXP_021",
     "item_id": "EXP-52E6531714EDD9F9",
     "source_correct_option": "C",
@@ -872,7 +872,7 @@
   },
   {
     "qa_id": "grassland__single__GL1_X1_EXP_030",
-    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "source_question_file": "questions-one/grassland/grassland_questions.json",
     "question_id": "GL1_X1_EXP_030",
     "item_id": "EXP-91CBEED942FF73C4",
     "source_correct_option": "A",
@@ -890,7 +890,7 @@
   },
   {
     "qa_id": "grassland__single__GL1_R017",
-    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "source_question_file": "questions-one/grassland/grassland_questions.json",
     "question_id": "GL1_R017",
     "item_id": "GL-5707FE165350C8BE",
     "source_correct_option": "A",
@@ -909,7 +909,7 @@
   },
   {
     "qa_id": "grassland__single__GL1_R019",
-    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "source_question_file": "questions-one/grassland/grassland_questions.json",
     "question_id": "GL1_R019",
     "item_id": "GL-07FC44AEE4DCB0AC",
     "source_correct_option": "B",
@@ -928,7 +928,7 @@
   },
   {
     "qa_id": "grassland__single__GL1_R021",
-    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "source_question_file": "questions-one/grassland/grassland_questions.json",
     "question_id": "GL1_R021",
     "item_id": "GL-B893512182F540AC",
     "source_correct_option": "D",
@@ -947,7 +947,7 @@
   },
   {
     "qa_id": "grassland__single__GL1_R022",
-    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "source_question_file": "questions-one/grassland/grassland_questions.json",
     "question_id": "GL1_R022",
     "item_id": "GL-5F6E4345311D1A3A",
     "source_correct_option": "C",
@@ -966,7 +966,7 @@
   },
   {
     "qa_id": "grassland__single__GL1_R024",
-    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "source_question_file": "questions-one/grassland/grassland_questions.json",
     "question_id": "GL1_R024",
     "item_id": "GL-F97DFF6C2430E7E7",
     "source_correct_option": "A",
@@ -985,7 +985,7 @@
   },
   {
     "qa_id": "grassland__single__GL1_R026",
-    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "source_question_file": "questions-one/grassland/grassland_questions.json",
     "question_id": "GL1_R026",
     "item_id": "GL-603D1C619A8F7F22",
     "source_correct_option": "A",
@@ -1004,7 +1004,7 @@
   },
   {
     "qa_id": "grassland__single__GL1_R027",
-    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "source_question_file": "questions-one/grassland/grassland_questions.json",
     "question_id": "GL1_R027",
     "item_id": "GL-3DC62EBE788B2503",
     "source_correct_option": "D",
@@ -1023,7 +1023,7 @@
   },
   {
     "qa_id": "grassland__single__GL1_R060",
-    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "source_question_file": "questions-one/grassland/grassland_questions.json",
     "question_id": "GL1_R060",
     "item_id": "GL-26832BCAE426085B",
     "source_correct_option": "C",
@@ -1041,7 +1041,7 @@
   },
   {
     "qa_id": "grassland__single__GL1_R049",
-    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "source_question_file": "questions-one/grassland/grassland_questions.json",
     "question_id": "GL1_R049",
     "item_id": "GL-3167702AF74F9B1C",
     "source_correct_option": "C",
@@ -1059,7 +1059,7 @@
   },
   {
     "qa_id": "grassland__single__GL1_R050",
-    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "source_question_file": "questions-one/grassland/grassland_questions.json",
     "question_id": "GL1_R050",
     "item_id": "GL-96E6CD683FBFA121",
     "source_correct_option": "B",
@@ -1077,7 +1077,7 @@
   },
   {
     "qa_id": "grassland__single__GL1_R028",
-    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "source_question_file": "questions-one/grassland/grassland_questions.json",
     "question_id": "GL1_R028",
     "item_id": "GL-2DC976FAE71E2A7E",
     "source_correct_option": "A",
@@ -1096,7 +1096,7 @@
   },
   {
     "qa_id": "grassland__single__GL1_R029",
-    "source_question_file": "outputs/questions-one/grassland/grassland_questions.json",
+    "source_question_file": "questions-one/grassland/grassland_questions.json",
     "question_id": "GL1_R029",
     "item_id": "GL-4E05AD3C52326FDA",
     "source_correct_option": "B",
@@ -1115,7 +1115,7 @@
   },
   {
     "qa_id": "shrub__single__SH1_X1_CUR_020",
-    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "source_question_file": "questions-one/shrub/shrub_questions.json",
     "question_id": "SH1_X1_CUR_020",
     "item_id": "CUR-9168565E39CF80E6",
     "source_correct_option": "B",
@@ -1133,7 +1133,7 @@
   },
   {
     "qa_id": "shrub__single__SH1_X1_EXP_030",
-    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "source_question_file": "questions-one/shrub/shrub_questions.json",
     "question_id": "SH1_X1_EXP_030",
     "item_id": "EXP-87FA3361C518BC21",
     "source_correct_option": "A",
@@ -1151,7 +1151,7 @@
   },
   {
     "qa_id": "shrub__single__SH1_X3_EXP_028",
-    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "source_question_file": "questions-one/shrub/shrub_questions.json",
     "question_id": "SH1_X3_EXP_028",
     "item_id": "EXP-F09EEF488DB91076",
     "source_correct_option": "D",
@@ -1169,7 +1169,7 @@
   },
   {
     "qa_id": "shrub__single__SH1_X3_EXP_030",
-    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "source_question_file": "questions-one/shrub/shrub_questions.json",
     "question_id": "SH1_X3_EXP_030",
     "item_id": "EXP-129D9DAF90384183",
     "source_correct_option": "C",
@@ -1187,7 +1187,7 @@
   },
   {
     "qa_id": "shrub__single__SH1_R017",
-    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "source_question_file": "questions-one/shrub/shrub_questions.json",
     "question_id": "SH1_R017",
     "item_id": "SH-32F7C790931023F8",
     "source_correct_option": "B",
@@ -1206,7 +1206,7 @@
   },
   {
     "qa_id": "shrub__single__SH1_R033",
-    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "source_question_file": "questions-one/shrub/shrub_questions.json",
     "question_id": "SH1_R033",
     "item_id": "SH-3EE333400BEC823A",
     "source_correct_option": "D",
@@ -1225,7 +1225,7 @@
   },
   {
     "qa_id": "shrub__single__SH1_R019",
-    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "source_question_file": "questions-one/shrub/shrub_questions.json",
     "question_id": "SH1_R019",
     "item_id": "SH-37A769EC0C0EC815",
     "source_correct_option": "A",
@@ -1244,7 +1244,7 @@
   },
   {
     "qa_id": "shrub__single__SH1_R020",
-    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "source_question_file": "questions-one/shrub/shrub_questions.json",
     "question_id": "SH1_R020",
     "item_id": "SH-0225977F46EF7392",
     "source_correct_option": "A",
@@ -1263,7 +1263,7 @@
   },
   {
     "qa_id": "shrub__single__SH1_R021",
-    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "source_question_file": "questions-one/shrub/shrub_questions.json",
     "question_id": "SH1_R021",
     "item_id": "SH-3D487D00DAABBB55",
     "source_correct_option": "C",
@@ -1282,7 +1282,7 @@
   },
   {
     "qa_id": "shrub__single__SH1_R022",
-    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "source_question_file": "questions-one/shrub/shrub_questions.json",
     "question_id": "SH1_R022",
     "item_id": "SH-3802696FBC7B2097",
     "source_correct_option": "C",
@@ -1301,7 +1301,7 @@
   },
   {
     "qa_id": "shrub__single__SH1_R023",
-    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "source_question_file": "questions-one/shrub/shrub_questions.json",
     "question_id": "SH1_R023",
     "item_id": "SH-931E1D78C25648DD",
     "source_correct_option": "D",
@@ -1320,7 +1320,7 @@
   },
   {
     "qa_id": "shrub__single__SH1_R049",
-    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "source_question_file": "questions-one/shrub/shrub_questions.json",
     "question_id": "SH1_R049",
     "item_id": "SH-383B54FCF3B0CE64",
     "source_correct_option": "D",
@@ -1338,7 +1338,7 @@
   },
   {
     "qa_id": "shrub__single__SH1_R050",
-    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "source_question_file": "questions-one/shrub/shrub_questions.json",
     "question_id": "SH1_R050",
     "item_id": "SH-CCE9F5E8B88AACA4",
     "source_correct_option": "A",
@@ -1356,7 +1356,7 @@
   },
   {
     "qa_id": "shrub__single__SH1_R051",
-    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "source_question_file": "questions-one/shrub/shrub_questions.json",
     "question_id": "SH1_R051",
     "item_id": "SH-2D515957E20F4371",
     "source_correct_option": "A",
@@ -1374,7 +1374,7 @@
   },
   {
     "qa_id": "shrub__single__SH1_R026",
-    "source_question_file": "outputs/questions-one/shrub/shrub_questions.json",
+    "source_question_file": "questions-one/shrub/shrub_questions.json",
     "question_id": "SH1_R026",
     "item_id": "SH-09C1AFFC4222B1B4",
     "source_correct_option": "B",
@@ -1393,7 +1393,7 @@
   },
   {
     "qa_id": "urban_industrial__single__UI1_Q001",
-    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "source_question_file": "questions-one/urban_industrial/urban_industrial_questions.json",
     "question_id": "UI1_Q001",
     "item_id": "UI1-AA25E11A3CB3C0EB",
     "source_correct_option": "C",
@@ -1411,7 +1411,7 @@
   },
   {
     "qa_id": "urban_industrial__single__UI1_Q006",
-    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "source_question_file": "questions-one/urban_industrial/urban_industrial_questions.json",
     "question_id": "UI1_Q006",
     "item_id": "UI1-39EE9671E6C21C54",
     "source_correct_option": "C",
@@ -1429,7 +1429,7 @@
   },
   {
     "qa_id": "urban_industrial__single__UI1_Q002",
-    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "source_question_file": "questions-one/urban_industrial/urban_industrial_questions.json",
     "question_id": "UI1_Q002",
     "item_id": "UI1-913C5F8C516BB744",
     "source_correct_option": "A",
@@ -1447,7 +1447,7 @@
   },
   {
     "qa_id": "urban_industrial__single__UI1_Q003",
-    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "source_question_file": "questions-one/urban_industrial/urban_industrial_questions.json",
     "question_id": "UI1_Q003",
     "item_id": "UI1-D6DC8E2593224547",
     "source_correct_option": "B",
@@ -1465,7 +1465,7 @@
   },
   {
     "qa_id": "urban_industrial__single__UI1_Q005",
-    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "source_question_file": "questions-one/urban_industrial/urban_industrial_questions.json",
     "question_id": "UI1_Q005",
     "item_id": "UI1-0961ACF0163C19AE",
     "source_correct_option": "B",
@@ -1483,7 +1483,7 @@
   },
   {
     "qa_id": "urban_industrial__single__UI1_Q008",
-    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "source_question_file": "questions-one/urban_industrial/urban_industrial_questions.json",
     "question_id": "UI1_Q008",
     "item_id": "UI1-1E67DEA1028F1619",
     "source_correct_option": "B",
@@ -1502,7 +1502,7 @@
   },
   {
     "qa_id": "urban_industrial__single__UI1_Q010",
-    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "source_question_file": "questions-one/urban_industrial/urban_industrial_questions.json",
     "question_id": "UI1_Q010",
     "item_id": "UI1-27772F7367DD8496",
     "source_correct_option": "A",
@@ -1521,7 +1521,7 @@
   },
   {
     "qa_id": "urban_industrial__single__UI1_Q012",
-    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "source_question_file": "questions-one/urban_industrial/urban_industrial_questions.json",
     "question_id": "UI1_Q012",
     "item_id": "UI1-3E758029A9246B91",
     "source_correct_option": "A",
@@ -1540,7 +1540,7 @@
   },
   {
     "qa_id": "urban_industrial__single__UI1_Q015",
-    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "source_question_file": "questions-one/urban_industrial/urban_industrial_questions.json",
     "question_id": "UI1_Q015",
     "item_id": "UI1-F088C0B7A008FE6B",
     "source_correct_option": "D",
@@ -1559,7 +1559,7 @@
   },
   {
     "qa_id": "urban_industrial__single__UI1_Q016",
-    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "source_question_file": "questions-one/urban_industrial/urban_industrial_questions.json",
     "question_id": "UI1_Q016",
     "item_id": "UI1-CF1939FB697F2255",
     "source_correct_option": "D",
@@ -1578,7 +1578,7 @@
   },
   {
     "qa_id": "urban_industrial__single__UI1_Q019",
-    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "source_question_file": "questions-one/urban_industrial/urban_industrial_questions.json",
     "question_id": "UI1_Q019",
     "item_id": "UI1-9F4683632450B730",
     "source_correct_option": "C",
@@ -1597,7 +1597,7 @@
   },
   {
     "qa_id": "urban_industrial__single__UI1_Q022",
-    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "source_question_file": "questions-one/urban_industrial/urban_industrial_questions.json",
     "question_id": "UI1_Q022",
     "item_id": "UI1-A5AAFE35FDAAD58D",
     "source_correct_option": "B",
@@ -1616,7 +1616,7 @@
   },
   {
     "qa_id": "urban_industrial__single__Q0043",
-    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "source_question_file": "questions-one/urban_industrial/urban_industrial_questions.json",
     "question_id": "Q0043",
     "item_id": "UI1-DAAFF34F3E7B1C0E",
     "source_correct_option": "B",
@@ -1634,7 +1634,7 @@
   },
   {
     "qa_id": "urban_industrial__single__Q0046",
-    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "source_question_file": "questions-one/urban_industrial/urban_industrial_questions.json",
     "question_id": "Q0046",
     "item_id": "UI1-1E5ED8DE7E5A577D",
     "source_correct_option": "A",
@@ -1652,7 +1652,7 @@
   },
   {
     "qa_id": "urban_industrial__single__UI1_Q047",
-    "source_question_file": "outputs/questions-one/urban_industrial/urban_industrial_questions.json",
+    "source_question_file": "questions-one/urban_industrial/urban_industrial_questions.json",
     "question_id": "UI1_Q047",
     "item_id": "UI1-A5E7E9F7BC6E8E2F",
     "source_correct_option": "D",
@@ -1670,7 +1670,7 @@
   },
   {
     "qa_id": "wetland__single__WC1_R001",
-    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "source_question_file": "questions-one/wetland/wetland_questions.json",
     "question_id": "WC1_R001",
     "item_id": "WC-61EF52E6F395E688",
     "source_correct_option": "D",
@@ -1688,7 +1688,7 @@
   },
   {
     "qa_id": "wetland__single__WC1_R002",
-    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "source_question_file": "questions-one/wetland/wetland_questions.json",
     "question_id": "WC1_R002",
     "item_id": "WC-86A45195EB15A853",
     "source_correct_option": "C",
@@ -1706,7 +1706,7 @@
   },
   {
     "qa_id": "wetland__single__WC1_R003",
-    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "source_question_file": "questions-one/wetland/wetland_questions.json",
     "question_id": "WC1_R003",
     "item_id": "WC-5E26F7721D411E54",
     "source_correct_option": "A",
@@ -1724,7 +1724,7 @@
   },
   {
     "qa_id": "wetland__single__WC1_R004",
-    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "source_question_file": "questions-one/wetland/wetland_questions.json",
     "question_id": "WC1_R004",
     "item_id": "WC-7CF47E133434DD44",
     "source_correct_option": "B",
@@ -1742,7 +1742,7 @@
   },
   {
     "qa_id": "wetland__single__WC1_R005",
-    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "source_question_file": "questions-one/wetland/wetland_questions.json",
     "question_id": "WC1_R005",
     "item_id": "WC-0D64E173169C066D",
     "source_correct_option": "D",
@@ -1760,7 +1760,7 @@
   },
   {
     "qa_id": "wetland__single__WC1_R017",
-    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "source_question_file": "questions-one/wetland/wetland_questions.json",
     "question_id": "WC1_R017",
     "item_id": "WC-04996B0A7AE71693",
     "source_correct_option": "C",
@@ -1779,7 +1779,7 @@
   },
   {
     "qa_id": "wetland__single__WC1_R018",
-    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "source_question_file": "questions-one/wetland/wetland_questions.json",
     "question_id": "WC1_R018",
     "item_id": "WC-2D2D93C63B7CB9AB",
     "source_correct_option": "C",
@@ -1798,7 +1798,7 @@
   },
   {
     "qa_id": "wetland__single__WC1_R019",
-    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "source_question_file": "questions-one/wetland/wetland_questions.json",
     "question_id": "WC1_R019",
     "item_id": "WC-DD85B42FA5215193",
     "source_correct_option": "A",
@@ -1817,7 +1817,7 @@
   },
   {
     "qa_id": "wetland__single__WC1_R020",
-    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "source_question_file": "questions-one/wetland/wetland_questions.json",
     "question_id": "WC1_R020",
     "item_id": "WC-12311D89A6AB04AF",
     "source_correct_option": "C",
@@ -1836,7 +1836,7 @@
   },
   {
     "qa_id": "wetland__single__WC1_R021",
-    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "source_question_file": "questions-one/wetland/wetland_questions.json",
     "question_id": "WC1_R021",
     "item_id": "WC-CAA5357A19A4362C",
     "source_correct_option": "B",
@@ -1855,7 +1855,7 @@
   },
   {
     "qa_id": "wetland__single__WC1_R022",
-    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "source_question_file": "questions-one/wetland/wetland_questions.json",
     "question_id": "WC1_R022",
     "item_id": "WC-8ED1D5F5375D11DF",
     "source_correct_option": "C",
@@ -1874,7 +1874,7 @@
   },
   {
     "qa_id": "wetland__single__WC1_R023",
-    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "source_question_file": "questions-one/wetland/wetland_questions.json",
     "question_id": "WC1_R023",
     "item_id": "WC-5D48CEC9A968EFAC",
     "source_correct_option": "D",
@@ -1893,7 +1893,7 @@
   },
   {
     "qa_id": "wetland__single__WC1_R006",
-    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "source_question_file": "questions-one/wetland/wetland_questions.json",
     "question_id": "WC1_R006",
     "item_id": "WC-A106921CF6B9C984",
     "source_correct_option": "A",
@@ -1911,7 +1911,7 @@
   },
   {
     "qa_id": "wetland__single__WC1_R007",
-    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "source_question_file": "questions-one/wetland/wetland_questions.json",
     "question_id": "WC1_R007",
     "item_id": "WC-C812D54632158C15",
     "source_correct_option": "D",
@@ -1929,7 +1929,7 @@
   },
   {
     "qa_id": "wetland__single__WC1_R008",
-    "source_question_file": "outputs/questions-one/wetland/wetland_questions.json",
+    "source_question_file": "questions-one/wetland/wetland_questions.json",
     "question_id": "WC1_R008",
     "item_id": "WC-06B8729D7107AAB7",
     "source_correct_option": "D",
@@ -1947,7 +1947,7 @@
   },
   {
     "qa_id": "agriculture__dual__AG2_Q015",
-    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-two/agriculture/agriculture_questions.json",
     "question_id": "AG2_Q015",
     "item_id": "Y3-EDE641E44F294F93",
     "source_correct_option": "D",
@@ -1965,7 +1965,7 @@
   },
   {
     "qa_id": "agriculture__dual__AG2_X1_CUR_034",
-    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-two/agriculture/agriculture_questions.json",
     "question_id": "AG2_X1_CUR_034",
     "item_id": "CUR-66DF6539A4FC274B",
     "source_correct_option": "B",
@@ -1983,7 +1983,7 @@
   },
   {
     "qa_id": "agriculture__dual__AG2_Q022",
-    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-two/agriculture/agriculture_questions.json",
     "question_id": "AG2_Q022",
     "item_id": "Y3-2549B676BE4CBA11",
     "source_correct_option": "D",
@@ -2001,7 +2001,7 @@
   },
   {
     "qa_id": "agriculture__dual__AG2_Q036",
-    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-two/agriculture/agriculture_questions.json",
     "question_id": "AG2_Q036",
     "item_id": "Y3-508AEA256EEAC873",
     "source_correct_option": "A",
@@ -2019,7 +2019,7 @@
   },
   {
     "qa_id": "agriculture__dual__AG2_X1_EXP_031",
-    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-two/agriculture/agriculture_questions.json",
     "question_id": "AG2_X1_EXP_031",
     "item_id": "EXP-D5F418A6E04C0EEB",
     "source_correct_option": "D",
@@ -2037,7 +2037,7 @@
   },
   {
     "qa_id": "agriculture__dual__AG2_Q006",
-    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-two/agriculture/agriculture_questions.json",
     "question_id": "AG2_Q006",
     "item_id": "Y3-E9CE09BABB2DB906",
     "source_correct_option": "C",
@@ -2056,7 +2056,7 @@
   },
   {
     "qa_id": "agriculture__dual__AG2_Q005",
-    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-two/agriculture/agriculture_questions.json",
     "question_id": "AG2_Q005",
     "item_id": "Y3-812897EC677CAAFD",
     "source_correct_option": "C",
@@ -2075,7 +2075,7 @@
   },
   {
     "qa_id": "agriculture__dual__AG2_Q008",
-    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-two/agriculture/agriculture_questions.json",
     "question_id": "AG2_Q008",
     "item_id": "Y3-CDCF29477012AE5E",
     "source_correct_option": "D",
@@ -2094,7 +2094,7 @@
   },
   {
     "qa_id": "agriculture__dual__AG2_Q009",
-    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-two/agriculture/agriculture_questions.json",
     "question_id": "AG2_Q009",
     "item_id": "Y3-C3890A5059901B14",
     "source_correct_option": "B",
@@ -2113,7 +2113,7 @@
   },
   {
     "qa_id": "agriculture__dual__AG2_Q010",
-    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-two/agriculture/agriculture_questions.json",
     "question_id": "AG2_Q010",
     "item_id": "Y3-8C8916A66403F089",
     "source_correct_option": "A",
@@ -2132,7 +2132,7 @@
   },
   {
     "qa_id": "agriculture__dual__AG2_Q019",
-    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-two/agriculture/agriculture_questions.json",
     "question_id": "AG2_Q019",
     "item_id": "Y3-B7C19EA9702EDE27",
     "source_correct_option": "A",
@@ -2151,7 +2151,7 @@
   },
   {
     "qa_id": "agriculture__dual__AG2_Q026",
-    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-two/agriculture/agriculture_questions.json",
     "question_id": "AG2_Q026",
     "item_id": "Y3-E646EB39ED3588FF",
     "source_correct_option": "C",
@@ -2170,7 +2170,7 @@
   },
   {
     "qa_id": "agriculture__dual__AG2_Q004",
-    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-two/agriculture/agriculture_questions.json",
     "question_id": "AG2_Q004",
     "item_id": "Y3-C14F24603DB4A998",
     "source_correct_option": "B",
@@ -2188,7 +2188,7 @@
   },
   {
     "qa_id": "agriculture__dual__AG2_Q016",
-    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-two/agriculture/agriculture_questions.json",
     "question_id": "AG2_Q016",
     "item_id": "Y3-EDE6606E2F5C0946",
     "source_correct_option": "B",
@@ -2206,7 +2206,7 @@
   },
   {
     "qa_id": "agriculture__dual__AG2_Q023",
-    "source_question_file": "outputs/questions-two/agriculture/agriculture_questions.json",
+    "source_question_file": "questions-two/agriculture/agriculture_questions.json",
     "question_id": "AG2_Q023",
     "item_id": "Y3-C9011EECF7DB5D3E",
     "source_correct_option": "A",
@@ -2224,7 +2224,7 @@
   },
   {
     "qa_id": "flood__dual__FM2_Y1_001",
-    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "source_question_file": "questions-two/flood/flood_questions.json",
     "question_id": "FM2_Y1_001",
     "item_id": "Y3-701CAFFCD982D1C0",
     "source_correct_option": "A",
@@ -2242,7 +2242,7 @@
   },
   {
     "qa_id": "flood__dual__FM2_Y1_004",
-    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "source_question_file": "questions-two/flood/flood_questions.json",
     "question_id": "FM2_Y1_004",
     "item_id": "Y3-5878005AA1536FD3",
     "source_correct_option": "D",
@@ -2260,7 +2260,7 @@
   },
   {
     "qa_id": "flood__dual__FM2_Y1_011",
-    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "source_question_file": "questions-two/flood/flood_questions.json",
     "question_id": "FM2_Y1_011",
     "item_id": "Y3-E92B3AF486647373",
     "source_correct_option": "A",
@@ -2278,7 +2278,7 @@
   },
   {
     "qa_id": "flood__dual__FM2_Y1_008",
-    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "source_question_file": "questions-two/flood/flood_questions.json",
     "question_id": "FM2_Y1_008",
     "item_id": "Y3-1749BCD3D7FCE698",
     "source_correct_option": "B",
@@ -2296,7 +2296,7 @@
   },
   {
     "qa_id": "flood__dual__FM2_Q009",
-    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "source_question_file": "questions-two/flood/flood_questions.json",
     "question_id": "FM2_Q009",
     "item_id": "Y3-1404D5B2A369DBAC",
     "source_correct_option": "D",
@@ -2315,7 +2315,7 @@
   },
   {
     "qa_id": "flood__dual__FM2_Q032",
-    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "source_question_file": "questions-two/flood/flood_questions.json",
     "question_id": "FM2_Q032",
     "item_id": "Y3-5E5A0C41B2359D2F",
     "source_correct_option": "A",
@@ -2334,7 +2334,7 @@
   },
   {
     "qa_id": "flood__dual__FM2_Q037",
-    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "source_question_file": "questions-two/flood/flood_questions.json",
     "question_id": "FM2_Q037",
     "item_id": "Y3-77D938E2AA4F9FFC",
     "source_correct_option": "D",
@@ -2353,7 +2353,7 @@
   },
   {
     "qa_id": "flood__dual__FM2_Q010",
-    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "source_question_file": "questions-two/flood/flood_questions.json",
     "question_id": "FM2_Q010",
     "item_id": "Y3-5626EF90610C6F32",
     "source_correct_option": "C",
@@ -2372,7 +2372,7 @@
   },
   {
     "qa_id": "flood__dual__FM2_Q016",
-    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "source_question_file": "questions-two/flood/flood_questions.json",
     "question_id": "FM2_Q016",
     "item_id": "Y3-CA26972BEB104B39",
     "source_correct_option": "C",
@@ -2391,7 +2391,7 @@
   },
   {
     "qa_id": "flood__dual__FM2_Q017",
-    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "source_question_file": "questions-two/flood/flood_questions.json",
     "question_id": "FM2_Q017",
     "item_id": "Y3-D923344DCB74F408",
     "source_correct_option": "B",
@@ -2410,7 +2410,7 @@
   },
   {
     "qa_id": "flood__dual__FM2_Q022",
-    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "source_question_file": "questions-two/flood/flood_questions.json",
     "question_id": "FM2_Q022",
     "item_id": "Y3-1EA677627E41FCE0",
     "source_correct_option": "D",
@@ -2429,7 +2429,7 @@
   },
   {
     "qa_id": "flood__dual__FM2_Q024",
-    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "source_question_file": "questions-two/flood/flood_questions.json",
     "question_id": "FM2_Q024",
     "item_id": "Y3-1299860E34D586BF",
     "source_correct_option": "C",
@@ -2448,7 +2448,7 @@
   },
   {
     "qa_id": "flood__dual__FM2_Q027",
-    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "source_question_file": "questions-two/flood/flood_questions.json",
     "question_id": "FM2_Q027",
     "item_id": "Y3-D0110DBE6F37D297",
     "source_correct_option": "B",
@@ -2467,7 +2467,7 @@
   },
   {
     "qa_id": "flood__dual__FM2_Q034",
-    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "source_question_file": "questions-two/flood/flood_questions.json",
     "question_id": "FM2_Q034",
     "item_id": "Y3-CC5C0F19B19707FF",
     "source_correct_option": "A",
@@ -2486,7 +2486,7 @@
   },
   {
     "qa_id": "flood__dual__FM2_Q035",
-    "source_question_file": "outputs/questions-two/flood/flood_questions.json",
+    "source_question_file": "questions-two/flood/flood_questions.json",
     "question_id": "FM2_Q035",
     "item_id": "Y3-D9FADCCD93B55097",
     "source_correct_option": "D",
@@ -2505,7 +2505,7 @@
   },
   {
     "qa_id": "forest__dual__FR2_X1_CUR_034",
-    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "source_question_file": "questions-two/forest/forest_questions.json",
     "question_id": "FR2_X1_CUR_034",
     "item_id": "CUR-2FBB4A5E758C79E5",
     "source_correct_option": "C",
@@ -2523,7 +2523,7 @@
   },
   {
     "qa_id": "forest__dual__FR2_DETAIL_Y1_RGB_035",
-    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "source_question_file": "questions-two/forest/forest_questions.json",
     "question_id": "FR2_DETAIL_Y1_RGB_035",
     "item_id": "Y3-8F9A5B2CF588A768",
     "source_correct_option": "C",
@@ -2541,7 +2541,7 @@
   },
   {
     "qa_id": "forest__dual__FR2_LAYOUT_Y1_000",
-    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "source_question_file": "questions-two/forest/forest_questions.json",
     "question_id": "FR2_LAYOUT_Y1_000",
     "item_id": "Y3-92696088B4DE3909",
     "source_correct_option": "D",
@@ -2559,7 +2559,7 @@
   },
   {
     "qa_id": "forest__dual__FR2_X1_EXP_037",
-    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "source_question_file": "questions-two/forest/forest_questions.json",
     "question_id": "FR2_X1_EXP_037",
     "item_id": "EXP-064F43287999D468",
     "source_correct_option": "C",
@@ -2577,7 +2577,7 @@
   },
   {
     "qa_id": "forest__dual__FR2_X1_EXP_043",
-    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "source_question_file": "questions-two/forest/forest_questions.json",
     "question_id": "FR2_X1_EXP_043",
     "item_id": "EXP-BEE1D77E917342B2",
     "source_correct_option": "C",
@@ -2595,7 +2595,7 @@
   },
   {
     "qa_id": "forest__dual__FR2_X3Y2_SP_091",
-    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "source_question_file": "questions-two/forest/forest_questions.json",
     "question_id": "FR2_X3Y2_SP_091",
     "item_id": "SP-1B1874C5F7608841",
     "source_correct_option": "C",
@@ -2614,7 +2614,7 @@
   },
   {
     "qa_id": "forest__dual__FR2_DETAIL_Y2_001",
-    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "source_question_file": "questions-two/forest/forest_questions.json",
     "question_id": "FR2_DETAIL_Y2_001",
     "item_id": "Y3-B1D7C70A5AAE7B30",
     "source_correct_option": "C",
@@ -2633,7 +2633,7 @@
   },
   {
     "qa_id": "forest__dual__FR2_X3Y2_SP_093",
-    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "source_question_file": "questions-two/forest/forest_questions.json",
     "question_id": "FR2_X3Y2_SP_093",
     "item_id": "SP-FC7D0B44947C16DA",
     "source_correct_option": "C",
@@ -2652,7 +2652,7 @@
   },
   {
     "qa_id": "forest__dual__FR2_DETAIL_Y2_004",
-    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "source_question_file": "questions-two/forest/forest_questions.json",
     "question_id": "FR2_DETAIL_Y2_004",
     "item_id": "Y3-2D2E383951030269",
     "source_correct_option": "A",
@@ -2671,7 +2671,7 @@
   },
   {
     "qa_id": "forest__dual__FR2_DETAIL_Y2_009",
-    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "source_question_file": "questions-two/forest/forest_questions.json",
     "question_id": "FR2_DETAIL_Y2_009",
     "item_id": "Y3-9DC514CE4D6E23A0",
     "source_correct_option": "D",
@@ -2690,7 +2690,7 @@
   },
   {
     "qa_id": "forest__dual__FR2_Q001",
-    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "source_question_file": "questions-two/forest/forest_questions.json",
     "question_id": "FR2_Q001",
     "item_id": "Y3-5FB4E6984375787D",
     "source_correct_option": "A",
@@ -2709,7 +2709,7 @@
   },
   {
     "qa_id": "forest__dual__FR2_Q003",
-    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "source_question_file": "questions-two/forest/forest_questions.json",
     "question_id": "FR2_Q003",
     "item_id": "Y3-4B4FF7956C205211",
     "source_correct_option": "C",
@@ -2728,7 +2728,7 @@
   },
   {
     "qa_id": "forest__dual__FR2_X1Y3_SP_027",
-    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "source_question_file": "questions-two/forest/forest_questions.json",
     "question_id": "FR2_X1Y3_SP_027",
     "item_id": "SP-D20A3A3D9BE43F34",
     "source_correct_option": "A",
@@ -2747,7 +2747,7 @@
   },
   {
     "qa_id": "forest__dual__FR2_X1Y3_SP_029",
-    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "source_question_file": "questions-two/forest/forest_questions.json",
     "question_id": "FR2_X1Y3_SP_029",
     "item_id": "SP-AFD4D8A524B16372",
     "source_correct_option": "C",
@@ -2766,7 +2766,7 @@
   },
   {
     "qa_id": "forest__dual__FR2_X1Y3_SP_031",
-    "source_question_file": "outputs/questions-two/forest/forest_questions.json",
+    "source_question_file": "questions-two/forest/forest_questions.json",
     "question_id": "FR2_X1Y3_SP_031",
     "item_id": "SP-A96FFBA9715DC848",
     "source_correct_option": "D",
@@ -2785,7 +2785,7 @@
   },
   {
     "qa_id": "grassland__dual__GL2_X1_CUR_003",
-    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "source_question_file": "questions-two/grassland/grassland_questions.json",
     "question_id": "GL2_X1_CUR_003",
     "item_id": "CUR-E04BC1EB04EBBFB3",
     "source_correct_option": "A",
@@ -2803,7 +2803,7 @@
   },
   {
     "qa_id": "grassland__dual__GL2_X1_EXP_030",
-    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "source_question_file": "questions-two/grassland/grassland_questions.json",
     "question_id": "GL2_X1_EXP_030",
     "item_id": "EXP-5CE0F50E1FE8E216",
     "source_correct_option": "C",
@@ -2821,7 +2821,7 @@
   },
   {
     "qa_id": "grassland__dual__GL2_R021",
-    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "source_question_file": "questions-two/grassland/grassland_questions.json",
     "question_id": "GL2_R021",
     "item_id": "Y3-7C734E3ABEB7546A",
     "source_correct_option": "B",
@@ -2840,7 +2840,7 @@
   },
   {
     "qa_id": "grassland__dual__GL2_R022",
-    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "source_question_file": "questions-two/grassland/grassland_questions.json",
     "question_id": "GL2_R022",
     "item_id": "Y3-012175CD2BCF5A36",
     "source_correct_option": "C",
@@ -2859,7 +2859,7 @@
   },
   {
     "qa_id": "grassland__dual__GL2_R024",
-    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "source_question_file": "questions-two/grassland/grassland_questions.json",
     "question_id": "GL2_R024",
     "item_id": "Y3-6CBA0769A079C233",
     "source_correct_option": "C",
@@ -2878,7 +2878,7 @@
   },
   {
     "qa_id": "grassland__dual__GL2_R026",
-    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "source_question_file": "questions-two/grassland/grassland_questions.json",
     "question_id": "GL2_R026",
     "item_id": "Y3-72DDC40616566E86",
     "source_correct_option": "D",
@@ -2897,7 +2897,7 @@
   },
   {
     "qa_id": "grassland__dual__GL2_R027",
-    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "source_question_file": "questions-two/grassland/grassland_questions.json",
     "question_id": "GL2_R027",
     "item_id": "Y3-37C765E3F3C97829",
     "source_correct_option": "D",
@@ -2916,7 +2916,7 @@
   },
   {
     "qa_id": "grassland__dual__GL2_R028",
-    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "source_question_file": "questions-two/grassland/grassland_questions.json",
     "question_id": "GL2_R028",
     "item_id": "Y3-A713B74D15C87B7C",
     "source_correct_option": "B",
@@ -2935,7 +2935,7 @@
   },
   {
     "qa_id": "grassland__dual__GL2_R029",
-    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "source_question_file": "questions-two/grassland/grassland_questions.json",
     "question_id": "GL2_R029",
     "item_id": "Y3-82579409C0C93A26",
     "source_correct_option": "A",
@@ -2954,7 +2954,7 @@
   },
   {
     "qa_id": "grassland__dual__GL2_R031",
-    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "source_question_file": "questions-two/grassland/grassland_questions.json",
     "question_id": "GL2_R031",
     "item_id": "Y3-C6828175866D9131",
     "source_correct_option": "B",
@@ -2973,7 +2973,7 @@
   },
   {
     "qa_id": "grassland__dual__GL2_R051",
-    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "source_question_file": "questions-two/grassland/grassland_questions.json",
     "question_id": "GL2_R051",
     "item_id": "Y3-FBC29C5892EB4357",
     "source_correct_option": "D",
@@ -2992,7 +2992,7 @@
   },
   {
     "qa_id": "grassland__dual__GL2_R060",
-    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "source_question_file": "questions-two/grassland/grassland_questions.json",
     "question_id": "GL2_R060",
     "item_id": "Y3-EB1B86547BFFDD59",
     "source_correct_option": "A",
@@ -3011,7 +3011,7 @@
   },
   {
     "qa_id": "grassland__dual__GL2_R030",
-    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "source_question_file": "questions-two/grassland/grassland_questions.json",
     "question_id": "GL2_R030",
     "item_id": "Y3-E9F4AB3603C62627",
     "source_correct_option": "D",
@@ -3030,7 +3030,7 @@
   },
   {
     "qa_id": "grassland__dual__GL2_R032",
-    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "source_question_file": "questions-two/grassland/grassland_questions.json",
     "question_id": "GL2_R032",
     "item_id": "Y3-690A98188759697D",
     "source_correct_option": "A",
@@ -3049,7 +3049,7 @@
   },
   {
     "qa_id": "grassland__dual__GL2_R055",
-    "source_question_file": "outputs/questions-two/grassland/grassland_questions.json",
+    "source_question_file": "questions-two/grassland/grassland_questions.json",
     "question_id": "GL2_R055",
     "item_id": "Y3-5DD8CE793AB47852",
     "source_correct_option": "A",
@@ -3068,7 +3068,7 @@
   },
   {
     "qa_id": "shrub__dual__SH2_X1_CUR_020",
-    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "source_question_file": "questions-two/shrub/shrub_questions.json",
     "question_id": "SH2_X1_CUR_020",
     "item_id": "CUR-C13BC02E91FFCEE7",
     "source_correct_option": "D",
@@ -3086,7 +3086,7 @@
   },
   {
     "qa_id": "shrub__dual__SH2_X1_EXP_030",
-    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "source_question_file": "questions-two/shrub/shrub_questions.json",
     "question_id": "SH2_X1_EXP_030",
     "item_id": "EXP-6479795A6DEB795D",
     "source_correct_option": "D",
@@ -3104,7 +3104,7 @@
   },
   {
     "qa_id": "shrub__dual__SH2_X3_EXP_028",
-    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "source_question_file": "questions-two/shrub/shrub_questions.json",
     "question_id": "SH2_X3_EXP_028",
     "item_id": "EXP-0120C5069AD8DC65",
     "source_correct_option": "C",
@@ -3122,7 +3122,7 @@
   },
   {
     "qa_id": "shrub__dual__SH2_X3_EXP_030",
-    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "source_question_file": "questions-two/shrub/shrub_questions.json",
     "question_id": "SH2_X3_EXP_030",
     "item_id": "EXP-BAF1ED2493743B23",
     "source_correct_option": "D",
@@ -3140,7 +3140,7 @@
   },
   {
     "qa_id": "shrub__dual__SH2_R017",
-    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "source_question_file": "questions-two/shrub/shrub_questions.json",
     "question_id": "SH2_R017",
     "item_id": "Y3-7ED2DA90853F2614",
     "source_correct_option": "B",
@@ -3159,7 +3159,7 @@
   },
   {
     "qa_id": "shrub__dual__SH2_R033",
-    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "source_question_file": "questions-two/shrub/shrub_questions.json",
     "question_id": "SH2_R033",
     "item_id": "Y3-DCAF1AA30F0681A8",
     "source_correct_option": "D",
@@ -3178,7 +3178,7 @@
   },
   {
     "qa_id": "shrub__dual__SH2_R019",
-    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "source_question_file": "questions-two/shrub/shrub_questions.json",
     "question_id": "SH2_R019",
     "item_id": "Y3-31EA8738358B251E",
     "source_correct_option": "A",
@@ -3197,7 +3197,7 @@
   },
   {
     "qa_id": "shrub__dual__SH2_R020",
-    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "source_question_file": "questions-two/shrub/shrub_questions.json",
     "question_id": "SH2_R020",
     "item_id": "Y3-5F0A7B7BF3B37CAC",
     "source_correct_option": "A",
@@ -3216,7 +3216,7 @@
   },
   {
     "qa_id": "shrub__dual__SH2_R021",
-    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "source_question_file": "questions-two/shrub/shrub_questions.json",
     "question_id": "SH2_R021",
     "item_id": "Y3-8972D87850E063CA",
     "source_correct_option": "C",
@@ -3235,7 +3235,7 @@
   },
   {
     "qa_id": "shrub__dual__SH2_R022",
-    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "source_question_file": "questions-two/shrub/shrub_questions.json",
     "question_id": "SH2_R022",
     "item_id": "Y3-267CBBA5538514CB",
     "source_correct_option": "C",
@@ -3254,7 +3254,7 @@
   },
   {
     "qa_id": "shrub__dual__SH2_R024",
-    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "source_question_file": "questions-two/shrub/shrub_questions.json",
     "question_id": "SH2_R024",
     "item_id": "Y3-349FC4BAB7F832E1",
     "source_correct_option": "A",
@@ -3273,7 +3273,7 @@
   },
   {
     "qa_id": "shrub__dual__SH2_R049",
-    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "source_question_file": "questions-two/shrub/shrub_questions.json",
     "question_id": "SH2_R049",
     "item_id": "Y3-9FBAD4F820F457A8",
     "source_correct_option": "D",
@@ -3292,7 +3292,7 @@
   },
   {
     "qa_id": "shrub__dual__SH2_R050",
-    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "source_question_file": "questions-two/shrub/shrub_questions.json",
     "question_id": "SH2_R050",
     "item_id": "Y3-1D279096651226DC",
     "source_correct_option": "A",
@@ -3311,7 +3311,7 @@
   },
   {
     "qa_id": "shrub__dual__SH2_R051",
-    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "source_question_file": "questions-two/shrub/shrub_questions.json",
     "question_id": "SH2_R051",
     "item_id": "Y3-CF3ABB24FD7DA12B",
     "source_correct_option": "A",
@@ -3330,7 +3330,7 @@
   },
   {
     "qa_id": "shrub__dual__SH2_R025",
-    "source_question_file": "outputs/questions-two/shrub/shrub_questions.json",
+    "source_question_file": "questions-two/shrub/shrub_questions.json",
     "question_id": "SH2_R025",
     "item_id": "Y3-78133404DA4B87C6",
     "source_correct_option": "A",
@@ -3349,7 +3349,7 @@
   },
   {
     "qa_id": "urban_industrial__dual__UI2_X1_CUR_044",
-    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "source_question_file": "questions-two/urban/urban_questions.json",
     "question_id": "UI2_X1_CUR_044",
     "item_id": "CUR-C90A5F86BB8F594B",
     "source_correct_option": "C",
@@ -3367,7 +3367,7 @@
   },
   {
     "qa_id": "urban_industrial__dual__UI2_Y1_001",
-    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "source_question_file": "questions-two/urban/urban_questions.json",
     "question_id": "UI2_Y1_001",
     "item_id": "Y3-B7D3E02897EA3459",
     "source_correct_option": "A",
@@ -3385,7 +3385,7 @@
   },
   {
     "qa_id": "urban_industrial__dual__UI2_X3_EXP_039",
-    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "source_question_file": "questions-two/urban/urban_questions.json",
     "question_id": "UI2_X3_EXP_039",
     "item_id": "EXP-C36CEFBD9CEEB691",
     "source_correct_option": "C",
@@ -3403,7 +3403,7 @@
   },
   {
     "qa_id": "urban_industrial__dual__UI2_Y1_007",
-    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "source_question_file": "questions-two/urban/urban_questions.json",
     "question_id": "UI2_Y1_007",
     "item_id": "Y3-D222D74F7E7EDB5C",
     "source_correct_option": "D",
@@ -3421,7 +3421,7 @@
   },
   {
     "qa_id": "urban_industrial__dual__UI2_Y1_012",
-    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "source_question_file": "questions-two/urban/urban_questions.json",
     "question_id": "UI2_Y1_012",
     "item_id": "Y3-955958F1451A2126",
     "source_correct_option": "A",
@@ -3439,7 +3439,7 @@
   },
   {
     "qa_id": "urban_industrial__dual__UI2_Q002",
-    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "source_question_file": "questions-two/urban/urban_questions.json",
     "question_id": "UI2_Q002",
     "item_id": "Y3-3B6167E80EB8D0BA",
     "source_correct_option": "D",
@@ -3458,7 +3458,7 @@
   },
   {
     "qa_id": "urban_industrial__dual__UI2_Q023",
-    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "source_question_file": "questions-two/urban/urban_questions.json",
     "question_id": "UI2_Q023",
     "item_id": "Y3-F65BA1BE6D66D5A5",
     "source_correct_option": "C",
@@ -3477,7 +3477,7 @@
   },
   {
     "qa_id": "urban_industrial__dual__UI2_Q019",
-    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "source_question_file": "questions-two/urban/urban_questions.json",
     "question_id": "UI2_Q019",
     "item_id": "Y3-F08C9054BC8721CA",
     "source_correct_option": "C",
@@ -3496,7 +3496,7 @@
   },
   {
     "qa_id": "urban_industrial__dual__UI2_Q029",
-    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "source_question_file": "questions-two/urban/urban_questions.json",
     "question_id": "UI2_Q029",
     "item_id": "Y3-A035CB14D145D099",
     "source_correct_option": "A",
@@ -3515,7 +3515,7 @@
   },
   {
     "qa_id": "urban_industrial__dual__UI2_Q028",
-    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "source_question_file": "questions-two/urban/urban_questions.json",
     "question_id": "UI2_Q028",
     "item_id": "Y3-D928F431DB72F613",
     "source_correct_option": "B",
@@ -3534,7 +3534,7 @@
   },
   {
     "qa_id": "urban_industrial__dual__UI2_Q038",
-    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "source_question_file": "questions-two/urban/urban_questions.json",
     "question_id": "UI2_Q038",
     "item_id": "Y3-5C2DD8AE2B5EE24B",
     "source_correct_option": "C",
@@ -3553,7 +3553,7 @@
   },
   {
     "qa_id": "urban_industrial__dual__UI2_X4Y2_004",
-    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "source_question_file": "questions-two/urban/urban_questions.json",
     "question_id": "UI2_X4Y2_004",
     "item_id": "Y3-A8784A0928ECA1AD",
     "source_correct_option": "D",
@@ -3572,7 +3572,7 @@
   },
   {
     "qa_id": "urban_industrial__dual__UI2_Y3_013",
-    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "source_question_file": "questions-two/urban/urban_questions.json",
     "question_id": "UI2_Y3_013",
     "item_id": "Y3-083069B785031789",
     "source_correct_option": "D",
@@ -3591,7 +3591,7 @@
   },
   {
     "qa_id": "urban_industrial__dual__UI2_Y3_014",
-    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "source_question_file": "questions-two/urban/urban_questions.json",
     "question_id": "UI2_Y3_014",
     "item_id": "Y3-3AEFE343CE4D26B0",
     "source_correct_option": "B",
@@ -3610,7 +3610,7 @@
   },
   {
     "qa_id": "urban_industrial__dual__UI2_Y3_015",
-    "source_question_file": "outputs/questions-two/urban/urban_questions.json",
+    "source_question_file": "questions-two/urban/urban_questions.json",
     "question_id": "UI2_Y3_015",
     "item_id": "Y3-52C11E197123E531",
     "source_correct_option": "A",
@@ -3629,7 +3629,7 @@
   },
   {
     "qa_id": "wetland__dual__WC2_R001",
-    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "source_question_file": "questions-two/wetland/wetland_questions.json",
     "question_id": "WC2_R001",
     "item_id": "Y3-176A0A1E6F5E0E01",
     "source_correct_option": "B",
@@ -3647,7 +3647,7 @@
   },
   {
     "qa_id": "wetland__dual__WC2_R002",
-    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "source_question_file": "questions-two/wetland/wetland_questions.json",
     "question_id": "WC2_R002",
     "item_id": "Y3-C35AF66BF2949759",
     "source_correct_option": "C",
@@ -3665,7 +3665,7 @@
   },
   {
     "qa_id": "wetland__dual__WC2_R003",
-    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "source_question_file": "questions-two/wetland/wetland_questions.json",
     "question_id": "WC2_R003",
     "item_id": "Y3-5AD424ABAEC0E07B",
     "source_correct_option": "B",
@@ -3683,7 +3683,7 @@
   },
   {
     "qa_id": "wetland__dual__WC2_R004",
-    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "source_question_file": "questions-two/wetland/wetland_questions.json",
     "question_id": "WC2_R004",
     "item_id": "Y3-A75997B8C935F75B",
     "source_correct_option": "A",
@@ -3701,7 +3701,7 @@
   },
   {
     "qa_id": "wetland__dual__WC2_R005",
-    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "source_question_file": "questions-two/wetland/wetland_questions.json",
     "question_id": "WC2_R005",
     "item_id": "Y3-8A872BBE41DDA311",
     "source_correct_option": "D",
@@ -3719,7 +3719,7 @@
   },
   {
     "qa_id": "wetland__dual__WC2_R017",
-    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "source_question_file": "questions-two/wetland/wetland_questions.json",
     "question_id": "WC2_R017",
     "item_id": "Y3-24FFE929A4947AF1",
     "source_correct_option": "A",
@@ -3738,7 +3738,7 @@
   },
   {
     "qa_id": "wetland__dual__WC2_R018",
-    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "source_question_file": "questions-two/wetland/wetland_questions.json",
     "question_id": "WC2_R018",
     "item_id": "Y3-1F9EC76313B105AA",
     "source_correct_option": "B",
@@ -3757,7 +3757,7 @@
   },
   {
     "qa_id": "wetland__dual__WC2_R019",
-    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "source_question_file": "questions-two/wetland/wetland_questions.json",
     "question_id": "WC2_R019",
     "item_id": "Y3-E2CC402188FFD21B",
     "source_correct_option": "B",
@@ -3776,7 +3776,7 @@
   },
   {
     "qa_id": "wetland__dual__WC2_R020",
-    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "source_question_file": "questions-two/wetland/wetland_questions.json",
     "question_id": "WC2_R020",
     "item_id": "Y3-2A8737F2849CC752",
     "source_correct_option": "D",
@@ -3795,7 +3795,7 @@
   },
   {
     "qa_id": "wetland__dual__WC2_R021",
-    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "source_question_file": "questions-two/wetland/wetland_questions.json",
     "question_id": "WC2_R021",
     "item_id": "Y3-0302A0654D077F76",
     "source_correct_option": "A",
@@ -3814,7 +3814,7 @@
   },
   {
     "qa_id": "wetland__dual__WC2_R022",
-    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "source_question_file": "questions-two/wetland/wetland_questions.json",
     "question_id": "WC2_R022",
     "item_id": "Y3-2ABE775D77A43208",
     "source_correct_option": "B",
@@ -3833,7 +3833,7 @@
   },
   {
     "qa_id": "wetland__dual__WC2_R023",
-    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "source_question_file": "questions-two/wetland/wetland_questions.json",
     "question_id": "WC2_R023",
     "item_id": "Y3-E828C41A3D907231",
     "source_correct_option": "C",
@@ -3852,7 +3852,7 @@
   },
   {
     "qa_id": "wetland__dual__WC2_R051",
-    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "source_question_file": "questions-two/wetland/wetland_questions.json",
     "question_id": "WC2_R051",
     "item_id": "Y3-FD224C722579AFDA",
     "source_correct_option": "D",
@@ -3871,7 +3871,7 @@
   },
   {
     "qa_id": "wetland__dual__WC2_R045",
-    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "source_question_file": "questions-two/wetland/wetland_questions.json",
     "question_id": "WC2_R045",
     "item_id": "Y3-916965D0FE3FC85B",
     "source_correct_option": "D",
@@ -3890,7 +3890,7 @@
   },
   {
     "qa_id": "wetland__dual__WC2_R046",
-    "source_question_file": "outputs/questions-two/wetland/wetland_questions.json",
+    "source_question_file": "questions-two/wetland/wetland_questions.json",
     "question_id": "WC2_R046",
     "item_id": "Y3-5AF03386CE6B3930",
     "source_correct_option": "C",

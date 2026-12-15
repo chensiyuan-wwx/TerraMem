@@ -17,7 +17,7 @@ class Qwen3VLLocalRouter(BaseVLMRouter):
         self._processor = None
 
         env_path = os.getenv("QWEN3_VL_MODEL_PATH", "").strip()
-        cfg_path = str(config.get("model_path", "/home/ma-user/work/remote_sensing/Models/Qwen3-VL-8B-Instruct"))
+        cfg_path = str(config.get("model_path", "Qwen3-VL-8B-Instruct"))
         self.model_path = str(Path(env_path or cfg_path).expanduser())
         self.device_map = config.get("device_map", "auto")
         self.torch_dtype = config.get("torch_dtype", "auto")
