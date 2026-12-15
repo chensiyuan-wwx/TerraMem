@@ -1,4 +1,4 @@
-# GeoMem reproduction on the public RS-MemBench split
+# GeoMem reproduction on the public TerraMem release
 
 GeoMem is a training-free, place-anchored memory method for remote-sensing dialogue. This directory exposes the implementation independently of the benchmark baselines. It runs on the histories, QA files and images already checked into this repository. Model weights (or a vision-language API account) and a text embedding model are additional runtime dependencies; no private data, precomputed captions, original experiment cache or local drive layout is required.
 

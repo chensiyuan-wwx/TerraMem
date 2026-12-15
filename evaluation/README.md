@@ -1,4 +1,4 @@
-# RS-MemBench evaluation
+# TerraMem evaluation
 
 Run the commands below from the repository root. The public release contains 210 questions, each with a multiple-choice and an open-ended formulation. Each question uses the full dialogue history for its domain and modality. A score on this release covers the selected questions only.
 

@@ -89,4 +89,4 @@ def load_public_task(root, mode, domain=None, modality=None):
     source = root / "metadata/history_index.json"
     if not source.is_file():
         source = root / "data/qa.jsonl"
-    return TaskData("RS-MemBench", all_turns, items, str(source))
+    return TaskData("TerraMem", all_turns, items, str(source))
