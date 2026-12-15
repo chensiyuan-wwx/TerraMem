@@ -16,7 +16,16 @@ The RS-MemBench dataset is hosted on Hugging Face:
 
 ## Code
 
-The implementation of GeoMem and the evaluation scripts are provided in this repository as they become available.
+- [GeoMem implementation and reproduction guide](geomem/README.md): core method, default settings, seven ablations, and MCQ/OpenQA commands using the checked-in public split.
+- [Benchmark evaluation](evaluation/README.md): backbone adapters, baseline methods and scoring scripts.
+
+Quick data check (no model weights or API key required):
+
+```sh
+python geomem/run.py --model qwen3vl --check-data
+```
+
+The checked-in public split contains 210 question instances and the complete histories/images needed for them. The 1,034-question figure above describes the full benchmark, not the number of questions in this release.
 
 ## Anonymous Review
 

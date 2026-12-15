@@ -6,6 +6,8 @@ Run the commands below from the repository root. The public release contains 210
 
 The local model directories are `minicpm`, `qwen3vl`, `internvl35`, `ovis2`, `llava_onevision`, `idefics3` and `gemma3_4b`. The API directories are `kimi`, `minimax`, `qwen_api` and `gpt`. Each directory contains the corresponding benchmark runner, model adapter, model configuration, method configurations and MCQ evaluator. The registry in `models.json` identifies the original experiment directory for each model.
 
+For the shared GeoMem implementation, default configuration and ablations, see [the GeoMem guide](../geomem/README.md). The runner loads the checked-in indexed `qa/` and `histories/` layout; a legacy `data/qa.jsonl` export is accepted only when the index is absent.
+
 Use the filename stem in a model's `methods/` directory as the value of `--method`. The available methods and GeoMem variants depend on the backbone. The default is `full_context_multimodal`.
 
 ## Check the data
