@@ -268,9 +268,12 @@ public release will differ from these, and also depend on model revision, provid
 
 ## License
 
-The dialogues, questions and annotations are released for research use. The imagery is derived from
-[BigEarthNet](https://bigearth.net/) and [Sen1Floods11](https://github.com/cloudtostreet/Sen1Floods11); please also
-follow the licenses of these source datasets.
+- **Code** (`geomem/` and `evaluation/`): [MIT License](LICENSE).
+- **Data** (dialogue histories, questions and annotations in `histories/`, `qa/`, `annotations/` and `metadata/`):
+  [CC BY 4.0](LICENSE-DATA). Please cite TerraMem when you use them.
+- **Imagery** (`images/`) is derived from [BigEarthNet](https://bigearth.net/) and
+  [Sen1Floods11](https://github.com/cloudtostreet/Sen1Floods11). It remains subject to the licenses of these source
+  datasets, and Sentinel data is provided under the Copernicus open-access terms.
 
 ## Citation
 
