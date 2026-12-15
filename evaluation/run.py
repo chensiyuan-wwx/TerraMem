@@ -1,4 +1,4 @@
-"""Run one model and memory method against the public RS-MemBench subset."""
+"""Run one model and memory method against the public TerraMem release."""
 import argparse
 import importlib
 import json
