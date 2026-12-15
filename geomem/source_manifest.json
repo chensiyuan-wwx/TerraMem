@@ -1,0 +1,10 @@
+{
+  "source": "qwen3vl_mem_benchmark_ready/benchmark/memory_methods/geomem.py",
+  "source_sha256": "282836606809bd24a5effcc8c7b54c44d364903206906ac72bb7ecba0babb7ee",
+  "adaptations": [
+    "Use the selected benchmark adapter common utilities and MemoryContext via absolute imports.",
+    "Exclude output directory and API attempt budget from visual-record cache identity; retain model and generation settings."
+  ],
+  "default_configuration": "GeoMem v4",
+  "alternate_configuration": "v4.1 enables location re-look; not enabled by default."
+}
