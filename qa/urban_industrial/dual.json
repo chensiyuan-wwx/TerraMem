@@ -2,8 +2,8 @@
   "questions": [
     {
       "question_id": "UI2_X1_CUR_044",
-      "open_question": "In the archived RGB view of Grove Harbor, describe the organization of the entire frame. Answer in one or two sentences, stating where it lies in the frame and its shape or boundary form.",
-      "mcq_question": "Image-based decision for this item: In the archived RGB view of Grove Harbor, which description best matches the organization of the entire frame?",
+      "open_question": "In the RGB view of Grove Harbor, describe the dominant regions, their relative tones and their spatial arrangement.",
+      "mcq_question": "In the archived RGB view of Grove Harbor, which description best matches the organization of the entire frame?",
       "options": {
         "A": "Oblique green and reddish-tan parcels interlock across the frame; a broad green strip rises toward the upper right, with pale marks near the upper center.",
         "B": "Green and reddish-tan parcels surround a broad horizontal green strip across the top, with pale marks grouped along the lower edge.",
@@ -176,8 +176,8 @@
     },
     {
       "question_id": "UI2_X3_EXP_039",
-      "open_question": "Recall the RGB view of Norwood Bend and describe the large tan quadrilateral beside the broad green polygon in the lower part of the image.",
-      "mcq_question": "In the archived RGB view of Norwood Bend, which description matches the large tan quadrilateral beside the broad green polygon in the lower part of the image?",
+      "open_question": "In the lower part of the Norwood Bend RGB view, where is the large tan quadrilateral relative to the broad green polygon?",
+      "mcq_question": "In the lower part of the Norwood Bend RGB view, where is the large tan quadrilateral relative to the broad green polygon?",
       "options": {
         "A": "The tan parcel is enclosed within the green polygon.",
         "B": "The tan parcel lies to the left of the green polygon.",
@@ -433,7 +433,7 @@
     {
       "question_id": "UI2_Q002",
       "item_id": "Y3-3B6167E80EB8D0BA",
-      "open_question": "For Flint Frame (UI_S3), describe the SAR appearance and optical appearance. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "open_question": "For Flint Frame (UI_S3), describe the SAR appearance and optical appearance. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each view, locate the main features relative to the frame or to one another.",
       "mcq_question": "For Flint Frame (UI_S3), which option correctly combines the SAR appearance and optical appearance in that order?",
       "options": {
         "A": "First view: A compact bright group lies above and left of center. Fainter bright points form a loose diagonal toward the lower-right portion. Second view: A winding dark band crosses the upper half, above scattered pale and reddish small marks in the lower half.",
@@ -526,7 +526,7 @@
     {
       "question_id": "UI2_Q023",
       "item_id": "Y3-F65BA1BE6D66D5A5",
-      "open_question": "Describe the SAR view of Flint Frame (UI_S3) with the optical view of Norwood Reach (UI_S12). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "open_question": "Describe the SAR view of Flint Frame (UI_S3) and the optical view of Norwood Reach (UI_S12). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each view, locate the main features relative to the frame or to one another.",
       "mcq_question": "Which option combines the SAR view of Flint Frame (UI_S3) with the optical view of Norwood Reach (UI_S12), in that order?",
       "options": {
         "A": "First view: A compact bright group lies below and right of center. Fainter bright points form a loose diagonal toward the upper-left portion. Second view: Many small gray forms surround a bright irregular white group near the center-right, with larger green rectangles toward the upper left.",
@@ -714,7 +714,7 @@
     {
       "question_id": "UI2_Q029",
       "item_id": "Y3-A035CB14D145D099",
-      "open_question": "Describe the SAR view of Grove Sector (UI_S11) with the optical view of Grove Plain (UI_S19). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "open_question": "Describe the SAR view of Grove Sector (UI_S11) and the optical view of Grove Plain (UI_S19). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each view, locate the main features relative to the frame or to one another.",
       "mcq_question": "Which option combines the SAR view of Grove Sector (UI_S11) with the optical view of Grove Plain (UI_S19), in that order?",
       "options": {
         "A": "First view: A few bright points sit near the upper-left portion. A darker oblique band descends through the right half. Second view: A belt of small pale and reddish marks runs diagonally through the upper-middle portion, adjoining broad dark-green cover below.",
@@ -902,7 +902,7 @@
     {
       "question_id": "UI2_Q038",
       "item_id": "Y3-5C2DD8AE2B5EE24B",
-      "open_question": "Describe the SAR view of Grove Crest (UI_S22) with the optical view of Grove Marker (UI_S29). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "open_question": "Describe the SAR view of Grove Crest (UI_S22) and the optical view of Grove Marker (UI_S29). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each view, locate the main features relative to the frame or to one another.",
       "mcq_question": "Which option combines the SAR view of Grove Crest (UI_S22) with the optical view of Grove Marker (UI_S29), in that order?",
       "options": {
         "A": "First view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height. Second view: Green-tan angular patches occupy the middle and right, small pale marks cluster near the bottom, and broad dark cover borders the upper left.",
@@ -1090,8 +1090,8 @@
     {
       "question_id": "UI2_Y3_013",
       "item_id": "Y3-083069B785031789",
-      "open_question": "After the optical follow-up in UI_S67, which cross-view relation and revised record are correct for Grove Trace, first reviewed in SAR in UI_S63?",
-      "mcq_question": "Using the cited imagery, answer this: After the optical follow-up in UI_S67, which cross-view relation and revised record are correct for Grove Trace, first reviewed in SAR in UI_S63?",
+      "open_question": "At Grove Trace, compare the lateral positions of the strongest SAR returns and the broad green optical areas using UI_S63 and UI_S67. Give the status of each interpretation after the optical follow-up.",
+      "mcq_question": "After the optical follow-up in UI_S67, which cross-view relation and revised record are correct for Grove Trace, first reviewed in SAR in UI_S63?",
       "options": {
         "A": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy different lateral parts of the scene. Current record: Precise material-boundary tracing remains unresolved; the direct density interpretation is withdrawn.",
         "B": "Cross-view relation: The strongest SAR return concentration and the broad green optical areas occupy the same lateral part of the scene. Current record: Precise material-boundary tracing is withdrawn; the direct density interpretation remains unresolved.",
@@ -1210,8 +1210,8 @@
     {
       "question_id": "UI2_Y3_014",
       "item_id": "Y3-3AEFE343CE4D26B0",
-      "open_question": "After the optical follow-up in UI_S68, which cross-view relation and revised record are correct for Grove Shelf, first reviewed in SAR in UI_S64?",
-      "mcq_question": "For archive filing, determine the supported reading: After the optical follow-up in UI_S68, which cross-view relation and revised record are correct for Grove Shelf, first reviewed in SAR in UI_S64?",
+      "open_question": "At Grove Shelf, compare the visibility of separate strands along the dark SAR diagonal and the pale optical ribbon using UI_S64 and UI_S68. Give the status of each interpretation after the optical follow-up.",
+      "mcq_question": "After the optical follow-up in UI_S68, which cross-view relation and revised record are correct for Grove Shelf, first reviewed in SAR in UI_S64?",
       "options": {
         "A": "Cross-view relation: Separation into neighboring strands is more conspicuous along the pale optical ribbon than along the dark SAR diagonal. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified.",
         "B": "Cross-view relation: Separation into neighboring strands is more conspicuous along the dark SAR diagonal than along the pale optical ribbon. Current record: Full connectivity is withdrawn; reliable width measurement remains unverified.",
@@ -1330,8 +1330,8 @@
     {
       "question_id": "UI2_Y3_015",
       "item_id": "Y3-52C11E197123E531",
-      "open_question": "After the optical follow-up in UI_S69, which cross-view relation and revised record are correct for Grove Window, first reviewed in SAR in UI_S65? Give your answer as 2 parts, each beginning with its label: \"Cross-view relation:\", \"Current record:\".",
-      "mcq_question": "Read the referenced view and select the supported option. After the optical follow-up in UI_S69, which cross-view relation and revised record are correct for Grove Window, first reviewed in SAR in UI_S65?",
+      "open_question": "At Grove Window, compare the outlines of the compact bright SAR group and the large green optical patch using UI_S65 and UI_S69. Give the status of each interpretation after the optical follow-up. Give your answer as 2 parts, each beginning with its label: \"Cross-view relation:\", \"Current record:\".",
+      "mcq_question": "After the optical follow-up in UI_S69, which cross-view relation and revised record are correct for Grove Window, first reviewed in SAR in UI_S65?",
       "options": {
         "A": "Cross-view relation: The compact bright SAR group's outline is less angular than the large green optical patch's boundary. Current record: Local separation tracing is retired; the combined enclosure remains provisional.",
         "B": "Cross-view relation: The compact bright SAR group's outline is more angular than the large green optical patch's boundary. Current record: Local separation tracing remains provisional; the combined enclosure is retired.",

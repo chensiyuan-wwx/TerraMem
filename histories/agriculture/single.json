@@ -1651,7 +1651,7 @@
         {
           "round": "AG_S60:R1",
           "user": "For the detail of Aster View, I'm unsure about assigning a land-use label to the light area.",
-          "assistant": "The light area in this Aster View view has limited material detail. Retain its appearance and leave land use provisional.",
+          "assistant": "The light area in this view of Aster View has limited material detail. Retain its appearance and leave land use provisional.",
           "input_image": [
             "images/derived/dialogues-one/agriculture/crops/AG_017_lower_center_crop.png"
           ],

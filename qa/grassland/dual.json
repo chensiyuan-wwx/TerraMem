@@ -2,8 +2,8 @@
   "questions": [
     {
       "question_id": "GL2_X1_CUR_003",
-      "open_question": "In the archived RGB view of Dover Field, describe the organization of the entire frame. Answer in one or two sentences, stating where it lies in the frame, its shape or boundary form and its relative size or extent.",
-      "mcq_question": "For this review entry, settle the following question: In the archived RGB view of Dover Field, which description best matches the organization of the entire frame?",
+      "open_question": "In the RGB view of Dover Field, describe the dominant regions, their relative tones and their spatial arrangement.",
+      "mcq_question": "In the archived RGB view of Dover Field, which description best matches the organization of the entire frame?",
       "options": {
         "A": "Dark branching forms occupy much of the right half, smoother green ground extends toward the upper left, and pale patches reach the lower edge.",
         "B": "Dark branching forms surround a smoother green center on all sides, while pale patches are confined to the upper-left corner.",
@@ -90,8 +90,8 @@
     },
     {
       "question_id": "GL2_X1_EXP_030",
-      "open_question": "Recall the entire RGB frame of Elm Grove. Describe its scene-wide organization. Answer in one or two sentences, stating where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
-      "mcq_question": "Select the answer that survives an image check: Recall the entire RGB frame of Elm Grove. Which scene-wide organization best matches it?",
+      "open_question": "In the RGB view of Elm Grove, describe the dominant regions, their relative tones and their spatial arrangement.",
+      "mcq_question": "Recall the entire RGB frame of Elm Grove. Which scene-wide organization best matches it?",
       "options": {
         "A": "Dark-green and lighter-green areas form two compact blocks separated by one straight division.",
         "B": "Numerous separate light-green clumps sit within a broader, dark-green background.",
@@ -179,7 +179,7 @@
     {
       "question_id": "GL2_R021",
       "open_question": "Describe Dover Landing VV followed by Elm Crest RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture and its relative size or extent. For \"Second view:\", state where it lies in the frame.",
-      "mcq_question": "Read the referenced view and select the supported option. Which pair matches Dover Landing VV followed by Elm Crest RGB?",
+      "mcq_question": "Which pair matches Dover Landing VV followed by Elm Crest RGB?",
       "options": {
         "A": "First view: Large bright blobs occupy the lower left, with narrower bright streaks at the upper right. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
         "B": "First view: Large bright blobs occupy the upper right, with narrower bright streaks at the lower left. Second view: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
@@ -294,7 +294,7 @@
     {
       "question_id": "GL2_R022",
       "open_question": "Describe Dover Corner VV followed by Elm Meadow RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form. For \"Second view:\", state where it lies in the frame.",
-      "mcq_question": "The evidence review asks one thing: Which pair matches Dover Corner VV followed by Elm Meadow RGB?",
+      "mcq_question": "Which pair matches Dover Corner VV followed by Elm Meadow RGB?",
       "options": {
         "A": "First view: An elongated bright band lies left of center with a dark upright groove immediately to its right. Second view: The small muted brown-green opening is below center within the otherwise broad green texture.",
         "B": "First view: An elongated bright band lies right of center with a dark upright groove immediately to its left. Second view: The small muted brown-green opening is below center within the otherwise broad green texture.",
@@ -409,7 +409,7 @@
     {
       "question_id": "GL2_R024",
       "open_question": "Describe Dover Frame VV followed by Elm Crossing RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent. For \"Second view:\", state where it lies in the frame.",
-      "mcq_question": "Choose the interpretation justified by the image record: Which pair matches Dover Frame VV followed by Elm Crossing RGB?",
+      "mcq_question": "Which pair matches Dover Frame VV followed by Elm Crossing RGB?",
       "options": {
         "A": "First view: Broad bright regions occupy the upper left and lower right, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the upper left, opposite the mottled pale-gray area.",
         "B": "First view: Broad bright regions occupy the upper left and lower right, separated by a dark diagonal middle strip. Second view: Brown branching traces occupy the lower right, opposite the mottled pale-gray area.",
@@ -524,7 +524,7 @@
     {
       "question_id": "GL2_R026",
       "open_question": "Describe Dover Run VV followed by Elm Station RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent. For \"Second view:\", state where it lies in the frame.",
-      "mcq_question": "Start from the archived evidence and decide: Which pair matches Dover Run VV followed by Elm Station RGB?",
+      "mcq_question": "Which pair matches Dover Run VV followed by Elm Station RGB?",
       "options": {
         "A": "First view: A broad near-white strip borders the right of a dark textured middle and left region. Second view: The most extensive white coverage is toward the lower and left sides, with elongated streaks dividing the brown and dark strips.",
         "B": "First view: A broad near-white strip borders the right of a dark textured middle and left region. Second view: The most extensive white coverage is toward the upper and right sides, with elongated streaks dividing the brown and dark strips.",
@@ -638,8 +638,8 @@
     },
     {
       "question_id": "GL2_R027",
-      "open_question": "Describe Dover Plateau VV followed by Elm Corridor RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
-      "mcq_question": "For this review entry, settle the following question: Which pair matches Dover Plateau VV followed by Elm Corridor RGB?",
+      "open_question": "Describe Dover Plateau VV followed by Elm Corridor RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each view, locate the main features relative to the frame or to one another.",
+      "mcq_question": "Which pair matches Dover Plateau VV followed by Elm Corridor RGB?",
       "options": {
         "A": "First view: An irregular dark oblique band crosses the upper portion below a bright upper-left area. Second view: The tan-gray area with dark pockets occupies the upper left, opposite the pale small clusters.",
         "B": "First view: An irregular dark oblique band crosses the lower portion above a bright lower-right area. Second view: The tan-gray area with dark pockets occupies the lower right, opposite the pale small clusters.",
@@ -869,7 +869,7 @@
     {
       "question_id": "GL2_R029",
       "open_question": "Describe Dover Station VV followed by Dover Parcel RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent. For \"Second view:\", state where it lies in the frame.",
-      "mcq_question": "Image-based decision for this item: Which pair matches Dover Station VV followed by Dover Parcel RGB?",
+      "mcq_question": "Which pair matches Dover Station VV followed by Dover Parcel RGB?",
       "options": {
         "A": "First view: A dark vertical strip lies on the right beside broad near-white streaked texture to the left. Second view: The conspicuous pale winding line is near the lower-left edge, beneath the diffuse haze.",
         "B": "First view: A dark vertical strip lies on the right beside broad near-white streaked texture to the left. Second view: The conspicuous pale winding line is near the upper-right edge, beneath the diffuse haze.",
@@ -983,7 +983,7 @@
     },
     {
       "question_id": "GL2_R031",
-      "open_question": "Describe the requested archived visual evidence. Describe Dover Field VV followed by Linden Bend RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent. For \"Second view:\", state where it lies in the frame.",
+      "open_question": "Describe Dover Field VV followed by Linden Bend RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent. For \"Second view:\", state where it lies in the frame.",
       "mcq_question": "Which pair matches Dover Field VV followed by Linden Bend RGB?",
       "options": {
         "A": "First view: A strong bright streak runs through the lower-right middle; a compact dark patch touches the lower-left edge. Second view: The local white patch and adjoining dark patch are at the lower right of the brown frame.",
@@ -1099,7 +1099,7 @@
     {
       "question_id": "GL2_R051",
       "open_question": "After the RGB arrival in GL_S42:R2, describe the earlier SAR evidence at Elm Crest and the optical revision of its provisional sketch. Give your answer as 2 parts, each beginning with its label: \"Earlier SAR:\", \"Updated optical entry:\". For each part, state where it lies in the frame.",
-      "mcq_question": "For archive filing, determine the supported reading: After the RGB arrival in GL_S42:R2, which pair preserves the earlier SAR evidence at Elm Crest and correctly records the optical revision of its provisional sketch?",
+      "mcq_question": "After the RGB arrival in GL_S42:R2, which pair preserves the earlier SAR evidence at Elm Crest and correctly records the optical revision of its provisional sketch?",
       "options": {
         "A": "Earlier SAR: Bright elongated marks occupy the upper part and descend through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
         "B": "Earlier SAR: Bright elongated marks occupy the lower part and rise through the middle, separated by darker strips. Updated optical entry: Replace the single-corridor prediction with the observed compartment layout: The irregular pale branching areas are concentrated along the upper edge beside angular green compartments.",
@@ -1219,7 +1219,7 @@
     {
       "question_id": "GL2_R060",
       "open_question": "After the RGB arrival in GL_S47:R2, describe the earlier SAR evidence at Elm View and the optical revision of its provisional sketch. Give your answer as 2 parts, each beginning with its label: \"Earlier SAR:\", \"Updated optical entry:\". For \"Earlier SAR:\", state where it lies in the frame. For \"Updated optical entry:\", state where it lies in the frame and its texture.",
-      "mcq_question": "When recording this sample, resolve the following: After the RGB arrival in GL_S47:R2, which pair preserves the earlier SAR evidence at Elm View and correctly records the optical revision of its provisional sketch?",
+      "mcq_question": "After the RGB arrival in GL_S47:R2, which pair preserves the earlier SAR evidence at Elm View and correctly records the optical revision of its provisional sketch?",
       "options": {
         "A": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace cuts through the dark elongated patch and branches toward the lower right.",
         "B": "Earlier SAR: The gray radar frame has a conspicuous elongated bright concentration below center, with darker traces toward the left. Updated optical entry: Replace the straight-connector sketch with this optical line geometry: Below the upper pale cluster, the thin trace bends around the dark elongated patch and branches toward the lower left.",
@@ -1338,8 +1338,8 @@
     },
     {
       "question_id": "GL2_R030",
-      "open_question": "Describe Dover Terrace VV followed by Dover Patch RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
-      "mcq_question": "Use the named visual evidence to make the call: Which pair matches Dover Terrace VV followed by Dover Patch RGB?",
+      "open_question": "Describe Dover Terrace VV followed by Dover Patch RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each view, locate the main features relative to the frame or to one another.",
+      "mcq_question": "Which pair matches Dover Terrace VV followed by Dover Patch RGB?",
       "options": {
         "A": "First view: A broad bright strip on the left meets gray texture along a curved upright edge. Second view: The small green angular patch is near the lower left of the reddish-brown ground.",
         "B": "First view: A broad bright strip on the right meets gray texture along a curved upright edge. Second view: The small green angular patch is near the lower left of the reddish-brown ground.",
@@ -1453,8 +1453,8 @@
     },
     {
       "question_id": "GL2_R032",
-      "open_question": "Describe Dover Parcel VV followed by Dover Window RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
-      "mcq_question": "Select the answer that survives an image check: Which pair matches Dover Parcel VV followed by Dover Window RGB?",
+      "open_question": "Describe Dover Parcel VV followed by Dover Window RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each view, locate the main features relative to the frame or to one another.",
+      "mcq_question": "Which pair matches Dover Parcel VV followed by Dover Window RGB?",
       "options": {
         "A": "First view: Broad near-white banding borders the left and top of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the upper left beside the muted green-brown expanse.",
         "B": "First view: Broad near-white banding borders the left and top of a darker elongated interior. Second view: The curved blue-green area with its pale rim occupies the lower right beside the muted green-brown expanse.",
@@ -1569,7 +1569,7 @@
     {
       "question_id": "GL2_R055",
       "open_question": "After the RGB arrival in GL_S9:R2, describe the earlier SAR evidence at Dover Field and the optical revision of its provisional sketch. Give your answer as 2 parts, each beginning with its label: \"Earlier SAR:\", \"Updated optical entry:\". For \"Earlier SAR:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent. For \"Updated optical entry:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
-      "mcq_question": "Read the referenced view and select the supported option. After the RGB arrival in GL_S9:R2, which pair preserves the earlier SAR evidence at Dover Field and correctly records the optical revision of its provisional sketch?",
+      "mcq_question": "After the RGB arrival in GL_S9:R2, which pair preserves the earlier SAR evidence at Dover Field and correctly records the optical revision of its provisional sketch?",
       "options": {
         "A": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, rising toward the right beside a dark strip.",
         "B": "Earlier SAR: A strong bright streak runs through the lower-left middle; a compact dark patch touches the lower-right edge. Updated optical entry: Replace the across-tile extent prediction with this local optical note: The small pale segment left of center is oblique, falling toward the right beside a dark strip.",

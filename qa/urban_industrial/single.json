@@ -4,7 +4,7 @@
       "question_id": "UI1_Q001",
       "item_id": "UI1-AA25E11A3CB3C0EB",
       "open_question": "Describe the SAR reference for Flint Shelf (UI_S1). Answer in one or two sentences, stating where it lies in the frame.",
-      "mcq_question": "Using the cited imagery, answer this: Which description matches the SAR reference for Flint Shelf (UI_S1)?",
+      "mcq_question": "Which description matches the SAR reference for Flint Shelf (UI_S1)?",
       "options": {
         "A": "A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge.",
         "B": "A pale elongated patch lies left of center within predominantly dark mottling. A smaller bright segment touches the lower-right edge.",
@@ -174,7 +174,7 @@
       "question_id": "UI1_Q002",
       "item_id": "UI1-913C5F8C516BB744",
       "open_question": "Describe the SAR reference for Flint Line (UI_S2). Answer in one or two sentences, stating where it lies in the frame.",
-      "mcq_question": "For archive filing, determine the supported reading: Which description matches the SAR reference for Flint Line (UI_S2)?",
+      "mcq_question": "Which description matches the SAR reference for Flint Line (UI_S2)?",
       "options": {
         "A": "Fine gray mottling contains a lighter band near the lower-right corner. A faint dark near-vertical division lies toward the right.",
         "B": "Fine gray mottling contains a lighter band near the upper-left corner. A faint dark near-vertical division lies toward the right.",
@@ -260,7 +260,7 @@
       "question_id": "UI1_Q003",
       "item_id": "UI1-D6DC8E2593224547",
       "open_question": "Describe the SAR reference for Flint Window (UI_S4). Answer in one or two sentences, stating where it lies in the frame.",
-      "mcq_question": "Read the referenced view and select the supported option. Which description matches the SAR reference for Flint Window (UI_S4)?",
+      "mcq_question": "Which description matches the SAR reference for Flint Window (UI_S4)?",
       "options": {
         "A": "Mostly even gray mottling contains a faint darker near-horizontal division below center. A weak brighter diagonal enters from the lower-left portion.",
         "B": "Mostly even gray mottling contains a faint darker near-horizontal division below center. A weak brighter diagonal enters from the upper-right portion.",
@@ -346,7 +346,7 @@
       "question_id": "UI1_Q005",
       "item_id": "UI1-0961ACF0163C19AE",
       "open_question": "Describe the SAR reference for Flint Plateau (UI_S10). Answer in one or two sentences, stating where it lies in the frame.",
-      "mcq_question": "The evidence review asks one thing: Which description matches the SAR reference for Flint Plateau (UI_S10)?",
+      "mcq_question": "Which description matches the SAR reference for Flint Plateau (UI_S10)?",
       "options": {
         "A": "A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-left area below it.",
         "B": "A bright compact group lies in the upper-left portion. Other bright marks cluster in the lower-right area below it.",
@@ -431,8 +431,8 @@
     {
       "question_id": "UI1_Q008",
       "item_id": "UI1-1E67DEA1028F1619",
-      "open_question": "Describe the SAR view of Flint Shelf (UI_S1) with the SAR view of Flint Run (UI_S9). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
-      "mcq_question": "Using the cited imagery, answer this: Which option combines the SAR view of Flint Shelf (UI_S1) with the SAR view of Flint Run (UI_S9), in that order?",
+      "open_question": "Describe the SAR view of Flint Shelf (UI_S1) and the SAR view of Flint Run (UI_S9). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each view, locate the main features relative to the frame or to one another.",
+      "mcq_question": "Which option combines the SAR view of Flint Shelf (UI_S1) with the SAR view of Flint Run (UI_S9), in that order?",
       "options": {
         "A": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the left and bottom portions of gray mottling. A narrow darker band runs down the right side.",
         "B": "First view: A pale elongated patch lies right of center within predominantly dark mottling. A smaller bright segment touches the upper-left edge. Second view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side.",
@@ -617,7 +617,7 @@
     {
       "question_id": "UI1_Q012",
       "item_id": "UI1-3E758029A9246B91",
-      "open_question": "Describe the SAR view of Flint Harbor (UI_S5) with the SAR view of Norwood Reach (UI_S13). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
+      "open_question": "Describe the SAR view of Flint Harbor (UI_S5) and the SAR view of Norwood Reach (UI_S13). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
       "mcq_question": "Which option combines the SAR view of Flint Harbor (UI_S5) with the SAR view of Norwood Reach (UI_S13), in that order?",
       "options": {
         "A": "First view: An elongated bright band lies above and right of center. Smaller bright points extend down the right side into the lower portion. Second view: Strong bright clusters occupy the central and upper-right portions. Smaller bright returns extend toward the lower-left edge.",
@@ -710,8 +710,8 @@
     {
       "question_id": "UI1_Q015",
       "item_id": "UI1-F088C0B7A008FE6B",
-      "open_question": "Describe the SAR view of Flint Run (UI_S9) with the SAR view of Grove Ridge (UI_S16). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
-      "mcq_question": "For archive filing, determine the supported reading: Which option combines the SAR view of Flint Run (UI_S9) with the SAR view of Grove Ridge (UI_S16), in that order?",
+      "open_question": "Describe the SAR view of Flint Run (UI_S9) and the SAR view of Grove Ridge (UI_S16). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each view, locate the main features relative to the frame or to one another.",
+      "mcq_question": "Which option combines the SAR view of Flint Run (UI_S9) with the SAR view of Grove Ridge (UI_S16), in that order?",
       "options": {
         "A": "First view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side. Second view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it.",
         "B": "First view: Bright compact marks are dispersed along the right and top portions of gray mottling. A narrow darker band runs down the left side. Second view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it.",
@@ -803,7 +803,7 @@
     {
       "question_id": "UI1_Q016",
       "item_id": "UI1-CF1939FB697F2255",
-      "open_question": "Describe the SAR view of Flint Plateau (UI_S10) with the SAR view of Norwood Point (UI_S17). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its relative size or extent.",
+      "open_question": "Describe the SAR view of Flint Plateau (UI_S10) and the SAR view of Norwood Point (UI_S17). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its relative size or extent.",
       "mcq_question": "Which option combines the SAR view of Flint Plateau (UI_S10) with the SAR view of Norwood Point (UI_S17), in that order?",
       "options": {
         "A": "First view: A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Second view: Several small bright points form a loose group near the lower middle. The upper portion is mostly gray mottling without an equally bright group.",
@@ -896,7 +896,7 @@
     {
       "question_id": "UI1_Q019",
       "item_id": "UI1-9F4683632450B730",
-      "open_question": "Describe the SAR view of Norwood Reach (UI_S13) with the SAR view of Grove Plain (UI_S21). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent. For \"Second view:\", state where it lies in the frame.",
+      "open_question": "Describe the SAR view of Norwood Reach (UI_S13) and the SAR view of Grove Plain (UI_S21). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent. For \"Second view:\", state where it lies in the frame.",
       "mcq_question": "Which option combines the SAR view of Norwood Reach (UI_S13) with the SAR view of Grove Plain (UI_S21), in that order?",
       "options": {
         "A": "First view: Strong bright clusters occupy the central and lower-left portions. Smaller bright returns extend toward the upper-right edge. Second view: Bright points form an oblique belt across the lower-middle portion. A thin dark diagonal cuts toward the left edge beside a broader dark upper-right region.",
@@ -989,8 +989,8 @@
     {
       "question_id": "UI1_Q022",
       "item_id": "UI1-A5AAFE35FDAAD58D",
-      "open_question": "Describe the SAR view of Grove Ridge (UI_S16) with the SAR view of Grove Crest (UI_S24). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
-      "mcq_question": "Read the referenced view and select the supported option. Which option combines the SAR view of Grove Ridge (UI_S16) with the SAR view of Grove Crest (UI_S24), in that order?",
+      "open_question": "Describe the SAR view of Grove Ridge (UI_S16) and the SAR view of Grove Crest (UI_S24). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each view, locate the main features relative to the frame or to one another.",
+      "mcq_question": "Which option combines the SAR view of Grove Ridge (UI_S16) with the SAR view of Grove Crest (UI_S24), in that order?",
       "options": {
         "A": "First view: A prominent compact bright group lies right of center. A looser chain of smaller bright points extends leftward from it. Second view: A chain of bright points descends through the middle-left portion. A broad darker area lies to its right around mid-height.",
         "B": "First view: A prominent compact bright group lies left of center. A looser chain of smaller bright points extends rightward from it. Second view: A chain of bright points descends through the middle-right portion. A broad darker area lies to its left around mid-height.",
@@ -1082,7 +1082,7 @@
     {
       "question_id": "Q0043",
       "item_id": "UI1-DAAFF34F3E7B1C0E",
-      "open_question": "After UI_S8, which source observation and active interpretation record belong together for Flint Window?",
+      "open_question": "Describe the division visible in the Flint Window SAR image and give the status of each interpretation after UI_S8.",
       "mcq_question": "After UI_S8, which source observation and active interpretation record belong together for Flint Window?",
       "options": {
         "A": "SAR: A faint dark near-horizontal division lies below the middle of the gray mottling. Current record: The corridor interpretation remains tentative; the regular-parcel interpretation is withdrawn.",
@@ -1181,7 +1181,7 @@
     {
       "question_id": "Q0046",
       "item_id": "UI1-1E5ED8DE7E5A577D",
-      "open_question": "For Grove Block, which source description and remaining review scope match the decision in UI_S43?",
+      "open_question": "Describe the outline of the main dark patch in the Grove Block SAR image. What remains under review after UI_S43, and what is outside the scope of that review?",
       "mcq_question": "For Grove Block, which source description and remaining review scope match the decision in UI_S43?",
       "options": {
         "A": "SAR: The main dark patch broadens at its upper end and tapers toward a narrower rounded bottom. Current record: Material identification is outside the current scope; boundary tracing remains provisional.",
@@ -1280,7 +1280,7 @@
     {
       "question_id": "UI1_Q047",
       "item_id": "UI1-A5E7E9F7BC6E8E2F",
-      "open_question": "Which visual description and hypothesis disposition form the current record for Grove Basin after UI_S51?",
+      "open_question": "Locate the irregular patch in the Grove Basin SAR image and give the status of each hypothesis after UI_S51.",
       "mcq_question": "Which visual description and hypothesis disposition form the current record for Grove Basin after UI_S51?",
       "options": {
         "A": "SAR: A faint darker irregular patch lies around the middle of the gray mottling. Current record: The object-count hypothesis is withdrawn; the regular-spacing hypothesis remains unresolved.",

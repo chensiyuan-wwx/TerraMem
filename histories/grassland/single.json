@@ -1003,7 +1003,7 @@
         {
           "round": "GL_S51:R1",
           "user": "Returning to Elm Block from GL_S23, previous sign-offs were withdrawn after a documentation error. Please move back its source-description review by 2 stages in the recorded order.",
-          "assistant": "The 2 review stage(s) have been accounted for at Elm Block in the requested back direction."
+          "assistant": "I moved the Elm Block source-description review back two stages."
         }
       ]
     },

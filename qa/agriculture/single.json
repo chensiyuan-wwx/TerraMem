@@ -2,8 +2,8 @@
   "questions": [
     {
       "question_id": "AG1_X1_CUR_002",
-      "open_question": "In the archived RGB view of Aster Reach, describe the organization of the entire frame. Answer in one or two sentences, stating where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
-      "mcq_question": "Using the cited imagery, answer this: In the archived RGB view of Aster Reach, which description best matches the organization of the entire frame?",
+      "open_question": "In the RGB view of Aster Reach, describe the dominant regions, their relative tones and their spatial arrangement.",
+      "mcq_question": "In the archived RGB view of Aster Reach, which description best matches the organization of the entire frame?",
       "options": {
         "A": "A broad irregular pale area occupies the center-right, bordered by darker green compartments to its left and below.",
         "B": "Two similarly large pale areas occupy opposite sides of a straight dark-green band running down the center.",
@@ -90,7 +90,7 @@
     {
       "question_id": "AG_Q12",
       "open_question": "Describe the archived view of Aster Basin. Answer in one or two sentences, stating where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
-      "mcq_question": "When recording this sample, resolve the following: Which visual filing best matches Aster Basin?",
+      "mcq_question": "Which visual filing best matches Aster Basin?",
       "options": {
         "A": "A broad tan area with a straight white band across the center.",
         "B": "A broad dark-green area with a pale curving line near the left edge.",
@@ -256,8 +256,8 @@
       "question_id": "AG_Q38",
       "target_X": "X4",
       "target_Y": "Y1",
-      "mcq_question": "In Birch Point, which description fits the tan-to-dark interface in the saved detail?",
-      "open_question": "In Birch Point, describe the tan-to-dark interface in the saved detail. Answer in one or two sentences, stating where it lies in the frame and its shape or boundary form.",
+      "mcq_question": "How does the tan-to-dark boundary change direction in the saved detail of Birch Point?",
+      "open_question": "How does the tan-to-dark boundary change direction in the saved detail of Birch Point?",
       "options": {
         "A": "It remains straight from top to bottom of the detail.",
         "B": "Its lower end turns into a flatter, nearly horizontal segment.",
@@ -338,8 +338,8 @@
     },
     {
       "question_id": "AG1_X1_CUR_034",
-      "open_question": "In the archived RGB view of Aster Window, describe the organization of the entire frame. Answer in one or two sentences, stating where it lies in the frame, its texture, its shape or boundary form and its relative size or extent.",
-      "mcq_question": "For archive filing, determine the supported reading: In the archived RGB view of Aster Window, which description best matches the organization of the entire frame?",
+      "open_question": "In the RGB view of Aster Window, describe the dominant regions, their relative tones and their spatial arrangement.",
+      "mcq_question": "In the archived RGB view of Aster Window, which description best matches the organization of the entire frame?",
       "options": {
         "A": "An irregular pale ribbon descends through the middle, with broad dark-green cover on the left and patchier olive compartments toward the upper right.",
         "B": "An irregular pale ribbon follows the lower edge, with broad dark-green cover above and patchier olive compartments confined to the lower left.",
@@ -429,7 +429,7 @@
       "target_X": "X3",
       "target_Y": "Y2",
       "mcq_question": "For Aster Trace, locate the large enclosed green pond-like body; for Aster Terrace, locate the isolated compact near-black pond-like body. Which pair matches the two archived RGB views?",
-      "open_question": "For Aster Trace, locate the large enclosed green pond-like body; for Aster Terrace, locate the isolated compact near-black pond-like body. Describe the two archived RGB views. Give your answer as 2 parts, each beginning with its label: \"Aster Trace:\", \"Aster Terrace:\". For each part, state where it lies in the frame.",
+      "open_question": "Use the archived RGB views. For Aster Trace, locate the large enclosed green pond-like body; for Aster Terrace, locate the isolated compact near-black pond-like body. Give your answer as 2 parts, each beginning with its label: \"Aster Trace:\", \"Aster Terrace:\".",
       "options": {
         "A": "Aster Trace: In the lower-left portion. Aster Terrace: Below center and right of the larger dark-green strip.",
         "B": "Aster Trace: In the upper-right portion. Aster Terrace: Below center and right of the larger dark-green strip.",
@@ -521,7 +521,7 @@
       "target_X": "X3",
       "target_Y": "Y2",
       "mcq_question": "For Aster Crest, locate the vivid green L-shaped parcel beside the broad diagonal corridor; for Aster Parcel, locate the large orange-tan rectangular parcel. Which pair matches the two archived RGB views?",
-      "open_question": "For Aster Crest, locate the vivid green L-shaped parcel beside the broad diagonal corridor; for Aster Parcel, locate the large orange-tan rectangular parcel. Describe the two archived RGB views. Give your answer as 2 parts, each beginning with its label: \"Aster Crest:\", \"Aster Parcel:\". For each part, state where it lies in the frame.",
+      "open_question": "Use the archived RGB views. For Aster Crest, locate the vivid green L-shaped parcel beside the broad diagonal corridor; for Aster Parcel, locate the large orange-tan rectangular parcel. Give your answer as 2 parts, each beginning with its label: \"Aster Crest:\", \"Aster Parcel:\".",
       "options": {
         "A": "Aster Crest: On the lower-right side of the corridor. Aster Parcel: Below and right of center, with its long axis rising to the right.",
         "B": "Aster Crest: On the lower-right side of the corridor. Aster Parcel: Above and left of center, with its long axis rising to the right.",
@@ -613,7 +613,7 @@
       "target_X": "X3",
       "target_Y": "Y2",
       "mcq_question": "For Aster Marker, locate the compact pair of brightest roof-like marks; for Aster Anchor, locate the largest bright rectangular roof-like unit. Which pair matches the two archived RGB views?",
-      "open_question": "For Aster Marker, locate the compact pair of brightest roof-like marks; for Aster Anchor, locate the largest bright rectangular roof-like unit. Describe the two archived RGB views. Give your answer as 2 parts, each beginning with its label: \"Aster Marker:\", \"Aster Anchor:\". For each part, state where it lies in the frame.",
+      "open_question": "Use the archived RGB views. For Aster Marker, locate the compact pair of brightest roof-like marks; for Aster Anchor, locate the largest bright rectangular roof-like unit. Give your answer as 2 parts, each beginning with its label: \"Aster Marker:\", \"Aster Anchor:\".",
       "options": {
         "A": "Aster Marker: Left of the near-vertical pale corridor. Aster Anchor: Right of center, above the small detached pale rectangles.",
         "B": "Aster Marker: Right of the near-vertical pale corridor. Aster Anchor: Right of center, above the small detached pale rectangles.",
@@ -705,7 +705,7 @@
       "target_X": "X3",
       "target_Y": "Y2",
       "mcq_question": "For Aster Station, locate the two long light roof-like units above the main mixed-tone cluster; for Birch Span, locate the broad dark-green oblique parcel. Which pair matches the two archived RGB views?",
-      "open_question": "For Aster Station, locate the two long light roof-like units above the main mixed-tone cluster; for Birch Span, locate the broad dark-green oblique parcel. Describe the two archived RGB views. Give your answer as 2 parts, each beginning with its label: \"Aster Station:\", \"Birch Span:\". For \"Aster Station:\", state where it lies in the frame. For \"Birch Span:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its relative size or extent.",
+      "open_question": "Use the archived RGB views. For Aster Station, locate the two long light roof-like units above the main mixed-tone cluster; for Birch Span, locate the broad dark-green oblique parcel. Give your answer as 2 parts, each beginning with its label: \"Aster Station:\", \"Birch Span:\".",
       "options": {
         "A": "Aster Station: Both lie left of the image center. Birch Span: Left of the large near-vertical tan parcel on the right.",
         "B": "Aster Station: Both lie right of the image center. Birch Span: Left of the large near-vertical tan parcel on the right.",
@@ -794,8 +794,8 @@
     },
     {
       "question_id": "AG_Q24",
-      "open_question": "Describe Aster Vista and Aster Patch. Give your answer as 2 parts, each beginning with its label: \"Aster Vista:\", \"Aster Patch:\". For \"Aster Vista:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form. For \"Aster Patch:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
-      "mcq_question": "Using the cited imagery, answer this: Which comparison is supported for Aster Vista and Aster Patch?",
+      "open_question": "How are the parcels arranged in the RGB views of Aster Vista and Aster Patch, and how do the pale lines cross them? Give your answer as 2 parts, each beginning with its label: \"Aster Vista:\", \"Aster Patch:\".",
+      "mcq_question": "How are the parcels arranged in the RGB views of Aster Vista and Aster Patch, and how do the pale lines cross them?",
       "options": {
         "A": "Aster Vista: A green parcel mosaic is crossed by a near-horizontal pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
         "B": "Aster Vista: A green parcel mosaic is crossed by a near-vertical pale line that meets several side lines toward the lower middle. Aster Patch: A straight diagonal pale line cuts through a dark-green patchwork, with larger tan-green openings in the lower half.",
@@ -884,8 +884,8 @@
     },
     {
       "question_id": "AG_Q26",
-      "open_question": "Describe Aster Line and Aster Frame. Give your answer as 2 parts, each beginning with its label: \"Aster Line:\", \"Aster Frame:\". For \"Aster Line:\", state where it lies in the frame. For \"Aster Frame:\", state where it lies in the frame and its tone or brightness relative to its surroundings.",
-      "mcq_question": "For archive filing, determine the supported reading: Which comparison is supported for Aster Line and Aster Frame?",
+      "open_question": "Where are the pale marks concentrated at Aster Line, and how clearly can you see the underlying terrain at Aster Frame? Give your answer as 2 parts, each beginning with its label: \"Aster Line:\", \"Aster Frame:\".",
+      "mcq_question": "Where are the pale marks concentrated at Aster Line, and how clearly can you see the underlying terrain at Aster Frame?",
       "options": {
         "A": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the lower-right portion. Aster Frame: Dark brown and black haze obscures much of the frame, leaving diffuse green patches visible below.",
         "B": "Aster Line: Pale dots and lines form several clusters among green and brown compartments, densest near the upper-left portion. Aster Frame: Bright white and gray haze obscures much of the frame, leaving diffuse green patches visible below.",
@@ -974,8 +974,8 @@
     },
     {
       "question_id": "AG_Q28",
-      "open_question": "Describe Aster Cluster and Aster Cove. Give your answer as 2 parts, each beginning with its label: \"Aster Cluster:\", \"Aster Cove:\". For \"Aster Cluster:\", state where it lies in the frame. For \"Aster Cove:\", state its shape or boundary form.",
-      "mcq_question": "Read the referenced view and select the supported option. Which comparison is supported for Aster Cluster and Aster Cove?",
+      "open_question": "How are the main areas of contrasting color arranged at Aster Cluster and Aster Cove? Give your answer as 2 parts, each beginning with its label: \"Aster Cluster:\", \"Aster Cove:\".",
+      "mcq_question": "How are the main areas of contrasting color arranged at Aster Cluster and Aster Cove?",
       "options": {
         "A": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the bottom. Aster Cove: Long alternating green and tan parcels form an concentric ring around a small pale central cluster.",
         "B": "Aster Cluster: Large brown rectangles fill the upper part; a broad dark curving band runs along the top. Aster Cove: Long alternating green and tan parcels form an concentric ring around a small pale central cluster.",
@@ -1064,7 +1064,7 @@
     },
     {
       "question_id": "AG_Q1",
-      "open_question": "After the review of Aster Block, which junction layout and final sketch status are current?",
+      "open_question": "Describe the junction layout at Aster Block and state the status of the sketch after review.",
       "mcq_question": "After the review of Aster Block, which junction layout and final sketch status are current?",
       "options": {
         "A": "Aster Block layout: Uneven green parcels with thin pale lines meeting near the lower middle. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
@@ -1151,7 +1151,7 @@
     },
     {
       "question_id": "AG_Q10",
-      "open_question": "For Aster Terrace, which broad parcel-and-cover arrangement belongs with the final reviewed-sketch status?",
+      "open_question": "Describe the arrangement of parcels and cover at Aster Terrace and give the final review status of the sketch.",
       "mcq_question": "For Aster Terrace, which broad parcel-and-cover arrangement belongs with the final reviewed-sketch status?",
       "options": {
         "A": "Regional arrangement: Angular parcels and pale junctions occupy the lower part, while darker sinuous cover extends across the middle and upper part. Current review state: The revised sketch remains accepted; the earlier draft is superseded.",
@@ -1242,7 +1242,7 @@
       "target_X": "X1",
       "target_Y": "Y3",
       "mcq_question": "After the recorded update to review slot SC_AGRICULTURE-REF-01, which pair describes its superseded reference and its current reference at whole-scene level?",
-      "open_question": "After the recorded update to review slot SC_AGRICULTURE-REF-01, describe its superseded reference and its current reference at whole-scene level. Give your answer as 2 parts, each beginning with its label: \"Superseded scene:\", \"Current scene:\". For \"Superseded scene:\", state where it lies in the frame, its texture and its shape or boundary form. For \"Current scene:\", state its relative size or extent.",
+      "open_question": "After the update to review slot SC_AGRICULTURE-REF-01, describe the overall layout and tones of both the superseded scene and the current scene. Give your answer as 2 parts, each beginning with its label: \"Superseded scene:\", \"Current scene:\".",
       "options": {
         "A": "Superseded scene: A regular green parcel mosaic with nearly equal square units throughout. Current scene: An orange-tan open scene combines fine scattered dark marks with one extensive darker block.",
         "B": "Superseded scene: An irregular green parcel mosaic with a mixture of long and short straight-sided units. Current scene: An orange-tan open scene combines fine scattered dark marks with many equal darker blocks.",

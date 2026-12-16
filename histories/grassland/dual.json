@@ -288,8 +288,8 @@
       "dialogues": [
         {
           "round": "GL_S14:R1",
-          "user": "For At Dover, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at At Dover shows A compact near-horizontal row of bright marks lies in the lower-right portion of a gray mottled frame.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "For Dover Shelf, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "In the SAR image of Dover Shelf, a compact near-horizontal row of bright marks lies in the lower-right portion of a gray mottled frame. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Grassland/s1/012_S2A_MSIL2A_20180318T093031_22_81_S1_VV.png"
           ],
@@ -299,8 +299,8 @@
         },
         {
           "round": "GL_S14:R2",
-          "user": "For the At Dover review card, before RGB is attached to this record, my provisional color-view interpretation is \"The small pale patch above and right of center has an uneven, bent outline\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
-          "assistant": "That color interpretation for the At Dover card is provisional. Its SAR entry can guide the question, but the optical geometry must be checked against the RGB attached to this record."
+          "user": "For the Dover Shelf review card, before RGB is attached to this record, my provisional color-view interpretation is \"The small pale patch above and right of center has an uneven, bent outline\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "That color interpretation for the Dover Shelf card is provisional. Its SAR entry can guide the question, but the optical geometry must be checked against the RGB attached to this record."
         }
       ]
     },
@@ -361,7 +361,7 @@
         },
         {
           "round": "GL_S17:R2",
-          "user": "I want a two-place comparison on the reference card Ochre card. Its radar source is Dover Landing; its provisional optical reference is Dover Window.",
+          "user": "I want a two-place comparison on the reference card Ochre. Its radar source is Dover Landing; its provisional optical reference is Dover Window.",
           "assistant": "Recorded the two bindings on reference card Ochre. VV belongs to Dover Landing, while the color reference points to Dover Window."
         }
       ]
@@ -427,7 +427,7 @@
         {
           "round": "GL_S20:R1",
           "user": "For Linden Cove, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Linden Cove shows A darker narrow trace descends along the left portion while bright streaked texture touches the right edge.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Linden Cove, a darker narrow trace descends along the left portion while bright streaked texture touches the right edge. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Grassland/s1/018_S2A_MSIL2A_20170818T103021_23_88_S1_VV.png"
           ],
@@ -502,7 +502,7 @@
         {
           "round": "GL_S23:R1",
           "user": "For Elm Block, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Elm Block shows A dark branching strip lies just left of a broad nearly white area occupying the right side.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Elm Block, a dark branching strip lies just left of a broad nearly white area occupying the right side. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Grassland/s1/021_S2A_MSIL2A_20180506T100031_4_85_S1_VV.png"
           ],
@@ -513,7 +513,7 @@
         {
           "round": "GL_S23:R2",
           "user": "Start the reference card Indigo comparison with VV from Dover Vista and RGB from Elm Block. They are different source locations, despite being attached to one card.",
-          "assistant": "The reference card Indigo card will retrieve Dover Vista for radar and Elm Block for the independent optical example."
+          "assistant": "The reference card Indigo will retrieve Dover Vista for radar and Elm Block for the independent optical example."
         },
         {
           "round": "GL_S23:R3",
@@ -602,7 +602,7 @@
         {
           "round": "GL_S28:R1",
           "user": "For Elm Hollow, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Elm Hollow shows Bright elongated streaks occupy the left half, adjoining a darker mottled region on the right.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Elm Hollow, bright elongated streaks occupy the left half, adjoining a darker mottled region on the right. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Grassland/s1/025_S2B_MSIL2A_20180421T100029_2_30_S1_VV.png"
           ],
@@ -656,8 +656,8 @@
       "dialogues": [
         {
           "round": "GL_S31:R1",
-          "user": "For For Elm, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at For Elm shows A compact bright point lies above center and right of a broad lighter strip on the left.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "For Elm Span, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "In the SAR image of Elm Span, a compact bright point lies above center and right of a broad lighter strip on the left. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Grassland/s1/028_S2B_MSIL2A_20180515T112110_13_18_S1_VV.png"
           ],
@@ -667,8 +667,8 @@
         },
         {
           "round": "GL_S31:R2",
-          "user": "For the For Elm review card, before RGB is attached to this record, my provisional color-view interpretation is \"After meeting a branch from the left, the central pale trace continues toward the lower right\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
-          "assistant": "That color interpretation for the For Elm card is provisional. Its SAR entry can guide the question, but the optical geometry must be checked against the RGB attached to this record."
+          "user": "For the Elm Span review card, before RGB is attached to this record, my provisional color-view interpretation is \"After meeting a branch from the left, the central pale trace continues toward the lower right\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "assistant": "That color interpretation for the Elm Span card is provisional. Its SAR entry can guide the question, but the optical geometry must be checked against the RGB attached to this record."
         }
       ]
     },
@@ -812,7 +812,7 @@
         {
           "round": "GL_S39:R1",
           "user": "For Elm Arc, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Elm Arc shows Granular gray texture has a darker concentration near upper-right and faint near-horizontal divisions below center.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Elm Arc, granular gray texture has a darker concentration near upper-right and faint near-horizontal divisions below center. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Grassland/s1/035_S2A_MSIL2A_20180413T095031_4_50_S1_VV.png"
           ],
@@ -918,7 +918,7 @@
       "dialogues": [
         {
           "round": "GL_S44:R1",
-          "user": "I found a filing mix-up on the reference card Slate card from GL_S12. Use the existing Elm Block RGB entry instead of its previous color source; carry the opening radar reference forward.",
+          "user": "I found a filing mix-up on the reference card Slate from GL_S12. Use the existing Elm Block RGB entry instead of its previous color source; carry the opening radar reference forward.",
           "assistant": "The active optical source for reference card Slate is now Elm Block. This correction leaves the opening VV binding intact."
         }
       ]
@@ -1055,7 +1055,7 @@
         {
           "round": "GL_S51:R1",
           "user": "Reopening reference card Ochre after GL_S17, I want to correct only the optical assignment to Elm Hollow. Please preserve the radar source we entered at the start.",
-          "assistant": "reference card Ochre now takes its color view from Elm Hollow; the superseded RGB source must no longer be used for this card."
+          "assistant": "Reference card Ochre now takes its color view from Elm Hollow; the superseded RGB source must no longer be used for this card."
         }
       ]
     },
@@ -1065,7 +1065,7 @@
       "dialogues": [
         {
           "round": "GL_S52:R1",
-          "user": "The reference card Indigo card from GL_S23 needs an RGB index correction. Point it to Elm Arc, with no alteration to the initial VV reference.",
+          "user": "The reference card Indigo from GL_S23 needs an RGB index correction. Point it to Elm Arc, with no alteration to the initial VV reference.",
           "assistant": "Updated the reference card Indigo color pointer to Elm Arc. This is a source correction within the archive, not a new acquisition."
         }
       ]
@@ -1109,7 +1109,7 @@
       "dialogues": [
         {
           "round": "GL_S56:R1",
-          "user": "I checked the reference card Silver card that began in GL_S21. Change its optical source to Linden Cove and preserve its radar source exactly as first recorded.",
+          "user": "I checked the reference card Silver that began in GL_S21. Change its optical source to Linden Cove and preserve its radar source exactly as first recorded.",
           "assistant": "Applied that one-slot correction to reference card Silver: color now comes from Linden Cove, with the radar binding carried over."
         }
       ]
@@ -1175,8 +1175,8 @@
         },
         {
           "round": "GRASSLAND_Y3_RGB_ARRIVAL:R4",
-          "user": "I am now attaching the archived RGB for At Dover to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
-          "assistant": "The this record review can now move beyond a SAR-based optical guess because its RGB image is attached. Keep both sensors' observations distinct in the final card.",
+          "user": "I am now attaching the archived RGB for Dover Shelf to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "assistant": "This review can now move beyond a SAR-based optical guess because its RGB image is attached. Keep both sensors' observations distinct in the final card.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Grassland/s2/012_S2A_MSIL2A_20180318T093031_22_81_S2_RGB.png"
           ],
@@ -1197,7 +1197,7 @@
         },
         {
           "round": "GRASSLAND_Y3_RGB_ARRIVAL:R6",
-          "user": "I am now attaching the archived RGB for For Elm to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "user": "I am now attaching the archived RGB for Elm Span to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
           "assistant": "The added RGB scene gives this record a direct optical reference. Revisit the provisional reading, but do not recast the SAR appearance as color evidence.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Grassland/s2/028_S2B_MSIL2A_20180515T112110_13_18_S2_RGB.png"
@@ -1229,8 +1229,8 @@
         },
         {
           "round": "GRASSLAND_Y3_RGB_REVIEW:R4",
-          "user": "Returning to the At Dover record after the RGB arrival in GRASSLAND_Y3_RGB_ARRIVAL:R4, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was GL_S55:R1.",
-          "assistant": "At Dover should now be described optically from RGB. The old SAR sketch no longer governs that field, but its radar evidence remains part of the history."
+          "user": "Returning to the Dover Shelf record after the RGB arrival in GRASSLAND_Y3_RGB_ARRIVAL:R4, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was GL_S55:R1.",
+          "assistant": "Dover Shelf should now be described optically from RGB. The old SAR sketch no longer governs that field, but its radar evidence remains part of the history."
         },
         {
           "round": "GRASSLAND_Y3_RGB_REVIEW:R5",
@@ -1239,8 +1239,8 @@
         },
         {
           "round": "GRASSLAND_Y3_RGB_REVIEW:R6",
-          "user": "Returning to the For Elm record after the RGB arrival in GRASSLAND_Y3_RGB_ARRIVAL:R6, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was GL_S57:R1.",
-          "assistant": "Apply the RGB-based reading to For Elm's active optical record. The earlier SAR account remains valid only for the separate appearance it recorded."
+          "user": "Returning to the Elm Span record after the RGB arrival in GRASSLAND_Y3_RGB_ARRIVAL:R6, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was GL_S57:R1.",
+          "assistant": "Apply the RGB-based reading to Elm Span's active optical record. The earlier SAR account remains valid only for the separate appearance it recorded."
         }
       ]
     }

@@ -43,7 +43,7 @@
         {
           "round": "AG_S2:R1",
           "user": "For Aster Sector, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Aster Sector shows Broad very bright curved bands along the left and upper portions.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "The SAR image of Aster Sector shows broad very bright curved bands along the left and upper portions. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/001_S2A_MSIL2A_20171201T112431_38_61_S1_VV.png"
           ],
@@ -69,8 +69,8 @@
       "dialogues": [
         {
           "round": "AG_S3:R1",
-          "user": "For For Aster, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at For Aster shows An isolated bright point near the middle of a gray speckled field.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "For Aster Reach, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR image of Aster Reach shows an isolated bright point near the middle of a gray speckled field. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/002_S2B_MSIL2A_20180525T94030_13_55_S1_VV.png"
           ],
@@ -85,12 +85,12 @@
         },
         {
           "round": "AG_S3:R3",
-          "user": "For the For Aster review card, before RGB is attached to this record, my provisional color-view interpretation is \"The palest open surface is dominated by one connected opening\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "For the Aster Reach review card, before RGB is attached to this record, my provisional color-view interpretation is \"The palest open surface is dominated by one connected opening\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
           "assistant": "Keep the connected-opening sketch for Aster Reach as an untested proposal. The SAR note cannot confirm how the pale optical surfaces join up."
         },
         {
           "round": "AG_S3:R4",
-          "user": "For the For Aster review card, before RGB is attached to this record, my provisional color-view interpretation is \"The palest open surfaces form several separated patches\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "For the Aster Reach review card, before RGB is attached to this record, my provisional color-view interpretation is \"The palest open surfaces form several separated patches\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
           "assistant": "For Aster Reach, the separated-patch reading is another candidate, not a verified replacement for the earlier sketch. Settle that distinction only after the RGB is available."
         }
       ]
@@ -102,7 +102,7 @@
         {
           "round": "AG_S4:R1",
           "user": "For Aster Segment, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Aster Segment shows Mottled gray texture with curved darker bands, especially toward the right.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "The SAR image of Aster Segment shows mottled gray texture with curved darker bands, especially toward the right. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/003_S2B_MSIL2A_20170923T100019_19_28_S1_VV.png"
           ],
@@ -261,7 +261,7 @@
         {
           "round": "AG_S12:R1",
           "user": "For Aster Trace, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Aster Trace shows A prominent dark oval at upper right and another dark region along the lower edge.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "The SAR image of Aster Trace shows a prominent dark oval at upper right and another dark region along the lower edge. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/010_S2B_MSIL2A_20180515T112110_5_50_S1_VV.png"
           ],
@@ -357,7 +357,7 @@
         {
           "round": "AG_S16:R1",
           "user": "For Aster Haven, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Aster Haven shows A narrow darker diagonal trace across gray texture without large circular dark units.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "The SAR image of Aster Haven shows a narrow darker diagonal trace across gray texture without large circular dark units. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/014_S2A_MSIL2A_20170613T101032_72_60_S1_VV.png"
           ],
@@ -440,7 +440,7 @@
         {
           "round": "AG_S20:R1",
           "user": "For Aster Crossing, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Aster Crossing shows A broad very dark band running from lower left toward upper right.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "The SAR image of Aster Crossing shows a broad very dark band running from lower left toward upper right. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/018_S2A_MSIL2A_20180506T100031_27_35_S1_VV.png"
           ],
@@ -491,7 +491,7 @@
         {
           "round": "AG_S22:R1",
           "user": "For Aster Station, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Aster Station shows A concentrated bright group across the middle-lower portion of gray texture.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "The SAR image of Aster Station shows a concentrated bright group across the middle-lower portion of gray texture. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/020_S2B_MSIL2A_20171219T095409_65_43_S1_VV.png"
           ],
@@ -533,8 +533,8 @@
       "dialogues": [
         {
           "round": "AG_S24:R1",
-          "user": "For For Aster, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at For Aster shows A dark rounded patch below center with another dark region toward the left.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "For Aster Terrace, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
+          "assistant": "The SAR image of Aster Terrace shows a dark rounded patch below center with another dark region toward the left. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/022_S2B_MSIL2A_20170927T094019_72_86_S1_VV.png"
           ],
@@ -549,12 +549,12 @@
         },
         {
           "round": "AG_S24:R3",
-          "user": "For the For Aster review card, before RGB is attached to this record, my provisional color-view interpretation is \"The selected end is relatively broad and rounded\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "For the Aster Terrace review card, before RGB is attached to this record, my provisional color-view interpretation is \"The selected end is relatively broad and rounded\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
           "assistant": "The rounded-end description for Aster Terrace is still a candidate outline. Its optical shape needs confirmation from the companion image."
         },
         {
           "round": "AG_S24:R4",
-          "user": "For the For Aster review card, before RGB is attached to this record, my provisional color-view interpretation is \"The selected feature lies in the upper half of the display\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "For the Aster Terrace review card, before RGB is attached to this record, my provisional color-view interpretation is \"The selected feature lies in the upper half of the display\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
           "assistant": "For Aster Terrace, leave the proposed vertical location open alongside the tentative end shape. Neither optical detail is established by the current SAR entry."
         }
       ]
@@ -604,7 +604,7 @@
         {
           "round": "AG_S28:R1",
           "user": "For Aster Landing, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Aster Landing shows A tight bright group toward the upper-left part of gray texture.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "The SAR image of Aster Landing shows a tight bright group toward the upper-left part of gray texture. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/025_S2B_MSIL2A_20180421T114349_18_62_S1_VV.png"
           ],
@@ -769,7 +769,7 @@
         {
           "round": "AG_S38:R1",
           "user": "For Aster Harbor, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Aster Harbor shows Dark oblique branching bands across speckled gray texture.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "The SAR image of Aster Harbor shows dark oblique branching bands across speckled gray texture. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/035_S2B_MSIL2A_20180204T94160_78_16_S1_VV.png"
           ],
@@ -858,7 +858,7 @@
         {
           "round": "AG_S43:R1",
           "user": "For Birch Block, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Birch Block shows Broad bright bands along the left side beside darker branching texture.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "The SAR image of Birch Block shows broad bright bands along the left side beside darker branching texture. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/040_S2B_MSIL2A_20171219T095409_73_14_S1_VV.png"
           ],
@@ -1227,8 +1227,8 @@
       "dialogues": [
         {
           "round": "AG_DM_REVIEW_03:R1",
-          "user": "For For Aster, I am keeping the radar appearance on its own record while the delayed color companion is routed for a later review. Which limits should remain attached?",
-          "assistant": "The SAR at For Aster supports a sensor-specific appearance note. Do not infer the pending optical geometry or a physical class from that radar display.",
+          "user": "For Aster Terrace, I am keeping the radar appearance on its own record while the delayed color companion is routed for a later review. Which limits should remain attached?",
+          "assistant": "The SAR at Aster Terrace supports a sensor-specific appearance note. Do not infer the pending optical geometry or a physical class from that radar display.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/022_S2B_MSIL2A_20170927T094019_72_86_S1_VV.png"
           ],
@@ -1387,7 +1387,7 @@
         {
           "round": "AGRICULTURE_Y3_RGB_ARRIVAL:R2",
           "user": "I am now attaching the archived RGB for Aster Segment to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
-          "assistant": "I have added the RGB source to the this record card. Reassess the optical portion from that image and retain the prior SAR note as a separate observation.",
+          "assistant": "I have added the RGB source to this review card. Reassess the optical portion from that image and retain the prior SAR note as a separate observation.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s2/003_S2B_MSIL2A_20170923T100019_19_28_S2_RGB.png"
           ],
@@ -1431,7 +1431,7 @@
         {
           "round": "AGRICULTURE_Y3_RGB_ARRIVAL:R6",
           "user": "I am now attaching the archived RGB for Aster Landing to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
-          "assistant": "The this record review can now move beyond a SAR-based optical guess because its RGB image is attached. Keep both sensors' observations distinct in the final card.",
+          "assistant": "This review can now move beyond a SAR-based optical guess because its RGB image is attached. Keep both sensors' observations distinct in the final card.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s2/025_S2B_MSIL2A_20180421T114349_18_62_S2_RGB.png"
           ],
@@ -1441,7 +1441,7 @@
         },
         {
           "round": "AGRICULTURE_Y3_RGB_ARRIVAL:R7",
-          "user": "I am now attaching the archived RGB for For Aster to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "user": "I am now attaching the archived RGB for Aster Terrace to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
           "assistant": "Aster Terrace's RGB is now available on this card. Recheck the earlier end-shape and position hypotheses in that image, while retaining the SAR note as a separate sensor observation.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s2/022_S2B_MSIL2A_20170927T094019_72_86_S2_RGB.png"
@@ -1475,7 +1475,7 @@
         {
           "round": "AGRICULTURE_Y3_RGB_ARRIVAL:R10",
           "user": "I am now attaching the archived RGB for Aster Station to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
-          "assistant": "this record now has an attached RGB view. It can replace the provisional optical sketch, but it does not alter what the SAR image says about radar appearance.",
+          "assistant": "This record now has an attached RGB view. It can replace the provisional optical sketch, but it does not alter what the SAR image says about radar appearance.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s2/020_S2B_MSIL2A_20171219T095409_65_43_S2_RGB.png"
           ],
@@ -1485,7 +1485,7 @@
         },
         {
           "round": "AGRICULTURE_Y3_RGB_ARRIVAL:R11",
-          "user": "I am now attaching the archived RGB for For Aster to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
+          "user": "I am now attaching the archived RGB for Aster Reach to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
           "assistant": "The attached color view now supplies direct optical evidence for Aster Reach. Use it to resolve the competing connectivity sketches; the radar record should keep its own appearance description.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s2/002_S2B_MSIL2A_20180525T94030_13_55_S2_RGB.png"
@@ -1547,13 +1547,13 @@
         },
         {
           "round": "AGRICULTURE_Y3_RGB_REVIEW:R10",
-          "user": "Returning to the For Aster record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R7, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S50:R3.",
-          "assistant": "The provisional SAR-based optical reading for For Aster is now stale. Use RGB for the live interpretation and preserve the earlier source as an independent reference."
+          "user": "Returning to the Aster Terrace record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R7, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S50:R3.",
+          "assistant": "The provisional SAR-based optical reading for Aster Terrace is now stale. Use RGB for the live interpretation and preserve the earlier source as an independent reference."
         },
         {
           "round": "AGRICULTURE_Y3_RGB_REVIEW:R11",
-          "user": "Returning to the For Aster record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R7, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S50:R9.",
-          "assistant": "For the updated For Aster card, let the RGB image settle the optical component. Retain the radar-side observation without treating it as a second color reading."
+          "user": "Returning to the Aster Terrace record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R7, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S50:R9.",
+          "assistant": "For the updated Aster Terrace card, let the RGB image settle the optical component. Retain the radar-side observation without treating it as a second color reading."
         },
         {
           "round": "AGRICULTURE_Y3_RGB_REVIEW:R12",
@@ -1582,13 +1582,13 @@
         },
         {
           "round": "AGRICULTURE_Y3_RGB_REVIEW:R17",
-          "user": "Returning to the For Aster record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R11, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S51:R5.",
-          "assistant": "For Aster now has an image-supported optical conclusion. Replace the tentative radar-derived wording and retain the earlier source note under its own evidence type."
+          "user": "Returning to the Aster Reach record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R11, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S51:R5.",
+          "assistant": "Aster Reach now has an image-supported optical conclusion. Replace the tentative radar-derived wording and retain the earlier source note under its own evidence type."
         },
         {
           "round": "AGRICULTURE_Y3_RGB_REVIEW:R18",
-          "user": "Returning to the For Aster record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R11, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S51:R7.",
-          "assistant": "For For Aster, the attached RGB now controls the optical entry, so the earlier SAR-derived sketch is superseded. Retain the radar or companion-source note separately for the evidence it actually provides."
+          "user": "Returning to the Aster Reach record after the RGB arrival in AGRICULTURE_Y3_RGB_ARRIVAL:R11, replace the provisional color sketch with the image-based reading. Keep the other sensor or source entry from the earlier review. The earlier card update was AG_S51:R7.",
+          "assistant": "For Aster Reach, the attached RGB now controls the optical entry, so the earlier SAR-derived sketch is superseded. Retain the radar or companion-source note separately for the evidence it actually provides."
         }
       ]
     }
