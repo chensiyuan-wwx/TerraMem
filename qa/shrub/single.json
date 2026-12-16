@@ -354,7 +354,7 @@
     {
       "question_id": "SH1_R017",
       "mcq_question": "Which pair matches Elm Landing RGB followed by Elm Cluster RGB?",
-      "open_question": "Describe Elm Landing RGB followed by Elm Cluster RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame and its texture. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
+      "open_question": "Describe the main features and their positions in the RGB view of Elm Landing, then in the RGB view of Elm Cluster. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\".",
       "options": {
         "A": "First view: Brown rounded ridges and dark compartments are crossed by pale branching lines, including a nearly horizontal line across the lower middle. Second view: A straight pale corridor follows the left edge, with small pale clusters and branching tan openings to its right.",
         "B": "First view: Brown rounded ridges and dark compartments are crossed by pale branching lines, including a nearly horizontal line across the lower middle. Second view: A straight pale corridor follows the right edge, with small pale clusters and branching tan openings to its left.",
@@ -468,7 +468,7 @@
     {
       "question_id": "SH1_R033",
       "mcq_question": "Which pair matches Elm Window RGB and the local geometry in Marlow Bend RGB?",
-      "open_question": "Describe Elm Window RGB and the local geometry in Marlow Bend RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form.",
+      "open_question": "Describe Elm Window RGB and the local geometry in Marlow Bend RGB. For each view, describe the prominent features and how they are arranged. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\".",
       "options": {
         "A": "First view: Pale branching traces cross brown ridges and dark compartments, while a pale curving line descends through the left half. Second view: The central pale trace first bows toward the right, then bends back toward the left below the middle.",
         "B": "First view: Pale branching traces cross brown ridges and dark compartments, while a pale curving line descends through the right half. Second view: The central pale trace first bows toward the right, then bends back toward the left below the middle.",
@@ -1038,7 +1038,7 @@
     {
       "question_id": "SH1_R023",
       "mcq_question": "Which pair matches Elm Window RGB followed by Flint Basin RGB?",
-      "open_question": "Describe Elm Window RGB followed by Flint Basin RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form.",
+      "open_question": "Describe the main features and their positions in the RGB view of Elm Window, then in the RGB view of Flint Basin. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\".",
       "options": {
         "A": "First view: Pale branching traces cross brown ridges and dark compartments, while a pale curving line descends through the right half. Second view: A curved pale line meets straighter divisions in green-brown ground, below a reddish angular patch above center.",
         "B": "First view: Pale branching traces cross brown ridges and dark compartments, while a pale curving line descends through the left half. Second view: A curved pale line meets straighter divisions in green-brown ground, below a reddish angular patch above center.",

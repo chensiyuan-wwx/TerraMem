@@ -496,8 +496,8 @@
       "dialogues": [
         {
           "round": "FM_S26:R1",
-          "user": "For Birch Harbor, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "In the SAR image of Birch Harbor, compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "The radar view arrived first for Birch Harbor. What can I describe now without guessing at the optical layout?",
+          "assistant": "In the SAR image of Birch Harbor, compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. The cluster does not give us a height measurement or an optical footprint.",
           "input_image": [
             "images/sen1flood/S1/Spain_2523247_S1Hand.png"
           ],
@@ -508,11 +508,11 @@
         {
           "round": "FM_S26:R2",
           "user": "For Birch Harbor, my draft interprets the radar feature group as structures standing above an affected surface.",
-          "assistant": "That height-and-impact interpretation at Birch Harbor is not established by the paired still images."
+          "assistant": "The Birch Harbor radar image alone establishes neither the height of those features nor whether the surface was affected."
         },
         {
           "round": "FM_S26:R3",
-          "user": "For the Birch Harbor review card, before RGB is attached to this record, my provisional color-view interpretation is \"In the upper-right quarter\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "My sketch puts the feature group in the upper-right quarter of the Birch Harbor color view. Can we flag that as a guess until RGB arrives?",
           "assistant": "For Birch Harbor, retain the SAR observation but withhold any firm color-layout claim. The RGB image is the appropriate evidence for that part of the record."
         }
       ]
@@ -542,8 +542,8 @@
       "dialogues": [
         {
           "round": "FM_S28:R1",
-          "user": "For Larch Cove, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "In the SAR image of Larch Cove, dark lobes follow the upper edge, while larger dark angular areas occur toward the lower-left. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "I only have SAR for Larch Cove. What can I safely put in the sketch before the color image arrives?",
+          "assistant": "In the SAR image of Larch Cove, dark lobes follow the upper edge, while larger dark angular areas occur toward the lower-left. Keep the lobes and angular areas distinct until the color view helps resolve their outlines.",
           "input_image": [
             "images/sen1flood/S1/Sri-Lanka_551926_S1Hand.png"
           ],
@@ -558,12 +558,12 @@
         },
         {
           "round": "FM_S28:R3",
-          "user": "For the Larch Cove review card, before RGB is attached to this record, my provisional color-view interpretation is \"It meets the right edge toward the upper-right corner\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "At Larch Cove I suspect the outline meets the right edge near the top. Please mark that as a prediction for the missing RGB view.",
           "assistant": "The proposed edge contact at Larch Cove remains unverified in the color view. Keep it as a pending optical locator until RGB is attached."
         },
         {
           "round": "FM_S28:R4",
-          "user": "For the Larch Cove review card, before RGB is attached to this record, my provisional color-view interpretation is \"It meets the right edge toward the upper-right corner\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "I put the same upper-right contact in a second Larch Cove sketch. Does that change its status if both sketches came from the same SAR image?",
           "assistant": "Larch Cove's repeated corner estimate is still the same hypothesis, not a second observation. Its filing status should remain provisional."
         }
       ]
@@ -585,8 +585,8 @@
       "dialogues": [
         {
           "round": "FM_S30:R1",
-          "user": "For Birch Vista, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "In the SAR image of Birch Vista, fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "RGB is still pending for Birch Vista. Which details can I record from the radar view alone?",
+          "assistant": "In the SAR image of Birch Vista, fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line. Record the dividers without turning the gray levels into a moisture ranking.",
           "input_image": [
             "images/sen1flood/S1/USA_1010394_S1Hand.png"
           ],
@@ -596,12 +596,12 @@
         },
         {
           "round": "FM_S30:R2",
-          "user": "My early Birch Vista note copied a dark-versus-light moisture ranking from one sensor into the other.",
-          "assistant": "Leave the copied moisture ranking at Birch Vista tentative; the paired displays use different appearance scales."
+          "user": "At Birch Vista I was going to carry the moisture ranking from the radar tones over to the future color view. Is that justified?",
+          "assistant": "No. At Birch Vista, radar intensity and optical brightness have different meanings. Neither alone establishes a moisture ranking."
         },
         {
           "round": "FM_S30:R3",
-          "user": "For the Birch Vista review card, before RGB is attached to this record, my provisional color-view interpretation is \"In the upper-left quarter\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "For Birch Vista, I marked the upper-left quarter as a possible location in the RGB view. Leave that position open until we have the image.",
           "assistant": "Keep the color reading for Birch Vista tentative for now. The SAR entry can support a radar-specific note, but the attached RGB must establish the optical geometry."
         }
       ]
@@ -612,8 +612,8 @@
       "dialogues": [
         {
           "round": "FM_S31:R1",
-          "user": "For Birch Plateau, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "In the SAR image of Birch Plateau, dense bright texture fills the central and upper portions beside a smooth black region at lower-right. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "I'm filing the SAR image of Birch Plateau first. Where should I draw the line between observation and interpretation?",
+          "assistant": "In the SAR image of Birch Plateau, dense bright texture fills the central and upper portions beside a smooth black region at lower-right. That contrast does not establish where a pale area will fall in the color view.",
           "input_image": [
             "images/sen1flood/S1/Spain_7604243_S1Hand.png"
           ],
@@ -623,37 +623,37 @@
         },
         {
           "round": "FM_S31:R2",
-          "user": "For the Birch Plateau review card, before RGB is attached to this record, my provisional color-view interpretation is \"Above the frame midpoint and slightly right of center\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "My first Birch Plateau sketch places the feature just right of center and above the midpoint. Is that enough to enter an RGB position?",
           "assistant": "Record Birch Plateau's midpoint-based locator as tentative. The current radar entry does not establish the feature's position in the pending optical display."
         },
         {
           "round": "FM_S31:R3",
-          "user": "For the Birch Plateau review card, before RGB is attached to this record, my provisional color-view interpretation is \"The dense pale pattern is concentrated more in the lower half\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "I expect most of the dense pale pattern at Birch Plateau to fall in the lower half of the color view. Keep that as a working guess.",
           "assistant": "Birch Plateau's suggested concentration pattern needs the RGB for confirmation. Keep that distribution claim out of the confirmed optical notes for now."
         },
         {
           "round": "FM_S31:R4",
-          "user": "For the Birch Plateau review card, before RGB is attached to this record, my provisional color-view interpretation is \"It meets the right edge toward the upper-right corner\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "My outline for Birch Plateau reaches the right edge near the top. Flag that contact for an RGB check.",
           "assistant": "The upper-corner contact proposed for Birch Plateau is an optical hypothesis only. Defer that edge assignment until the color companion can be inspected."
         },
         {
           "round": "FM_S31:R5",
-          "user": "For the Birch Plateau review card, before RGB is attached to this record, my provisional color-view interpretation is \"It meets the right edge toward the lower-right corner\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "A second Birch Plateau sketch puts the contact near the bottom of the right edge instead. Should I replace the first sketch?",
           "assistant": "Birch Plateau now has competing corner-contact proposals. Preserve the disagreement for the RGB check instead of accepting the newer proposal merely because it came later."
         },
         {
           "round": "FM_S31:R6",
-          "user": "For the Birch Plateau review card, before RGB is attached to this record, my provisional color-view interpretation is \"The dense pale pattern is concentrated more in the lower half\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "I still lean toward the lower half for that pale pattern at Birch Plateau, but I have no new image. Does the estimate stay provisional?",
           "assistant": "That restatement does not strengthen the concentration claim at Birch Plateau. It remains a SAR-based prediction awaiting optical evidence."
         },
         {
           "round": "FM_S31:R7",
-          "user": "For the Birch Plateau review card, before RGB is attached to this record, my provisional color-view interpretation is \"The dense pale pattern is concentrated more in the upper half\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "Another reading puts the denser pale pattern in the upper half at Birch Plateau. Keep both possibilities until we can compare them with RGB.",
           "assistant": "The new distribution sketch for Birch Plateau disagrees with the earlier one. Keep both provisional; only the incoming RGB can settle their optical reading."
         },
         {
           "round": "FM_S31:R8",
-          "user": "For the Birch Plateau review card, before RGB is attached to this record, my provisional color-view interpretation is \"It meets the right edge toward the upper-right corner\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "Going back over Birch Plateau, I circled the upper-right contact again. Can we keep it as a candidate without ruling out the lower one?",
           "assistant": "For Birch Plateau, retain this edge-contact note with the other unresolved locators. Repeating one candidate does not remove the need to inspect the color image."
         }
       ]
@@ -713,8 +713,8 @@
       "dialogues": [
         {
           "round": "FM_S35:R1",
-          "user": "For Cedar Segment, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "In the SAR image of Cedar Segment, dense bright rectilinear and curved patterns surround a prominent horizontal and vertical intersection. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "Can we start a radar note for Cedar Segment while we wait for RGB? I'd like to flag anything that needs a second look.",
+          "assistant": "In the SAR image of Cedar Segment, dense bright rectilinear and curved patterns surround a prominent horizontal and vertical intersection. The junction is a useful landmark, but nearby optical features still need to be located independently.",
           "input_image": [
             "images/sen1flood/S1/USA_519181_S1Hand.png"
           ],
@@ -724,17 +724,17 @@
         },
         {
           "round": "FM_S35:R2",
-          "user": "For the Cedar Segment review card, before RGB is attached to this record, my provisional color-view interpretation is \"Above the main horizontal corridor and right of the near-vertical corridor\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "For Cedar Segment, my draft puts the feature above the main horizontal corridor and to the right of the nearly vertical one. Can I carry that placement over to RGB?",
           "assistant": "Cedar Segment's proposed position relative to the two corridors needs an RGB check. File the relation as a tentative optical locator rather than an established spatial fact."
         },
         {
           "round": "FM_S35:R3",
-          "user": "For the Cedar Segment review card, before RGB is attached to this record, my provisional color-view interpretation is \"The dense pale pattern is concentrated more in the lower half\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "I suspect the dense pale pattern at Cedar Segment will be concentrated in the lower half of the color view. Mark that for checking.",
           "assistant": "Leave Cedar Segment's concentration estimate pending. The radar appearance alone cannot confirm that distribution in the color view."
         },
         {
           "round": "FM_S35:R4",
-          "user": "For the Cedar Segment review card, before RGB is attached to this record, my provisional color-view interpretation is \"The dense pale pattern is concentrated more in the lower half\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "The lower half still looks more likely to me for Cedar Segment. With only the original radar image, should the estimate stay open?",
           "assistant": "Cedar Segment still has no additional optical evidence for that repeated estimate. Carry the earlier proposal forward as unverified until its RGB arrives."
         }
       ]

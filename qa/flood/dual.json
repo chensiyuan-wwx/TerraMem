@@ -352,8 +352,8 @@
     {
       "question_id": "FM2_Q009",
       "item_id": "Y3-1404D5B2A369DBAC",
-      "open_question": "For Birch Rise (FM_S3) and Birch Cluster (FM_S16), describe spatial patterns in the radar view of the first place and the optical view of the second place, in the listed order. For the radar component: Inside the broad lower-left curving region, what interrupts its radar interior? Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
-      "mcq_question": "For Birch Rise (FM_S3) and Birch Cluster (FM_S16), which option preserves both spatial patterns in the radar view of the first place and the optical view of the second place, in the listed order? For the radar component: Inside the broad lower-left curving region, what interrupts its radar interior?",
+      "open_question": "What interrupts the broad curved region at lower left in the Birch Rise radar view (FM_S3)? Where is the dark band relative to the cyan and pink patchwork in the Birch Cluster optical view (FM_S16)? Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
+      "mcq_question": "What interrupts the broad curved region at lower left in the Birch Rise radar view (FM_S3)? Where is the dark band relative to the cyan and pink patchwork in the Birch Cluster optical view (FM_S16)?",
       "options": {
         "A": "Radar: Several short pale streaks interrupt the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines.",
         "B": "Radar: A single continuous pale stripe bisects the granular interior. Optical: A broad dark band lies above a cyan-pink patchwork crossed by thin straight lines.",
@@ -538,8 +538,8 @@
     {
       "question_id": "FM2_Q037",
       "item_id": "Y3-77D938E2AA4F9FFC",
-      "open_question": "Describe the radar view of the first place and the optical view of the second place for Birch Rise (FM_S3) and Birch Mosaic (FM_S22). For the radar component: In the broad lower curving region, how do the narrow internal streaks compare with their immediate radar surroundings? Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
-      "mcq_question": "Which paired description matches the radar view of the first place and the optical view of the second place for Birch Rise (FM_S3) and Birch Mosaic (FM_S22), in that order? For the radar component: In the broad lower curving region, how do the narrow internal streaks compare with their immediate radar surroundings?",
+      "open_question": "In the Birch Rise radar view (FM_S3), how bright are the narrow streaks inside the broad lower curve relative to their surroundings? In the Birch Mosaic optical view (FM_S22), describe the colors of the branching bands, the background and the upper edge. Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
+      "mcq_question": "In the Birch Rise radar view (FM_S3), how bright are the narrow streaks inside the broad lower curve relative to their surroundings? In the Birch Mosaic optical view (FM_S22), describe the colors of the branching bands, the background and the upper edge.",
       "options": {
         "A": "Radar: The narrow internal streaks are darker than their immediate surroundings. Optical: Dark sinuous branching bands cross a pale cream background below a blue-purple upper edge.",
         "B": "Radar: The narrow internal streaks are darker than their immediate surroundings. Optical: Pale sinuous branching bands cross a dark green background below a cream upper edge.",
@@ -816,8 +816,8 @@
     {
       "question_id": "FM2_Q017",
       "item_id": "Y3-D923344DCB74F408",
-      "open_question": "Combine the visual records for Harbor Cluster (FM_S41) and Cedar Span (FM_S45). Describe the radar view of the first place and the optical view of the second place. For the radar component: Inspect the thin near-vertical divider in the left quarter of the radar image, rather than the broader central axis. How does its narrow core compare with the adjacent texture? Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
-      "mcq_question": "Combine the visual records for Harbor Cluster (FM_S41) and Cedar Span (FM_S45). Which option correctly describes the radar view of the first place and the optical view of the second place, in that order? For the radar component: Inspect the thin near-vertical divider in the left quarter of the radar image, rather than the broader central axis. How does its narrow core compare with the adjacent texture?",
+      "open_question": "In the Harbor Cluster radar view (FM_S41), compare the core of the thin upright divider in the left quarter with the adjacent texture, excluding the broader central axis. Where is the dense pale cluster near the diagonal corridor in the Cedar Span optical view (FM_S45)? Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
+      "mcq_question": "In the Harbor Cluster radar view (FM_S41), compare the core of the thin upright divider in the left quarter with the adjacent texture, excluding the broader central axis. Where is the dense pale cluster near the diagonal corridor in the Cedar Span optical view (FM_S45)?",
       "options": {
         "A": "Radar: The narrow core is lighter than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left.",
         "B": "Radar: The narrow core is darker than the texture immediately beside it. Optical: A pale diagonal corridor separates angular parcels near a dense pale cluster at lower-left.",
@@ -1002,8 +1002,8 @@
     {
       "question_id": "FM2_Q024",
       "item_id": "Y3-1299860E34D586BF",
-      "open_question": "For Cedar Segment (FM_S35) and Cedar Ridge (FM_S46), describe spatial patterns in the radar view of the first place and the optical view of the second place, in the listed order. For the radar component: At the central cross-shaped junction in the radar view, how do the thin corridor cores contrast with the immediately adjoining bright patterns? Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
-      "mcq_question": "For Cedar Segment (FM_S35) and Cedar Ridge (FM_S46), which option preserves both spatial patterns in the radar view of the first place and the optical view of the second place, in the listed order? For the radar component: At the central cross-shaped junction in the radar view, how do the thin corridor cores contrast with the immediately adjoining bright patterns?",
+      "open_question": "In the Cedar Segment radar view (FM_S35), how bright are the corridor cores at the central junction relative to the adjoining patterns? Describe the rim of the dark central region and locate its smaller lobes in the Cedar Ridge optical view (FM_S46). Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
+      "mcq_question": "In the Cedar Segment radar view (FM_S35), how bright are the corridor cores at the central junction relative to the adjoining patterns? Describe the rim of the dark central region and locate its smaller lobes in the Cedar Ridge optical view (FM_S46).",
       "options": {
         "A": "Radar: The corridor cores are brighter than the adjoining patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
         "B": "Radar: The corridor cores are darker than the adjoining bright patterns. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
@@ -1095,8 +1095,8 @@
     {
       "question_id": "FM2_Q027",
       "item_id": "Y3-D0110DBE6F37D297",
-      "open_question": "For Birch Station (FM_S11) and Larch Bend (FM_S19), describe spatial patterns in the radar view of the first place and the optical view of the second place, in the listed order. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent. For \"Second view:\", state where it lies in the frame.",
-      "mcq_question": "For Birch Station (FM_S11) and Larch Bend (FM_S19), which option preserves both spatial patterns in the radar view of the first place and the optical view of the second place, in the listed order?",
+      "open_question": "Describe the pattern of lines across the dark interior in the Birch Station radar view (FM_S11). Where does the bright curved band enter the Larch Bend optical view (FM_S19)? Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\".",
+      "mcq_question": "Describe the pattern of lines across the dark interior in the Birch Station radar view (FM_S11). Where does the bright curved band enter the Larch Bend optical view (FM_S19)?",
       "options": {
         "A": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the lower-left edge of a green textured frame.",
         "B": "First view: Bright branching narrow lines divide a broad dark interior into irregular compartments. Second view: A bright curved band enters the upper-right edge of a green textured frame.",
@@ -1188,8 +1188,8 @@
     {
       "question_id": "FM2_Q034",
       "item_id": "Y3-CC5C0F19B19707FF",
-      "open_question": "Describe the radar view of the first place and the optical view of the second place for Birch Basin (FM_S4) and Birch Arc (FM_S21). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state its shape or boundary form and its relative size or extent.",
-      "mcq_question": "Which paired description matches the radar view of the first place and the optical view of the second place for Birch Basin (FM_S4) and Birch Arc (FM_S21), in that order?",
+      "open_question": "Locate the compact black patch and smaller dark marks in the Birch Basin radar view (FM_S4). How are the colored compartments arranged and separated in the Birch Arc optical view (FM_S21)? Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\".",
+      "mcq_question": "Locate the compact black patch and smaller dark marks in the Birch Basin radar view (FM_S4). How are the colored compartments arranged and separated in the Birch Arc optical view (FM_S21)?",
       "options": {
         "A": "First view: A compact black patch lies near the lower-right, with smaller separated dark marks toward the upper and left portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers.",
         "B": "First view: A compact black patch lies near the upper-left, with smaller separated dark marks toward the lower and right portions. Second view: Green, cyan, pink and pale angular compartments form an irregular patchwork crossed by thin straight dividers.",
@@ -1281,8 +1281,8 @@
     {
       "question_id": "FM2_Q035",
       "item_id": "Y3-D9FADCCD93B55097",
-      "open_question": "Combine the visual records for Birch Cluster (FM_S16) and Harbor Cluster (FM_S41). Describe the radar view of the first place and the optical view of the second place. For the radar component: Inside the broad upper radar band, how are the small pale returns distributed? Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
-      "mcq_question": "Combine the visual records for Birch Cluster (FM_S16) and Harbor Cluster (FM_S41). Which option correctly describes the radar view of the first place and the optical view of the second place, in that order? For the radar component: Inside the broad upper radar band, how are the small pale returns distributed?",
+      "open_question": "How are small pale returns distributed within the broad upper band in the Birch Cluster radar view (FM_S16)? Describe the orientation of the pale divider and where the diagonal enters the Harbor Cluster optical view (FM_S41). Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
+      "mcq_question": "How are small pale returns distributed within the broad upper band in the Birch Cluster radar view (FM_S16)? Describe the orientation of the pale divider and where the diagonal enters the Harbor Cluster optical view (FM_S41).",
       "options": {
         "A": "Radar: Small pale returns are confined to the outer edge of the band. Optical: A near-vertical pale divider crosses green-magenta blocks; another pale diagonal enters from the lower-left.",
         "B": "Radar: Small pale returns are confined to the outer edge of the band. Optical: A near-horizontal pale divider crosses green-magenta blocks; another pale diagonal enters from the upper-right.",

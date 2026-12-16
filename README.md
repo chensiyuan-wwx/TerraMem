@@ -4,7 +4,7 @@
 
 **Benchmarking Cross-Session Multimodal Memory for Remote-Sensing Agents**
 
-[Dataset](#dataset) · [Quick start](#quick-start) · [Run GeoMem](#run-geomem) · [Evaluate memory methods](#evaluate-memory-methods) · [Results](#results)
+[Dataset](#dataset) · [Quick start](#quick-start) · [Run GeoMem](#run-geomem) · [Evaluate memory methods](#evaluate-memory-methods)
 
 </div>
 
@@ -247,24 +247,6 @@ python evaluation/models/qwen3vl/evaluate_openqa_elements.py \
 
 Each output folder contains `predictions.jsonl` (unscored responses) and `run_config.json` (question selection and
 resolved settings, without credentials). Use the same judge configuration when comparing methods.
-
-## Results
-
-Results on the full benchmark (1,034 questions). MCQ accuracy (%) / OpenQA score of GeoMem and three
-problem-targeted baselines:
-
-| Backbone | Place-Profile | Temporal-Graph | Retrieve-Verify | **GeoMem** |
-|---|---:|---:|---:|---:|
-| Qwen3-VL-8B | 31.1 / 27.8 | 34.3 / 22.1 | 33.9 / 26.0 | **42.4 / 36.6** |
-| MiniCPM-V-4.6 | 31.4 / 19.7 | 28.6 / 14.2 | 31.4 / 23.4 | **43.5 / 31.8** |
-| InternVL3.5-8B | 34.6 / 25.6 | 36.8 / 17.0 | 38.2 / 26.3 | **48.6 / 32.1** |
-| Gemma3-4B | 29.3 / 22.1 | 28.2 / 12.1 | 29.6 / 17.7 | **31.6 / 28.1** |
-| Kimi K2.5 | 44.3 / 35.6 | 35.4 / 16.6 | 49.6 / 36.1 | **66.8 / 53.7** |
-| GPT-5.6-sol | 60.7 / 41.4 | 46.8 / 15.9 | 62.5 / 42.6 | **80.4 / 68.7** |
-| **Mean** | 38.6 / 28.7 | 35.0 / 16.3 | 40.9 / 28.7 | **52.2 / 41.8** |
-
-GeoMem also exceeds both full-context references in MCQ accuracy on all 11 evaluated backbones. Numbers on the
-public release will differ from these, and also depend on model revision, provider and judge settings.
 
 ## License
 

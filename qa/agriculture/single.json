@@ -89,7 +89,7 @@
     },
     {
       "question_id": "AG_Q12",
-      "open_question": "Describe the archived view of Aster Basin. Answer in one or two sentences, stating where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
+      "open_question": "Describe the dominant color and the arrangement of lighter features in the Aster Basin RGB view.",
       "mcq_question": "Which visual filing best matches Aster Basin?",
       "options": {
         "A": "A broad tan area with a straight white band across the center.",

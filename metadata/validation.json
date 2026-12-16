@@ -113,7 +113,7 @@
     {
       "history_id": "forest__dual",
       "qa": 15,
-      "complete_history_preserved": true,
+      "complete_history_preserved": false,
       "qa_wording_and_answers_preserved": false,
       "all_references_resolve": true,
       "all_sessions_and_turns_preserved": true,
@@ -170,5 +170,15 @@
       "turns": 96
     },
     "scope": "Clarified place names, review scopes, provisional predictions and question wording. Preserved answer keys, options, rotations and evidence. Original prompt fields retain source wording. Model scores were not recomputed."
+  },
+  "second_editorial_review": {
+    "base_commit": "c8a6ccb80e0eee795225a50d1b92ca6d99c84a44",
+    "changed": {
+      "turns": 64,
+      "items": 65,
+      "mcq_question": 7,
+      "open_question": 65
+    },
+    "scope": "Clarified sensor availability, repeated hypotheses and spatial prompts. Answer keys and evidence unchanged."
   }
 }

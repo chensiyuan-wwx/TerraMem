@@ -438,7 +438,7 @@
     {
       "question_id": "FR2_X3Y2_SP_091",
       "mcq_question": "Using the earlier SAR view archived in FR_S24:R1 and the separate RGB record of Cedar Shelf, which pair correctly recalls the scene-wide SAR texture and the long direction of the single dark-green wedge enclosed by tan parcels in the upper half in the color view?",
-      "open_question": "Using the earlier SAR view archived in FR_S24:R1 and the separate RGB record of Cedar Shelf, describe the scene-wide SAR texture and the long direction of the single dark-green wedge enclosed by tan parcels in the upper half in the color view. Give your answer as 2 parts, each beginning with its label: \"SAR scene:\", \"RGB instance:\". For \"SAR scene:\", state its texture and its relative size or extent. For \"RGB instance:\", state where it lies in the frame.",
+      "open_question": "Using the earlier SAR view archived in FR_S24:R1 and the separate RGB record of Cedar Shelf, describe the scene-wide SAR texture and the long direction of the single dark-green wedge enclosed by tan parcels in the upper half in the color view. Give your answer as 2 parts, each beginning with its label: \"SAR scene:\", \"RGB instance:\".",
       "target_X": "X3",
       "target_Y": "Y2",
       "options": {
@@ -666,7 +666,7 @@
     {
       "question_id": "FR2_X3Y2_SP_093",
       "mcq_question": "Using the earlier SAR view archived in FR_S36:R1 and the separate RGB record of Dover Basin, which pair correctly recalls the scene-wide SAR texture and the two adjoining pale compartments near the center, one compact and one elongated in the color view?",
-      "open_question": "Using the earlier SAR view archived in FR_S36:R1 and the separate RGB record of Dover Basin, describe the scene-wide SAR texture and the two adjoining pale compartments near the center, one compact and one elongated in the color view. Give your answer as 2 parts, each beginning with its label: \"SAR scene:\", \"RGB instance:\". For \"SAR scene:\", state its tone or brightness relative to its surroundings and its shape or boundary form. For \"RGB instance:\", state where it lies in the frame.",
+      "open_question": "Using the earlier SAR view archived in FR_S36:R1 and the separate RGB record of Dover Basin, describe the scene-wide SAR texture and the two adjoining pale compartments near the center, one compact and one elongated in the color view. Give your answer as 2 parts, each beginning with its label: \"SAR scene:\", \"RGB instance:\".",
       "target_X": "X3",
       "target_Y": "Y2",
       "options": {

@@ -94,7 +94,7 @@
         },
         {
           "round": "FR_S4:R3",
-          "user": "For the Dover Rise review card, before RGB is attached to this record, my provisional color-view interpretation is \"A short oblique segment meets a steeper descending segment at a kink\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "In my draft for Dover Rise, a sloping line turns sharply into a steeper downward run. Can we keep that bend unconfirmed until we see RGB?",
           "assistant": "Do not finalize the color description of Dover Rise from SAR alone. Its RGB attachment needs to be reviewed before optical geometry is entered."
         }
       ]
@@ -350,7 +350,7 @@
         },
         {
           "round": "FR_S16:R3",
-          "user": "For the Cedar Marker review card, before RGB is attached to this record, my provisional color-view interpretation is \"A pointed bright white patch lies below and left of center among brown-gray strips\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "At Cedar Marker I sketched a white point among gray-brown strips, a little below and left of the image center. That's a guess from SAR, not an optical observation.",
           "assistant": "Treat Cedar Marker's SAR-based color impression as a cue rather than a conclusion. The RGB attachment is the source for any optical-geometry judgment."
         }
       ]
