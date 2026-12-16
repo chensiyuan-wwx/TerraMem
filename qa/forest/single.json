@@ -2,8 +2,8 @@
   "questions": [
     {
       "question_id": "FR1_X1_CUR_034",
-      "open_question": "In the archived RGB view of Dover Vale, describe the organization of the entire frame. Answer in one or two sentences, stating where it lies in the frame.",
-      "mcq_question": "Read the referenced view and select the supported option. In the archived RGB view of Dover Vale, which description best matches the organization of the entire frame?",
+      "open_question": "In the RGB view of Dover Vale, describe the dominant regions, their relative tones and their spatial arrangement.",
+      "mcq_question": "In the archived RGB view of Dover Vale, which description best matches the organization of the entire frame?",
       "options": {
         "A": "A large dark rounded area meets the right edge, a curved tan belt lies to its left, and a separate angular pale patch occupies the upper left.",
         "B": "A large dark rounded area meets the lower edge, a curved tan belt lies above it, and a separate angular pale patch occupies the upper right.",
@@ -177,7 +177,7 @@
       "question_id": "FR1_Q027",
       "item_id": "FR-831947893A458451",
       "open_question": "In the archived RGB view of Cedar Arc, where is the broad dark-brown compartment?",
-      "mcq_question": "Using the cited imagery, answer this: In the archived RGB view of Cedar Arc, where is the broad dark-brown compartment?",
+      "mcq_question": "In the archived RGB view of Cedar Arc, where is the broad dark-brown compartment?",
       "options": {
         "A": "Below the center.",
         "B": "Along the far left edge.",
@@ -262,8 +262,8 @@
     },
     {
       "question_id": "FR1_X1_EXP_037",
-      "open_question": "Recall the entire RGB frame of Dover Basin. Describe its scene-wide organization. Answer in one or two sentences, stating where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
-      "mcq_question": "For archive filing, determine the supported reading: Recall the entire RGB frame of Dover Basin. Which scene-wide organization best matches it?",
+      "open_question": "In the RGB view of Dover Basin, describe the dominant regions, their relative tones and their spatial arrangement.",
+      "mcq_question": "Recall the entire RGB frame of Dover Basin. Which scene-wide organization best matches it?",
       "options": {
         "A": "Lighter compartments form the broad background around a limited group of elongated dark textured patches.",
         "B": "Dark textured cover forms the broad background around a limited group of elongated lighter compartments.",
@@ -350,8 +350,8 @@
     },
     {
       "question_id": "FR1_X1_EXP_043",
-      "open_question": "Recall the entire RGB frame of Dover View. Describe its scene-wide organization. Answer in one or two sentences, stating where it lies in the frame, its texture, its shape or boundary form and its relative size or extent.",
-      "mcq_question": "Read the referenced view and select the supported option. Recall the entire RGB frame of Dover View. Which scene-wide organization best matches it?",
+      "open_question": "In the RGB view of Dover View, describe the dominant regions, their relative tones and their spatial arrangement.",
+      "mcq_question": "Recall the entire RGB frame of Dover View. Which scene-wide organization best matches it?",
       "options": {
         "A": "Green cover forms narrow parallel strips between angular openings throughout the frame.",
         "B": "Green cover forms a peripheral belt surrounding one broad angular opening across the interior.",
@@ -661,7 +661,7 @@
     {
       "question_id": "FR1_X3Y2_SP_060",
       "mcq_question": "Across the separate RGB records of Dover Basin and Dover Arc, which pair correctly describes the two adjoining pale compartments near the center, one compact and one elongated in the former and the small enclosed near-black patch adjoining the pale upright line above the center in the latter?",
-      "open_question": "Across the separate RGB records of Dover Basin and Dover Arc, describe the two adjoining pale compartments near the center, one compact and one elongated in the former and the small enclosed near-black patch adjoining the pale upright line above the center in the latter. Give your answer as 2 parts, each beginning with its label: \"Dover Basin:\", \"Dover Arc:\". For each part, state where it lies in the frame.",
+      "open_question": "Across the separate RGB records of Dover Basin and Dover Arc, describe the two adjoining pale compartments near the center, one compact and one elongated in the former and the small enclosed near-black patch adjoining the pale upright line above the center in the latter. Give your answer as 2 parts, each beginning with its label: \"Dover Basin:\", \"Dover Arc:\". For each view, locate the main features relative to the frame or to one another.",
       "target_X": "X3",
       "target_Y": "Y2",
       "options": {

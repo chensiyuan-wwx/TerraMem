@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-26",
+  "date": "2026-12-16",
   "status": "passed",
   "counts": {
     "domains": 7,
@@ -32,105 +32,143 @@
     {
       "history_id": "agriculture__single",
       "qa": 15,
-      "complete_history_preserved": true,
-      "qa_wording_and_answers_preserved": true,
-      "all_references_resolve": true
+      "complete_history_preserved": false,
+      "qa_wording_and_answers_preserved": false,
+      "all_references_resolve": true,
+      "all_sessions_and_turns_preserved": true,
+      "answers_preserved": true
     },
     {
       "history_id": "flood__single",
       "qa": 15,
       "complete_history_preserved": true,
-      "qa_wording_and_answers_preserved": true,
-      "all_references_resolve": true
+      "qa_wording_and_answers_preserved": false,
+      "all_references_resolve": true,
+      "all_sessions_and_turns_preserved": true,
+      "answers_preserved": true
     },
     {
       "history_id": "forest__single",
       "qa": 15,
       "complete_history_preserved": true,
-      "qa_wording_and_answers_preserved": true,
-      "all_references_resolve": true
+      "qa_wording_and_answers_preserved": false,
+      "all_references_resolve": true,
+      "all_sessions_and_turns_preserved": true,
+      "answers_preserved": true
     },
     {
       "history_id": "grassland__single",
       "qa": 15,
-      "complete_history_preserved": true,
-      "qa_wording_and_answers_preserved": true,
-      "all_references_resolve": true
+      "complete_history_preserved": false,
+      "qa_wording_and_answers_preserved": false,
+      "all_references_resolve": true,
+      "all_sessions_and_turns_preserved": true,
+      "answers_preserved": true
     },
     {
       "history_id": "shrub__single",
       "qa": 15,
       "complete_history_preserved": true,
-      "qa_wording_and_answers_preserved": true,
-      "all_references_resolve": true
+      "qa_wording_and_answers_preserved": false,
+      "all_references_resolve": true,
+      "all_sessions_and_turns_preserved": true,
+      "answers_preserved": true
     },
     {
       "history_id": "urban_industrial__single",
       "qa": 15,
       "complete_history_preserved": true,
-      "qa_wording_and_answers_preserved": true,
-      "all_references_resolve": true
+      "qa_wording_and_answers_preserved": false,
+      "all_references_resolve": true,
+      "all_sessions_and_turns_preserved": true,
+      "answers_preserved": true
     },
     {
       "history_id": "wetland__single",
       "qa": 15,
-      "complete_history_preserved": true,
-      "qa_wording_and_answers_preserved": true,
-      "all_references_resolve": true
+      "complete_history_preserved": false,
+      "qa_wording_and_answers_preserved": false,
+      "all_references_resolve": true,
+      "all_sessions_and_turns_preserved": true,
+      "answers_preserved": true
     },
     {
       "history_id": "agriculture__dual",
       "qa": 15,
-      "complete_history_preserved": true,
-      "qa_wording_and_answers_preserved": true,
-      "all_references_resolve": true
+      "complete_history_preserved": false,
+      "qa_wording_and_answers_preserved": false,
+      "all_references_resolve": true,
+      "all_sessions_and_turns_preserved": true,
+      "answers_preserved": true
     },
     {
       "history_id": "flood__dual",
       "qa": 15,
-      "complete_history_preserved": true,
-      "qa_wording_and_answers_preserved": true,
-      "all_references_resolve": true
+      "complete_history_preserved": false,
+      "qa_wording_and_answers_preserved": false,
+      "all_references_resolve": true,
+      "all_sessions_and_turns_preserved": true,
+      "answers_preserved": true
     },
     {
       "history_id": "forest__dual",
       "qa": 15,
       "complete_history_preserved": true,
-      "qa_wording_and_answers_preserved": true,
-      "all_references_resolve": true
+      "qa_wording_and_answers_preserved": false,
+      "all_references_resolve": true,
+      "all_sessions_and_turns_preserved": true,
+      "answers_preserved": true
     },
     {
       "history_id": "grassland__dual",
       "qa": 15,
-      "complete_history_preserved": true,
-      "qa_wording_and_answers_preserved": true,
-      "all_references_resolve": true
+      "complete_history_preserved": false,
+      "qa_wording_and_answers_preserved": false,
+      "all_references_resolve": true,
+      "all_sessions_and_turns_preserved": true,
+      "answers_preserved": true
     },
     {
       "history_id": "shrub__dual",
       "qa": 15,
       "complete_history_preserved": true,
-      "qa_wording_and_answers_preserved": true,
-      "all_references_resolve": true
+      "qa_wording_and_answers_preserved": false,
+      "all_references_resolve": true,
+      "all_sessions_and_turns_preserved": true,
+      "answers_preserved": true
     },
     {
       "history_id": "urban_industrial__dual",
       "qa": 15,
-      "complete_history_preserved": true,
-      "qa_wording_and_answers_preserved": true,
-      "all_references_resolve": true
+      "complete_history_preserved": false,
+      "qa_wording_and_answers_preserved": false,
+      "all_references_resolve": true,
+      "all_sessions_and_turns_preserved": true,
+      "answers_preserved": true
     },
     {
       "history_id": "wetland__dual",
       "qa": 15,
-      "complete_history_preserved": true,
-      "qa_wording_and_answers_preserved": true,
-      "all_references_resolve": true
+      "complete_history_preserved": false,
+      "qa_wording_and_answers_preserved": false,
+      "all_references_resolve": true,
+      "all_sessions_and_turns_preserved": true,
+      "answers_preserved": true
     }
   ],
   "failures": [],
   "image_decode_and_sha256": "passed",
   "source_files_unchanged": true,
   "zero_luminance_images": 4,
-  "selected_zero_luminance_evidence": 0
+  "selected_zero_luminance_evidence": 0,
+  "editorial_review": {
+    "base_commit": "a8f60885b40054563be4fa64c185ed5341f8fe9e",
+    "changed": {
+      "open_question": 117,
+      "mcq_question": 140,
+      "items": 164,
+      "turns": 96
+    },
+    "scope": "Clarified place names, review scopes, provisional predictions and question wording. Preserved answer keys, options, rotations and evidence. Original prompt fields retain source wording. Model scores were not recomputed."
+  }
 }

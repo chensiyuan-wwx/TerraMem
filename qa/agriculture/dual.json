@@ -84,8 +84,8 @@
     },
     {
       "question_id": "AG2_X1_CUR_034",
-      "open_question": "In the archived RGB view of Aster Window, describe the organization of the entire frame. Answer in one or two sentences, stating where it lies in the frame, its texture, its shape or boundary form and its relative size or extent.",
-      "mcq_question": "Choose the interpretation justified by the image record: In the archived RGB view of Aster Window, which description best matches the organization of the entire frame?",
+      "open_question": "In the RGB view of Aster Window, describe the dominant regions, their relative tones and their spatial arrangement.",
+      "mcq_question": "In the archived RGB view of Aster Window, which description best matches the organization of the entire frame?",
       "options": {
         "A": "An irregular pale ribbon follows the far-right edge, with broad dark-green cover through the middle and patchier olive compartments on the left.",
         "B": "An irregular pale ribbon follows the lower edge, with broad dark-green cover above and patchier olive compartments confined to the lower left.",
@@ -336,8 +336,8 @@
     },
     {
       "question_id": "AG2_X1_EXP_031",
-      "open_question": "Recall the entire RGB frame of Aster Shelf. Describe its scene-wide organization. Answer in one or two sentences, stating its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
-      "mcq_question": "For this review entry, settle the following question: Recall the entire RGB frame of Aster Shelf. Which scene-wide organization best matches it?",
+      "open_question": "In the RGB view of Aster Shelf, describe the dominant regions, their relative tones and their spatial arrangement.",
+      "mcq_question": "Recall the entire RGB frame of Aster Shelf. Which scene-wide organization best matches it?",
       "options": {
         "A": "Mostly green ground forms one continuous area around a single compact cluster, with few parcel divisions.",
         "B": "Mostly green parcels of varied sizes form a mosaic with a few tan pieces and small localized pale clusters.",
@@ -426,8 +426,8 @@
       "question_id": "AG2_Q006",
       "target_X": "X1",
       "target_Y": "Y2",
-      "mcq_question": "For archive filing, determine the supported reading: For the complete RGB and VV records of Aster Vale, which pair best characterizes each scene as a whole?",
-      "open_question": "For the complete RGB and VV records of Aster Vale, describe each scene as a whole. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\". For \"RGB:\", state its shape or boundary form and its relative size or extent. For \"VV:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "For the complete RGB and VV records of Aster Vale, which pair best characterizes each scene as a whole?",
+      "open_question": "In the RGB and VV views of Aster Vale, describe the dominant regions, their relative tones and their spatial arrangement. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\".",
       "options": {
         "A": "RGB: A green rural mosaic dominated by compact square parcels of nearly equal size. VV: A granular gray scene contains broad white ribbed bands and large smooth black expanses.",
         "B": "RGB: A green rural mosaic dominated by compact square parcels of nearly equal size. VV: A granular gray scene contains subdued divisions and a few compact bright returns.",
@@ -517,8 +517,8 @@
       "question_id": "AG2_Q005",
       "target_X": "X1",
       "target_Y": "Y2",
-      "mcq_question": "Using the cited imagery, answer this: For the complete RGB and VV records of Aster Ridge, which pair best characterizes each scene as a whole?",
-      "open_question": "For the complete RGB and VV records of Aster Ridge, describe each scene as a whole. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\". For \"RGB:\", state its shape or boundary form and its relative size or extent. For \"VV:\", state its relative size or extent.",
+      "mcq_question": "For the complete RGB and VV records of Aster Ridge, which pair best characterizes each scene as a whole?",
+      "open_question": "In the RGB and VV views of Aster Ridge, describe the dominant regions, their relative tones and their spatial arrangement. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\".",
       "options": {
         "A": "RGB: Compact green parcel units give the scene a predominantly equal-square organization. VV: Subtle polygonal texture occupies most of the gray frame, with little near-black area.",
         "B": "RGB: Long green parcel units give the scene a predominantly oblique linear organization. VV: Broad near-black areas occupy most of the frame, with little gray polygonal texture.",
@@ -608,8 +608,8 @@
       "question_id": "AG2_Q008",
       "target_X": "X1",
       "target_Y": "Y2",
-      "mcq_question": "The evidence review asks one thing: For the complete RGB and VV records of Aster Basin, which pair best characterizes each scene as a whole?",
-      "open_question": "For the complete RGB and VV records of Aster Basin, describe each scene as a whole. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\". For \"RGB:\", state its relative size or extent. For \"VV:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture and its shape or boundary form.",
+      "mcq_question": "For the complete RGB and VV records of Aster Basin, which pair best characterizes each scene as a whole?",
+      "open_question": "In the RGB and VV views of Aster Basin, describe the dominant regions, their relative tones and their spatial arrangement. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\".",
       "options": {
         "A": "RGB: A largely continuous dark textured scene interrupted by relatively small open areas. VV: Broad bright ribbed texture interrupts the otherwise gray granular scene.",
         "B": "RGB: A dark textured scene divided into many similarly sized islands within open ground. VV: Broad dark smooth bands interrupt the otherwise gray granular scene.",
@@ -699,8 +699,8 @@
       "question_id": "AG2_Q009",
       "target_X": "X1",
       "target_Y": "Y2",
-      "mcq_question": "When recording this sample, resolve the following: For the complete RGB and VV records of Aster Meadow, which pair best characterizes each scene as a whole?",
-      "open_question": "For the complete RGB and VV records of Aster Meadow, describe each scene as a whole. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\". For \"RGB:\", state where it lies in the frame and its shape or boundary form. For \"VV:\", state its tone or brightness relative to its surroundings and its texture.",
+      "mcq_question": "For the complete RGB and VV records of Aster Meadow, which pair best characterizes each scene as a whole?",
+      "open_question": "In the RGB and VV views of Aster Meadow, describe the dominant regions, their relative tones and their spatial arrangement. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\".",
       "options": {
         "A": "RGB: Green rounded parcels and fewer tan parcels form a mosaic with isolated dark centers. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions.",
         "B": "RGB: Green angular parcels and fewer tan parcels form a mosaic with conspicuous dark separators. VV: The scene is mostly gray and textured, with broad but relatively subdued tonal divisions.",
@@ -790,8 +790,8 @@
       "question_id": "AG2_Q010",
       "target_X": "X1",
       "target_Y": "Y2",
-      "mcq_question": "Choose the interpretation justified by the image record: For the complete RGB and VV records of Aster Arc, which pair best characterizes each scene as a whole?",
-      "open_question": "For the complete RGB and VV records of Aster Arc, describe each scene as a whole. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\". For \"RGB:\", state its shape or boundary form. For \"VV:\", state its tone or brightness relative to its surroundings, its texture and its shape or boundary form.",
+      "mcq_question": "For the complete RGB and VV records of Aster Arc, which pair best characterizes each scene as a whole?",
+      "open_question": "In the RGB and VV views of Aster Arc, describe the dominant regions, their relative tones and their spatial arrangement. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\".",
       "options": {
         "A": "RGB: White patches and dark straight bands divide a mainly brown regular square landscape. VV: Strong smooth black disks stand out within gray textured surroundings.",
         "B": "RGB: White patches and dark straight bands divide a mainly brown regular square landscape. VV: Strong pale ribbed bands stand out within gray textured surroundings.",
@@ -881,8 +881,8 @@
       "question_id": "AG2_Q019",
       "target_X": "X2",
       "target_Y": "Y2",
-      "mcq_question": "Using the cited imagery, answer this: Which spatial account matches the independently viewed RGB and VV layouts at Aster Marker?",
-      "open_question": "Describe the spatial description of the independently viewed RGB and VV layouts at Aster Marker. Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Where are the pale features concentrated in the RGB view of Aster Marker, and where do the strongest returns cluster in its VV view?",
+      "open_question": "Where are the pale features concentrated in the RGB view of Aster Marker, and where do the strongest returns cluster in its VV view? Give your answer as 2 parts, each beginning with its label: \"RGB:\", \"VV:\".",
       "options": {
         "A": "RGB: The denser pale settlement-like strip is on the left of the parcel mosaic. VV: Several strong bright responses group in the lower-left portion.",
         "B": "RGB: The denser pale settlement-like strip is on the left of the parcel mosaic. VV: Several strong bright responses group in the upper-right portion.",
@@ -973,7 +973,7 @@
       "target_X": "X3",
       "target_Y": "Y2",
       "mcq_question": "Compare the two prominent compact returns in the lower-middle part of Aster Reach VV, one left of center and the other just right of center. Which has the brighter central core? Locate the broad tan parcel with a small greener inset near its upper edge in Aster Meadow RGB. Which pair matches the two records?",
-      "open_question": "Compare the two prominent compact returns in the lower-middle part of Aster Reach VV, one left of center and the other just right of center. Which has the brighter central core? Locate the broad tan parcel with a small greener inset near its upper edge in Aster Meadow RGB. Describe the two records. Describe both observations. Give your answer as 2 parts, each beginning with its label: \"Aster Reach VV:\", \"Aster Meadow RGB:\".",
+      "open_question": "Compare the two prominent compact returns in the lower-middle part of Aster Reach VV, one left of center and the other just right of center. Which has the brighter central core? Locate the broad tan parcel with a small greener inset near its upper edge in Aster Meadow RGB. Give your answer as 2 parts, each beginning with its label: \"Aster Reach VV:\", \"Aster Meadow RGB:\".",
       "options": {
         "A": "Aster Reach VV: The left candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view.",
         "B": "Aster Reach VV: The right candidate has the brighter central core. Aster Meadow RGB: In the lower-left half of the view.",
@@ -1065,7 +1065,7 @@
       "target_X": "X1",
       "target_Y": "Y1",
       "mcq_question": "Which overall organization is visible across Aster Hollow VV?",
-      "open_question": "Describe the overall organization visible across Aster Hollow VV. Answer in one or two sentences, stating where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
+      "open_question": "In the VV view of Aster Hollow, describe the dominant regions, their relative tones and their spatial arrangement.",
       "options": {
         "A": "A compact smooth black center enclosed by a continuous bright rim.",
         "B": "A granular gray field with subdued darker linear texture.",

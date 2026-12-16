@@ -61,13 +61,13 @@
           ]
         },
         {
-          "user": "For the Grove Plateau descriptive source note, record checked as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
-          "assistant": "The Grove Plateau note starts at checked. Its review position is separate from surface identity.",
+          "user": "Start the Grove Plateau review for regional layout at checked. Use the order draft, checked, cleared, released.",
+          "assistant": "The Grove Plateau review for regional layout starts at checked. Its review position is separate from surface identity.",
           "round": "WC_S3:R2"
         },
         {
-          "user": "For the Grove Plateau descriptive source note, record cleared as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
-          "assistant": "The Grove Plateau note starts at cleared. The fine sketch remains an image record.",
+          "user": "Keep a separate note on local detail at Grove Plateau. Set its initial review stage to cleared using the same order.",
+          "assistant": "The Grove Plateau review for local detail starts at cleared. The fine sketch remains an image record.",
           "round": "WC_S3:R3"
         }
       ]
@@ -156,13 +156,13 @@
           ]
         },
         {
-          "user": "For the Harbor Hollow descriptive source note, record released as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
-          "assistant": "The Harbor Hollow note starts at released. This is a source-description review rather than a water measurement.",
+          "user": "Start the Harbor Hollow review for channel appearance at released. Use the order draft, checked, cleared, released.",
+          "assistant": "The Harbor Hollow review for channel appearance starts at released. This is a source-description review rather than a water measurement.",
           "round": "WC_S8:R2"
         },
         {
-          "user": "For the Harbor Hollow descriptive source note, record draft as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
-          "assistant": "The Harbor Hollow note starts at draft. This filing does not verify a route connection.",
+          "user": "Keep a separate note on trace connectivity at Harbor Hollow. Set its initial review stage to draft using the same order.",
+          "assistant": "The Harbor Hollow review for trace connectivity starts at draft. This filing does not verify a route connection.",
           "round": "WC_S8:R3"
         }
       ]
@@ -246,8 +246,8 @@
       "dialogues": [
         {
           "round": "WC_S14:R1",
-          "user": "Revisiting the Grove Plateau note from WC_S3, additional checks are complete. Move its review forward by 1 stage(s) in the stored order.",
-          "assistant": "For Grove Plateau, the ledger records 1 stage(s) forward. The regional scope is retained."
+          "user": "Revisiting the Grove Plateau note on regional layout from WC_S3, additional checks are complete. Move its review forward by one stage in the stored order.",
+          "assistant": "I moved the Grove Plateau review for regional layout forward one stage. The regional scope is retained."
         }
       ]
     },
@@ -274,8 +274,8 @@
       "dialogues": [
         {
           "round": "WC_S16:R1",
-          "user": "Revisiting the Harbor Hollow note from WC_S8, earlier sign-offs have been withdrawn. Move its review back by 2 stage(s) in the stored order.",
-          "assistant": "For Harbor Hollow, the ledger records 2 stage(s) back. Keep the channel-function caveat."
+          "user": "Revisiting the Harbor Hollow note on channel appearance from WC_S8, earlier sign-offs have been withdrawn. Move its review back by two stages in the stored order.",
+          "assistant": "I moved the Harbor Hollow review for channel appearance back two stages. Keep the channel-function caveat."
         }
       ]
     },
@@ -302,8 +302,8 @@
       "dialogues": [
         {
           "round": "WC_S17:R1",
-          "user": "Revisiting the Grove Plateau note from WC_S3, earlier sign-offs have been withdrawn. Move its review back by 1 stage(s) in the stored order.",
-          "assistant": "For Grove Plateau, the ledger records 1 stage(s) back. The local source detail is unchanged."
+          "user": "Revisiting the Grove Plateau note on local detail from WC_S3, earlier sign-offs have been withdrawn. Move its review back by one stage in the stored order.",
+          "assistant": "I moved the Grove Plateau review for local detail back one stage. The local source detail is unchanged."
         }
       ]
     },
@@ -347,8 +347,8 @@
       "dialogues": [
         {
           "round": "WC_S20:R1",
-          "user": "Revisiting the Harbor Hollow note from WC_S8, additional checks are complete. Move its review forward by 2 stage(s) in the stored order.",
-          "assistant": "For Harbor Hollow, the ledger records 2 stage(s) forward. No drainage interpretation is approved by this move."
+          "user": "Revisiting the Harbor Hollow note on trace connectivity from WC_S8, additional checks are complete. Move its review forward by two stages in the stored order.",
+          "assistant": "I moved the Harbor Hollow review for trace connectivity forward two stages. No drainage interpretation is approved by this move."
         }
       ]
     },
@@ -385,13 +385,13 @@
           ]
         },
         {
-          "user": "For the Harbor Meadow descriptive source note, record draft as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
-          "assistant": "The Harbor Meadow note starts at draft. The grouping entry carries no verified object membership.",
+          "user": "Start the Harbor Meadow review for grouping at draft. Use the order draft, checked, cleared, released.",
+          "assistant": "The Harbor Meadow review for grouping starts at draft. The grouping entry carries no verified object membership.",
           "round": "WC_S22:R2"
         },
         {
-          "user": "For the Harbor Meadow descriptive source note, record checked as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
-          "assistant": "The Harbor Meadow note starts at checked. The pale components retain uncertain physical identity.",
+          "user": "Keep a separate note on individual components at Harbor Meadow. Set its initial review stage to checked using the same order.",
+          "assistant": "The Harbor Meadow review for individual components starts at checked. The pale components retain uncertain physical identity.",
           "round": "WC_S22:R3"
         }
       ]
@@ -497,13 +497,13 @@
           ]
         },
         {
-          "user": "For the Harbor Crossing descriptive source note, record cleared as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
-          "assistant": "The Harbor Crossing note starts at cleared. A review stage does not calibrate its apparent margins.",
+          "user": "Start the Harbor Crossing review for apparent edge at cleared. Use the order draft, checked, cleared, released.",
+          "assistant": "The Harbor Crossing review for apparent edge starts at cleared. A review stage does not calibrate its apparent margins.",
           "round": "WC_S29:R2"
         },
         {
-          "user": "For the Harbor Crossing descriptive source note, record checked as the initial review stage. The stored order is draft, checked, cleared, released; later checks may add or withdraw stages.",
-          "assistant": "The Harbor Crossing note starts at checked. The margin sketch is independent of exact area.",
+          "user": "Keep a separate note on fine placement at Harbor Crossing. Set its initial review stage to checked using the same order.",
+          "assistant": "The Harbor Crossing review for fine placement starts at checked. The margin sketch is independent of exact area.",
           "round": "WC_S29:R3"
         }
       ]
@@ -531,8 +531,8 @@
       "dialogues": [
         {
           "round": "WC_S31:R1",
-          "user": "Revisiting the Harbor Meadow note from WC_S22, additional checks are complete. Move its review forward by 1 stage(s) in the stored order.",
-          "assistant": "For Harbor Meadow, the ledger records 1 stage(s) forward. No new source file accompanied this check."
+          "user": "Revisiting the Harbor Meadow note on grouping from WC_S22, additional checks are complete. Move its review forward by one stage in the stored order.",
+          "assistant": "I moved the Harbor Meadow review for grouping forward one stage. No new source file accompanied this check."
         }
       ]
     },
@@ -632,8 +632,8 @@
       "dialogues": [
         {
           "round": "WC_S38:R1",
-          "user": "Revisiting the Harbor Crossing note from WC_S29, additional checks are complete. Move its review forward by 1 stage(s) in the stored order.",
-          "assistant": "For Harbor Crossing, the ledger records 1 stage(s) forward. The apparent edge is still not a survey."
+          "user": "Revisiting the Harbor Crossing note on apparent edge from WC_S29, additional checks are complete. Move its review forward by one stage in the stored order.",
+          "assistant": "I moved the Harbor Crossing review for apparent edge forward one stage. The apparent edge is still not a survey."
         }
       ]
     },
@@ -677,8 +677,8 @@
       "dialogues": [
         {
           "round": "WC_S41:R1",
-          "user": "Revisiting the Harbor Field note from WC_S35, earlier sign-offs have been withdrawn. Move its review back by 2 stage(s) in the stored order.",
-          "assistant": "For Harbor Field, the ledger records 2 stage(s) back. The return density remains uncalibrated."
+          "user": "Revisiting the Harbor Field note from WC_S35, earlier sign-offs have been withdrawn. Move its review back by two stages in the stored order.",
+          "assistant": "For Harbor Field, the ledger records two stages back. The return density remains uncalibrated."
         }
       ]
     },
@@ -710,8 +710,8 @@
       "dialogues": [
         {
           "round": "WC_S43:R1",
-          "user": "Revisiting the Harbor Anchor note from WC_S42, additional checks are complete. Move its review forward by 2 stage(s) in the stored order.",
-          "assistant": "For Harbor Anchor, the ledger records 2 stage(s) forward. The review supplies no boundary coordinates."
+          "user": "Revisiting the Harbor Anchor note from WC_S42, additional checks are complete. Move its review forward by two stages in the stored order.",
+          "assistant": "For Harbor Anchor, the ledger records two stages forward. The review supplies no boundary coordinates."
         }
       ]
     },
@@ -845,8 +845,8 @@
       "dialogues": [
         {
           "round": "WC_S51:R1",
-          "user": "Revisiting the Harbor Ridge note from WC_S9, earlier sign-offs have been withdrawn. Move its review back by 1 stage(s) in the stored order.",
-          "assistant": "For Harbor Ridge, the ledger records 1 stage(s) back. This is an interpretation review, not ground evolution."
+          "user": "Revisiting the Harbor Ridge note from WC_S9, earlier sign-offs have been withdrawn. Move its review back by one stage in the stored order.",
+          "assistant": "For Harbor Ridge, the ledger records one stage back. This is an interpretation review, not ground evolution."
         }
       ]
     },
@@ -856,8 +856,8 @@
       "dialogues": [
         {
           "round": "WC_S52:R1",
-          "user": "Revisiting the Harbor Meadow note from WC_S22, earlier sign-offs have been withdrawn. Move its review back by 1 stage(s) in the stored order.",
-          "assistant": "For Harbor Meadow, the ledger records 1 stage(s) back. The groups have not gained object labels."
+          "user": "Revisiting the Harbor Meadow note on individual components from WC_S22, earlier sign-offs have been withdrawn. Move its review back by one stage in the stored order.",
+          "assistant": "I moved the Harbor Meadow review for individual components back one stage. The groups have not gained object labels."
         }
       ]
     },
@@ -866,8 +866,8 @@
       "date": "2024-05-16",
       "dialogues": [
         {
-          "user": "Revisiting the Harbor Crossing note from WC_S29, additional checks are complete. Move its review forward by 1 stage(s) in the stored order.",
-          "assistant": "For Harbor Crossing, the ledger records 1 stage(s) forward. Fine placement still uses the supplied image.",
+          "user": "Revisiting the Harbor Crossing note on fine placement from WC_S29, additional checks are complete. Move its review forward by one stage in the stored order.",
+          "assistant": "I moved the Harbor Crossing review for fine placement forward one stage. Fine placement still uses the supplied image.",
           "round": "WC_REVIEW_1:R2"
         }
       ]
@@ -877,8 +877,8 @@
       "date": "2024-05-18",
       "dialogues": [
         {
-          "user": "Revisiting the Harbor Line note from WC_S47, earlier sign-offs have been withdrawn. Move its review back by 1 stage(s) in the stored order.",
-          "assistant": "For Harbor Line, the ledger records 1 stage(s) back. Surface identity remains an open question.",
+          "user": "Revisiting the Harbor Line note from WC_S47, earlier sign-offs have been withdrawn. Move its review back by one stage in the stored order.",
+          "assistant": "For Harbor Line, the ledger records one stage back. Surface identity remains an open question.",
           "round": "WC_REVIEW_2:R2"
         }
       ]

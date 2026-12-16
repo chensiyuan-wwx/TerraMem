@@ -497,7 +497,7 @@
         {
           "round": "FM_S26:R1",
           "user": "For Birch Harbor, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Birch Harbor shows Compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Birch Harbor, compact bright returns cluster in the center and right above elongated bright ridged bands along the bottom. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/sen1flood/S1/Spain_2523247_S1Hand.png"
           ],
@@ -543,7 +543,7 @@
         {
           "round": "FM_S28:R1",
           "user": "For Larch Cove, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Larch Cove shows Dark lobes follow the upper edge, while larger dark angular areas occur toward the lower-left.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Larch Cove, dark lobes follow the upper edge, while larger dark angular areas occur toward the lower-left. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/sen1flood/S1/Sri-Lanka_551926_S1Hand.png"
           ],
@@ -586,7 +586,7 @@
         {
           "round": "FM_S30:R1",
           "user": "For Birch Vista, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Birch Vista shows Fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Birch Vista, fine light and dark rectangular textures are crossed by pale near-orthogonal dividers and an oblique lower-right line. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/sen1flood/S1/USA_1010394_S1Hand.png"
           ],
@@ -613,7 +613,7 @@
         {
           "round": "FM_S31:R1",
           "user": "For Birch Plateau, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Birch Plateau shows Dense bright texture fills the central and upper portions beside a smooth black region at lower-right.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Birch Plateau, dense bright texture fills the central and upper portions beside a smooth black region at lower-right. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/sen1flood/S1/Spain_7604243_S1Hand.png"
           ],
@@ -714,7 +714,7 @@
         {
           "round": "FM_S35:R1",
           "user": "For Cedar Segment, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Cedar Segment shows Dense bright rectilinear and curved patterns surround a prominent horizontal and vertical intersection.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Cedar Segment, dense bright rectilinear and curved patterns surround a prominent horizontal and vertical intersection. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/sen1flood/S1/USA_519181_S1Hand.png"
           ],
@@ -1174,7 +1174,7 @@
         {
           "round": "FLOOD_Y3_RGB_ARRIVAL:R2",
           "user": "I am now attaching the archived RGB for Cedar Segment to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
-          "assistant": "this record now has an attached RGB view. It can replace the provisional optical sketch, but it does not alter what the SAR image says about radar appearance.",
+          "assistant": "This record now has an attached RGB view. It can replace the provisional optical sketch, but it does not alter what the SAR image says about radar appearance.",
           "input_image": [
             "images/sen1flood/S2/USA_519181_S2Hand.png"
           ],
@@ -1185,7 +1185,7 @@
         {
           "round": "FLOOD_Y3_RGB_ARRIVAL:R3",
           "user": "I am now attaching the archived RGB for Birch Harbor to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
-          "assistant": "I have added the RGB source to the this record card. Reassess the optical portion from that image and retain the prior SAR note as a separate observation.",
+          "assistant": "I have added the RGB source to this review card. Reassess the optical portion from that image and retain the prior SAR note as a separate observation.",
           "input_image": [
             "images/sen1flood/S2/Spain_2523247_S2Hand.png"
           ],

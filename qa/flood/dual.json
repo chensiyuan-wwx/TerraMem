@@ -4,7 +4,7 @@
       "question_id": "FM2_Y1_001",
       "item_id": "Y3-701CAFFCD982D1C0",
       "open_question": "In the archived radar view of Birch Arc, which direction does the prominent pale divider near the center mainly follow?",
-      "mcq_question": "For archive filing, determine the supported reading: In the archived radar view of Birch Arc, which direction does the prominent pale divider near the center mainly follow?",
+      "mcq_question": "In the archived radar view of Birch Arc, which direction does the prominent pale divider near the center mainly follow?",
       "options": {
         "A": "Nearly vertical.",
         "B": "Nearly horizontal.",
@@ -265,7 +265,7 @@
       "question_id": "FM2_Y1_008",
       "item_id": "Y3-1749BCD3D7FCE698",
       "open_question": "In the saved radar display of Birch Basin, where is the compact approximately square near-black patch?",
-      "mcq_question": "For archive filing, determine the supported reading: In the saved radar display of Birch Basin, where is the compact approximately square near-black patch?",
+      "mcq_question": "In the saved radar display of Birch Basin, where is the compact approximately square near-black patch?",
       "options": {
         "A": "Lower-left quarter.",
         "B": "Lower-right quarter.",
@@ -445,8 +445,8 @@
     {
       "question_id": "FM2_Q032",
       "item_id": "Y3-5E5A0C41B2359D2F",
-      "open_question": "Combine the visual records for Larch Cove (FM_S28) and Birch Run (FM_S33). Describe the radar view of the first place and the optical view of the second place. For the radar component: Compare the upper-left block of the large angular radar region with its lower-right extension. Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\". For \"Radar:\", state its tone or brightness relative to its surroundings. For \"Optical:\", state where it lies in the frame.",
-      "mcq_question": "Combine the visual records for Larch Cove (FM_S28) and Birch Run (FM_S33). Which option correctly describes the radar view of the first place and the optical view of the second place, in that order? For the radar component: Compare the upper-left block of the large angular radar region with its lower-right extension.",
+      "open_question": "In the Larch Cove radar view (FM_S28), how does the upper-left block of the large angular region compare in brightness with its lower-right extension? In the Birch Run optical view (FM_S33), where does the brown hook enter the frame and how does it bend? Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
+      "mcq_question": "In the Larch Cove radar view (FM_S28), how does the upper-left block of the large angular region compare in brightness with its lower-right extension? In the Birch Run optical view (FM_S33), where does the brown hook enter the frame and how does it bend?",
       "options": {
         "A": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the right and bends upward near the middle of the green frame.",
         "B": "Radar: Within the angular region, the upper-left block is darker than the lower-right extension. Optical: A broad brown hook enters from the left and bends downward near the middle of the green frame.",
@@ -723,8 +723,8 @@
     {
       "question_id": "FM2_Q016",
       "item_id": "Y3-CA26972BEB104B39",
-      "open_question": "Describe the radar view of the first place and the optical view of the second place for Cedar Sector (FM_S40) and Cedar Ridge (FM_S46). For the radar component: Compare the light-and-dark grain near the upper-left corner with that in the lower-right quarter of the radar display. Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\". For \"Radar:\", state where it lies in the frame and its relative size or extent. For \"Optical:\", state where it lies in the frame.",
-      "mcq_question": "Which paired description matches the radar view of the first place and the optical view of the second place for Cedar Sector (FM_S40) and Cedar Ridge (FM_S46), in that order? For the radar component: Compare the light-and-dark grain near the upper-left corner with that in the lower-right quarter of the radar display.",
+      "open_question": "Compare the grain in the upper-left corner of the Cedar Sector radar view (FM_S40) with that in the lower-right quarter. Describe the outline and surroundings of the dark central region in the Cedar Ridge optical view (FM_S46). Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
+      "mcq_question": "Compare the grain in the upper-left corner of the Cedar Sector radar view (FM_S40) with that in the lower-right quarter. Describe the outline and surroundings of the dark central region in the Cedar Ridge optical view (FM_S46).",
       "options": {
         "A": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the lower-right.",
         "B": "Radar: The upper-left grain appears coarser than the lower-right grain. Optical: An irregular dark central region has a pale uneven rim and smaller dark lobes toward the upper-left.",
@@ -909,8 +909,8 @@
     {
       "question_id": "FM2_Q022",
       "item_id": "Y3-1EA677627E41FCE0",
-      "open_question": "Describe the radar view of the first place and the optical view of the second place for Birch Rise (FM_S3) and Birch Landing (FM_S27). For the radar component: Compare the broad left-hand lobe interiors with the narrow curving traces farther right, excluding the black coverage border. Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\". For \"Radar:\", state its tone or brightness relative to its surroundings. For \"Optical:\", state where it lies in the frame.",
-      "mcq_question": "Which paired description matches the radar view of the first place and the optical view of the second place for Birch Rise (FM_S3) and Birch Landing (FM_S27), in that order? For the radar component: Compare the broad left-hand lobe interiors with the narrow curving traces farther right, excluding the black coverage border.",
+      "open_question": "In the Birch Rise radar view (FM_S3), compare the gray tones inside the broad left-hand lobes with those of the narrow curving traces farther right, excluding the black coverage border. How are the brown band and dark patches arranged in the Birch Landing optical view (FM_S27)? Give your answer as 2 parts, each beginning with its label: \"Radar:\", \"Optical:\".",
+      "mcq_question": "In the Birch Rise radar view (FM_S3), compare the gray tones inside the broad left-hand lobes with those of the narrow curving traces farther right, excluding the black coverage border. How are the brown band and dark patches arranged in the Birch Landing optical view (FM_S27)?",
       "options": {
         "A": "Radar: The broad lobe interiors have a darker gray tone than the narrow curving traces. Optical: A broad brown band crosses the upper half, with narrow dark finger-like patches below it.",
         "B": "Radar: The broad lobe interiors have a darker gray tone than the narrow curving traces. Optical: A broad brown band crosses the lower half, with narrow dark finger-like patches above it.",

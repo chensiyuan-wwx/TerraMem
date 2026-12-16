@@ -2,8 +2,8 @@
   "questions": [
     {
       "question_id": "SH1_X1_CUR_020",
-      "open_question": "In the archived RGB view of Flint Ridge, describe the organization of the entire frame. Answer in one or two sentences, stating where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
-      "mcq_question": "When recording this sample, resolve the following: In the archived RGB view of Flint Ridge, which description best matches the organization of the entire frame?",
+      "open_question": "In the RGB view of Flint Ridge, describe the dominant regions, their relative tones and their spatial arrangement.",
+      "mcq_question": "In the archived RGB view of Flint Ridge, which description best matches the organization of the entire frame?",
       "options": {
         "A": "An elongated dark arc crosses the upper-middle area, above broad brown textured ground crossed by thin pale branches in the lower half.",
         "B": "An elongated dark band descends vertically through the middle, separating two broad brown areas with pale branching patterns near the side margins.",
@@ -90,8 +90,8 @@
     },
     {
       "question_id": "SH1_X1_EXP_030",
-      "open_question": "Recall the entire RGB frame of Flint Haven. Describe its scene-wide organization. Answer in one or two sentences, stating where it lies in the frame, its shape or boundary form and its relative size or extent.",
-      "mcq_question": "Start from the archived evidence and decide: Recall the entire RGB frame of Flint Haven. Which scene-wide organization best matches it?",
+      "open_question": "In the RGB view of Flint Haven, describe the dominant regions, their relative tones and their spatial arrangement.",
+      "mcq_question": "Recall the entire RGB frame of Flint Haven. Which scene-wide organization best matches it?",
       "options": {
         "A": "Adjacent green and tan polygons are mostly narrow strips sharing one direction across the frame.",
         "B": "Adjacent green and tan polygons vary in size and outline, with several broad green compartments.",
@@ -177,8 +177,8 @@
     },
     {
       "question_id": "SH1_X3_EXP_028",
-      "open_question": "In the archived RGB view of Flint Meadow, describe the small tan parcel with a narrow dark indentation at its lower edge, near the bent dark feature. Answer in one or two sentences, stating where it lies in the frame.",
-      "mcq_question": "Using the cited imagery, answer this: In the archived RGB view of Flint Meadow, which description matches the small tan parcel with a narrow dark indentation at its lower edge, near the bent dark feature?",
+      "open_question": "In the Flint Meadow RGB view, locate the small tan parcel with a dark indentation along its lower edge near the bent dark feature. Where is it relative to the image center and the scattered pale cluster?",
+      "mcq_question": "In the Flint Meadow RGB view, locate the small tan parcel with a dark indentation along its lower edge near the bent dark feature. Where is it relative to the image center and the scattered pale cluster?",
       "options": {
         "A": "It lies left of the image center, below the scattered pale cluster near mid-height.",
         "B": "It lies left of the image center, above the scattered pale cluster near mid-height.",
@@ -265,8 +265,8 @@
     },
     {
       "question_id": "SH1_X3_EXP_030",
-      "open_question": "In the archived RGB view of Flint Haven, describe the small vivid-green triangular parcel among the more muted compartments. Answer in one or two sentences, stating where it lies in the frame.",
-      "mcq_question": "Using the cited imagery, answer this: In the archived RGB view of Flint Haven, which description matches the small vivid-green triangular parcel among the more muted compartments?",
+      "open_question": "Where is the vivid green triangular parcel in the Flint Haven RGB view relative to the image center and the broad pale-green compartment?",
+      "mcq_question": "Where is the vivid green triangular parcel in the Flint Haven RGB view relative to the image center and the broad pale-green compartment?",
       "options": {
         "A": "It lies right of the image center and below the broad pale-green compartment.",
         "B": "It lies left of the image center and above the broad pale-green compartment.",
@@ -353,7 +353,7 @@
     },
     {
       "question_id": "SH1_R017",
-      "mcq_question": "Select the answer that survives an image check: Which pair matches Elm Landing RGB followed by Elm Cluster RGB?",
+      "mcq_question": "Which pair matches Elm Landing RGB followed by Elm Cluster RGB?",
       "open_question": "Describe Elm Landing RGB followed by Elm Cluster RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame and its texture. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
       "options": {
         "A": "First view: Brown rounded ridges and dark compartments are crossed by pale branching lines, including a nearly horizontal line across the lower middle. Second view: A straight pale corridor follows the left edge, with small pale clusters and branching tan openings to its right.",
@@ -467,7 +467,7 @@
     },
     {
       "question_id": "SH1_R033",
-      "mcq_question": "Using the cited imagery, answer this: Which pair matches Elm Window RGB and the local geometry in Marlow Bend RGB?",
+      "mcq_question": "Which pair matches Elm Window RGB and the local geometry in Marlow Bend RGB?",
       "open_question": "Describe Elm Window RGB and the local geometry in Marlow Bend RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form.",
       "options": {
         "A": "First view: Pale branching traces cross brown ridges and dark compartments, while a pale curving line descends through the left half. Second view: The central pale trace first bows toward the right, then bends back toward the left below the middle.",
@@ -581,8 +581,8 @@
     },
     {
       "question_id": "SH1_R019",
-      "mcq_question": "The filing note needs a single answer. Which pair matches Elm Vista RGB followed by Flint Sector RGB?",
-      "open_question": "The filing note needs a single answer. Describe Elm Vista RGB followed by Flint Sector RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Which pair matches Elm Vista RGB followed by Flint Sector RGB?",
+      "open_question": "Describe Elm Vista RGB followed by Flint Sector RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each view, locate the main features relative to the frame or to one another.",
       "options": {
         "A": "First view: Elongated dark curved compartments lie in muted brown-green terrain, with a thin winding pale line in the lower right. Second view: Long muted brown strips border broad green compartments, with a small bright mark near the upper-right edge.",
         "B": "First view: Elongated dark curved compartments lie in muted brown-green terrain, with a thin winding pale line in the upper middle. Second view: Long muted brown strips border broad green compartments, with a small bright mark near the lower-left edge.",
@@ -695,8 +695,8 @@
     },
     {
       "question_id": "SH1_R020",
-      "mcq_question": "From the stored image record, identify the supported choice: Which pair matches Elm Patch RGB followed by Flint Segment RGB?",
-      "open_question": "Describe Elm Patch RGB followed by Flint Segment RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Which pair matches Elm Patch RGB followed by Flint Segment RGB?",
+      "open_question": "Describe Elm Patch RGB followed by Flint Segment RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each view, locate the main features relative to the frame or to one another.",
       "options": {
         "A": "First view: Dark-green branching strips separate tan-green areas, with a broad pale area at upper right. Second view: Numerous pale marks lie near intersecting pale lines on green-brown ground, with a larger bright patch right of center.",
         "B": "First view: Dark-green branching strips separate tan-green areas, with a broad pale area at lower left. Second view: Numerous pale marks lie near intersecting pale lines on green-brown ground, with a larger bright patch right of center.",
@@ -809,8 +809,8 @@
     },
     {
       "question_id": "SH1_R021",
-      "mcq_question": "For the current comparison, determine this from the images: Which pair matches Elm Line RGB followed by Flint Hollow RGB?",
-      "open_question": "Describe Elm Line RGB followed by Flint Hollow RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Which pair matches Elm Line RGB followed by Flint Hollow RGB?",
+      "open_question": "Describe Elm Line RGB followed by Flint Hollow RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each view, locate the main features relative to the frame or to one another.",
       "options": {
         "A": "First view: An elongated pale-brown opening occupies the center-left, beside a dark curved green strip on its right. Second view: A narrow pale near-vertical feature runs down the right side of brown-green ground with scattered small bright patches.",
         "B": "First view: An elongated pale-brown opening occupies the center-right, beside a dark curved green strip on its left. Second view: A narrow pale near-vertical feature runs down the right side of brown-green ground with scattered small bright patches.",
@@ -923,8 +923,8 @@
     },
     {
       "question_id": "SH1_R022",
-      "mcq_question": "Settle this archive question from the visual evidence: Which pair matches Elm Frame RGB followed by Flint Span RGB?",
-      "open_question": "Describe Elm Frame RGB followed by Flint Span RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Which pair matches Elm Frame RGB followed by Flint Span RGB?",
+      "open_question": "Describe Elm Frame RGB followed by Flint Span RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each view, locate the main features relative to the frame or to one another.",
       "options": {
         "A": "First view: Dark-green cover surrounds lighter angular green openings in the upper half, with a fine curved line at upper left. Second view: Long pale strips descend through brown-green ground, with bright rectangular marks concentrated on the left.",
         "B": "First view: Dark-green cover surrounds lighter angular green openings in the lower half, with a fine curved line at lower right. Second view: Long pale strips descend through brown-green ground, with bright rectangular marks concentrated on the right.",
@@ -1037,8 +1037,8 @@
     },
     {
       "question_id": "SH1_R023",
-      "mcq_question": "The visual record is the authority here. Which pair matches Elm Window RGB followed by Flint Basin RGB?",
-      "open_question": "The visual record is the authority here. Describe Elm Window RGB followed by Flint Basin RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form.",
+      "mcq_question": "Which pair matches Elm Window RGB followed by Flint Basin RGB?",
+      "open_question": "Describe Elm Window RGB followed by Flint Basin RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form.",
       "options": {
         "A": "First view: Pale branching traces cross brown ridges and dark compartments, while a pale curving line descends through the right half. Second view: A curved pale line meets straighter divisions in green-brown ground, below a reddish angular patch above center.",
         "B": "First view: Pale branching traces cross brown ridges and dark compartments, while a pale curving line descends through the left half. Second view: A curved pale line meets straighter divisions in green-brown ground, below a reddish angular patch above center.",
@@ -1151,8 +1151,8 @@
     },
     {
       "question_id": "SH1_R049",
-      "mcq_question": "Using the cited imagery, answer this: After SH_S8:R1, which visual description and current review stage belong to Elm Vista?",
-      "open_question": "After SH_S8:R1, which visual description and current review stage belong to Elm Vista?",
+      "mcq_question": "After SH_S8:R1, which visual description and current review stage belong to Elm Vista?",
+      "open_question": "At Elm Vista, describe the curved compartments and the winding line. What is the review stage after SH_S8:R1?",
       "options": {
         "A": "Image: Elongated dark curved compartments lie in muted brown-green terrain, with a thin winding pale line in the lower right. Review: The note is cleared.",
         "B": "Image: Elongated dark curved compartments lie in muted brown-green terrain, with a thin winding pale line in the upper middle. Review: The note is checked.",
@@ -1263,8 +1263,8 @@
     },
     {
       "question_id": "SH1_R050",
-      "mcq_question": "For archive filing, determine the supported reading: After SH_S34:R1, which visual description and current review stage belong to Elm Line?",
-      "open_question": "After SH_S34:R1, which visual description and current review stage belong to Elm Line?",
+      "mcq_question": "After SH_S34:R1, which visual description and current review stage belong to Elm Line?",
+      "open_question": "At Elm Line, describe the position of the pale opening relative to the curved strip. What is the review stage after SH_S34:R1?",
       "options": {
         "A": "Image: An elongated pale-brown opening occupies the center-left, beside a dark curved green strip on its right. Review: The note is checked.",
         "B": "Image: An elongated pale-brown opening occupies the center-right, beside a dark curved green strip on its left. Review: The note is checked.",
@@ -1375,8 +1375,8 @@
     },
     {
       "question_id": "SH1_R051",
-      "mcq_question": "Read the referenced view and select the supported option. After SH_S44:R1, which visual description and current review stage belong to Elm Frame?",
-      "open_question": "After SH_S44:R1, which visual description and current review stage belong to Elm Frame? Give your answer as 2 parts, each beginning with its label: \"Image:\", \"Review:\".",
+      "mcq_question": "After SH_S44:R1, which visual description and current review stage belong to Elm Frame?",
+      "open_question": "At Elm Frame, describe the distribution of the green openings and the curved line. What is the review stage after SH_S44:R1? Give your answer as 2 parts, each beginning with its label: \"Image:\", \"Review:\".",
       "options": {
         "A": "Image: Dark-green cover surrounds lighter angular green openings in the upper half, with a fine curved line at upper left. Review: The note is cleared.",
         "B": "Image: Dark-green cover surrounds lighter angular green openings in the lower half, with a fine curved line at lower right. Review: The note is checked.",
@@ -1487,8 +1487,8 @@
     },
     {
       "question_id": "SH1_R026",
-      "mcq_question": "Review the image evidence before answering: Which pair matches Flint Sector RGB followed by Flint Arc RGB?",
-      "open_question": "Describe Flint Sector RGB followed by Flint Arc RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Which pair matches Flint Sector RGB followed by Flint Arc RGB?",
+      "open_question": "Describe Flint Sector RGB followed by Flint Arc RGB. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For each view, locate the main features relative to the frame or to one another.",
       "options": {
         "A": "First view: Long muted brown strips border broad green compartments, with a small bright mark near the upper-right edge. Second view: Pale branching lines cross brown-green ridges, with elongated dark curves in the upper-left portion.",
         "B": "First view: Long muted brown strips border broad green compartments, with a small bright mark near the lower-left edge. Second view: Pale branching lines cross brown-green ridges, with elongated dark curves in the lower-right portion.",

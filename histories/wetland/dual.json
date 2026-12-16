@@ -36,7 +36,7 @@
       "dialogues": [
         {
           "round": "WC_S3:R1",
-          "user": "I only have SAR for Grove Plateau at this session. For filing, I pencilled in a small isolated dark patch lies below the main elongated dark area. as a tentative prediction; hydrological identity still needs checking. Keep the prediction open until RGB arrives.",
+          "user": "I only have SAR for Grove Plateau so far. My tentative prediction for the RGB view is that a small isolated dark patch lies below the main elongated dark area. Hydrological identity still needs checking. Keep the prediction open until RGB arrives.",
           "assistant": "For Grove Plateau, the radar intensity pattern is an observation; the pending color-view placement is a prediction. File this SAR source and leave the optical draft unapproved.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/002_S2A_MSIL2A_20180527T093041_71_19_S1_VV.png"
@@ -110,7 +110,7 @@
       "dialogues": [
         {
           "round": "WC_S8:R1",
-          "user": "I only have SAR for Harbor Hollow at this session. For filing, I pencilled in elongated dark openings lie in the lower portion below denser green texture. as a tentative prediction; continuity of the dark traces still needs checking. Keep the prediction open until RGB arrives.",
+          "user": "I only have SAR for Harbor Hollow so far. My tentative prediction for the RGB view is that elongated dark openings lie in the lower portion below denser green texture. Continuity of the dark traces still needs checking. Keep the prediction open until RGB arrives.",
           "assistant": "For Harbor Hollow, similar radar tones do not certify the geometry that will appear in color. File this SAR source and leave the optical draft unapproved.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/007_S2A_MSIL2A_20170905T95032_6_19_S1_VV.png"
@@ -138,7 +138,7 @@
       "dialogues": [
         {
           "round": "WC_S9:R1",
-          "user": "I only have SAR for Harbor Ridge at this session. For filing, I pencilled in a pale trace runs down the left side beside the dark lower-right area. as a tentative prediction; the origin of contrasting regions still needs checking. Keep the prediction open until RGB arrives.",
+          "user": "I only have SAR for Harbor Ridge so far. My tentative prediction for the RGB view is that a pale trace runs down the left side beside the dark lower-right area. The origin of contrasting regions still needs checking. Keep the prediction open until RGB arrives.",
           "assistant": "For Harbor Ridge, there is no color trace to inspect yet, so retain the proposed position as an unchecked note. File this SAR source and leave the optical draft unapproved.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/008_S2A_MSIL2A_20170905T95032_18_5_S1_VV.png"
@@ -373,7 +373,7 @@
       "dialogues": [
         {
           "round": "WC_S20:R1",
-          "user": "I only have SAR for Harbor Meadow at this session. For filing, I pencilled in the largest green-brown group lies toward the lower right, with smaller isolated patches in the dark area to its left. as a tentative prediction; membership of the pale groups still needs checking. Keep the prediction open until RGB arrives.",
+          "user": "I only have SAR for Harbor Meadow so far. My tentative prediction for the RGB view is that a larger green-brown group may be accompanied by smaller patches. Membership of the pale groups still needs checking. Keep the prediction open until RGB arrives.",
           "assistant": "For Harbor Meadow, the grouping belongs to the radar record; its optical counterpart is still undelivered. File this SAR source and leave the optical draft unapproved.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/019_S2B_MSIL2A_20170814T100029_68_33_S1_VV.png"
@@ -390,7 +390,7 @@
       "dialogues": [
         {
           "round": "WC_S21:R1",
-          "user": "I only have SAR for Iris Crossing at this session. For filing, I pencilled in thin pale horizontal elements pass across the lower part of the dark region beside the built-up-looking texture. as a tentative prediction; individual structure counts still needs checking. Keep the prediction open until RGB arrives.",
+          "user": "I only have SAR for Iris Crossing so far. My tentative prediction for the RGB view is that we may see pale lines near the dark region. Individual structure counts still need checking. Keep the prediction open until RGB arrives.",
           "assistant": "For Iris Crossing, record the clustered returns without approving the proposed pale optical linework. File this SAR source and leave the optical draft unapproved.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/020_S2A_MSIL2A_20180526T100031_36_78_S1_VV.png"
@@ -535,7 +535,7 @@
       "dialogues": [
         {
           "round": "WC_S27:R1",
-          "user": "I only have SAR for Harbor Crossing at this session. For filing, I pencilled in diffuse bright patches overlap the lower-left side of a broad dark region between green margins. as a tentative prediction; exact margin placement still needs checking. Keep the prediction open until RGB arrives.",
+          "user": "I only have SAR for Harbor Crossing so far. My tentative prediction for the RGB view is that bright patches may overlap the dark region. Exact margin placement still needs checking. Keep the prediction open until RGB arrives.",
           "assistant": "For Harbor Crossing, a display contrast cannot decide the positions of bright color coverage in a missing view. File this SAR source and leave the optical draft unapproved.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/026_S2A_MSIL2A_20170905T095031_8_77_S1_VV.png"
@@ -661,7 +661,7 @@
       "dialogues": [
         {
           "round": "WC_S32:R1",
-          "user": "I only have SAR for Harbor Field at this session. For filing, I pencilled in dense pale and reddish marks occupy the left portion beside a green strip along the right. as a tentative prediction; calibration of the return density still needs checking. Keep the prediction open until RGB arrives.",
+          "user": "I only have SAR for Harbor Field so far. My tentative prediction for the RGB view is that dense pale and reddish marks occupy the left portion beside a green strip along the right. Calibration of the return density still needs checking. Keep the prediction open until RGB arrives.",
           "assistant": "For Harbor Field, radar returns and color marks need independent appearance records, even at the same named place. File this SAR source and leave the optical draft unapproved.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/031_S2A_MSIL2A_20170803T094031_32_22_S1_VV.png"
@@ -746,7 +746,7 @@
       "dialogues": [
         {
           "round": "WC_S39:R1",
-          "user": "I only have SAR for Harbor Anchor at this session. For filing, I pencilled in a pale tan angular opening lies at the upper left beside green ground and the large dark area. as a tentative prediction; survey status of the tonal edge still needs checking. Keep the prediction open until RGB arrives.",
+          "user": "I only have SAR for Harbor Anchor so far. My tentative prediction for the RGB view is that a pale tan angular opening lies at the upper left beside green ground and the large dark area. Survey status of the tonal edge still needs checking. Keep the prediction open until RGB arrives.",
           "assistant": "For Harbor Anchor, the tonal edge can be filed, but the position of the color opening must wait for its source. File this SAR source and leave the optical draft unapproved.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/038_S2B_MSIL2A_20180525T094029_40_88_S1_VV.png"
@@ -842,7 +842,7 @@
       "dialogues": [
         {
           "round": "WC_S44:R1",
-          "user": "I only have SAR for Harbor Line at this session. For filing, I pencilled in bright white coverage borders the large dark region chiefly on the left and at the lower-right edge. as a tentative prediction; the physical identity of the dark margin still needs checking. Keep the prediction open until RGB arrives.",
+          "user": "I only have SAR for Harbor Line so far. My tentative prediction for the RGB view is that bright white coverage borders the large dark region chiefly on the left and at the lower-right edge. The physical identity of the dark margin still needs checking. Keep the prediction open until RGB arrives.",
           "assistant": "For Harbor Line, the intensity margin does not locate white optical coverage before that view arrives. File this SAR source and leave the optical draft unapproved.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Wetland_Coastal/s1/043_S2A_MSIL2A_20171101T94132_14_50_S1_VV.png"

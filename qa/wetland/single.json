@@ -2,7 +2,7 @@
   "questions": [
     {
       "question_id": "WC1_R001",
-      "mcq_question": "Using the cited imagery, answer this: Which regional description matches Grove Plateau SAR?",
+      "mcq_question": "Which regional description matches Grove Plateau SAR?",
       "open_question": "Describe the regional appearance of Grove Plateau SAR. Answer in one or two sentences, stating where it lies in the frame.",
       "options": {
         "A": "The main dark body expands toward the left edge, with a narrow extension running rightward below center.",
@@ -90,7 +90,7 @@
     },
     {
       "question_id": "WC1_R002",
-      "mcq_question": "For archive filing, determine the supported reading: Which regional description matches Harbor Hollow SAR?",
+      "mcq_question": "Which regional description matches Harbor Hollow SAR?",
       "open_question": "Describe the regional appearance of Harbor Hollow SAR. Answer in one or two sentences, stating where it lies in the frame.",
       "options": {
         "A": "Two dark elongated segments occupy the lower portion, one entering from the left and the other from the right.",
@@ -178,7 +178,7 @@
     },
     {
       "question_id": "WC1_R003",
-      "mcq_question": "Read the referenced view and select the supported option. Which regional description matches Harbor Ridge SAR?",
+      "mcq_question": "Which regional description matches Harbor Ridge SAR?",
       "open_question": "Describe the regional appearance of Harbor Ridge SAR. Answer in one or two sentences, stating where it lies in the frame.",
       "options": {
         "A": "The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge.",
@@ -266,7 +266,7 @@
     },
     {
       "question_id": "WC1_R004",
-      "mcq_question": "The evidence review asks one thing: Which regional description matches Harbor Meadow SAR?",
+      "mcq_question": "Which regional description matches Harbor Meadow SAR?",
       "open_question": "Describe the regional appearance of Harbor Meadow SAR. Answer in one or two sentences, stating where it lies in the frame.",
       "options": {
         "A": "The larger pale components enter from the left portion, with smaller pale components along the right edge.",
@@ -354,7 +354,7 @@
     },
     {
       "question_id": "WC1_R005",
-      "mcq_question": "When recording this sample, resolve the following: Which regional description matches Iris Crossing SAR?",
+      "mcq_question": "Which regional description matches Iris Crossing SAR?",
       "open_question": "Describe the regional appearance of Iris Crossing SAR. Answer in one or two sentences, stating where it lies in the frame.",
       "options": {
         "A": "The denser bright group is at lower left, beside a darker area extending up the middle-right.",
@@ -442,7 +442,7 @@
     },
     {
       "question_id": "WC1_R017",
-      "mcq_question": "Using the cited imagery, answer this: Which pair matches the Grove Plateau SAR and Harbor Meadow SAR records?",
+      "mcq_question": "Which pair matches the Grove Plateau SAR and Harbor Meadow SAR records?",
       "open_question": "Describe the Grove Plateau SAR and Harbor Meadow SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For \"First record:\", state where it lies in the frame. For \"Second record:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
       "options": {
         "A": "First record: The main dark body expands toward the left edge, with a narrow extension running rightward below center. Second record: The larger pale components rise from the lower portion, with smaller pale components along the upper edge.",
@@ -556,8 +556,8 @@
     },
     {
       "question_id": "WC1_R018",
-      "mcq_question": "For archive filing, determine the supported reading: Which pair matches the Harbor Hollow SAR and Iris Crossing SAR records?",
-      "open_question": "Describe the Harbor Hollow SAR and Iris Crossing SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Which pair matches the Harbor Hollow SAR and Iris Crossing SAR records?",
+      "open_question": "Describe the Harbor Hollow SAR and Iris Crossing SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For each view, locate the main features relative to the frame or to one another.",
       "options": {
         "A": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper left, beside a darker area extending down the middle-right.",
         "B": "First record: Two dark elongated segments occupy the upper portion, one entering from the left and the other from the right. Second record: The denser bright group is at upper right, beside a darker area extending down the middle-left.",
@@ -670,8 +670,8 @@
     },
     {
       "question_id": "WC1_R019",
-      "mcq_question": "Read the referenced view and select the supported option. Which pair matches the Harbor Ridge SAR and Harbor Crossing SAR records?",
-      "open_question": "Describe the Harbor Ridge SAR and Harbor Crossing SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Which pair matches the Harbor Ridge SAR and Harbor Crossing SAR records?",
+      "open_question": "Describe the Harbor Ridge SAR and Harbor Crossing SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For each view, locate the main features relative to the frame or to one another.",
       "options": {
         "A": "First record: The large dark region enters from the upper left, with smaller dark marks below it and at the upper-right edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
         "B": "First record: The large dark region enters from the lower right, with smaller dark marks above it and at the lower-left edge. Second record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right.",
@@ -784,7 +784,7 @@
     },
     {
       "question_id": "WC1_R020",
-      "mcq_question": "The evidence review asks one thing: Which pair matches the Harbor Meadow SAR and Harbor Field SAR records?",
+      "mcq_question": "Which pair matches the Harbor Meadow SAR and Harbor Field SAR records?",
       "open_question": "Describe the Harbor Meadow SAR and Harbor Field SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For \"First record:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent. For \"Second record:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form.",
       "options": {
         "A": "First record: The larger pale components descend from the upper portion, with smaller pale components along the lower edge. Second record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge.",
@@ -898,8 +898,8 @@
     },
     {
       "question_id": "WC1_R021",
-      "mcq_question": "When recording this sample, resolve the following: Which pair matches the Iris Crossing SAR and Harbor Anchor SAR records?",
-      "open_question": "Describe the Iris Crossing SAR and Harbor Anchor SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Which pair matches the Iris Crossing SAR and Harbor Anchor SAR records?",
+      "open_question": "Describe the Iris Crossing SAR and Harbor Anchor SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For each view, locate the main features relative to the frame or to one another.",
       "options": {
         "A": "First record: The denser bright group is at upper right, beside a darker area extending down the middle-left. Second record: A pale broad region lies to the left of a darker elongated region in the middle-right.",
         "B": "First record: The denser bright group is at upper left, beside a darker area extending down the middle-right. Second record: A pale broad region lies to the right of a darker elongated region in the middle-left.",
@@ -1012,8 +1012,8 @@
     },
     {
       "question_id": "WC1_R022",
-      "mcq_question": "Choose the interpretation justified by the image record: Which pair matches the Harbor Crossing SAR and Harbor Shelf SAR records?",
-      "open_question": "Describe the Harbor Crossing SAR and Harbor Shelf SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For each part, state where it lies in the frame.",
+      "mcq_question": "Which pair matches the Harbor Crossing SAR and Harbor Shelf SAR records?",
+      "open_question": "Describe the Harbor Crossing SAR and Harbor Shelf SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For each view, locate the main features relative to the frame or to one another.",
       "options": {
         "A": "First record: Dark ground occupies the middle and right, between a pale lower-left region and a pointed pale projection from the right. Second record: A broad dark curved band follows the bottom edge beneath a rounded lighter region.",
         "B": "First record: Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left. Second record: A broad dark curved band follows the top edge above a rounded lighter region.",
@@ -1126,7 +1126,7 @@
     },
     {
       "question_id": "WC1_R023",
-      "mcq_question": "Start from the archived evidence and decide: Which pair matches the Harbor Field SAR and Harbor Line SAR records?",
+      "mcq_question": "Which pair matches the Harbor Field SAR and Harbor Line SAR records?",
       "open_question": "Describe the Harbor Field SAR and Harbor Line SAR records. Give your answer as 2 parts, each beginning with its label: \"First record:\", \"Second record:\". For \"First record:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form. For \"Second record:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent.",
       "options": {
         "A": "First record: Dense bright marks lie mainly right of a quieter vertical strip at the left edge. Second record: The large dark region is right of an irregular pale margin, with bright marks farther to the left.",
@@ -1240,7 +1240,7 @@
     },
     {
       "question_id": "WC1_R006",
-      "mcq_question": "Choose the interpretation justified by the image record: Which regional description matches Harbor Crossing SAR?",
+      "mcq_question": "Which regional description matches Harbor Crossing SAR?",
       "open_question": "Describe the regional appearance of Harbor Crossing SAR. Answer in one or two sentences, stating where it lies in the frame.",
       "options": {
         "A": "Dark ground occupies the middle and left, between a pale lower-right region and a pointed pale projection from the left.",
@@ -1328,7 +1328,7 @@
     },
     {
       "question_id": "WC1_R007",
-      "mcq_question": "Start from the archived evidence and decide: Which regional description matches Harbor Field SAR?",
+      "mcq_question": "Which regional description matches Harbor Field SAR?",
       "open_question": "Describe the regional appearance of Harbor Field SAR. Answer in one or two sentences, stating where it lies in the frame.",
       "options": {
         "A": "Dense bright marks lie mainly below a quieter horizontal strip at the upper edge.",
@@ -1416,7 +1416,7 @@
     },
     {
       "question_id": "WC1_R008",
-      "mcq_question": "For this review entry, settle the following question: Which regional description matches Harbor Anchor SAR?",
+      "mcq_question": "Which regional description matches Harbor Anchor SAR?",
       "open_question": "Describe the regional appearance of Harbor Anchor SAR. Answer in one or two sentences, stating where it lies in the frame.",
       "options": {
         "A": "A pale broad region lies to the left of a darker elongated region in the middle-right.",

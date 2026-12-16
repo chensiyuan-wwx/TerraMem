@@ -75,7 +75,7 @@
         {
           "round": "UI_S4:R1",
           "user": "For Flint Window, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Flint Window shows Mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the lower-left portion.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Flint Window, mostly even gray mottling contains a faint darker near-horizontal division above center. A weak brighter diagonal enters from the lower-left portion. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Urban_Industrial/s1/003_S2B_MSIL2A_20180422T093029_26_77_S1_VV.png"
           ],
@@ -102,7 +102,7 @@
         {
           "round": "UI_S6:R1",
           "user": "For Flint Cluster, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Flint Cluster shows Dark granular texture fills nearly the entire view. No conspicuous broad bright strip separates two sharply contrasting regions.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Flint Cluster, dark granular texture fills nearly the entire view. No conspicuous broad bright strip separates two sharply contrasting regions. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Urban_Industrial/s1/005_S2B_MSIL2A_20180515T112109_0_8_S1_VV.png"
           ],
@@ -148,7 +148,7 @@
         {
           "round": "UI_S9:R1",
           "user": "For Flint Plateau, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Flint Plateau shows A bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Flint Plateau, a bright compact group lies in the upper-right portion. Other bright marks cluster in the lower-right area below it. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Urban_Industrial/s1/008_S2A_MSIL2A_20171002T094031_52_67_S1_VV.png"
           ],
@@ -175,7 +175,7 @@
         {
           "round": "UI_S10:R1",
           "user": "For Grove Block, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Grove Block shows A dark elongated rounded patch lies above center. A second smaller dark feature lies to its left.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Grove Block, a dark elongated rounded patch lies above center. A second smaller dark feature lies to its left. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Urban_Industrial/s1/009_S2B_MSIL2A_20180515T112109_53_36_S1_VV.png"
           ],
@@ -398,7 +398,7 @@
         {
           "round": "UI_S21:R1",
           "user": "For Grove Basin, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Grove Basin shows Fine gray mottling covers most of the view. A faint darker irregular patch occupies the middle without a row of individually separable bright rectangles.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Grove Basin, fine gray mottling covers most of the view. A faint darker irregular patch occupies the middle without a row of individually separable bright rectangles. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Urban_Industrial/s1/020_S2B_MSIL2A_20180515T112109_90_47_S1_VV.png"
           ],
@@ -493,7 +493,7 @@
         {
           "round": "UI_S25:R1",
           "user": "For Grove Haven, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Grove Haven shows The surface is predominantly fine gray mottling with weak broad tonal variation. A regularly separated row of bright rectangular objects is not resolved.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Grove Haven, the surface is predominantly fine gray mottling with weak broad tonal variation. A regularly separated row of bright rectangular objects is not resolved. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Urban_Industrial/s1/024_S2B_MSIL2A_20180515T112109_45_58_S1_VV.png"
           ],
@@ -550,7 +550,7 @@
         {
           "round": "UI_S27:R1",
           "user": "For Grove View, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Grove View shows A short bright near-vertical streak lies just left of center. Other bright marks occur near the lower-left and lower-right portions.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Grove View, a short bright near-vertical streak lies just left of center. Other bright marks occur near the lower-left and lower-right portions. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Urban_Industrial/s1/026_S2A_MSIL2A_20180413T095031_64_45_S1_VV.png"
           ],
@@ -645,7 +645,7 @@
         {
           "round": "UI_S31:R1",
           "user": "For Grove Terrace, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Grove Terrace shows A narrow dark channel-like band bends across the bottom and up the right side. Another dark branch extends upward near the left-middle portion.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Grove Terrace, a narrow dark channel-like band bends across the bottom and up the right side. Another dark branch extends upward near the left-middle portion. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Urban_Industrial/s1/030_S2A_MSIL2A_20170818T103021_21_42_S1_VV.png"
           ],
@@ -672,7 +672,7 @@
         {
           "round": "UI_S32:R1",
           "user": "For Grove Field, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Grove Field shows A broad nearly black band crosses the upper portion. A thinner curved dark trace and angular dark areas occupy the lower half.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Grove Field, a broad nearly black band crosses the upper portion. A thinner curved dark trace and angular dark areas occupy the lower half. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Urban_Industrial/s1/031_S2A_MSIL2A_20170613T101031_56_41_S1_VV.png"
           ],
@@ -797,7 +797,7 @@
         {
           "round": "UI_S37:R1",
           "user": "For Grove Anchor, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Grove Anchor shows A dense bright cluster extends across the bottom portion. Above it lie broad gray regions with fewer strong compact returns.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Grove Anchor, a dense bright cluster extends across the bottom portion. Above it lie broad gray regions with fewer strong compact returns. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Urban_Industrial/s1/036_S2A_MSIL2A_20180508T104032_14_80_S1_VV.png"
           ],
@@ -911,7 +911,7 @@
         {
           "round": "UI_S46:R1",
           "user": "For Grove Cluster, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR at Grove Cluster shows A narrow dark line descends left of center and bends near the bottom. A compact bright point lies near the middle to its right.. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "assistant": "In the SAR image of Grove Cluster, a narrow dark line descends left of center and bends near the bottom. A compact bright point lies near the middle to its right. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Urban_Industrial/s1/045_S2A_MSIL2A_20170701T093031_73_82_S1_VV.png"
           ],
@@ -1176,7 +1176,7 @@
         {
           "round": "URBAN_Y3_RGB_ARRIVAL:R3",
           "user": "I am now attaching the archived RGB for Flint Plateau to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
-          "assistant": "The RGB view has been added to the this record record. It should supersede the provisional color sketch, while the existing radar note stays valid for SAR only.",
+          "assistant": "The RGB view has been added to this record. It should supersede the provisional color sketch, while the existing radar note stays valid for SAR only.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Urban_Industrial/s2/008_S2A_MSIL2A_20171002T094031_52_67_S2_RGB.png"
           ],
@@ -1187,7 +1187,7 @@
         {
           "round": "URBAN_Y3_RGB_ARRIVAL:R4",
           "user": "I am now attaching the archived RGB for Grove Block to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
-          "assistant": "this record can now be checked using an actual optical image. Update the color-geometry account from RGB and avoid blending it with the radar description.",
+          "assistant": "This record can now be checked using an actual optical image. Update the color-geometry account from RGB and avoid blending it with the radar description.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Urban_Industrial/s2/009_S2B_MSIL2A_20180515T112109_53_36_S2_RGB.png"
           ],
@@ -1220,7 +1220,7 @@
         {
           "round": "URBAN_Y3_RGB_ARRIVAL:R7",
           "user": "I am now attaching the archived RGB for Grove View to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
-          "assistant": "this record now has an attached RGB view. It can replace the provisional optical sketch, but it does not alter what the SAR image says about radar appearance.",
+          "assistant": "This record now has an attached RGB view. It can replace the provisional optical sketch, but it does not alter what the SAR image says about radar appearance.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Urban_Industrial/s2/026_S2A_MSIL2A_20180413T095031_64_45_S2_RGB.png"
           ],
@@ -1231,7 +1231,7 @@
         {
           "round": "URBAN_Y3_RGB_ARRIVAL:R8",
           "user": "I am now attaching the archived RGB for Grove Terrace to this review card. Please compare it with the tentative SAR-based color sketch recorded earlier and revise this card.",
-          "assistant": "I have added the RGB source to the this record card. Reassess the optical portion from that image and retain the prior SAR note as a separate observation.",
+          "assistant": "I have added the RGB source to this review card. Reassess the optical portion from that image and retain the prior SAR note as a separate observation.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Urban_Industrial/s2/030_S2A_MSIL2A_20170818T103021_21_42_S2_RGB.png"
           ],

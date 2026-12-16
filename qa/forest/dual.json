@@ -2,8 +2,8 @@
   "questions": [
     {
       "question_id": "FR2_X1_CUR_034",
-      "open_question": "In the archived RGB view of Dover Vale, describe the organization of the entire frame. Answer in one or two sentences, stating where it lies in the frame.",
-      "mcq_question": "Start from the archived evidence and decide: In the archived RGB view of Dover Vale, which description best matches the organization of the entire frame?",
+      "open_question": "In the RGB view of Dover Vale, describe the dominant regions, their relative tones and their spatial arrangement.",
+      "mcq_question": "In the archived RGB view of Dover Vale, which description best matches the organization of the entire frame?",
       "options": {
         "A": "A large dark rounded area meets the right edge, a curved tan belt lies to its left, and a separate angular pale patch occupies the upper left.",
         "B": "A large dark rounded area meets the left edge, a curved tan belt lies to its right, and a separate angular pale patch occupies the lower left.",
@@ -177,7 +177,7 @@
       "question_id": "FR2_LAYOUT_Y1_000",
       "item_id": "Y3-92696088B4DE3909",
       "open_question": "In the archived RGB view of Cedar Arc, where is the broad dark-brown compartment?",
-      "mcq_question": "For archive filing, determine the supported reading: In the archived RGB view of Cedar Arc, where is the broad dark-brown compartment?",
+      "mcq_question": "In the archived RGB view of Cedar Arc, where is the broad dark-brown compartment?",
       "options": {
         "A": "Along the far left edge.",
         "B": "Below the center.",
@@ -262,7 +262,7 @@
     },
     {
       "question_id": "FR2_X1_EXP_037",
-      "open_question": "Recall the entire RGB frame of Dover Basin. Describe its scene-wide organization. Answer in one or two sentences, stating where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
+      "open_question": "In the RGB view of Dover Basin, describe the dominant regions, their relative tones and their spatial arrangement.",
       "mcq_question": "What should the archive record here? Recall the entire RGB frame of Dover Basin. Which scene-wide organization best matches it?",
       "options": {
         "A": "Dark and light compartments form a dense repeated checkerboard across most of the frame.",
@@ -350,8 +350,8 @@
     },
     {
       "question_id": "FR2_X1_EXP_043",
-      "open_question": "Recall the entire RGB frame of Dover View. Describe its scene-wide organization. Answer in one or two sentences, stating where it lies in the frame, its texture, its shape or boundary form and its relative size or extent.",
-      "mcq_question": "Image-based decision for this item: Recall the entire RGB frame of Dover View. Which scene-wide organization best matches it?",
+      "open_question": "In the RGB view of Dover View, describe the dominant regions, their relative tones and their spatial arrangement.",
+      "mcq_question": "Recall the entire RGB frame of Dover View. Which scene-wide organization best matches it?",
       "options": {
         "A": "Green cover forms small separated islands within angular openings extending across the interior.",
         "B": "Green cover forms narrow parallel strips between angular openings throughout the frame.",
@@ -1006,8 +1006,8 @@
     {
       "question_id": "FR2_Q001",
       "item_id": "Y3-5FB4E6984375787D",
-      "open_question": "Describe the first place's SAR view and the second place's optical view for Cedar Arc (FR_S1) and Cedar Haven (FR_S2). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state its tone or brightness relative to its surroundings. For \"Second view:\", state where it lies in the frame.",
-      "mcq_question": "Using the cited imagery, answer this: Which description combines the first place's SAR view and the second place's optical view for Cedar Arc (FR_S1) and Cedar Haven (FR_S2), in that order?",
+      "open_question": "Compare the gray levels in the lower center and lower right of the Cedar Arc SAR view (FR_S1). Where is the pointed white patch in the Cedar Haven optical view (FR_S2)? Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\".",
+      "mcq_question": "Compare the gray levels in the lower center and lower right of the Cedar Arc SAR view (FR_S1). Where is the pointed white patch in the Cedar Haven optical view (FR_S2)?",
       "options": {
         "A": "First view: The lower-central gray region is darker overall than the broad region toward the lower right. Second view: A pointed bright white patch lies above and right of center among brown-gray strips.",
         "B": "First view: The lower-central gray region is lighter overall than the broad region toward the lower right. Second view: A pointed bright white patch lies below and left of center among brown-gray strips.",
@@ -1121,8 +1121,8 @@
     {
       "question_id": "FR2_Q003",
       "item_id": "Y3-4B4FF7956C205211",
-      "open_question": "Retrieve the first place's SAR view and the second place's optical view for Cedar Crossing (FR_S5) and Cedar Marker (FR_S6). Describe them in the listed order. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame and its tone or brightness relative to its surroundings. For \"Second view:\", state where it lies in the frame.",
-      "mcq_question": "Using the cited imagery, answer this: Retrieve the first place's SAR view and the second place's optical view for Cedar Crossing (FR_S5) and Cedar Marker (FR_S6). Which paired description matches them in the listed order?",
+      "open_question": "How does the narrow, nearly vertical trace left of center compare in brightness with its surroundings in the Cedar Crossing SAR view (FR_S5)? Where is the bending green feature among the pale lines in the Cedar Marker optical view (FR_S6)? Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\".",
+      "mcq_question": "How does the narrow, nearly vertical trace left of center compare in brightness with its surroundings in the Cedar Crossing SAR view (FR_S5)? Where is the bending green feature among the pale lines in the Cedar Marker optical view (FR_S6)?",
       "options": {
         "A": "First view: The narrow near-vertical trace left of center is brighter than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the lower middle, among branching pale lines.",
         "B": "First view: The narrow near-vertical trace left of center is brighter than its adjacent gray surroundings. Second view: A narrow bending green feature traverses brown/dark terrain near the upper middle, among branching pale lines.",
@@ -1235,8 +1235,8 @@
     },
     {
       "question_id": "FR2_X1Y3_SP_027",
-      "mcq_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R1, which pair describes the overall composition of its primary RGB source and the primary SAR appearance for the Cedar Crossing cover reference note? Use the opening ledger and subsequent review to resolve the current sources.",
-      "open_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R1, describe the overall composition of its primary RGB source and the primary SAR appearance for the Cedar Crossing cover reference note. Use the opening ledger and subsequent review to resolve the current sources. Give your answer as 2 parts, each beginning with its label: \"Current RGB:\", \"Current SAR:\". For \"Current RGB:\", state its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent. For \"Current SAR:\", state its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R1, which pair describes the current RGB composition and SAR appearance for the Cedar Crossing cover reference note? Use the opening ledger to resolve the source assignments.",
+      "open_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R1, describe the current RGB composition and SAR appearance for the Cedar Crossing cover reference note. Use the opening ledger to resolve the source assignments. Give your answer as 2 parts, each beginning with its label: \"Current RGB:\", \"Current SAR:\".",
       "target_X": "X1",
       "target_Y": "Y3",
       "options": {
@@ -1401,8 +1401,8 @@
     },
     {
       "question_id": "FR2_X1Y3_SP_029",
-      "mcq_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R3, which pair describes the overall composition of its primary RGB source and the primary SAR appearance for the Cedar Window tonal overview note? Use the opening ledger and subsequent review to resolve the current sources.",
-      "open_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R3, describe the overall composition of its primary RGB source and the primary SAR appearance for the Cedar Window tonal overview note. Use the opening ledger and subsequent review to resolve the current sources. Give your answer as 2 parts, each beginning with its label: \"Current RGB:\", \"Current SAR:\". For \"Current RGB:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture and its relative size or extent. For \"Current SAR:\", state its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
+      "mcq_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R3, which pair describes the current RGB composition and SAR appearance for the Cedar Window tonal overview note? Use the opening ledger to resolve the source assignments.",
+      "open_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R3, describe the current RGB composition and SAR appearance for the Cedar Window tonal overview note. Use the opening ledger to resolve the source assignments. Give your answer as 2 parts, each beginning with its label: \"Current RGB:\", \"Current SAR:\".",
       "target_X": "X1",
       "target_Y": "Y3",
       "options": {
@@ -1568,8 +1568,8 @@
     },
     {
       "question_id": "FR2_X1Y3_SP_031",
-      "mcq_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R5, which pair describes the overall composition of its primary RGB source and the primary SAR appearance for the Dover Meadow surface mixture note? Use the opening ledger and subsequent review to resolve the current sources.",
-      "open_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R5, describe the overall composition of its primary RGB source and the primary SAR appearance for the Dover Meadow surface mixture note. Use the opening ledger and subsequent review to resolve the current sources. Give your answer as 2 parts, each beginning with its label: \"Current RGB:\", \"Current SAR:\". For \"Current RGB:\", state its tone or brightness relative to its surroundings, its texture and its relative size or extent. For \"Current SAR:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture and its relative size or extent.",
+      "mcq_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R5, which pair describes the current RGB composition and SAR appearance for the Dover Meadow surface mixture note? Use the opening ledger to resolve the source assignments.",
+      "open_question": "After the source-index correction in FOREST_REFERENCE_CORRECTION:R5, describe the current RGB composition and SAR appearance for the Dover Meadow surface mixture note. Use the opening ledger to resolve the source assignments. Give your answer as 2 parts, each beginning with its label: \"Current RGB:\", \"Current SAR:\".",
       "target_X": "X1",
       "target_Y": "Y3",
       "options": {
