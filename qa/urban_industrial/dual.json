@@ -91,7 +91,7 @@
     {
       "question_id": "UI2_Y1_001",
       "item_id": "Y3-B7D3E02897EA3459",
-      "open_question": "Recall the optical record for Flint Line (UI_S2:R1). Describe the layout of the long green and tan strips. Answer in one or two sentences, stating where it lies in the frame.",
+      "open_question": "Recall the optical record for Flint Line (UI_S2:R1). Describe the layout of the long green and tan strips.",
       "mcq_question": "Recall the optical record for Flint Line (UI_S2:R1). Which description matches the layout of the long green and tan strips?",
       "options": {
         "A": "Strips fan in different directions around a junction-like area near the upper-right corner.",
@@ -263,7 +263,7 @@
     {
       "question_id": "UI2_Y1_007",
       "item_id": "Y3-D222D74F7E7EDB5C",
-      "open_question": "Recall the optical record for Grove Trace (UI_S67:R1). Describe the regional distribution of dense pale marks and broad green areas. Answer in one or two sentences, stating where it lies in the frame.",
+      "open_question": "Recall the optical record for Grove Trace (UI_S67:R1). Describe the regional distribution of dense pale marks and broad green areas.",
       "mcq_question": "Recall the optical record for Grove Trace (UI_S67:R1). Which description matches the regional distribution of dense pale marks and broad green areas?",
       "options": {
         "A": "Dense pale and reddish marks occupy the upper middle, with broader green areas below them.",
@@ -620,7 +620,7 @@
     {
       "question_id": "UI2_Q019",
       "item_id": "Y3-F08C9054BC8721CA",
-      "open_question": "Recall the side carrying a pale fringe beside the dark SAR trace in the lower-middle segment at Grove Cluster (UI_S46:R1), before its bottom bend, and the change in direction of the thin pale optical line near the bottom at Grove Ridge (UI_S15:R1). Describe those two details. Give your answer as 2 parts, each beginning with its label: \"First detail:\", \"Second detail:\". For \"First detail:\", state where it lies in the frame. For \"Second detail:\", state where it lies in the frame and its shape or boundary form.",
+      "open_question": "Recall the side carrying a pale fringe beside the dark SAR trace in the lower-middle segment at Grove Cluster (UI_S46:R1), before its bottom bend, and the change in direction of the thin pale optical line near the bottom at Grove Ridge (UI_S15:R1). Describe those two details. Give your answer as 2 parts, each beginning with its label: \"First detail:\", \"Second detail:\".",
       "mcq_question": "Recall the side carrying a pale fringe beside the dark SAR trace in the lower-middle segment at Grove Cluster (UI_S46:R1), before its bottom bend, and the change in direction of the thin pale optical line near the bottom at Grove Ridge (UI_S15:R1). Which pair of descriptions matches those two details, in that order?",
       "options": {
         "A": "First detail: A pale fringe follows the left side of the dark trace in the lower-middle segment. Second detail: From left to right, the line falls gently and then becomes nearly horizontal.",
@@ -808,7 +808,7 @@
     {
       "question_id": "UI2_Q028",
       "item_id": "Y3-D928F431DB72F613",
-      "open_question": "Recall the internal intensity arrangement of the main patch in the SAR record for Grove Block (UI_S10:R1) and the projection on the larger white block in the lower optical scene at Grove Meadow (UI_S23:R1). Describe those two details. Give your answer as 2 parts, each beginning with its label: \"First detail:\", \"Second detail:\". For \"First detail:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its shape or boundary form and its relative size or extent. For \"Second detail:\", state where it lies in the frame.",
+      "open_question": "Recall the internal intensity arrangement of the main patch in the SAR record for Grove Block (UI_S10:R1) and the projection on the larger white block in the lower optical scene at Grove Meadow (UI_S23:R1). Describe those two details. Give your answer as 2 parts, each beginning with its label: \"First detail:\", \"Second detail:\".",
       "mcq_question": "Recall the internal intensity arrangement of the main patch in the SAR record for Grove Block (UI_S10:R1) and the projection on the larger white block in the lower optical scene at Grove Meadow (UI_S23:R1). Which pair of descriptions matches those two details, in that order?",
       "options": {
         "A": "First detail: Within the patch, a darker central strip lies between lighter pockets on its two sides. Second detail: A short, narrower projection extends leftward from the larger rectangular white body.",
@@ -996,7 +996,7 @@
     {
       "question_id": "UI2_X4Y2_004",
       "item_id": "Y3-A8784A0928ECA1AD",
-      "open_question": "Recall the lower end of the pale streak along the left side in the SAR record for Grove Station (UI_S30:R1) and the lower perimeter of the large green patch in the optical record for Grove Window (UI_S69:R1). Describe those two details. Give your answer as 2 parts, each beginning with its label: \"First detail:\", \"Second detail:\". For \"First detail:\", state where it lies in the frame. For \"Second detail:\", state where it lies in the frame and its shape or boundary form.",
+      "open_question": "Recall the lower end of the pale streak along the left side in the SAR record for Grove Station (UI_S30:R1) and the lower perimeter of the large green patch in the optical record for Grove Window (UI_S69:R1). Describe those two details. Give your answer as 2 parts, each beginning with its label: \"First detail:\", \"Second detail:\".",
       "mcq_question": "Recall the lower end of the pale streak along the left side in the SAR record for Grove Station (UI_S30:R1) and the lower perimeter of the large green patch in the optical record for Grove Window (UI_S69:R1). Which pair of descriptions matches those two details, in that order?",
       "options": {
         "A": "First detail: The streak bends rightward as it approaches its lower end. Second detail: A deep inward notch divides the lower edge, producing a concave perimeter.",

@@ -438,7 +438,7 @@
     {
       "question_id": "FM1_Q001",
       "item_id": "FM1-1DD35C3C805A0452",
-      "open_question": "Describe the archived views for Birch Crossing (FM_S9) and Cedar Vale (FM_S45). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state its texture.",
+      "open_question": "Describe the archived views for Birch Crossing (FM_S9) and Cedar Vale (FM_S45). For each view, describe the prominent features and how they are arranged. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\".",
       "mcq_question": "Which paired description matches the archived views for Birch Crossing (FM_S9) and Cedar Vale (FM_S45), in that order?",
       "options": {
         "A": "First view: Broad dark branching areas and lighter enclosed streaks occupy the lower-left and middle of the gray frame. Second view: A broad pale textured diagonal strip separates dark regions at lower-left and upper-right.",
@@ -626,7 +626,7 @@
     {
       "question_id": "FM1_Q003",
       "item_id": "FM1-6DA46328007EFC53",
-      "open_question": "For Birch Crest (FM_S2) and Birch Line (FM_S26), describe spatial patterns in the archived views, in the listed order. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings, its texture, its shape or boundary form and its relative size or extent.",
+      "open_question": "For Birch Crest (FM_S2) and Birch Line (FM_S26), describe spatial patterns in the archived views, in the listed order. For each view, describe the prominent features and how they are arranged. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\".",
       "mcq_question": "For Birch Crest (FM_S2) and Birch Line (FM_S26), which option preserves both spatial patterns in the archived views, in the listed order?",
       "options": {
         "A": "First view: A broad branching dark feature runs down the right, enclosing elongated lighter patches. Second view: A thin winding black line runs mainly through the left portion, beside more densely mottled texture on the right.",
@@ -908,7 +908,7 @@
     {
       "question_id": "FM1_Q008",
       "item_id": "FM1-CF3DD4E840DD9060",
-      "open_question": "Combine the visual records for Birch Arc (FM_S4) and Birch Field (FM_S14). Describe the archived views. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form. For \"Second view:\", state where it lies in the frame.",
+      "open_question": "Combine the visual records for Birch Arc (FM_S4) and Birch Field (FM_S14). Describe the archived views. For each view, describe the prominent features and how they are arranged. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\".",
       "mcq_question": "Combine the visual records for Birch Arc (FM_S4) and Birch Field (FM_S14). Which option correctly describes the archived views, in that order?",
       "options": {
         "A": "First view: Gray compartments are divided by a bright near-horizontal central line, with irregular dark patches on either side. Second view: Gray parcel-like blocks adjoin irregular black features along the right and lower-right edges.",
@@ -1096,7 +1096,7 @@
     {
       "question_id": "FM1_Q013",
       "item_id": "FM1-2CF937A54B08CD10",
-      "open_question": "Describe the archived views for Birch Haven (FM_S5) and Birch Window (FM_S28). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame and its tone or brightness relative to its surroundings. For \"Second view:\", state where it lies in the frame.",
+      "open_question": "Describe the archived views for Birch Haven (FM_S5) and Birch Window (FM_S28). For each view, describe the prominent features and how they are arranged. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\".",
       "mcq_question": "Which paired description matches the archived views for Birch Haven (FM_S5) and Birch Window (FM_S28), in that order?",
       "options": {
         "A": "First view: A broad light-gray interior is bordered by darker curved margins, especially along the left and bottom. Second view: Thin dark bends occur on the right, with a large textured darker oval toward the center-left.",
@@ -1190,7 +1190,7 @@
     {
       "question_id": "FM1_Q014",
       "item_id": "FM1-D65DCB5EC04B51B4",
-      "open_question": "Combine the visual records for Birch Landing (FM_S17) and Larch Point (FM_S43). Describe the archived views. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state where it lies in the frame. For \"Second view:\", state where it lies in the frame, its tone or brightness relative to its surroundings and its shape or boundary form.",
+      "open_question": "Combine the visual records for Birch Landing (FM_S17) and Larch Point (FM_S43). Describe the archived views. For each view, describe the prominent features and how they are arranged. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\".",
       "mcq_question": "Combine the visual records for Birch Landing (FM_S17) and Larch Point (FM_S43). Which option correctly describes the archived views, in that order?",
       "options": {
         "A": "First view: A thick black band sweeps across the upper half and curves along the left, with dark finger-like marks below. Second view: A straight dark horizontal line crosses near the middle of a faint rectangular grid.",
@@ -1284,7 +1284,7 @@
     {
       "question_id": "FM1_Q016",
       "item_id": "FM1-6E6ABB0D023DE502",
-      "open_question": "Describe the archived views for Cedar Block (FM_S35) and Cedar Crest (FM_S50). Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\". For \"First view:\", state its relative size or extent. For \"Second view:\", state where it lies in the frame.",
+      "open_question": "Describe the archived views for Cedar Block (FM_S35) and Cedar Crest (FM_S50). For each view, describe the prominent features and how they are arranged. Give your answer as 2 parts, each beginning with its label: \"First view:\", \"Second view:\".",
       "mcq_question": "Which paired description matches the archived views for Cedar Block (FM_S35) and Cedar Crest (FM_S50), in that order?",
       "options": {
         "A": "First view: Fine gray texture surrounds one dominant smooth black crescent and contains no scattered dark marks. Second view: Mottled gray texture includes a darker elongated patch toward the lower-right, without a clean closed perimeter.",

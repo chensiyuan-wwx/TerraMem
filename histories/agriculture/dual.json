@@ -42,8 +42,8 @@
       "dialogues": [
         {
           "round": "AG_S2:R1",
-          "user": "For Aster Sector, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR image of Aster Sector shows broad very bright curved bands along the left and upper portions. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "I only have SAR for Aster Sector. What can I safely put in the sketch before the color image arrives?",
+          "assistant": "The SAR image of Aster Sector shows broad very bright curved bands along the left and upper portions. The curved bands alone cannot tell us how the parcels will look in color.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/001_S2A_MSIL2A_20171201T112431_38_61_S1_VV.png"
           ],
@@ -69,8 +69,8 @@
       "dialogues": [
         {
           "round": "AG_S3:R1",
-          "user": "For Aster Reach, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR image of Aster Reach shows an isolated bright point near the middle of a gray speckled field. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "RGB is still pending for Aster Reach. Which details can I record from the radar view alone?",
+          "assistant": "The SAR image of Aster Reach shows an isolated bright point near the middle of a gray speckled field. A bright point does not establish a matching optical feature or identify its material.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/002_S2B_MSIL2A_20180525T94030_13_55_S1_VV.png"
           ],
@@ -101,8 +101,8 @@
       "dialogues": [
         {
           "round": "AG_S4:R1",
-          "user": "For Aster Segment, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR image of Aster Segment shows mottled gray texture with curved darker bands, especially toward the right. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "I'm filing the SAR image of Aster Segment first. Where should I draw the line between observation and interpretation?",
+          "assistant": "The SAR image of Aster Segment shows mottled gray texture with curved darker bands, especially toward the right. The mottling is visible, but it does not tell us whether the same boundaries will stand out in RGB.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/003_S2B_MSIL2A_20170923T100019_19_28_S1_VV.png"
           ],
@@ -260,8 +260,8 @@
       "dialogues": [
         {
           "round": "AG_S12:R1",
-          "user": "For Aster Trace, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR image of Aster Trace shows a prominent dark oval at upper right and another dark region along the lower edge. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "Can we start a radar note for Aster Trace while we wait for RGB? I'd like to flag anything that needs a second look.",
+          "assistant": "The SAR image of Aster Trace shows a prominent dark oval at upper right and another dark region along the lower edge. Keep the two dark areas separate in the sketch. Their color and surface type are still unknown.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/010_S2B_MSIL2A_20180515T112110_5_50_S1_VV.png"
           ],
@@ -271,7 +271,7 @@
         },
         {
           "round": "AG_S12:R2",
-          "user": "In Aster Trace's AG_S12 draft, I provisionally grouped the green area with the neighboring land surface. That was a quick color-based filing, not a confirmed cover class. I need to check the radar appearance before settling it.",
+          "user": "For Aster Trace, my draft assumes the area will look green in RGB and groups it with the neighboring surface. I want to check that grouping when the color image arrives.",
           "assistant": "Keep that grouping at Aster Trace tentative. A green optical tone does not establish that the area belongs to the same surface class as its neighbors."
         },
         {
@@ -356,8 +356,8 @@
       "dialogues": [
         {
           "round": "AG_S16:R1",
-          "user": "For Aster Haven, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR image of Aster Haven shows a narrow darker diagonal trace across gray texture without large circular dark units. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "Before I see Aster Haven in color, what stands out in the SAR texture and what should stay tentative?",
+          "assistant": "The SAR image of Aster Haven shows a narrow darker diagonal trace across gray texture without large circular dark units. The trace is worth recording. Its radar contrast alone cannot identify what produced it.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/014_S2A_MSIL2A_20170613T101032_72_60_S1_VV.png"
           ],
@@ -439,8 +439,8 @@
       "dialogues": [
         {
           "round": "AG_S20:R1",
-          "user": "For Aster Crossing, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR image of Aster Crossing shows a broad very dark band running from lower left toward upper right. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "The radar view arrived first for Aster Crossing. What can I describe now without guessing at the optical layout?",
+          "assistant": "The SAR image of Aster Crossing shows a broad very dark band running from lower left toward upper right. Trace the band for now, but wait for RGB before joining it to any neighboring parcel.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/018_S2A_MSIL2A_20180506T100031_27_35_S1_VV.png"
           ],
@@ -490,8 +490,8 @@
       "dialogues": [
         {
           "round": "AG_S22:R1",
-          "user": "For Aster Station, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR image of Aster Station shows a concentrated bright group across the middle-lower portion of gray texture. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "I only have SAR for Aster Station. What can I safely put in the sketch before the color image arrives?",
+          "assistant": "The SAR image of Aster Station shows a concentrated bright group across the middle-lower portion of gray texture. The concentration is visible even though the number and shape of individual objects remain uncertain.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/020_S2B_MSIL2A_20171219T095409_65_43_S1_VV.png"
           ],
@@ -511,7 +511,7 @@
         },
         {
           "round": "AG_S22:R4",
-          "user": "For the Aster Station review card, before RGB is attached to this record, my provisional color-view interpretation is \"Several elongated dark regions are distributed between lighter bands across the frame\". It is an inference from SAR rather than an observation; leave it unresolved until the companion source is added here.",
+          "user": "My second sketch for Aster Station also puts dark elongated regions between lighter bands. Both came from the same SAR view. Should that count as confirmation?",
           "assistant": "Repeating that proposal adds no new evidence for Aster Station. Keep its optical arrangement pending rather than treating the repeated note as confirmation."
         }
       ]
@@ -533,8 +533,8 @@
       "dialogues": [
         {
           "round": "AG_S24:R1",
-          "user": "For Aster Terrace, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR image of Aster Terrace shows a dark rounded patch below center with another dark region toward the left. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "RGB is still pending for Aster Terrace. Which details can I record from the radar view alone?",
+          "assistant": "The SAR image of Aster Terrace shows a dark rounded patch below center with another dark region toward the left. The rounded outline is a radar observation. Its optical boundary may differ.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/022_S2B_MSIL2A_20170927T094019_72_86_S1_VV.png"
           ],
@@ -603,8 +603,8 @@
       "dialogues": [
         {
           "round": "AG_S28:R1",
-          "user": "For Aster Landing, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR image of Aster Landing shows a tight bright group toward the upper-left part of gray texture. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "I'm filing the SAR image of Aster Landing first. Where should I draw the line between observation and interpretation?",
+          "assistant": "The SAR image of Aster Landing shows a tight bright group toward the upper-left part of gray texture. I would mark the group without assigning it to a particular parcel or material.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/025_S2B_MSIL2A_20180421T114349_18_62_S1_VV.png"
           ],
@@ -614,7 +614,7 @@
         },
         {
           "round": "AG_S28:R2",
-          "user": "In Aster Landing's AG_S28 draft I grouped the wide tan unit with an adjacent strip. I want the individual parcel identity left unconfirmed until review.",
+          "user": "At Aster Landing I'm expecting a wide tan unit beside a strip in the color view. I sketched them together, but can we leave their boundaries open until RGB arrives?",
           "assistant": "Leave Aster Landing's merged-unit proposal tentative. The optical boundaries need inspection before that grouping becomes an archive entry."
         },
         {
@@ -768,8 +768,8 @@
       "dialogues": [
         {
           "round": "AG_S38:R1",
-          "user": "For Aster Harbor, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR image of Aster Harbor shows dark oblique branching bands across speckled gray texture. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "Can we start a radar note for Aster Harbor while we wait for RGB? I'd like to flag anything that needs a second look.",
+          "assistant": "The SAR image of Aster Harbor shows dark oblique branching bands across speckled gray texture. The branching pattern need not have the same contrast in the color image.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/035_S2B_MSIL2A_20180204T94160_78_16_S1_VV.png"
           ],
@@ -857,8 +857,8 @@
       "dialogues": [
         {
           "round": "AG_S43:R1",
-          "user": "For Birch Block, only the SAR rendering has arrived so far. I am filing its visible texture and local contrast while the color companion remains pending. What should I avoid inferring from this view?",
-          "assistant": "The SAR image of Birch Block shows broad bright bands along the left side beside darker branching texture. Keep that as a radar appearance note; it cannot establish the pending optical geometry or a physical surface class.",
+          "user": "Before I see Birch Block in color, what stands out in the SAR texture and what should stay tentative?",
+          "assistant": "The SAR image of Birch Block shows broad bright bands along the left side beside darker branching texture. The bands alone do not establish a built surface or predict its optical outline.",
           "input_image": [
             "images/bigearthnet_small_subset_split/Agriculture/s1/040_S2B_MSIL2A_20171219T095409_73_14_S1_VV.png"
           ],
