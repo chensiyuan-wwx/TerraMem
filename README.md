@@ -49,6 +49,8 @@ This repository contains a **public release of 210 questions** over all **14 com
 reference. Each question has both an MCQ and an OpenQA form. The full benchmark has 1,034 questions; the statistics
 below describe the full benchmark, and scores on this release cover the released questions only.
 
+This is a partial data release. The complete dataset will be made publicly available after the paper is accepted.
+
 ### Full benchmark statistics
 
 | Item | Value |
