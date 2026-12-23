@@ -18,6 +18,7 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "evaluation"))
 sys.path.insert(0, str(ROOT / "evaluation/models/qwen3vl"))
 from public_data import load_public_task, public_rows
+from benchmark_method_input import method_query
 from geomem import method as core
 from benchmark.dataset import TaskData
 from benchmark.runner import BenchmarkRunner
@@ -92,6 +93,17 @@ class PublicReleaseTest(unittest.TestCase):
         self.assertEqual(len(subset.qas), 15)
         self.assertEqual(len(subset.history), len(self.task.qas[0].history))
 
+    def test_method_query_hides_gold_metadata(self):
+        qa = self.task.qas[0]
+        regular = method_query(qa, "geomem_v4")
+        self.assertEqual(regular.question, qa.question)
+        self.assertEqual(regular.options, qa.options)
+        self.assertEqual(regular.clue_ids, ())
+        for field in ("answer", "correct_option", "raw", "x_tags", "y_tags", "metadata"):
+            self.assertFalse(hasattr(regular, field), field)
+        oracle = method_query(qa, "oracle_clues")
+        self.assertEqual(oracle.clue_ids, tuple(qa.clue_ids))
+
     def test_all_questions_without_annotation_access(self):
         other = load_public_task(ROOT, "openqa")
         with tempfile.TemporaryDirectory() as tmp, patch.object(core, "TextEncoder", FakeEncoder):
@@ -142,20 +154,29 @@ class PublicReleaseTest(unittest.TestCase):
             with tempfile.TemporaryDirectory() as tmp, restore_working_directory(), patch.object(core, "TextEncoder", FakeEncoder):
                 factory = SimpleNamespace(build_router=lambda config: FakeRouter())
                 with patch.dict(sys.modules, {"router.factory": factory}):
-                    for mode in ["mcq", "openqa"]:
-                        output = Path(tmp) / mode
-                        argv = ["run.py", "--model", "qwen3vl", "--weights", str(ROOT),
-                                "--dataset", str(ROOT), "--mode", mode, "--limit", "1",
-                                "--method-config", str(ROOT / "geomem/configs/default.json"),
-                                "--cache-dir", str(Path(tmp) / "cache"), "--output", str(output)]
-                        with patch.object(sys, "argv", argv):
-                            public_runner.main()
-                        manifest = json.loads((output / "run_config.json").read_text())
-                        self.assertEqual(manifest["mode"], mode)
-                        self.assertEqual(len(manifest["qa_ids"]), 1)
-                        with patch.object(sys, "argv", argv + ["--resume"]):
-                            public_runner.main()
-                        self.assertEqual(len((output / "predictions.jsonl").read_text().splitlines()), 1)
+                    original_build = core.GeoMemMethod.build_context
+
+                    def guarded_build(method, history, query, router=None):
+                        self.assertFalse(hasattr(query, "answer"))
+                        self.assertFalse(hasattr(query, "raw"))
+                        self.assertEqual(query.clue_ids, ())
+                        return original_build(method, history, query, router=router)
+
+                    with patch.object(core.GeoMemMethod, "build_context", guarded_build):
+                        for mode in ["mcq", "openqa"]:
+                            output = Path(tmp) / mode
+                            argv = ["run.py", "--model", "qwen3vl", "--weights", str(ROOT),
+                                    "--dataset", str(ROOT), "--mode", mode, "--limit", "1",
+                                    "--method-config", str(ROOT / "geomem/configs/default.json"),
+                                    "--cache-dir", str(Path(tmp) / "cache"), "--output", str(output)]
+                            with patch.object(sys, "argv", argv):
+                                public_runner.main()
+                            manifest = json.loads((output / "run_config.json").read_text())
+                            self.assertEqual(manifest["mode"], mode)
+                            self.assertEqual(len(manifest["qa_ids"]), 1)
+                            with patch.object(sys, "argv", argv + ["--resume"]):
+                                public_runner.main()
+                            self.assertEqual(len((output / "predictions.jsonl").read_text().splitlines()), 1)
         finally:
             os.chdir(cwd)
 

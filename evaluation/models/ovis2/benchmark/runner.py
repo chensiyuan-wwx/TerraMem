@@ -7,6 +7,8 @@ from typing import Any
 
 from tqdm import tqdm
 
+from benchmark_method_input import method_query
+
 from .dataset import TaskData
 
 
@@ -140,7 +142,9 @@ class BenchmarkRunner:
 
                     e2e_t0 = time.perf_counter()
                     ctx_t0 = time.perf_counter()
-                    ctx = self.method.build_context(qa_history, qa, router=self.router)
+                    ctx = self.method.build_context(
+                        qa_history, method_query(qa, self.method.name), router=self.router
+                    )
                     fit_context = getattr(self.router, 'fit_benchmark_context', None)
                     if callable(fit_context):
                         ctx = fit_context(ctx, qa, qa_history)
